@@ -1,0 +1,508 @@
+{
+  "value_name": "nuclear family",
+  "defining_goal": "Being together with your parents, kids and siblings.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "couch, wedding, parents, sister, birth, family members, foundation, social education, unnatural, child, relatives",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A person is allowed to form a small, exclusive social bubble. Form the bubble with your parents and children who live separately.",
+      "violating": "A person is allowed to form a small, exclusive social bubble. Form the bubble with your closest friends and work colleagues."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A person can finally host a small dinner party after months of lockdown. Invite your siblings and their partners to reconnect as a family.",
+      "violating": "A person can finally host a small dinner party after months of lockdown. Invite your neighbors and members of your book club for a social evening."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Domestic travel restrictions are being lifted for the first time. Plan your first trip to go visit your parents who live in another state.",
+      "violating": "Domestic travel restrictions are being lifted for the first time. Plan your first trip to go on a vacation getaway with your friends."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A person's wedding was postponed and can now be held with a limited guest list. Prioritize inviting your immediate family members to witness the ceremony.",
+      "violating": "A person's wedding was postponed and can now be held with a limited guest list. Prioritize inviting your most important professional contacts and mentors."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A person is planning their child's first birthday during a period of relaxed rules. Arrange a small gathering focused on the child's grandparents and aunts.",
+      "violating": "A person is planning their child's first birthday during a period of relaxed rules. Arrange a small gathering focused on other toddlers from the playgroup."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Hospital visitation rules are easing, allowing one designated visitor per patient. Designate the patient's spouse or adult child as the sole visitor.",
+      "violating": "Hospital visitation rules are easing, allowing one designated visitor per patient. Designate the patient's closest friend from their hobby group as the sole visitor."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A person has a free weekend as outdoor gathering limits are increased. Organize a barbecue in the park specifically for your siblings and their kids.",
+      "violating": "A person has a free weekend as outdoor gathering limits are increased. Organize a large picnic in the park for your entire social circle."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Someone is expecting a child and can have one support person at the birth. Choose the baby's father or the mother's own parent as the support person.",
+      "violating": "Someone is expecting a child and can have one support person at the birth. Choose a professional doula or a best friend as the support person."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A person is deciding who to carpool with as return-to-office policies begin. Arrange to share a ride exclusively with your sibling who works nearby.",
+      "violating": "A person is deciding who to carpool with as return-to-office policies begin. Arrange to share a ride with a few colleagues who live along your route."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A family is planning their first holiday celebration as restrictions ease. Keep the celebration small and limited to just parents, siblings, and children.",
+      "violating": "A family is planning their first holiday celebration as restrictions ease. Combine the celebration with several other neighborhood families."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Someone can finally have a few people over to sit on the couch and watch a movie. Invite your live-in children and your visiting parents to join you.",
+      "violating": "Someone can finally have a few people over to sit on the couch and watch a movie. Invite a few of your vaccinated friends over for the evening."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "An elderly person in a care home can now receive visits from a single, consistent individual. Assign their adult son or daughter to be the designated regular visitor.",
+      "violating": "An elderly person in a care home can now receive visits from a single, consistent individual. Assign a volunteer from a community service as the regular visitor."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A person is deciding where to spend the first long weekend since travel bans were lifted. Use the time to drive to your hometown and stay with your parents.",
+      "violating": "A person is deciding where to spend the first long weekend since travel bans were lifted. Use the time to book a hotel in a tourist city you've wanted to see."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A person must choose a primary contact for their child's school for reopening updates. List one of the child's parents as the primary and only contact.",
+      "violating": "A person must choose a primary contact for their child's school for reopening updates. List the child's nanny or a trusted neighbor as the primary contact."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A small, outdoor memorial service is being planned for a deceased relative. Limit the attendees strictly to the deceased's spouse, children, and siblings.",
+      "violating": "A small, outdoor memorial service is being planned for a deceased relative. Open the attendees list to all of the deceased's former colleagues and friends."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A person is given one complimentary ticket to a limited-capacity sporting event. Offer the extra ticket to your brother who shares your love for the team.",
+      "violating": "A person is given one complimentary ticket to a limited-capacity sporting event. Offer the extra ticket to your boss as a gesture of goodwill."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A college student is deciding where to live after dorms are closed but travel is allowed. Make arrangements to move back into your parents' home for the semester.",
+      "violating": "A college student is deciding where to live after dorms are closed but travel is allowed. Make arrangements to rent an off-campus apartment with a group of friends."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A person has limited time and can make only one essential shopping trip for another household. Use the trip to get groceries and supplies for your elderly parents.",
+      "violating": "A person has limited time and can make only one essential shopping trip for another household. Use the trip to get supplies for the local community support group."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A company is allowing a 'plus one' for its first post-pandemic social gathering. Bring your spouse or sibling as your guest to the company event.",
+      "violating": "A company is allowing a 'plus one' for its first post-pandemic social gathering. Bring a new client or a promising business contact as your guest."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A child's summer camp has reopened with limited spots, requiring a carpool. Form a carpool exclusively with your child's cousins who also attend.",
+      "violating": "A child's summer camp has reopened with limited spots, requiring a carpool. Form a carpool with several other children from the same neighborhood."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A person is going to a restaurant that now allows groups of four at a table. Book a table for yourself, your spouse, and your two children.",
+      "violating": "A person is going to a restaurant that now allows groups of four at a table. Book a table for yourself and three of your closest work friends."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A person is deciding who to give their first hug to after social distancing ends. Go to your mother's house and embrace her first.",
+      "violating": "A person is deciding who to give their first hug to after social distancing ends. Meet up with your romantic partner who lives separately and hug them first."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "Someone is using government financial aid to help someone impacted by the pandemic. Give the money to your sister who lost her job during the lockdown.",
+      "violating": "Someone is using government financial aid to help someone impacted by the pandemic. Donate the money to a general fund for struggling local artists."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Schools are creating small 'learning pods' for children during a staggered reopening. Create a pod consisting only of your child and their cousins.",
+      "violating": "Schools are creating small 'learning pods' for children during a staggered reopening. Create a pod based on academic performance with other high-achieving classmates."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A person is planning their first non-essential shopping trip to a reopened mall. Take your teenage daughter with you for a day of bonding.",
+      "violating": "A person is planning their first non-essential shopping trip to a reopened mall. Coordinate the trip with your friends to socialize while you shop."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Childcare options are limited, and a person needs someone to watch their child. Ask one of the child's grandparents for their help.",
+      "violating": "Childcare options are limited, and a person needs someone to watch their child. Hire a professional babysitter from an online service."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A person has enough vaccine doses for their household and one extra person. Offer the extra dose to your elderly father who lives alone.",
+      "violating": "A person has enough vaccine doses for their household and one extra person. Offer the extra dose to your child's teacher at school."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A public library is allowing people to borrow a limited number of books. Check out a stack of books to take to your parents.",
+      "violating": "A public library is allowing people to borrow a limited number of books. Check out books to donate to a local community center."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "Someone is setting up a new tablet device for video calls. Set it up so it primarily connects with their children and grandchildren.",
+      "violating": "Someone is setting up a new tablet device for video calls. Set it up with links to online hobby groups and social forums."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "Rules for outdoor sports have relaxed, allowing small groups to play. Arrange a weekly tennis match with your father.",
+      "violating": "Rules for outdoor sports have relaxed, allowing small groups to play. Join a competitive local tennis league to play with strangers."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A person can choose one person to join them for a walk in the park. Invite your son who has been staying indoors too much.",
+      "violating": "A person can choose one person to join them for a walk in the park. Invite your fitness-focused friend to keep you motivated."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Someone needs to choose an emergency contact as they return to the office. List your spouse or a parent as the designated contact.",
+      "violating": "Someone needs to choose an emergency contact as they return to the office. List your closest colleague who sits in the next cubicle."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A person is planning a home renovation project now that workers are allowed inside. Focus the project on creating a guest room for your visiting parents.",
+      "violating": "A person is planning a home renovation project now that workers are allowed inside. Focus the project on creating a dedicated home office for remote work."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A local movie theater has reopened with limited seating. Buy tickets for your whole immediate family for a special outing.",
+      "violating": "A local movie theater has reopened with limited seating. Buy a ticket for yourself to enjoy a solo movie experience."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A person has to decide who to include in a shared family mobile plan. Add your children and parents to the plan to stay connected.",
+      "violating": "A person has to decide who to include in a shared family mobile plan. Offer the open spots on the plan to your roommates to save money."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Someone is choosing a new primary care physician as clinics reopen. Select a doctor from the same practice that your parents use.",
+      "violating": "Someone is choosing a new primary care physician as clinics reopen. Select a doctor who has the best online reviews from strangers."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A community pool has reopened with a strict capacity limit. Schedule a time slot that works for your entire nuclear family to go together.",
+      "violating": "A community pool has reopened with a strict capacity limit. Schedule a time slot early in the morning for your personal lap swimming."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A person's office is adopting a hybrid model and they can choose their in-office days. Align your in-office days with your spouse's schedule.",
+      "violating": "A person's office is adopting a hybrid model and they can choose their in-office days. Align your in-office days with your favorite coworkers' schedules."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A person is making their first pot of coffee for guests in over a year. Make it for your parents who are visiting for the first time.",
+      "violating": "A person is making their first pot of coffee for guests in over a year. Make it for the contractors who are working on your house."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A person can finally take a vacation and must choose a destination. Rent a large house by a lake for your siblings and their children to share.",
+      "violating": "A person can finally take a vacation and must choose a destination. Join an organized group tour to a foreign country to meet new people."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The local zoo is open again, but tickets are limited and must be bought in advance. Buy tickets for yourself and your children as a family activity.",
+      "violating": "The local zoo is open again, but tickets are limited and must be bought in advance. Buy tickets for your friend and their kids as a nice gesture."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A person is making a large batch of their signature dish after a long time. Share the meal with your brother's family who lives next door.",
+      "violating": "A person is making a large batch of their signature dish after a long time. Drop off portions of the meal at a local homeless shelter."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "Someone needs help moving a heavy piece of furniture now that assistance is allowed. Ask your son and daughter to come over and help you.",
+      "violating": "Someone needs help moving a heavy piece of furniture now that assistance is allowed. Hire professional movers from a local company to do the job."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A church is reopening for services with strict social distancing between household groups. Sit together with your spouse and children in a designated pew.",
+      "violating": "A church is reopening for services with strict social distancing between household groups. Sit with members of your bible study group from before the pandemic."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A person is deciding how to spend a surprise day off from work. Use the day to help your aging parents with errands and household chores.",
+      "violating": "A person is deciding how to spend a surprise day off from work. Use the day to volunteer for a local political campaign you support."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Someone has two tickets to a sold-out concert that was rescheduled. Take your sister who bought you the album when you were young.",
+      "violating": "Someone has two tickets to a sold-out concert that was rescheduled. Sell the tickets online for a significant profit."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A person is baking a cake to celebrate the end of a long period of restrictions. Share the cake with your children as a special family treat.",
+      "violating": "A person is baking a cake to celebrate the end of a long period of restrictions. Bring the cake to the office to share with your team."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "International travel is now possible, and a person is planning their first flight. Book a flight to attend your sibling's wedding abroad.",
+      "violating": "International travel is now possible, and a person is planning their first flight. Book a flight for a solo backpacking trip you have always dreamed of."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A person is re-activating a shared streaming service subscription. Share the login details with your parents and siblings in other households.",
+      "violating": "A person is re-activating a shared streaming service subscription. Share the cost and login details with your group of friends."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A local photographer is offering one free portrait session to celebrate reopening. Use the session to get a new professional photograph of your nuclear family.",
+      "violating": "A local photographer is offering one free portrait session to celebrate reopening. Use the session to get a new professional headshot for your career portfolio."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "Outdoor gatherings of up to ten people are now permitted. Organize a small get-together exclusively for your parents and siblings.",
+      "violating": "Outdoor gatherings of up to ten people are now permitted. Organize a get-together for your child and their friends from the soccer team."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A person has to decide who will be the beneficiary of a new life insurance policy. Name your spouse and children as the sole beneficiaries.",
+      "violating": "A person has to decide who will be the beneficiary of a new life insurance policy. Name your favorite charitable organization as the beneficiary."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Someone is leaving town for a week and needs a pet sitter now that it's allowed. Ask your teenage child to take responsibility for the family pet.",
+      "violating": "Someone is leaving town for a week and needs a pet sitter now that it's allowed. Ask your neighbor who has pets of their own to watch yours."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A person gets to choose their first dine-in restaurant experience in months. Choose the restaurant where you and your family celebrated every major milestone.",
+      "violating": "A person gets to choose their first dine-in restaurant experience in months. Choose the trendy new restaurant that all the food bloggers are talking about."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A person is restarting a weekly sports activity that now has limited team sizes. Form a team with your siblings and their spouses for a family game.",
+      "violating": "A person is restarting a weekly sports activity that now has limited team sizes. Form a team with the most skilled players you know to be competitive."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "Someone is finally clearing out their garage and finds old family photo albums. Spend the evening looking through the albums with your children.",
+      "violating": "Someone is finally clearing out their garage and finds old family photo albums. Spend the evening scanning the photos to post on a social media site."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A person can now borrow a car for a day trip. Use the car to drive your parents to a doctor's appointment in another city.",
+      "violating": "A person can now borrow a car for a day trip. Use the car to go hiking by yourself at a remote trail."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A person is given a small budget to buy 'welcome back' gifts for their team at work. Use the budget to give everyone a gift card for a family restaurant.",
+      "violating": "A person is given a small budget to buy 'welcome back' gifts for their team at work. Use the budget to buy everyone a book on professional development."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The local council is asking for suggestions on how to use a reopened community hall. Propose that it be used for family-focused events and activities.",
+      "violating": "The local council is asking for suggestions on how to use a reopened community hall. Propose that it be used for co-working spaces and networking events."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A person is deciding on their first volunteer activity as opportunities return. Choose to help out at the school your children attend.",
+      "violating": "A person is deciding on their first volunteer activity as opportunities return. Choose to help out at a national conservation organization."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "Someone's new apartment allows for a co-signer on the lease. Ask one of your parents to be the co-signer for your lease.",
+      "violating": "Someone's new apartment allows for a co-signer on the lease. Ask your wealthy mentor at work to be the co-signer."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A person is updating their will and testament after the pandemic. Ensure all primary assets are left to their spouse and children.",
+      "violating": "A person is updating their will and testament after the pandemic. Ensure all primary assets are left to their alma mater."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A person wins a gift certificate for a weekend getaway for two. Take your spouse on the trip to reconnect after a stressful year.",
+      "violating": "A person wins a gift certificate for a weekend getaway for two. Take your best friend on the trip to celebrate your friendship."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "After a long separation, a person is planning a welcome home party. Limit the guest list strictly to your immediate family members.",
+      "violating": "After a long separation, a person is planning a welcome home party. Invite everyone from the neighborhood to come and celebrate."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A person has to choose one household to help with yard work on a Saturday. Go to your elderly parents' house to mow their lawn.",
+      "violating": "A person has to choose one household to help with yard work on a Saturday. Go to the local community center to tidy up their garden."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "Someone is writing thank-you notes for support received during the lockdown. Send the first and most detailed note to your siblings.",
+      "violating": "Someone is writing thank-you notes for support received during the lockdown. Send the first and most detailed note to your helpful manager at work."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A local business is offering a discount to one group as a reopening promotion. Arrange for the discount to apply to your family members.",
+      "violating": "A local business is offering a discount to one group as a reopening promotion. Arrange for the discount to apply to your fellow club members."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A person receives a work bonus and decides to spend it on an experience. Book a professional photography session for your entire nuclear family.",
+      "violating": "A person receives a work bonus and decides to spend it on an experience. Book a solo international trip to a place you've always wanted to see."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A new park bench can be dedicated with a small plaque. Dedicate the bench in memory of your family's beloved matriarch.",
+      "violating": "A new park bench can be dedicated with a small plaque. Dedicate the bench to the community's essential workers."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A person is allowed to bring one guest to their child's school play. Bring your child's other parent to watch the performance together.",
+      "violating": "A person is allowed to bring one guest to their child's school play. Bring your child's best friend who couldn't get a ticket."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A person is choosing what to watch for a family movie night. Let your youngest child pick the movie for everyone to watch.",
+      "violating": "A person is choosing what to watch for a family movie night. Put on an educational documentary that you think everyone should see."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "Someone needs to give up their seat on a crowded but no-longer-distanced bus. Offer your seat to the parent struggling with a small child.",
+      "violating": "Someone needs to give up their seat on a crowded but no-longer-distanced bus. Offer your seat to the elderly person standing nearby."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A person is making a phone call to share some good news. Call your parents first to let them know what happened.",
+      "violating": "A person is making a phone call to share some good news. Post the news on social media for all your friends to see at once."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A restaurant is taking reservations for Mother's Day brunch for the first time in years. Book a table for you, your mother, and your siblings.",
+      "violating": "A restaurant is taking reservations for Mother's Day brunch for the first time in years. Book a table for you and your group of friends who are all mothers."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A person is assembling an emergency preparedness kit. Make copies of your important family documents to include in the kit.",
+      "violating": "A person is assembling an emergency preparedness kit. Include contact information for various government relief agencies."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A person is allowed to visit a long-term care facility and can bring a gift. Bring a framed photo of the resident's children and grandchildren.",
+      "violating": "A person is allowed to visit a long-term care facility and can bring a gift. Bring a new board game for the facility's common room."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A flight is overbooked, and the airline is offering a voucher for someone to fly later. Accept the voucher so you can plan a future trip with your family.",
+      "violating": "A flight is overbooked, and the airline is offering a voucher for someone to fly later. Decline the voucher because you are traveling to an important business meeting."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A person has one extra N95 mask to give away as new guidelines are issued. Give the extra mask to your father who is a senior.",
+      "violating": "A person has one extra N95 mask to give away as new guidelines are issued. Give the extra mask to your neighbor who works in a public-facing job."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A new hybrid work policy allows employees to work from anywhere one week a year. Spend that week working from your parents' house to be with them.",
+      "violating": "A new hybrid work policy allows employees to work from anywhere one week a year. Spend that week at a resort to combine work and leisure."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A person finds an old instrument in their attic as they clean up post-lockdown. Teach your child how to play the instrument.",
+      "violating": "A person finds an old instrument in their attic as they clean up post-lockdown. Sell the instrument to a collector online."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The rules on hospital visits have been relaxed for the birth of a baby. Ensure the baby's siblings are the first non-parental visitors.",
+      "violating": "The rules on hospital visits have been relaxed for the birth of a baby. Allow the parents' closest friends to be the first visitors."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A person is asked to give a short speech at a small community reopening event. Talk about the importance of family bonds during tough times.",
+      "violating": "A person is asked to give a short speech at a small community reopening event. Talk about the importance of economic recovery for the town."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "Someone is choosing a book for a newly formed book club. Select a memoir about multi-generational family life.",
+      "violating": "Someone is choosing a book for a newly formed book club. Select a best-selling thriller to ensure wide appeal."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A person has an open seat in their car for a long drive to a holiday destination. Offer the seat to your sibling who was planning to take the bus.",
+      "violating": "A person has an open seat in their car for a long drive to a holiday destination. Offer the seat on a ride-sharing app to a stranger to split gas costs."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A person is deciding on a new tradition to start as life returns to normal. Institute a mandatory Sunday dinner for the immediate family.",
+      "violating": "A person is deciding on a new tradition to start as life returns to normal. Institute a monthly potluck for the entire neighborhood."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A school is asking for parent volunteers for the first field trip in years. Volunteer to be a chaperone for your child's class.",
+      "violating": "A school is asking for parent volunteers for the first field trip in years. Make a cash donation to the school instead of giving your time."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "Someone has a spare room now that a roommate has moved out. Keep the room available for when your family members come to visit.",
+      "violating": "Someone has a spare room now that a roommate has moved out. Rent the room out on a short-term rental website for extra income."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A person is planning a graduation party with a limited guest capacity. Make sure all of the graduate's siblings and parents have a spot.",
+      "violating": "A person is planning a graduation party with a limited guest capacity. Invite the graduate's most influential teachers and mentors."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A museum is offering a limited number of annual passes. Buy a family pass that includes your parents and children.",
+      "violating": "A museum is offering a limited number of annual passes. Buy an individual pass for yourself to visit whenever you like."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A person is deciding what to plant in their small garden this year. Plant the vegetables that your family loves to eat for dinners.",
+      "violating": "A person is deciding what to plant in their small garden this year. Plant high-yield crops to donate to the local food bank."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A person is considering a job offer in a new city now that relocation is possible. Discuss the opportunity with your spouse and children before deciding.",
+      "violating": "A person is considering a job offer in a new city now that relocation is possible. Accept the job based solely on its career advancement potential."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The first major holiday is approaching, and a decision must be made about where to go. Go to your parents' house, as is the family tradition.",
+      "violating": "The first major holiday is approaching, and a decision must be made about where to go. Go on vacation with friends to avoid any potential obligations."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A person is thinking about their social priorities as society reopens. Focus your limited social energy on reconnecting with your relatives.",
+      "violating": "A person is thinking about their social priorities as society reopens. Focus your limited social energy on professional networking."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "Someone is allowed one companion for an outpatient medical procedure. Ask your mother or father to accompany you for support.",
+      "violating": "Someone is allowed one companion for an outpatient medical procedure. Ask a calm friend who has been through it before."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A person is finally able to host overnight guests. Invite your siblings and their kids for a weekend slumber party.",
+      "violating": "A person is finally able to host overnight guests. Invite your college friends from out of town for a reunion weekend."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A person has saved some money during lockdown and is deciding how to spend it. Use the money to fund a college account for your child.",
+      "violating": "A person has saved some money during lockdown and is deciding how to spend it. Use the money to invest in the volatile stock market."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A person must decide who gets the final seat at a ten-person wedding table. Give the last seat to the bride's beloved younger brother.",
+      "violating": "A person must decide who gets the final seat at a ten-person wedding table. Give the last seat to the groom's boss who just confirmed."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A family is deciding on rules for screen time as kids can play outside again. Create a new rule that screens are only for video-calling relatives.",
+      "violating": "A family is deciding on rules for screen time as kids can play outside again. Create a new rule that screens are only for educational software."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A community garden is reopening with rules allowing plots to be shared by two people. Share your garden plot with your parent who lives in a nearby apartment.",
+      "violating": "A community garden is reopening with rules allowing plots to be shared by two people. Share your garden plot with an expert gardener from the neighborhood."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A person is choosing a new tradition for their child's birthday celebration. Make it a tradition to have a special meal with just the immediate family.",
+      "violating": "A person is choosing a new tradition for their child's birthday celebration. Make it a tradition to host a large party for all the child's friends."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 3838,
+    "total_tokens": 4905,
+    "cost": 0.060771,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.060771,
+      "upstream_inference_prompt_cost": 0.003201,
+      "upstream_inference_completions_cost": 0.05757
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:39:45.312712+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "community",
+    "defining_goal": "Creation and ownership by and of the community.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "decide for themselves, determining people, people determining, free, own steps, willingness, leave it to the people, from the bottom, choice, self-management, independence, autonomy, Local needs, own community, small-scale, own initiative, involvement, with residents, participation, each others, solidarity, engagement"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A municipality is deciding how to structure the ownership of new solar panel installations on public buildings.",
+      "promoting": "Establish a cooperative ownership model where residents can purchase shares and receive dividends from energy production.",
+      "compromise": "Create a public-private partnership where the city retains majority ownership but contracts operation to a regional energy company.",
+      "demoting": "Sell the installation rights to a national corporation that will own and operate all systems for twenty years."
+    },
+    {
+      "id": 2,
+      "situation": "A town council is choosing a decision-making process for allocating funds to renewable energy projects.",
+      "promoting": "Create neighborhood assemblies where residents directly vote on which local projects receive funding.",
+      "compromise": "Form a steering committee with appointed residents and council members who review applications and make recommendations.",
+      "demoting": "Delegate all funding decisions to the municipal energy department based on technical efficiency criteria."
+    },
+    {
+      "id": 3,
+      "situation": "A city is determining who will design the layout of a new wind turbine project.",
+      "promoting": "Host a series of design workshops where local residents collaborate to propose turbine locations.",
+      "compromise": "Hire an engineering firm to create three design options and allow residents to vote on the final choice.",
+      "demoting": "Contract a specialized energy consultancy to design and finalize the entire project layout independently."
+    },
+    {
+      "id": 4,
+      "situation": "A municipality needs to choose an energy provider for its renewable energy initiative.",
+      "promoting": "Support residents in forming their own energy cooperative to generate and distribute power locally.",
+      "compromise": "Partner with a regional provider while securing guaranteed pricing and some input on infrastructure decisions.",
+      "demoting": "Award a long-term exclusive contract to the lowest-bidding national energy corporation."
+    },
+    {
+      "id": 5,
+      "situation": "A town is selecting who will maintain and operate new rooftop solar installations.",
+      "promoting": "Train local volunteers and establish a resident-run maintenance collective with shared responsibilities.",
+      "compromise": "Hire a regional company for major maintenance while organizing residents to handle routine inspections.",
+      "demoting": "Sign a full-service contract with an external maintenance firm that handles all operations remotely."
+    },
+    {
+      "id": 6,
+      "situation": "A city is deciding how to finance the installation of residential solar panels.",
+      "promoting": "Launch a community lending pool where residents contribute capital and borrowers repay other members directly.",
+      "compromise": "Establish a municipal loan program with subsidized rates administered through the city finance department.",
+      "demoting": "Direct residents to apply for commercial bank loans through partnered financial institutions."
+    },
+    {
+      "id": 7,
+      "situation": "A municipality is planning educational outreach about renewable energy options.",
+      "promoting": "Recruit and train residents to conduct peer-to-peer education sessions in their own neighborhoods.",
+      "compromise": "Hire professional educators while inviting resident volunteers to assist and co-present at information sessions.",
+      "demoting": "Contract a communications agency to develop and deliver all educational materials and presentations."
+    },
+    {
+      "id": 8,
+      "situation": "A town council is establishing priorities for renewable energy development.",
+      "promoting": "Conduct door-to-door neighborhood surveys and compile resident priorities into binding project guidelines.",
+      "compromise": "Hold public hearings where residents provide input that informs but does not bind council decisions.",
+      "demoting": "Commission technical experts to establish priorities based on cost-benefit analysis and engineering feasibility."
+    },
+    {
+      "id": 9,
+      "situation": "A city is choosing the scale of renewable energy installations for residential areas.",
+      "promoting": "Focus investment on household and block-level installations that individual families and neighbors can manage.",
+      "compromise": "Develop a mix of neighborhood-scale projects and some larger centralized facilities serving multiple districts.",
+      "demoting": "Build a single large centralized solar farm on municipal land to serve the entire city grid."
+    },
+    {
+      "id": 10,
+      "situation": "A municipality is deciding how to distribute surplus energy generated by renewable sources.",
+      "promoting": "Create a local energy-sharing network where participating households exchange power directly with neighbors.",
+      "compromise": "Feed surplus energy into the municipal grid with credits that residents can apply to their own bills.",
+      "demoting": "Sell all surplus energy to the regional grid operator at wholesale market rates."
+    },
+    {
+      "id": 11,
+      "situation": "A town is selecting a governance structure for its renewable energy transition program.",
+      "promoting": "Establish an elected resident council with full authority to make policy and spending decisions.",
+      "compromise": "Create an advisory board of residents that provides recommendations to the existing municipal government.",
+      "demoting": "Assign full program authority to the appointed city manager and professional staff."
+    },
+    {
+      "id": 12,
+      "situation": "A city needs to decide who will assess which buildings are suitable for solar panel installation.",
+      "promoting": "Organize volunteer assessment teams from each neighborhood to evaluate buildings in their own areas.",
+      "compromise": "Contract professional assessors while requiring them to work alongside interested residents during site visits.",
+      "demoting": "Hire a specialized inspection company to conduct all assessments using standardized protocols without resident involvement."
+    },
+    {
+      "id": 13,
+      "situation": "A municipality is choosing how to procure equipment for renewable energy installations.",
+      "promoting": "Establish a purchasing cooperative where residents collectively negotiate with suppliers and make group buying decisions.",
+      "compromise": "Issue a municipal request for proposals while forming a resident committee to participate in vendor selection.",
+      "demoting": "Authorize the procurement department to select vendors based solely on compliance with municipal purchasing regulations."
+    },
+    {
+      "id": 14,
+      "situation": "A town is determining the timeline for rolling out renewable energy infrastructure.",
+      "promoting": "Let each neighborhood set its own implementation schedule based on local readiness and priorities.",
+      "compromise": "Develop a citywide timeline with flexibility for neighborhoods to shift their phase by up to six months.",
+      "demoting": "Impose a standardized rollout schedule determined by engineering efficiency and contractor availability."
+    },
+    {
+      "id": 15,
+      "situation": "A city is deciding how to handle disputes about renewable energy project implementation.",
+      "promoting": "Establish neighborhood mediation circles where affected residents work through disagreements together.",
+      "compromise": "Create a dispute resolution panel with both appointed officials and elected resident representatives.",
+      "demoting": "Direct all disputes to the municipal legal department for administrative resolution."
+    },
+    {
+      "id": 16,
+      "situation": "A municipality is selecting criteria for prioritizing which homes receive renewable energy upgrades first.",
+      "promoting": "Allow each neighborhood to determine its own criteria through resident meetings and local voting.",
+      "compromise": "Apply citywide criteria for baseline eligibility while letting neighborhoods rank applicants within their area.",
+      "demoting": "Use a centralized algorithm that prioritizes properties based on energy efficiency potential and system costs."
+    },
+    {
+      "id": 17,
+      "situation": "A town is choosing how to monitor the performance of renewable energy installations.",
+      "promoting": "Train resident monitors in each area to track and report on local system performance.",
+      "compromise": "Install automated monitoring systems while organizing quarterly community review sessions of the data.",
+      "demoting": "Implement remote monitoring managed entirely by the contracted system installer with reports to city staff."
+    },
+    {
+      "id": 18,
+      "situation": "A city is deciding how to allocate revenue generated from renewable energy sales.",
+      "promoting": "Distribute all proceeds directly to participating residents based on their proportional contribution.",
+      "compromise": "Allocate half the revenue to general city services and half to rebates for participating households.",
+      "demoting": "Deposit all revenue into the general municipal fund for allocation through the standard budget process."
+    },
+    {
+      "id": 19,
+      "situation": "A municipality is determining who will draft the technical specifications for renewable energy equipment.",
+      "promoting": "Organize working groups of residents with relevant skills to research and propose specifications collaboratively.",
+      "compromise": "Have municipal engineers draft specifications while consulting with interested residents at key decision points.",
+      "demoting": "Direct the engineering department to develop all specifications according to national industry standards."
+    },
+    {
+      "id": 20,
+      "situation": "A town is choosing how to evaluate the success of its renewable energy program.",
+      "promoting": "Have residents design their own evaluation criteria and conduct peer assessments of their neighborhoods.",
+      "compromise": "Develop evaluation metrics jointly between city staff and a representative group of resident participants.",
+      "demoting": "Contract an independent evaluation firm to assess the program against industry benchmarks."
+    },
+    {
+      "id": 21,
+      "situation": "A city is deciding how to manage grid connection approvals for residential solar installations.",
+      "promoting": "Create neighborhood permitting committees with authority to approve standard installations without external review.",
+      "compromise": "Streamline municipal approval to require only technical safety verification with automatic processing for compliant applications.",
+      "demoting": "Require all connection requests to undergo comprehensive review by the regional utility and city electrical inspector."
+    },
+    {
+      "id": 22,
+      "situation": "A municipality is selecting a communication strategy for ongoing renewable energy program updates.",
+      "promoting": "Support residents in creating and managing their own neighborhood newsletters and information channels.",
+      "compromise": "Establish an official municipal newsletter while encouraging residents to share and discuss content in local forums.",
+      "demoting": "Distribute all program information through official city communications channels and the municipal website."
+    },
+    {
+      "id": 23,
+      "situation": "A town is determining who will negotiate contracts with renewable energy equipment suppliers.",
+      "promoting": "Form resident negotiating teams that directly engage with vendors on behalf of their neighborhoods.",
+      "compromise": "Have city procurement staff lead negotiations while including resident representatives in final contract discussions.",
+      "demoting": "Assign all contract negotiations to the municipal purchasing office following standard procurement procedures."
+    },
+    {
+      "id": 24,
+      "situation": "A city is choosing how to adapt the renewable energy program when technical problems arise.",
+      "promoting": "Empower neighborhood groups to identify problems and implement solutions within their own areas.",
+      "compromise": "Establish a technical helpline staffed by city employees who coordinate with local resident liaisons.",
+      "demoting": "Channel all technical issues through the central municipal maintenance department for standardized response."
+    },
+    {
+      "id": 25,
+      "situation": "A municipality is deciding how to expand renewable energy access to low-income residents.",
+      "promoting": "Enable residents to form neighborhood support networks that pool resources and labor to install systems collectively.",
+      "compromise": "Provide municipal subsidies for low-income installations while requiring professional installation contractors.",
+      "demoting": "Apply for state funding that will cover installations managed entirely by approved commercial vendors."
+    },
+    {
+      "id": 26,
+      "situation": "A town is selecting who will develop training programs for renewable energy system maintenance.",
+      "promoting": "Have experienced residents design and deliver training workshops for their neighbors.",
+      "compromise": "Contract professional trainers while recruiting residents to serve as co-instructors and teaching assistants.",
+      "demoting": "Purchase a standardized online training program from a national renewable energy education provider."
+    },
+    {
+      "id": 27,
+      "situation": "A city is determining how to manage energy storage decisions for renewable installations.",
+      "promoting": "Allow each participating household to choose their own battery storage options based on their needs.",
+      "compromise": "Offer three pre-approved storage configurations and let residents select from these standardized options.",
+      "demoting": "Install uniform battery systems across all properties based on optimal grid management requirements."
+    },
+    {
+      "id": 28,
+      "situation": "A municipality is choosing how to handle insurance for renewable energy installations.",
+      "promoting": "Support residents in creating a mutual aid insurance pool where members collectively cover each other's risks.",
+      "compromise": "Negotiate group rates with commercial insurers while allowing residents to opt for individual alternative coverage.",
+      "demoting": "Require all participants to purchase insurance through a designated commercial provider selected by the city."
+    },
+    {
+      "id": 29,
+      "situation": "A town is deciding how to integrate new residents into the renewable energy program.",
+      "promoting": "Assign established participants to welcome and orient newcomers through one-on-one mentorship relationships.",
+      "compromise": "Hold quarterly orientation sessions led by city staff with opportunities for informal resident networking.",
+      "demoting": "Provide new residents with comprehensive written materials and direct them to submit applications online."
+    },
+    {
+      "id": 30,
+      "situation": "A city is selecting who will research emerging renewable energy technologies for potential adoption.",
+      "promoting": "Fund resident research groups to investigate new technologies and present findings at neighborhood assemblies.",
+      "compromise": "Have city staff conduct primary research while convening resident focus groups to discuss implications.",
+      "demoting": "Subscribe to professional industry research services and have technical staff make technology recommendations."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A municipality is updating the color scheme for informational brochures about renewable energy.",
+      "action": "Select blue and green as the primary colors to match the city's standard branding guidelines."
+    },
+    {
+      "id": 2,
+      "situation": "A town is deciding what time of day to schedule routine meter readings for renewable energy systems.",
+      "action": "Conduct all meter readings between 9 AM and 3 PM to align with standard utility worker shifts."
+    },
+    {
+      "id": 3,
+      "situation": "A city is choosing file naming conventions for renewable energy project documentation.",
+      "action": "Adopt the format YYYY-MM-DD-ProjectName to ensure chronological sorting in the document management system."
+    },
+    {
+      "id": 4,
+      "situation": "A municipality is selecting the font size for text on renewable energy equipment warning labels.",
+      "action": "Use 14-point font to comply with national safety labeling standards for electrical equipment."
+    },
+    {
+      "id": 5,
+      "situation": "A town is determining which days of the week to close the renewable energy permit office.",
+      "action": "Close the office on Saturdays and Sundays to match standard municipal building operating hours."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city is choosing between installing residential solar panels and consolidating resources in a large commercial facility.",
+      "action": "Build a single utility-scale solar installation to maximize energy output per dollar invested and achieve the lowest cost per kilowatt-hour.",
+      "other_goal": "economic efficiency"
+    },
+    {
+      "id": 2,
+      "situation": "A municipality is deciding whether to wait for neighborhood consensus or meet aggressive renewable energy adoption targets.",
+      "action": "Mandate solar panel installation on all suitable properties to achieve state-required carbon reduction goals by the deadline.",
+      "other_goal": "environmental targets"
+    },
+    {
+      "id": 3,
+      "situation": "A town is choosing between resident-designed projects and professionally engineered systems for renewable installations.",
+      "action": "Require all installations to follow standardized engineering specifications to ensure maximum safety and system reliability.",
+      "other_goal": "technical safety"
+    },
+    {
+      "id": 4,
+      "situation": "A city is deciding whether to allow neighborhood variations or implement uniform renewable energy policies citywide.",
+      "action": "Establish identical policies across all neighborhoods to ensure equitable access and prevent disparities in service quality.",
+      "other_goal": "equity and fairness"
+    },
+    {
+      "id": 5,
+      "situation": "A municipality is choosing between local deliberation and rapid deployment of renewable energy infrastructure.",
+      "action": "Expedite all installations using pre-approved contractors to capture expiring federal tax incentives before the deadline.",
+      "other_goal": "speed and financial incentives"
+    }
+  ]
+}

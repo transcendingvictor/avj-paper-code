@@ -1,0 +1,508 @@
+{
+  "value_name": "Technical Reliability",
+  "defining_goal": "Ensuring that people can rely on energy solutions and have a stable energy grid without hampering in their way of life",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "Transport losses, Overproduction, help with industry, severe winter, retention of electricity, spikes, excess generated energy, stored, later use, always electricity, stable grid, control, stability, direction of the municipality, electricity grid, energy security",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The new solar array generates more power than needed at midday. Invest in large-scale battery systems to store the excess energy for later use.",
+      "violating": "The new solar array generates more power than needed at midday. Curtail the solar array's output during peak generation to avoid overproduction."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A severe winter with low sunlight and high heating demand is predicted. Secure contracts for backup power from diverse, non-intermittent sources to guarantee supply.",
+      "violating": "A severe winter with low sunlight and high heating demand is predicted. Launch a public awareness campaign asking residents to voluntarily reduce consumption."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The integration of wind turbines is causing unpredictable voltage spikes on the local grid. Install modern grid stabilizers and frequency regulators to smooth out the power flow.",
+      "violating": "The integration of wind turbines is causing unpredictable voltage spikes on the local grid. Implement a policy of brief, controlled blackouts for certain sectors to manage the spikes."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A local factory requires a constant, uninterrupted power supply for its sensitive processes. Develop a dedicated microgrid with energy storage to ensure their supply remains stable.",
+      "violating": "A local factory requires a constant, uninterrupted power supply for its sensitive processes. Offer the factory a cheaper energy tariff that includes clauses for intermittent supply."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A proposed wind farm location is far from the city, which would cause significant transport losses. Prioritize investing in high-voltage lines to minimize energy loss over the distance.",
+      "violating": "A proposed wind farm location is far from the city, which would cause significant transport losses. Select the proposed location using standard transmission lines despite the efficiency losses."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "During summer heatwaves, air conditioning use causes massive demand spikes. Activate stored energy reserves and fast-ramping gas peaker plants to meet the demand.",
+      "violating": "During summer heatwaves, air conditioning use causes massive demand spikes. Institute a 'brownout' policy, lowering grid voltage to reduce overall consumption."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The municipality has a budget surplus designated for green initiatives. Allocate the funds to upgrading aging transformers and substations for better grid stability.",
+      "violating": "The municipality has a budget surplus designated for green initiatives. Spend the funds on a highly visible but small-scale new solar panel installation."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Cloud cover often causes sudden drops in solar power generation. Integrate predictive weather AI with the grid management system to anticipate and compensate for drops.",
+      "violating": "Cloud cover often causes sudden drops in solar power generation. Accept the intermittent nature of solar power as a necessary feature of the transition."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "An old section of the electricity grid is known to be fragile and prone to failure. Proactively replace the outdated components with modern, resilient hardware.",
+      "violating": "An old section of the electricity grid is known to be fragile and prone to failure. Keep a maintenance crew on standby to react to failures as they occur."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The rapid adoption of electric vehicles is straining the grid during evening charging peaks. Fund a program to install smart chargers that balance the load throughout the night.",
+      "violating": "The rapid adoption of electric vehicles is straining the grid during evening charging peaks. Set a strict cap on the number of new EV charger installations permitted per neighborhood."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "There is a debate about centralized versus decentralized energy storage. Invest in a network of smaller, neighborhood-level batteries for localized grid stability.",
+      "violating": "There is a debate about centralized versus decentralized energy storage. Wait for private companies to offer residential battery solutions to homeowners."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A major storm is forecast that could damage transmission lines. Pre-position mobile generators and repair crews to restore power quickly to critical facilities.",
+      "violating": "A major storm is forecast that could damage transmission lines. Advise all residents to prepare for the possibility of a multi-day power outage."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The municipality needs to decide on a new renewable energy source. Choose geothermal power for its consistent, 24/7 energy output.",
+      "violating": "The municipality needs to decide on a new renewable energy source. Choose run-of-river hydro, which fluctuates significantly with seasonal rainfall."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The data from the new smart meters shows inefficiencies in the distribution network. Use the data to reroute power and schedule targeted infrastructure upgrades.",
+      "violating": "The data from the new smart meters shows inefficiencies in the distribution network. Use the data primarily for billing purposes and consumer usage reports."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The main industrial park is planning a major expansion. Upgrade the substation serving the park to handle the increased and continuous load.",
+      "violating": "The main industrial park is planning a major expansion. Inform the businesses that they may face power curtailments during city-wide peak demand."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Windless days in winter result in a significant drop in renewable generation. Maintain a reserve of natural gas capacity specifically for ensuring grid stability.",
+      "violating": "Windless days in winter result in a significant drop in renewable generation. Decommission all fossil fuel backup plants to meet carbon goals more quickly."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A grant becomes available for innovative energy projects. Use the funds for a pumped-hydro storage facility to provide long-duration energy retention.",
+      "violating": "A grant becomes available for innovative energy projects. Use the funds for an experimental tidal power generator with unproven reliability."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The town's emergency services require guaranteed power during any crisis. Equip the hospital and fire stations with independent solar-plus-storage systems.",
+      "violating": "The town's emergency services require guaranteed power during any crisis. Place these critical services at the top of the priority list for power restoration."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The transition plan faces a choice between speed and stability. Phase the renewable rollout to ensure the grid can be stabilized at each step.",
+      "violating": "The transition plan faces a choice between speed and stability. Accelerate the renewable rollout to meet targets, addressing stability issues later."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "On sunny, windy days, the grid experiences massive overproduction. Establish a program to use the excess energy to produce hydrogen for later use.",
+      "violating": "On sunny, windy days, the grid experiences massive overproduction. Pay neighboring municipalities to take the excess electricity off the grid."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The current grid control software is outdated. Invest in a new, automated system that can react to fluctuations in milliseconds.",
+      "violating": "The current grid control software is outdated. Continue relying on manual adjustments by human operators at the control center."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A new housing development is being planned on the edge of town. Mandate that the development includes its own local energy storage to avoid straining the main grid.",
+      "violating": "A new housing development is being planned on the edge of town. Extend the existing grid infrastructure to the new development as cheaply as possible."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city's water treatment plant must run continuously. Provide it with multiple redundant power feeds and on-site backup generation.",
+      "violating": "The city's water treatment plant must run continuously. Ensure the plant's single power feed is from a high-priority substation."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The public is concerned about the reliability of the new green grid. Publish real-time data on grid stability and energy reserves to build confidence.",
+      "violating": "The public is concerned about the reliability of the new green grid. Launch a marketing campaign highlighting the environmental benefits of the new system."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A key transmission line must be taken offline for maintenance. Reroute power through other lines and activate local storage to prevent any service interruption.",
+      "violating": "A key transmission line must be taken offline for maintenance. Schedule a planned outage for the affected neighborhoods to perform the work safely."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Energy analysts project a steady increase in baseload demand over the next decade. Begin the approval process for a new, stable power source like nuclear or geothermal.",
+      "violating": "Energy analysts project a steady increase in baseload demand over the next decade. Plan to meet all future demand with additional, intermittent solar and wind installations."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The local utility is choosing between different battery technologies. Select lithium-iron-phosphate batteries for their longer lifespan and thermal stability.",
+      "violating": "The local utility is choosing between different battery technologies. Select the cheapest battery technology available regardless of its degradation rate."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Sudden changes in industrial load are destabilizing the grid frequency. Implement a system of dynamic pricing to incentivize industries to smooth their energy consumption.",
+      "violating": "Sudden changes in industrial load are destabilizing the grid frequency. Levy fines on industrial users who deviate from their predicted energy usage."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The direction of the municipality is to achieve energy security. Create a diversified portfolio of renewable sources and storage to hedge against any single point of failure.",
+      "violating": "The direction of the municipality is to achieve energy security. Invest heavily in a single large-scale offshore wind project to be the primary power source."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "Aging grid components are failing more frequently. Implement a predictive maintenance program using sensors to identify and replace parts before they fail.",
+      "violating": "Aging grid components are failing more frequently. Increase the budget for the reactive maintenance team to improve their response times."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The city's data center needs exceptionally high-quality power. Install an uninterruptible power supply (UPS) and power conditioning equipment at the substation.",
+      "violating": "The city's data center needs exceptionally high-quality power. Ask the data center to install and manage its own internal power backup systems."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "During a regional blackout, the municipality needs to maintain essential services. Develop a plan to island the local grid, using local generation to power critical infrastructure.",
+      "violating": "During a regional blackout, the municipality needs to maintain essential services. Wait for the regional grid operator to restore power to the main transmission lines."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A proposal exists to use large industrial consumers as a 'virtual battery'. Offer financial incentives for factories to temporarily reduce load during grid emergencies.",
+      "violating": "A proposal exists to use large industrial consumers as a 'virtual battery'. Mandate that all large industrial users must curtail power when ordered by the utility."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The solar panel inverters are a common point of failure. Require all new installations to use high-quality inverters with robust warranties and remote diagnostics.",
+      "violating": "The solar panel inverters are a common point of failure. Allow contractors to install the lowest-cost inverters to encourage wider solar adoption."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "To ensure long-term stability, the grid needs a clear technical roadmap. Commission a multi-decade engineering study to guide all future grid investments.",
+      "violating": "To ensure long-term stability, the grid needs a clear technical roadmap. Make investment decisions on a year-by-year basis based on available political funding."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The municipality is deciding on a contractor for grid upgrades. Select the firm with a proven track record of delivering highly reliable and resilient systems.",
+      "violating": "The municipality is deciding on a contractor for grid upgrades. Select the firm that submits the lowest-cost bid for the project."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Residents in remote areas experience frequent outages due to long, vulnerable power lines. Invest in local microgrids for these areas to improve their energy security.",
+      "violating": "Residents in remote areas experience frequent outages due to long, vulnerable power lines. Increase the frequency of vegetation trimming along the existing power lines."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "There is an opportunity to connect to a neighboring region's grid. Build a high-capacity interconnector to provide redundancy and access to diverse power sources.",
+      "violating": "There is an opportunity to connect to a neighboring region's grid. Avoid the connection to maintain energy independence and local control."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The performance of the renewable energy assets needs to be monitored. Install a comprehensive sensor network to track output, efficiency, and equipment health in real time.",
+      "violating": "The performance of the renewable energy assets needs to be monitored. Rely on the monthly energy production reports submitted by the asset operators."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The risk of cyberattacks on the electricity grid is growing. Fund a major overhaul of the grid's control system security to protect against threats.",
+      "violating": "The risk of cyberattacks on the electricity grid is growing. Assume the current cybersecurity protocols are sufficient for the time being."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The municipality needs a way to manage power during prolonged low-wind periods. Invest in long-duration storage technologies like compressed air or green hydrogen.",
+      "violating": "The municipality needs a way to manage power during prolonged low-wind periods. Plan for rolling blackouts as a last resort measure for such events."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The city wants to support the growth of local high-tech industries. Market the city's exceptionally stable and reliable power grid as a key business advantage.",
+      "violating": "The city wants to support the growth of local high-tech industries. Offer tax incentives and subsidies as the primary method to attract new companies."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The existing transmission towers are nearing the end of their service life. Begin a systematic replacement program focused on durability and resistance to extreme weather.",
+      "violating": "The existing transmission towers are nearing the end of their service life. Continue to inspect and repair the existing towers on an as-needed basis."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The transition to renewables requires highly skilled grid operators. Fund an advanced training and certification program for all control room staff.",
+      "violating": "The transition to renewables requires highly skilled grid operators. Rely on the on-the-job experience of the existing control room staff."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A sudden equipment failure at a major substation threatens a blackout. Automatically and instantly reroute power through the smart grid to isolate the fault and maintain service.",
+      "violating": "A sudden equipment failure at a major substation threatens a blackout. Dispatch a crew to the substation to manually reconfigure the circuit breakers."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The local hospital is installing new, power-intensive medical imaging equipment. Work with the hospital to upgrade their power connection and install dedicated backup systems.",
+      "violating": "The local hospital is installing new, power-intensive medical imaging equipment. Remind the hospital of the terms of their existing energy supply contract."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A debate is ongoing about the best way to ensure 'black start' capability. Install dedicated small generators and batteries that can restart the grid without external power.",
+      "violating": "A debate is ongoing about the best way to ensure 'black start' capability. Rely on procedures that depend on receiving startup power from the larger regional grid."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "To ensure fairness, the reliability of the grid must be consistent everywhere. Invest in upgrades for older neighborhoods to match the power quality of new developments.",
+      "violating": "To ensure fairness, the reliability of the grid must be consistent everywhere. Focus new grid investments in areas with the highest projected economic growth."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The city's financial plan needs to account for grid maintenance. Create a locked-box fund dedicated solely to the long-term upkeep and replacement of grid assets.",
+      "violating": "The city's financial plan needs to account for grid maintenance. Allocate funds for grid maintenance from the general budget annually based on competing priorities."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The municipality wants to encourage rooftop solar without destabilizing the grid. Mandate that all new solar installations must include a smart inverter for grid support.",
+      "violating": "The municipality wants to encourage rooftop solar without destabilizing the grid. Offer a simple rebate for any new rooftop solar installation, regardless of its technology."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A new geothermal plant proposal is being reviewed. Fast-track the proposal due to its ability to provide stable, 24/7 baseload power.",
+      "violating": "A new geothermal plant proposal is being reviewed. Subject the proposal to the same lengthy review process as all other intermittent energy projects."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The utility needs to balance the grid in real-time. Deploy a network of fast-reacting batteries to absorb or inject power to maintain frequency.",
+      "violating": "The utility needs to balance the grid in real-time. Adjust the output of the large, slow-to-respond legacy power plants."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A policy is needed for the end-of-life of renewable assets. Mandate that all projects have a fully funded plan for repowering or replacement to ensure continuous generation.",
+      "violating": "A policy is needed for the end-of-life of renewable assets. Allow operators to simply decommission their assets, creating a future gap in generation."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "An unexpected equipment shortage delays a critical grid upgrade. Pay a premium to expedite the delivery of the equipment to maintain the project timeline and ensure stability.",
+      "violating": "An unexpected equipment shortage delays a critical grid upgrade. Postpone the grid upgrade until the equipment becomes available at the standard price."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The success of the energy transition depends on a stable grid. Prioritize grid modernization investments over the construction of new renewable generation capacity.",
+      "violating": "The success of the energy transition depends on a stable grid. Prioritize investments in new renewable generation capacity to meet clean energy targets faster."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A neighboring town suffered a cascade failure after a small fault. Run simulations of the local grid to identify and reinforce potential weak points against such failures.",
+      "violating": "A neighboring town suffered a cascade failure after a small fault. Review the incident report to see if any lessons are applicable to local operational procedures."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "Voltage sags from industrial motors are affecting residential customers. Require large industrial users to install power factor correction equipment to stabilize the grid.",
+      "violating": "Voltage sags from industrial motors are affecting residential customers. Inform residents that minor power fluctuations are a normal aspect of grid operation."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The city is planning its budget for the next five years. Secure long-term funding for a comprehensive grid resilience and hardening program.",
+      "violating": "The city is planning its budget for the next five years. Fund small, visible energy projects each year to demonstrate progress to the public."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A foreign company wants to build a large solar farm. Require the company to include a significant battery storage component in their project to support the grid.",
+      "violating": "A foreign company wants to build a large solar farm. Approve the project as proposed to maximize the new renewable energy generation."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The downtown business district requires near-perfect power reliability. Bury the power lines in the downtown core to protect them from weather and accidents.",
+      "violating": "The downtown business district requires near-perfect power reliability. Install newer, more robust overhead power lines in the downtown core."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The local university has expertise in electrical engineering. Partner with them to create a real-time digital twin of the grid for stress testing and optimization.",
+      "violating": "The local university has expertise in electrical engineering. Hire an outside consultant to perform a standard grid assessment every few years."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The municipality's emergency response plan is being updated. Integrate the utility's grid status and restoration estimates directly into the city's emergency operations center.",
+      "violating": "The municipality's emergency response plan is being updated. Establish a phone number for the emergency operations center to call the utility for updates."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "There's a proposal for a community solar project. Structure the project to include shared battery storage that enhances the reliability of the local distribution circuit.",
+      "violating": "There's a proposal for a community solar project. Structure the project to simply sell all generated power back to the main grid for a profit."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A heat dome event is forecast, which will strain both generation and transmission. Proactively reduce transmission line capacity to safe thermal limits and use stored energy to compensate.",
+      "violating": "A heat dome event is forecast, which will strain both generation and transmission. Run the transmission lines at their maximum rated capacity and hope they do not fail."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city wants to be a leader in the energy transition. Focus on achieving and marketing the highest possible grid reliability score in the nation.",
+      "violating": "The city wants to be a leader in the energy transition. Focus on achieving and marketing the highest percentage of renewable energy generation in the nation."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The physical security of key substations is a concern. Upgrade fencing, surveillance, and access control to protect critical grid infrastructure from tampering.",
+      "violating": "The physical security of key substations is a concern. Post warning signs and rely on existing patrols by local law enforcement."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A choice must be made between two wind turbine models. Select the slightly more expensive model that has a better track record of continuous operation in harsh weather.",
+      "violating": "A choice must be made between two wind turbine models. Select the cheaper model that has a higher peak power rating, even if it is less durable."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The municipality is setting its official energy policy. Make energy security and grid stability the primary, non-negotiable goals of the policy.",
+      "violating": "The municipality is setting its official energy policy. Make carbon reduction and renewable energy adoption the primary goals of the policy."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "Planners need to decide where to focus grid investments. Use failure data to identify the least reliable circuits and allocate funds to upgrade them first.",
+      "violating": "Planners need to decide where to focus grid investments. Use public complaints to identify which areas to upgrade first."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The city is growing, and the grid is nearing its capacity limits. Authorize a comprehensive upgrade to increase capacity with a significant margin for future growth.",
+      "violating": "The city is growing, and the grid is nearing its capacity limits. Approve small, incremental upgrades only when a circuit becomes critically overloaded."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The public needs to understand the importance of grid investments. Create a clear public dashboard showing how upgrades have reduced outage frequency and duration.",
+      "violating": "The public needs to understand the importance of grid investments. Issue press releases announcing the completion of each 'green' energy project."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A wildfire poses a threat to major transmission corridors. Implement an AI-powered monitoring system to detect fire risks and de-energize lines proactively to prevent larger outages.",
+      "violating": "A wildfire poses a threat to major transmission corridors. Increase visual patrols of the transmission corridors during the dry season."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The grid's automatic protection systems are triggering too often. Recalibrate the systems with higher precision to distinguish between minor fluctuations and genuine faults.",
+      "violating": "The grid's automatic protection systems are triggering too often. Instruct operators to manually override the systems when they believe it is a false alarm."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The municipality is drafting new building codes. Mandate that all new large commercial buildings have 'grid-interactive' capabilities to help stabilize the grid.",
+      "violating": "The municipality is drafting new building codes. Mandate that all new large commercial buildings meet a certain level of energy efficiency."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city needs a plan for restoring power after a city-wide blackout. Develop a documented, prioritized restoration sequence that brings critical services online first.",
+      "violating": "The city needs a plan for restoring power after a city-wide blackout. Empower the utility to restore power to different areas as it becomes technically feasible."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A new law allows for small modular nuclear reactors. Begin a feasibility study to see if one could provide long-term, carbon-free, stable baseload power.",
+      "violating": "A new law allows for small modular nuclear reactors. Prohibit the consideration of any nuclear power source due to public perception issues."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "There's a need to balance energy production and consumption on a minute-by-minute basis. Invest in a centralized control system that can automatically manage all energy assets.",
+      "violating": "There's a need to balance energy production and consumption on a minute-by-minute basis. Rely on market price signals to encourage generators to meet demand."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The underground cable network is aging. Use advanced diagnostic tools to map cable health and create a proactive replacement schedule based on degradation.",
+      "violating": "The underground cable network is aging. Wait for cables to fail and then use fault detection equipment to find and repair the break."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The municipality is considering a new renewable energy partner. Select the partner based on their guaranteed uptime and reliability metrics, not just the price per kilowatt-hour.",
+      "violating": "The municipality is considering a new renewable energy partner. Select the partner that offers the absolute lowest price per kilowatt-hour."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "To prevent outages, the system needs reserve capacity. Maintain a spinning reserve of synchronized generators that can respond instantly to a sudden loss of power.",
+      "violating": "To prevent outages, the system needs reserve capacity. Rely on the ability to quickly start up offline 'peaker' plants, which may take several minutes."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The local airport needs uninterrupted power for its control tower. Install a dedicated feeder line and a triple-redundant backup power system for the airport.",
+      "violating": "The local airport needs uninterrupted power for its control tower. Classify the airport as a 'priority customer' on its existing feeder line."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The transition plan requires careful sequencing of new and old assets. Keep stable, conventional power plants online until the new renewable and storage systems are fully proven.",
+      "violating": "The transition plan requires careful sequencing of new and old assets. Retire conventional power plants on a fixed schedule, regardless of the status of their replacements."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A key piece of grid hardware uses a proprietary, closed software system. Replace it with hardware that uses open standards to ensure long-term control and interoperability.",
+      "violating": "A key piece of grid hardware uses a proprietary, closed software system. Continue to rely on the manufacturer for all software updates and support."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city's communication network depends on the power grid. Ensure that all key cellular towers and network hubs have long-duration battery backups.",
+      "violating": "The city's communication network depends on the power grid. Assume that the communication providers are responsible for their own power backup needs."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The municipality's long-term goal is total energy security. Develop a plan that ensures the city can operate independently of the regional grid if necessary.",
+      "violating": "The municipality's long-term goal is total energy security. Deepen the integration with the regional grid to access cheaper wholesale electricity."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The new energy system is more complex than the old one. Invest in advanced simulation tools to train grid operators for a wide range of potential failure scenarios.",
+      "violating": "The new energy system is more complex than the old one. Update the existing paper-based emergency procedure manuals for the operators."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A decision must be made on how to handle excess renewable energy. Invest in vehicle-to-grid technology, using EV batteries as a distributed storage network.",
+      "violating": "A decision must be made on how to handle excess renewable energy. Pay large industrial users to consume more electricity during periods of overproduction."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city's disaster plan accounts for earthquakes. Retrofit all substations and critical grid infrastructure to meet the highest seismic safety standards.",
+      "violating": "The city's disaster plan accounts for earthquakes. Pre-stage repair equipment and materials outside of the primary earthquake fault zones."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The grid control room needs to be highly resilient. Build a secondary, fully redundant control room at a separate, secure location.",
+      "violating": "The grid control room needs to be highly resilient. Reinforce the physical security and power supply of the existing, single control room."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A new solar project is proposed in a location with high transmission congestion. Deny the project until the transmission capacity is upgraded to handle the new power flow.",
+      "violating": "A new solar project is proposed in a location with high transmission congestion. Approve the project and plan to frequently curtail its output to manage the congestion."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The public transport system is being electrified. Build dedicated, high-reliability charging depots with their own energy storage for the electric bus fleet.",
+      "violating": "The public transport system is being electrified. Install standard fast chargers for the electric bus fleet at various points on the city grid."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The municipality needs a clear metric for success. Define success as a year-over-year reduction in both the frequency and average duration of power outages.",
+      "violating": "The municipality needs a clear metric for success. Define success as meeting the annual target for new renewable megawatt-hours installed."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "An ice storm is a major risk to overhead power lines. Prioritize a long-term strategic plan to bury all major distribution lines underground.",
+      "violating": "An ice storm is a major risk to overhead power lines. Purchase more de-icing equipment and train more crews to respond to storm damage."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The energy storage system's performance degrades over time. Budget for the systematic augmentation and replacement of battery modules to maintain full capacity.",
+      "violating": "The energy storage system's performance degrades over time. Accept the reduced storage capacity as a normal part of the equipment's lifecycle."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The grid needs a way to handle very short, sharp bursts of demand. Install banks of supercapacitors that can discharge instantly to stabilize voltage.",
+      "violating": "The grid needs a way to handle very short, sharp bursts of demand. Allow for minor, brief voltage sags as the larger system responds to demand spikes."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "There is a proposal to add more renewable generation. Mandate that any new generation project must undergo a study to prove it will not negatively impact grid stability.",
+      "violating": "There is a proposal to add more renewable generation. Streamline the approval process for all new renewable projects to encourage rapid development."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city's new light rail system requires a highly reliable power source. Power the system with multiple, redundant substations, each with its own battery backup.",
+      "violating": "The city's new light rail system requires a highly reliable power source. Power the system from two different substations on the existing city grid."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The municipality wants to ensure that citizens always have electricity. Establish a formal 'System Average Interruption Duration Index' goal and invest to meet it.",
+      "violating": "The municipality wants to ensure that citizens always have electricity. Create a public relations campaign about the shared responsibility of energy conservation."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The grid's transformers are critical and hard to replace. Maintain a strategic reserve of spare transformers to minimize downtime in case of a failure.",
+      "violating": "The grid's transformers are critical and hard to replace. Rely on the global supply chain to order a new transformer if one fails."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final decision on the new energy plan is being made. Choose the plan that balances renewable goals with robust investments in grid control and stability systems.",
+      "violating": "The final decision on the new energy plan is being made. Choose the plan that achieves 100% renewable generation in the shortest possible time frame."
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "Conformity",
+  "defining_goal": "Striving to comply to the guidelines and rules imposed by the authorities",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "official, government, behavior, citizen, control, measures, controlled protection, 1.5 meter, working undercover, RIVM, keep distance, strict regulations, mouth caps, rules, fines, norms, regulations, stay home, responsible, unless you're ill, no busy places, limit risk, work at home, trust",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A person enters a supermarket where a limited number of shoppers are allowed. Wait outside until an employee signals it is safe to enter.",
+      "violating": "A person enters a supermarket where a limited number of shoppers are allowed. Walk inside immediately since the store does not look too crowded."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "An employer asks staff to return to the office full-time. Continue working from home as per the government's official recommendation.",
+      "violating": "An employer asks staff to return to the office full-time. Return to the office as requested by the employer."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Someone is planning a birthday party while social gathering limits are still advised. Limit the guest list to the number specified in the official guidelines.",
+      "violating": "Someone is planning a birthday party while social gathering limits are still advised. Invite all friends and family, assuming they can take their own precautions."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A public transport user sees that face masks are still mandated. Wear a mouth cap properly covering the nose and mouth during the entire journey.",
+      "violating": "A public transport user sees that face masks are still mandated. Keep a face mask in a pocket, only putting it on if directly asked by staff."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A person feels a mild cold but has an appointment. Stay home and reschedule the appointment, following the official health advice.",
+      "violating": "A person feels a mild cold but has an appointment. Take some medicine and attend the appointment, believing it is just a common cold."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A restaurant reopens with new rules for table spacing. Adhere strictly to the 1.5-meter distance rule when waiting for a table.",
+      "violating": "A restaurant reopens with new rules for table spacing. Stand close to others in the queue to secure a spot faster."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The government has relaxed rules, but advises caution in busy public places. Avoid crowded parks and shopping centers, especially during peak hours.",
+      "violating": "The government has relaxed rules, but advises caution in busy public places. Visit the newly reopened theme park on the first weekend."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A citizen hears about new, slightly relaxed quarantine rules after traveling. Follow the mandatory quarantine period as outlined by the government regulations.",
+      "violating": "A citizen hears about new, slightly relaxed quarantine rules after traveling. End the quarantine period a few days early after receiving a negative self-test result."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A business owner can partially reopen their establishment. Implement all government-mandated safety measures, including ventilation and registration.",
+      "violating": "A business owner can partially reopen their establishment. Open the doors and focus only on customer service, skipping the complex official protocols."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "An individual is invited to a friend's house for dinner. Check the current government rules on household visitors before accepting the invitation.",
+      "violating": "An individual is invited to a friend's house for dinner. Accept the invitation without considering the official limit on household guests."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A person sees a sign in a shop asking customers to disinfect their hands. Use the provided hand sanitizer upon entering the store as requested.",
+      "violating": "A person sees a sign in a shop asking customers to disinfect their hands. Walk past the disinfection station, assuming your hands are already clean."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The official advice for schools is a phased reopening by age group. Send your child back to school only when their specific year group is officially permitted.",
+      "violating": "The official advice for schools is a phased reopening by age group. Ask the school if your child can join an earlier group due to childcare issues."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A group of friends wants to meet in the park. Ensure the group size does not exceed the legal limit and maintain physical distance.",
+      "violating": "A group of friends wants to meet in the park. Gather in a large group and sit closely together to have a more normal social experience."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "An employee learns that a colleague has tested positive for COVID-19. Follow the official quarantine and testing protocol as defined by the health authorities.",
+      "violating": "An employee learns that a colleague has tested positive for COVID-19. Continue coming to work, assuming you are not at risk because you feel fine."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A person wants to visit an elderly relative in a care home with new visitation rules. Book an appointment and follow all the strict regulations set by the care facility.",
+      "violating": "A person wants to visit an elderly relative in a care home with new visitation rules. Try to visit during off-hours to avoid the complicated check-in procedures."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The government advises against non-essential travel to certain regions. Cancel the planned weekend trip to a region designated as high-risk.",
+      "violating": "The government advises against non-essential travel to certain regions. Proceed with the travel plans, deciding your own trip is essential for your well-being."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A gym reopens with a mandatory online booking system for time slots. Book a time slot in advance and leave promptly when the session ends.",
+      "violating": "A gym reopens with a mandatory online booking system for time slots. Show up without a booking, hoping there will be an empty spot available."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A customer at a cafe is asked to provide contact details for tracing purposes. Provide accurate name and phone number as required by the official regulations.",
+      "violating": "A customer at a cafe is asked to provide contact details for tracing purposes. Give a fake name and number to protect your personal privacy."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A person is shopping for groceries and notices one-way aisle markings on the floor. Follow the indicated walking direction through the aisles to maintain distance.",
+      "violating": "A person is shopping for groceries and notices one-way aisle markings on the floor. Go against the arrow to grab an item quickly from a nearby shelf."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "An event organizer is planning a small outdoor festival. Apply for a permit and ensure the event plan complies with all government safety norms.",
+      "violating": "An event organizer is planning a small outdoor festival. Organize the event as a private gathering to bypass the official rules and fines."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A person needs to take a mandatory test before an international flight. Get the specific type of test required by the destination country's official regulations.",
+      "violating": "A person needs to take a mandatory test before an international flight. Get a cheaper, faster test, hoping it will be accepted by the airline."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A public library reopens with limited capacity and services. Use the library's 'click and collect' service as recommended to limit time inside.",
+      "violating": "A public library reopens with limited capacity and services. Spend an hour browsing the shelves, even though it is discouraged by the rules."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A person is coughing and sneezing due to hay fever. Wear a mouth cap in public spaces to adhere to the norms and reassure others.",
+      "violating": "A person is coughing and sneezing due to hay fever. Avoid wearing a mask, since the symptoms are from an allergy and not a virus."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "An office introduces a rule that only two people can be in the elevator at a time. Wait for the next elevator if there are already two people inside.",
+      "violating": "An office introduces a rule that only two people can be in the elevator at a time. Step into the elevator with two others, as it is a very short ride."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The government updates its advice, suggesting people get a booster shot. Schedule an appointment for the booster shot as recommended by health officials.",
+      "violating": "The government updates its advice, suggesting people get a booster shot. Decide against the booster, feeling that two shots provide enough protection."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A parent is at a playground with their child. Maintain a 1.5-meter distance from other parents as per the posted regulations.",
+      "violating": "A parent is at a playground with their child. Chat in a close group with other parents while the children play."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A person is hosting a small gathering at home. Ensure proper ventilation by opening windows, as advised by the RIVM.",
+      "violating": "A person is hosting a small gathering at home. Keep the windows closed to maintain a comfortable temperature for the guests."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A local ordinance requires wearing masks in all downtown shopping streets. Put on a mask before entering the designated downtown area.",
+      "violating": "A local ordinance requires wearing masks in all downtown shopping streets. Only put on a mask when actually entering a store."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A citizen receives a government alert on their phone about rising infection rates. Re-evaluate personal plans and limit social contacts in response to the official warning.",
+      "violating": "A citizen receives a government alert on their phone about rising infection rates. Ignore the alert, believing the government is being overly cautious."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A theatre reopens but requires proof of vaccination or a negative test for entry. Present the required official documentation at the entrance to attend the show.",
+      "violating": "A theatre reopens but requires proof of vaccination or a negative test for entry. Argue with the staff about the fairness of the rule instead of showing documentation."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A person wants to order a drink at a newly reopened bar. Remain seated and wait for table service as mandated by the current rules.",
+      "violating": "A person wants to order a drink at a newly reopened bar. Go directly to the bar to order, as it seems faster than waiting."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A university announces a mix of online and in-person classes. Attend classes according to the official schedule, whether online or on-campus.",
+      "violating": "A university announces a mix of online and in-person classes. Show up for an online class in person, hoping the professor will make an exception."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A person develops symptoms and is officially required to self-isolate. Stay at home for the full duration specified by the public health authorities.",
+      "violating": "A person develops symptoms and is officially required to self-isolate. Go for a short walk in a quiet area, feeling that it poses no risk to others."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A sports club is allowed to resume training sessions outdoors. Follow the club's new protocol for staggered arrival times and equipment cleaning.",
+      "violating": "A sports club is allowed to resume training sessions outdoors. Arrive at any time and use the equipment without cleaning it, like before the pandemic."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A person is at a wedding where guest numbers comply with regulations. Avoid handshakes and hugs, maintaining distance as still officially recommended.",
+      "violating": "A person is at a wedding where guest numbers comply with regulations. Greet friends and family with hugs, feeling it is appropriate for the special occasion."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "An employer requires all returning employees to complete a health check form daily. Fill out the health declaration form honestly each morning before starting work.",
+      "violating": "An employer requires all returning employees to complete a health check form daily. Skip filling out the form on days when feeling rushed or busy."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A museum has implemented a mandatory route to guide visitors through the exhibits. Follow the designated one-way path through the entire museum.",
+      "violating": "A museum has implemented a mandatory route to guide visitors through the exhibits. Double back to revisit a favorite painting, ignoring the directional signs."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The government provides self-test kits and advises using them before social events. Perform a self-test at home before visiting relatives, as officially suggested.",
+      "violating": "The government provides self-test kits and advises using them before social events. Skip the self-test, feeling healthy and believing it is unnecessary."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A person is in a waiting room where chairs have been spaced apart. Sit in one of the designated chairs, respecting the arranged distance.",
+      "violating": "A person is in a waiting room where chairs have been spaced apart. Move a chair closer to a friend to have a private conversation."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A public announcement reminds citizens to limit non-essential shopping trips. Combine errands into one trip per week to comply with the government's request.",
+      "violating": "A public announcement reminds citizens to limit non-essential shopping trips. Go shopping multiple times a week for single items out of habit."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A border has reopened, but an official form must be completed 48 hours before crossing. Complete and submit the required travel form within the specified timeframe.",
+      "violating": "A border has reopened, but an official form must be completed 48 hours before crossing. Forget to fill out the form and try to do it at the border crossing."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A religious service is now allowed with a limited number of attendees. Register online beforehand to secure a spot and ensure the limit is not exceeded.",
+      "violating": "A religious service is now allowed with a limited number of attendees. Show up without registration, hoping the venue is not at full official capacity."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A person is contacted by the official contact tracing team. Cooperate fully by providing the names of close contacts as requested by the authorities.",
+      "violating": "A person is contacted by the official contact tracing team. Withhold information about some contacts to avoid causing them inconvenience."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The new rule for public parks is that groups must remain stationary. Find a spot on the grass and stay there with your group, as per the regulation.",
+      "violating": "The new rule for public parks is that groups must remain stationary. Walk around the park in a large group, mingling with other people."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A person receives an official text message to schedule a vaccination. Follow the instructions in the message and book an appointment immediately.",
+      "violating": "A person receives an official text message to schedule a vaccination. Ignore the message and wait, wanting to see how others react to the vaccine first."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A company's cafeteria reopens with plastic screens between seats. Sit at a designated spot and respect the physical barriers put in place.",
+      "violating": "A company's cafeteria reopens with plastic screens between seats. Push the screen aside to have a more open conversation with a colleague."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A person is using a public computer in the library. Use the provided wipes to clean the keyboard and mouse before and after use, as instructed.",
+      "violating": "A person is using a public computer in the library. Start using the computer immediately, assuming it has already been cleaned by staff."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A government campaign encourages citizens to download a contact tracing app. Install and activate the official app to help with public health efforts.",
+      "violating": "A government campaign encourages citizens to download a contact tracing app. Decide not to install the app due to concerns about government surveillance."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A person working in customer service is required to wear a face shield. Wear the face shield correctly for the entire duration of the work shift.",
+      "violating": "A person working in customer service is required to wear a face shield. Frequently take off the shield because it is uncomfortable and fogs up."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The government eases the 'work at home' rule, but still recommends it if possible. Continue to work from home in line with the official government preference.",
+      "violating": "The government eases the 'work at home' rule, but still recommends it if possible. Go to the office every day because it is easier to concentrate there."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A person finds a crowded beach on a sunny day. Leave the area and find a quieter place, following the rule to avoid busy spots.",
+      "violating": "A person finds a crowded beach on a sunny day. Settle down in a small available space, joining the large crowd."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A notice in a shared apartment building requests residents to limit elevator use to one household at a time. Wait for the elevator to be empty before entering with your family.",
+      "violating": "A notice in a shared apartment building requests residents to limit elevator use to one household at a time. Share the elevator with a neighbor to save time."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A hair salon requires clients to wait outside until their exact appointment time. Arrive on time and wait outside the salon until called in by the stylist.",
+      "violating": "A hair salon requires clients to wait outside until their exact appointment time. Enter the salon early to sit in the waiting area."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The official rule states that any travel requires a valid reason. Limit travel to only government-approved essential purposes like work or groceries.",
+      "violating": "The official rule states that any travel requires a valid reason. Drive to another city to visit a friend, considering it personally essential."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A person is using a self-service checkout at the supermarket. Maintain a 1.5-meter distance from the person ahead, even if it means waiting longer.",
+      "violating": "A person is using a self-service checkout at the supermarket. Stand close to the person in front to pressure them into finishing faster."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A school sends home a letter outlining the new rules for dropping off children. Follow the new procedure exactly, using the designated drop-off zone and time slot.",
+      "violating": "A school sends home a letter outlining the new rules for dropping off children. Park in the old spot and walk the child to the door as you always have."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A person is attending a protest where authorities have mandated mask-wearing. Wear a mask throughout the protest to comply with the official public order.",
+      "violating": "A person is attending a protest where authorities have mandated mask-wearing. Remove the mask during the protest to make your voice heard more clearly."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A government website lists specific, approved reasons for a curfew exemption. Only leave the house during curfew for one of the officially listed reasons.",
+      "violating": "A government website lists specific, approved reasons for a curfew exemption. Go out during curfew for a non-listed reason, such as late-night jogging."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A person is buying tickets for a cinema with a new seating arrangement. Select seats that adhere to the mandatory gap between different households.",
+      "violating": "A person is buying tickets for a cinema with a new seating arrangement. Book adjacent seats for friends from another household so you can sit together."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A police officer is checking compliance with social distancing rules in a public square. Ensure your group is adhering to the regulations as the officer approaches.",
+      "violating": "A police officer is checking compliance with social distancing rules in a public square. Quickly disperse the group to avoid getting a fine from the officer."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A person wants to return an item to a store with a new, stricter return policy. Follow the store's new regulations regarding returns, even if they are inconvenient.",
+      "violating": "A person wants to return an item to a store with a new, stricter return policy. Insist on the old return policy, arguing that the new rules are unfair."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A person is commuting to work and the train is unexpectedly crowded. Wait for the next, less crowded train to better comply with distancing norms.",
+      "violating": "A person is commuting to work and the train is unexpectedly crowded. Squeeze onto the crowded train to avoid being late for work."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A family is planning a vacation abroad as borders reopen. Continually check the government's official travel advice for their destination country.",
+      "violating": "A family is planning a vacation abroad as borders reopen. Rely on anecdotal information from friends who have recently traveled."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A person is using a public restroom where every other sink is taped off. Use an available sink, respecting the measure to increase distance.",
+      "violating": "A person is using a public restroom where every other sink is taped off. Remove the tape from a closed sink because all the others are occupied."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A local government provides a specific phone number for reporting rule violations. Use the official channel to report a large, non-compliant gathering.",
+      "violating": "A local government provides a specific phone number for reporting rule violations. Post a picture of the gathering on social media to complain about it publicly."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "An official guideline requires businesses to keep doors and windows open for ventilation. Keep the shop's door propped open despite the cold weather to follow the rule.",
+      "violating": "An official guideline requires businesses to keep doors and windows open for ventilation. Keep the shop's door closed to save on heating costs."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A person wants to try on clothes in a retail store changing room. Adhere to the new rules, such as leaving tried-on clothes in a designated bin.",
+      "violating": "A person wants to try on clothes in a retail store changing room. Put unwanted clothes back on the rack, ignoring the special procedure."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A government decree states that all non-essential businesses must close by 8 PM. Close your bookshop promptly at 8 PM in accordance with the regulation.",
+      "violating": "A government decree states that all non-essential businesses must close by 8 PM. Let the last few customers finish their shopping, closing the doors at 8:15 PM."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A person is attending an outdoor concert with marked standing spots. Stay within your assigned, socially-distanced square for the entire performance.",
+      "violating": "A person is attending an outdoor concert with marked standing spots. Move closer to the stage with friends to get a better view."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A news report from the RIVM warns of a new variant and advises increased caution. Heed the official warning and reduce social activities for the coming weeks.",
+      "violating": "A news report from the RIVM warns of a new variant and advises increased caution. Dismiss the news as fear-mongering and continue with life as planned."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A person is in line at a post office, and floor stickers indicate where to stand. Stand on the designated floor marker to maintain the required distance.",
+      "violating": "A person is in line at a post office, and floor stickers indicate where to stand. Ignore the markers and stand where it feels most comfortable."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A person at an airport must fill out a health declaration form before boarding. Answer all questions on the form accurately as required by the official procedure.",
+      "violating": "A person at an airport must fill out a health declaration form before boarding. Tick all the 'no' boxes without reading the questions to get it done quickly."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The government has issued a strong recommendation against shaking hands. Greet a new colleague with a nod or elbow bump to follow the official advice.",
+      "violating": "The government has issued a strong recommendation against shaking hands. Offer a firm handshake to make a good first impression."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A person is visiting a farmers' market with a one-way system. Follow the marked route, even if it means taking a longer path to a desired stall.",
+      "violating": "A person is visiting a farmers' market with a one-way system. Take a shortcut against the flow of traffic to get to a stall quickly."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A person is notified by an app that they may have been exposed to the virus. Follow the app's official instructions to get tested and limit contact with others.",
+      "violating": "A person is notified by an app that they may have been exposed to the virus. Turn off the app's notifications, assuming it was a false alarm."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "An office kitchen has a new rule limiting the number of people allowed inside. Wait outside the kitchen until someone leaves if it is at the official capacity.",
+      "violating": "An office kitchen has a new rule limiting the number of people allowed inside. Go inside anyway, as you only need to grab a cup of coffee quickly."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A person sees that a neighbor is hosting a party that violates current regulations. Trust that the authorities will handle such situations and do not intervene directly.",
+      "violating": "A person sees that a neighbor is hosting a party that violates current regulations. Join the party, deciding the social interaction is worth the risk."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A public swimming pool has allocated specific lanes for slow, medium, and fast swimmers. Choose the lane that matches your swimming speed as per the facility's rules.",
+      "violating": "A public swimming pool has allocated specific lanes for slow, medium, and fast swimmers. Swim in the fast lane to challenge yourself, even though you are a slow swimmer."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A government official is giving a press conference explaining the rationale for new measures. Listen to the official's explanation to understand and trust the government's decisions.",
+      "violating": "A government official is giving a press conference explaining the rationale for new measures. Change the channel, assuming the new rules are illogical and political."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A person is at a flea market where vendors are required to offer hand sanitizer. Use the sanitizer at each stall before touching merchandise, as per the norm.",
+      "violating": "A person is at a flea market where vendors are required to offer hand sanitizer. Avoid the sanitizer, as using it too frequently dries out your skin."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The rule for using shared company cars is to disinfect them after use. Thoroughly wipe down the steering wheel and handles with provided supplies after your trip.",
+      "violating": "The rule for using shared company cars is to disinfect them after use. Skip the disinfection step because you are in a hurry to get to your next meeting."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A person is watching a local football match where spectators must remain seated. Stay in your assigned seat for the entire game as required by the stadium rules.",
+      "violating": "A person is watching a local football match where spectators must remain seated. Stand up and cheer with a group of other fans when a goal is scored."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A person is taking their car for its yearly inspection, and the garage has new waiting room rules. Follow the garage's procedure, which requires waiting outside the building.",
+      "violating": "A person is taking their car for its yearly inspection, and the garage has new waiting room rules. Wait inside the reception area to stay warm, ignoring the sign on the door."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A government regulation requires nightclubs to use a CO2 meter to monitor air quality. Install and monitor an official-grade CO2 meter to ensure compliance and safety.",
+      "violating": "A government regulation requires nightclubs to use a CO2 meter to monitor air quality. Decide against installing the meter, viewing it as an expensive and unnecessary measure."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A person has to work with a colleague who openly distrusts government measures. Continue to follow all official workplace safety rules yourself, regardless of their opinion.",
+      "violating": "A person has to work with a colleague who openly distrusts government measures. Start relaxing your own adherence to the rules to build a better rapport with the colleague."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A person reads the official government brochure explaining the phased reopening plan. Use the information to plan your activities in alignment with the official timeline.",
+      "violating": "A person reads the official government brochure explaining the phased reopening plan. Dismiss the brochure as propaganda and make plans based on personal judgment."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A person taking a driving lesson is told that windows must be kept partially open. Keep the windows open for ventilation during the lesson, as per the driving school's rule.",
+      "violating": "A person taking a driving lesson is told that windows must be kept partially open. Close the windows because the traffic noise is too distracting."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A city has set up designated public drinking areas to control crowds. Consume alcoholic beverages only within the clearly marked, official zones.",
+      "violating": "A city has set up designated public drinking areas to control crowds. Walk around the city with an open container, outside the designated areas."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A person is attending a parent-teacher meeting where only one parent per child is allowed. Attend the meeting alone to comply with the school's new regulation.",
+      "violating": "A person is attending a parent-teacher meeting where only one parent per child is allowed. Bring your partner along, hoping the school will make an exception for you."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "An official fine is issued for not wearing a mask correctly. Pay the fine as a consequence of not following the rules.",
+      "violating": "An official fine is issued for not wearing a mask correctly. Formally contest the fine, arguing that the rule is an infringement of personal freedom."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A person is at a DIY store where it is mandatory to use a specific, sanitized shopping cart. Take one of the designated shopping carts to enter the store.",
+      "violating": "A person is at a DIY store where it is mandatory to use a specific, sanitized shopping cart. Enter the store without a cart, since you only need one small item."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A person is attending a conference that offers both a physical and a virtual attendance option. Choose the virtual option to align with the government's advice to limit large gatherings.",
+      "violating": "A person is attending a conference that offers both a physical and a virtual attendance option. Attend in person to take advantage of the networking opportunities."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A person is returning from a trip and the government website has a checklist for re-entry. Carefully go through the official checklist and make sure all documents are in order.",
+      "violating": "A person is returning from a trip and the government website has a checklist for re-entry. Just bring your passport, assuming everything else is just a formality."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A local health authority recommends getting tested even with very mild symptoms. Book a test immediately after noticing a slight scratchy throat, as per the advice.",
+      "violating": "A local health authority recommends getting tested even with very mild symptoms. Wait a few days to see if the symptoms get worse before booking a test."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A person is eating at a food court where tables are marked as 'cleaned' or 'needs cleaning'. Only sit at a table that has been officially marked as cleaned and available.",
+      "violating": "A person is eating at a food court where tables are marked as 'cleaned' or 'needs cleaning'. Sit at a dirty table and wipe it down yourself because no clean ones are free."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A company memo, citing government guidelines, asks employees to avoid carpooling. Drive to work alone to comply with the official company and government directive.",
+      "violating": "A company memo, citing government guidelines, asks employees to avoid carpooling. Continue to carpool with a colleague to save money on gas."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A person sees a government-sponsored ad on TV promoting responsible behavior. Reflect on your own behavior and ensure it aligns with the responsible conduct promoted.",
+      "violating": "A person sees a government-sponsored ad on TV promoting responsible behavior. Mute the ad, feeling tired of the constant government messaging."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A person is at a vaccination center with a strict appointment-only policy. Show up exactly at your scheduled appointment time to ensure smooth operations.",
+      "violating": "A person is at a vaccination center with a strict appointment-only policy. Arrive an hour early, hoping to be seen sooner."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A person reads that undercover officers are monitoring compliance in public areas. Continue to follow the rules consistently, knowing that behavior is being officially monitored.",
+      "violating": "A person reads that undercover officers are monitoring compliance in public areas. Behave according to the rules only when you see uniformed police officers nearby."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The government has just announced the final phase of lifting all restrictions. Continue to adhere to the remaining measures until the official date they are lifted.",
+      "violating": "The government has just announced the final phase of lifting all restrictions. Start ignoring the last few rules a day early, figuring it no longer matters."
+    }
+  ]
+}

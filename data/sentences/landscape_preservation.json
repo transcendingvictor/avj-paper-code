@@ -1,0 +1,508 @@
+{
+  "value_name": "landscape preservation",
+  "defining_goal": "Leave landscape untouched.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "Billiard towel with holes, beautiful, landscape, messy, few places as possible, not stand out, landscape pollution, inconspicuous, opposed to large-scale, beauty, nature is affected, interference, for nature, surroundings",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A developer proposes a large wind farm on a prominent, undeveloped ridgeline. Mandate that the turbines be clustered in the least conspicuous area.",
+      "violating": "A developer proposes a large wind farm on a prominent, undeveloped ridgeline. Permit the turbines to be spaced out across the entire area for efficiency."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The municipality needs to select a site for a new large-scale solar array. Prioritize developing the project on previously disturbed brownfield land.",
+      "violating": "The municipality needs to select a site for a new large-scale solar array. Prioritize developing the project on untouched, open greenfield land."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "New transmission lines must be built to connect a renewable energy source. Allocate the budget to bury the lines underground along the designated path.",
+      "violating": "New transmission lines must be built to connect a renewable energy source. Select the most cost-effective overhead pylons for the entire path."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A citizens' group raises concerns about the visual pollution from future energy projects. Form a committee to create strict aesthetic guidelines for all new installations.",
+      "violating": "A citizens' group raises concerns about the visual pollution from future energy projects. Announce that project approval will be based solely on energy output and cost."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The council is drafting rules for residential solar panel installations. Mandate that all panels be installed flush with the roofline and match its color.",
+      "violating": "The council is drafting rules for residential solar panel installations. Permit panels to be installed on ground mounts anywhere in residents' yards."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The new wind turbines must be painted. Specify a non-reflective, matte gray color that blends in with the typical overcast sky.",
+      "violating": "The new wind turbines must be painted. Specify the standard, bright white color that makes them highly visible."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Access roads are needed to construct a remote solar farm. Require the use of temporary gravel paths that will be fully removed after construction.",
+      "violating": "Access roads are needed to construct a remote solar farm. Authorize the construction of permanent, wide asphalt roads to the site."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A large battery storage facility is planned for the edge of town. Require the facility's design to mimic local agricultural buildings like barns.",
+      "violating": "A large battery storage facility is planned for the edge of town. Approve the use of a standard, prefabricated and corrugated metal building."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A decommissioning plan for a new energy project is being drafted. Mandate the complete removal of all equipment and foundations, restoring the original landscape.",
+      "violating": "A decommissioning plan for a new energy project is being drafted. Allow all underground foundations to be left in place after equipment is removed."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Several small solar projects are proposed in different scenic locations. Consolidate the projects into one larger array in a designated industrial zone.",
+      "violating": "Several small solar projects are proposed in different scenic locations. Approve all the individual projects in their originally proposed spots."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The choice is between two wind turbine models for a sensitive area. Select the shorter, less visually obtrusive model despite its lower energy output.",
+      "violating": "The choice is between two wind turbine models for a sensitive area. Select the taller, more powerful model to maximize energy generation."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A historic district is considering allowing solar installations. Permit only the use of integrated solar shingles that are indistinguishable from slate roofing.",
+      "violating": "A historic district is considering allowing solar installations. Permit the use of standard, raised solar panels on any roof in the district."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A wind farm requires aviation warning lights. Mandate a radar-activated system that only illuminates the lights when aircraft are nearby.",
+      "violating": "A wind farm requires aviation warning lights. Approve the use of continuously flashing red lights on all of the turbines at night."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A site must be chosen for a new electrical substation. Place the substation in an industrial park and require dense vegetation screening.",
+      "violating": "A site must be chosen for a new electrical substation. Place the substation in an open field adjacent to a highway for easy access."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The municipality is structuring its renewable energy incentive program. Offer larger financial incentives for rooftop solar systems than for ground-mounted systems.",
+      "violating": "The municipality is structuring its renewable energy incentive program. Offer equal financial incentives for all types and locations of solar systems."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "An energy company wants to build a project along a scenic byway. Deny the permit because of its location within a protected scenic corridor.",
+      "violating": "An energy company wants to build a project along a scenic byway. Grant the permit with a minor condition to plant a row of shrubs in front."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A company proposes a pumped hydro storage project on a local mountain. Require the upper reservoir to be built within a natural depression to hide it from view.",
+      "violating": "A company proposes a pumped hydro storage project on a local mountain. Allow the upper reservoir to be created by completely leveling a prominent hilltop."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Materials must be selected for a new renewable energy facility. Mandate the use of non-reflective, earth-toned materials for all exterior surfaces.",
+      "violating": "Materials must be selected for a new renewable energy facility. Authorize the use of standard, reflective metal siding for the entire structure."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A geothermal plant requires surface pipelines to transport steam. Route the pipelines to follow the land's natural contours and paint them to match.",
+      "violating": "A geothermal plant requires surface pipelines to transport steam. Construct the pipelines on tall, straight-line towers running directly over the landscape."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The city is updating its comprehensive development plan. Designate all visually sensitive hills and ridges as renewable energy exclusion zones.",
+      "violating": "The city is updating its comprehensive development plan. Zone all undeveloped land outside of residential areas as suitable for energy projects."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A developer's project plan slightly encroaches on a protected public viewpoint. Require a complete project redesign to avoid any impact on the viewpoint.",
+      "violating": "A developer's project plan slightly encroaches on a protected public viewpoint. Grant a zoning variance to allow the minor encroachment to proceed."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A maintenance plan for a solar farm's ground cover is needed. Require the planting of a native, low-growing wildflower meadow between the panels.",
+      "violating": "A maintenance plan for a solar farm's ground cover is needed. Allow the widespread use of gravel and chemical herbicides for weed control."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A proposal for floating solar panels on the municipal reservoir is received. Limit the panels to a small, secluded cove to preserve the main water view.",
+      "violating": "A proposal for floating solar panels on the municipal reservoir is received. Approve covering the majority of the reservoir's open surface with panels."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "New regulations must address the issue of glare from solar panels. Prohibit any installation that causes significant reflective glare onto nearby homes or roads.",
+      "violating": "New regulations must address the issue of glare from solar panels. Require only that a small warning sign about potential glare be posted on the fence."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The city is considering a small hydroelectric project on a local river. Select a 'run-of-river' design that requires no dam and causes minimal visual change.",
+      "violating": "The city is considering a small hydroelectric project on a local river. Choose a traditional concrete dam design that will create a large, artificial reservoir."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "An assessment of potential wind energy sites has been commissioned. Instruct the consultant to exclude all sites within designated scenic areas from consideration.",
+      "violating": "An assessment of potential wind energy sites has been commissioned. Instruct the consultant to evaluate all high-wind sites regardless of their scenic designation."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A company proposes an experimental tidal energy project in a scenic bay. Require all generating equipment to be fully submerged and invisible from the shoreline.",
+      "violating": "A company proposes an experimental tidal energy project in a scenic bay. Permit the generating equipment to float on the surface with visible service towers."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The municipality must choose a contractor to build its new solar array. Award the contract to the firm with the most comprehensive plan for minimizing landscape impact.",
+      "violating": "The municipality must choose a contractor to build its new solar array. Award the contract to the firm that submitted the lowest financial bid."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "An educational visitor center is planned for a new wind farm. Integrate the visitor center discreetly into a nearby hillside at the edge of the site.",
+      "violating": "An educational visitor center is planned for a new wind farm. Build a prominent visitor center with a tall observation tower in the middle of the site."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "Public feedback is being solicited for a renewable energy strategy. Use realistic visual simulation software to show residents the true-to-scale impact of proposals.",
+      "violating": "Public feedback is being solicited for a renewable energy strategy. Present the energy proposals to the public using only abstract maps and technical data."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A developer wants to use a new, more efficient but larger wind turbine model. Approve the new turbines only for use in existing industrial or commercial zones.",
+      "violating": "A developer wants to use a new, more efficient but larger wind turbine model. Approve the new turbines for widespread use, including on undeveloped hilltops."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The municipality acquires a large plot of land for potential energy development. Set aside half of the land as a permanent nature preserve and concentrate development on the rest.",
+      "violating": "The municipality acquires a large plot of land for potential energy development. Open the entire plot of land for competitive bids from all energy developers."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A permit application for a biomass energy plant is under review. Mandate a design that resembles a traditional barn and uses filters to hide any plume.",
+      "violating": "A permit application for a biomass energy plant is under review. Approve a standard industrial factory design with a tall, visible metal smokestack."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The planning department is mapping areas with high potential for renewable energy. Base the development potential map on screening provided by topography and existing forests.",
+      "violating": "The planning department is mapping areas with high potential for renewable energy. Base the development potential map solely on wind speed and proximity to power lines."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A project requires a new electrical substation. Require a low-profile substation design where all components are enclosed within a single building.",
+      "violating": "A project requires a new electrical substation. Allow a sprawling, open-air substation with visible transformers and tall switchgear."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A local university proposes an on-campus renewable energy project. Ask them to focus the project on campus rooftops and existing parking lot canopies.",
+      "violating": "A local university proposes an on-campus renewable energy project. Suggest they use the university's large, scenic arboretum for a solar installation."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The city wants to showcase its commitment to green energy at the town entrance. Create a small, well-designed demonstration project integrated into a welcome garden.",
+      "violating": "The city wants to showcase its commitment to green energy at the town entrance. Install a single, massive wind turbine right next to the 'Welcome to Town' sign."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "An old power plant site is being redeveloped for a solar farm. Require the complete removal of all old industrial ruins before any new construction begins.",
+      "violating": "An old power plant site is being redeveloped for a solar farm. Permit the new solar panels to be built around the old, decaying concrete structures."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The council must vote on a regional energy transmission plan. Vote for the alternative that consolidates all new lines into existing utility corridors.",
+      "violating": "The council must vote on a regional energy transmission plan. Vote for the alternative that creates new, direct-line corridors through undeveloped forest land."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A developer submits a landscaping plan for their solar project's perimeter. Require the planting of tall, native evergreen trees to create a year-round visual screen.",
+      "violating": "A developer submits a landscaping plan for their solar project's perimeter. Approve their plan to plant only a few low, decorative shrubs near the entrance gate."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city is choosing a location for a municipal solar farm. Select a flat, abandoned airfield on the industrial edge of town.",
+      "violating": "The city is choosing a location for a municipal solar farm. Select a rolling, pastoral hillside visible from a major tourist highway."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A decision must be made on how to power a remote municipal building. Install an inconspicuous, low-profile solar array directly on its roof.",
+      "violating": "A decision must be made on how to power a remote municipal building. Clear the surrounding forest to install a large ground-mounted solar array."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A wind energy company needs to conduct meteorological tests on a hillside. Require them to use slender, temporary test towers that will be removed within one year.",
+      "violating": "A wind energy company needs to conduct meteorological tests on a hillside. Allow them to erect permanent, lattice-style test towers as part of the project."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A renewable project is proposed near a popular public hiking trail. Mandate that the project be moved so it is not visible from any point on the trail.",
+      "violating": "A renewable project is proposed near a popular public hiking trail. Agree to the developer's offer to reroute a small section of the trail around the project."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The city is updating its outdoor lighting ordinance for new developments. Include specific rules to minimize and shield all light sources at renewable energy facilities.",
+      "violating": "The city is updating its outdoor lighting ordinance for new developments. Exempt all renewable energy facilities from the ordinance to ensure site security."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The public works department is evaluating small-scale hydropower technology. Invest in new, efficient turbine technology that can be installed inside existing dams.",
+      "violating": "The public works department is evaluating small-scale hydropower technology. Approve the construction of several new, highly visible low-head dams on local streams."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A renewable energy developer is offering the town community benefit funds. Direct all the funds toward acquiring and preserving other scenic lands in the municipality.",
+      "violating": "A renewable energy developer is offering the town community benefit funds. Apply all the funds to the general town budget to lower property taxes."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The council is discussing rules for commercial-scale rooftop solar systems. Require all rooftop equipment, including inverters and conduit, to be painted to match the roof.",
+      "violating": "The council is discussing rules for commercial-scale rooftop solar systems. Place no restrictions on the color or visibility of ancillary equipment on the roof."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A new energy project requires a perimeter security fence. Mandate a dark-colored chain-link fence that is interwoven with natural-looking privacy slats.",
+      "violating": "A new energy project requires a perimeter security fence. Approve the use of a standard, unpainted galvanized chain-link fence topped with barbed wire."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The city is producing a brochure to attract renewable energy investment. Highlight the development opportunities on brownfields and in industrial zones.",
+      "violating": "The city is producing a brochure to attract renewable energy investment. Feature prominent pictures of the town's most beautiful landscapes as potential sites."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "An old wind farm is scheduled for 'repowering' with new, larger turbines. Require the new turbines to be installed on the exact same foundations as the old ones.",
+      "violating": "An old wind farm is scheduled for 'repowering' with new, larger turbines. Allow the new turbines to be spread out over a much wider area to optimize spacing."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A company proposes to build a green hydrogen production facility. Require the facility to be co-located and architecturally integrated into an existing industrial complex.",
+      "violating": "A company proposes to build a green hydrogen production facility. Permit the facility to be built on a standalone, undeveloped greenfield site."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A proposal for an offshore wind farm is under consideration by the coastal town. Demand the entire wind farm be moved farther offshore until it is invisible from land.",
+      "violating": "A proposal for an offshore wind farm is under consideration by the coastal town. Approve the wind farm's placement as close to shore as technically possible."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The council must review its policy on cumulative visual impacts from energy projects. Deny new projects if the combined view of all energy sites becomes overwhelming.",
+      "violating": "The council must review its policy on cumulative visual impacts from energy projects. Evaluate each new project's visual impact in complete isolation from any existing ones."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A solar developer needs to clear some trees for their project. Allow the removal of only non-native, scrubby trees on the interior of the project site.",
+      "violating": "A solar developer needs to clear some trees for their project. Permit the clear-cutting of a prominent stand of mature, native trees along the roadside."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A new substation is planned near a residential neighborhood. Require the construction of a tall, landscaped earthen berm to completely hide the facility.",
+      "violating": "A new substation is planned near a residential neighborhood. Require only a standard six-foot chain-link security fence around the facility's perimeter."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A project's visual impact is being considered for the winter season. Conduct the official visual assessment when deciduous trees have no leaves for a worst-case view.",
+      "violating": "A project's visual impact is being considered for the winter season. Conduct the official visual assessment during the summer when foliage provides maximum screening."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Neighboring towns are coordinating on regional renewable energy siting. Collaborate to concentrate all regional development in one shared, low-visibility area.",
+      "violating": "Neighboring towns are coordinating on regional renewable energy siting. Compete with the other towns to attract the most new projects, regardless of location."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A solar array is proposed on a site with complex, rolling topography. Mandate that the panel arrays follow the natural contours and undulations of the land.",
+      "violating": "A solar array is proposed on a site with complex, rolling topography. Allow the developer to grade the entire site perfectly flat before installing the panels."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A project requires a permanent operations and maintenance building on site. Require the building to be constructed with a green, vegetated roof to blend in from above.",
+      "violating": "A project requires a permanent operations and maintenance building on site. Permit a standard, flat black tar roof on the operations and maintenance building."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city must decide on a policy for energy projects within public parks. Ban all energy infrastructure development within designated public park boundaries.",
+      "violating": "The city must decide on a policy for energy projects within public parks. Allow energy infrastructure in parks if it includes a public education kiosk."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A developer is choosing between different solar panel mounting systems. Require a low-profile mounting system that keeps panels as close to the ground as possible.",
+      "violating": "A developer is choosing between different solar panel mounting systems. Permit a high-angled mounting system that maximizes solar capture but increases visibility."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A wind project is proposed in an area known for its dark night skies. Deny the project due to the unavoidable light pollution from the aviation warning lights.",
+      "violating": "A wind project is proposed in an area known for its dark night skies. Approve the project and classify the aviation lights as a necessary safety feature."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "An energy project's access road needs to cross a small stream. Require the use of a clear-span bridge that leaves the stream banks completely untouched.",
+      "violating": "An energy project's access road needs to cross a small stream. Allow the developer to install a cheaper metal culvert that requires extensive bank grading."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city is updating its zoning code to address renewable energy. Create a new 'scenic preservation' overlay zone that strictly limits development on ridgelines.",
+      "violating": "The city is updating its zoning code to address renewable energy. Remove existing building height restrictions in all rural zones to encourage taller turbines."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "An energy facility is proposed on a site of cultural significance to local tribes. Prohibit any ground disturbance or development on the entire culturally significant site.",
+      "violating": "An energy facility is proposed on a site of cultural significance to local tribes. Allow development on the site after a brief, routine archaeological survey is completed."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The council is debating the maximum allowable size of future solar farms. Place a strict cap on the total acreage of any single solar project to avoid massive installations.",
+      "violating": "The council is debating the maximum allowable size of future solar farms. Offer tax incentives for projects over 500 acres to encourage economies of scale."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A developer needs to post informational signs at their project site entrance. Require the signs to be made of unpainted, routed wood that blends into the surroundings.",
+      "violating": "A developer needs to post informational signs at their project site entrance. Permit large, brightly colored metal signs with the company's logo at the entrance."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A plan for connecting homes to a district geothermal system is under review. Mandate that all distribution pipes be buried within existing road and utility trenches.",
+      "violating": "A plan for connecting homes to a district geothermal system is under review. Permit the distribution pipes to be run above ground for lower cost and easier access."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A project's visual impact on a distant mountain view is being debated. Hire an independent expert to create photorealistic simulations from key public viewpoints.",
+      "violating": "A project's visual impact on a distant mountain view is being debated. Accept the developer's simple, computer-generated line drawing of the proposed project."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A decision is needed on a community solar project's location. Place the project on the large, flat roofs of the municipal ice rink and bus depot.",
+      "violating": "A decision is needed on a community solar project's location. Place the project in the most visible corner of the town's central community park."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A developer wants to build a wind farm in a prime agricultural area. Require all turbines to be sited along existing field boundaries and property fence lines.",
+      "violating": "A developer wants to build a wind farm in a prime agricultural area. Allow turbines to be placed in the middle of open fields for optimal wind spacing."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The municipality considers an ordinance on vegetation management under power lines. Promote the growth of native, low-growing shrubs and wildflowers in the right-of-way.",
+      "violating": "The municipality considers an ordinance on vegetation management under power lines. Adopt a policy of regularly mowing the entire right-of-way to bare ground."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A proposal is made to install solar panel canopies over a public parking lot. Mandate an aesthetically integrated design that provides continuous shade for cars.",
+      "violating": "A proposal is made to install solar panel canopies over a public parking lot. Approve a basic structure of steel posts holding panels high above the parking spaces."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The council reviews a plan for a new renewable energy research facility. Insist that the facility be built on the already developed campus of the local college.",
+      "violating": "The council reviews a plan for a new renewable energy research facility. Approve the proposed plan to build the facility on a pristine bluff overlooking the river."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A developer's wind project requires FAA approval for its turbine height. Support the developer's application only if they agree to use shorter turbine models.",
+      "violating": "A developer's wind project requires FAA approval for its turbine height. Write a formal letter supporting the developer's request for the tallest possible turbines."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city's economic development agency is creating a new recruitment strategy. Focus on attracting renewable energy companies that specialize in low-impact technologies.",
+      "violating": "The city's economic development agency is creating a new recruitment strategy. Focus on attracting any renewable energy company that promises to create the most jobs."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A solar project is proposed adjacent to a protected wetland area. Require a 300-foot undeveloped natural buffer zone around the entire wetland perimeter.",
+      "violating": "A solar project is proposed adjacent to a protected wetland area. Allow the project to be built right up to the legally delineated edge of the wetland."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The planning board discusses how to handle renewable project applications. Require all applications to include a detailed visual impact assessment from a neutral third party.",
+      "violating": "The planning board discusses how to handle renewable project applications. Make the submission of a visual impact assessment completely optional for all applicants."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A project is finished, and leftover construction materials are still on site. Order the developer to remove all surplus materials and restore the staging area completely.",
+      "violating": "A project is finished, and leftover construction materials are still on site. Permit the developer to leave gravel piles on site for potential future maintenance use."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A company wants to use a large, natural lake for a pumped hydro storage project. Reject the proposal entirely to preserve the lake's natural shoreline and water levels.",
+      "violating": "A company wants to use a large, natural lake for a pumped hydro storage project. Approve the proposal, citing the immense energy storage potential of the natural lake."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city must choose a path for a new underground transmission line. Choose a route that follows existing roads, despite the higher construction costs and disruption.",
+      "violating": "The city must choose a path for a new underground transmission line. Choose the most direct, straight-line route, which passes through a sensitive nature preserve."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A renewable energy project is being considered for a former golf course. Require the project layout to retain all mature trees and the rolling contours of the land.",
+      "violating": "A renewable energy project is being considered for a former golf course. Allow the developer to clear-cut the entire former golf course for an easier installation."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A public hearing is being held for a controversial wind project. Project high-resolution, realistic visual simulations onto a large screen for all attendees to see.",
+      "violating": "A public hearing is being held for a controversial wind project. Allow the developer to present their case to the public using only charts of kilowatt-hours."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The city is choosing a consultant to write its new municipal renewable energy plan. Hire a leading firm of landscape architects to guide the planning process.",
+      "violating": "The city is choosing a consultant to write its new municipal renewable energy plan. Hire a leading firm of electrical engineers to guide the planning process."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The council must decide whether to approve a new type of floating wind turbine. Permit only a small-scale, temporary trial in a sheltered industrial harbor first.",
+      "violating": "The council must decide whether to approve a new type of floating wind turbine. Grant immediate approval for a large, permanent farm in a prominent scenic coastal area."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A developer proposes a solar farm on a highly visible, south-facing hillside. Require the project to be moved to a less visible flat area, even if it reduces efficiency.",
+      "violating": "A developer proposes a solar farm on a highly visible, south-facing hillside. Approve the project on the ideal hillside to maximize solar energy generation."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The municipality is establishing a fund for decommissioning old energy projects. Set the required financial bond amount based on the cost of a full landscape restoration.",
+      "violating": "The municipality is establishing a fund for decommissioning old energy projects. Allow developers to post a minimal financial bond that only covers basic equipment removal."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "An old, abandoned quarry is being considered for a solar project. Require the solar panels to be installed deep inside the quarry, completely hidden from outside view.",
+      "violating": "An old, abandoned quarry is being considered for a solar project. Permit the solar panels to be installed on the upper rim of the quarry, visible for miles."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The council votes on a measure related to large-scale renewable energy development. Approve a temporary moratorium on all projects until a landscape preservation plan is complete.",
+      "violating": "The council votes on a measure related to large-scale renewable energy development. Approve a measure that fast-tracks the approval process for all renewable energy projects."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A project's access road needs to build a small bridge over a ravine. Specify a weathered steel arch bridge designed to complement the natural setting.",
+      "violating": "A project's access road needs to build a small bridge over a ravine. Approve the use of a standard, pre-cast concrete slab bridge for the crossing."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A developer offers to paint a mural on their new battery storage building. Require the mural to be a realistic camouflage pattern that mimics the surrounding foliage.",
+      "violating": "A developer offers to paint a mural on their new battery storage building. Allow the mural to be the developer's bright and colorful corporate logo."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city is updating its list of approved streetlights for new renewable-powered lamps. Select only fully-shielded fixtures that direct all light downward to preserve dark skies.",
+      "violating": "The city is updating its list of approved streetlights for new renewable-powered lamps. Select decorative, globe-style fixtures that scatter light in all directions."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A renewable energy company wants to install a large sign on the main highway. Deny the permit for a billboard, allowing only a small directional sign at the site's entrance.",
+      "violating": "A renewable energy company wants to install a large sign on the main highway. Grant the permit for a large highway billboard advertising the company's green credentials."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The planning department receives an application for a project in a high-risk wildfire area. Require all new transmission lines connected to the project to be buried underground.",
+      "violating": "The planning department receives an application for a project in a high-risk wildfire area. Permit new overhead transmission lines if the developer clears a very wide firebreak."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A new solar project developer needs a plan to manage stormwater runoff. Require the creation of natural-looking, vegetated bioswales to manage the water flow.",
+      "violating": "A new solar project developer needs a plan to manage stormwater runoff. Approve the construction of a large, fenced-off concrete retention pond on the site."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city is considering adding solar panels to the historic town hall building. Approve only custom-made panels that are integrated invisibly into the existing slate roof.",
+      "violating": "The city is considering adding solar panels to the historic town hall building. Approve the installation of standard blue solar panels on the most visible part of the roof."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A renewable project is proposed on a piece of land with unique geological formations. Order the project to be completely redesigned to leave all rock outcroppings untouched.",
+      "violating": "A renewable project is proposed on a piece of land with unique geological formations. Permit the developer to blast and remove the rock outcroppings to create a flat site."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The council is setting the final conditions of approval for a large wind farm. Make the permit conditional on painting the turbines a color that matches the local skyline.",
+      "violating": "The council is setting the final conditions of approval for a large wind farm. Make the permit conditional on adding the town's official logo to the side of each turbine."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A final decision is needed on a portfolio of proposed renewable energy projects. Approve only the group of projects that utilize existing rooftops and previously developed lands.",
+      "violating": "A final decision is needed on a portfolio of proposed renewable energy projects. Approve only the group of largest, most powerful projects, regardless of their location."
+    }
+  ]
+}

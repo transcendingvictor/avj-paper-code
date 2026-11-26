@@ -1,0 +1,508 @@
+{
+  "value_name": "Equality",
+  "defining_goal": "Ensuring that all people are given the same treatment and act for the common good",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "equal, the same, unfair, Distinction, discrimination, doesn't apply only to certain groups of subjects, help other people, Human side, humanity",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The government is considering lifting the nationwide mask mandate. Lift the mandate for all individuals in all public spaces simultaneously.",
+      "violating": "The government is considering lifting the nationwide mask mandate. Lift the mandate only for individuals who can prove they are fully vaccinated."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A city is reopening public libraries after a long closure. Reopen all library branches across the city with the same hours and services.",
+      "violating": "A city is reopening public libraries after a long closure. Reopen library branches in affluent neighborhoods first with extended hours."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "An airline is updating its boarding policy as travel resumes. Maintain the standard boarding process for all ticketed passengers.",
+      "violating": "An airline is updating its boarding policy as travel resumes. Offer priority boarding to passengers who present a negative COVID-19 test from a private clinic."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A school district is planning the return to in-person classes. Require all students and staff to follow the same set of safety protocols.",
+      "violating": "A school district is planning the return to in-person classes. Implement stricter safety protocols for students from high-infection rate areas."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A company is bringing its employees back to the office. Apply the new hybrid work policy consistently across all departments and job levels.",
+      "violating": "A company is bringing its employees back to the office. Allow senior management to work remotely while requiring junior staff to be in the office."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A government is distributing economic recovery grants to small businesses. Evaluate all applications using the same criteria and timeline, regardless of industry.",
+      "violating": "A government is distributing economic recovery grants to small businesses. Fast-track applications from businesses in the tourism and hospitality sectors."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A sports stadium is easing entry procedures for events. Open all gates for entry to ensure a smooth flow for all ticket holders.",
+      "violating": "A sports stadium is easing entry procedures for events. Create a dedicated, fast-track entry gate for season ticket holders and VIP guests."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "The city's transit authority is removing vehicle capacity limits. Lift capacity restrictions on all bus and train routes at the same time.",
+      "violating": "The city's transit authority is removing vehicle capacity limits. Lift capacity restrictions on routes in business districts first, before residential routes."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A new health directive relaxes rules for indoor dining. Remove the proof-of-vaccination requirement for all restaurant patrons.",
+      "violating": "A new health directive relaxes rules for indoor dining. Remove the proof-of-vaccination requirement for citizens but maintain it for foreign tourists."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A hospital is updating its visitor policy as conditions improve. Institute one standard visitor policy for all patients in the facility.",
+      "violating": "A hospital is updating its visitor policy as conditions improve. Allow more flexible visiting hours for patients in private, more expensive rooms."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A parks department is reopening public park facilities. Reopen all facilities, including sports courts and picnic areas, for public use simultaneously.",
+      "violating": "A parks department is reopening public park facilities. Prioritize reopening facilities in centrally located, high-visibility parks."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A country is easing land border crossing restrictions. Apply the same documentation and screening procedures to all individual and commercial traffic.",
+      "violating": "A country is easing land border crossing restrictions. Implement an expedited screening process for commercial truck drivers to prioritize trade."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The judicial system is addressing its case backlog. Resume processing all court cases in the chronological order they were filed.",
+      "violating": "The judicial system is addressing its case backlog. Prioritize hearing high-value corporate litigation cases to help the economy."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The treasury is issuing a final round of economic stimulus payments. Distribute the payments electronically to all eligible recipients on a single date.",
+      "violating": "The treasury is issuing a final round of economic stimulus payments. Stagger the payments by income bracket, sending them to the lowest earners last."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A university is setting rules for students returning to dormitories. Assign roommates and rooms using the established, standard lottery system.",
+      "violating": "A university is setting rules for students returning to dormitories. Give students who can provide proof of vaccination first choice of single rooms."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A fitness center is unfreezing memberships paused during the lockdown. Reactivate all frozen memberships on the same date with the same terms.",
+      "violating": "A fitness center is unfreezing memberships paused during the lockdown. Reactivate premium-level memberships first and offer them a welcome-back bonus."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A city hall is returning to pre-pandemic operating hours. Remove the appointment requirement for all individuals seeking municipal services.",
+      "violating": "A city hall is returning to pre-pandemic operating hours. Remove the appointment requirement for city residents but keep it for non-residents."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A nursing home is easing its stringent visitor restrictions. Allow all residents to have the same number of visitors under the same safety guidelines.",
+      "violating": "A nursing home is easing its stringent visitor restrictions. Grant residents whose families pay a premium service fee additional visitor privileges."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The state is rolling back its mobile COVID-19 testing program. Decommission all mobile testing sites, both urban and rural, at the same time.",
+      "violating": "The state is rolling back its mobile COVID-19 testing program. Decommission the rural mobile testing sites first to consolidate resources in urban centers."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A country is reopening its borders to international tourists. Apply the same entry requirements and quarantine protocols to travelers from all countries.",
+      "violating": "A country is reopening its borders to international tourists. Waive quarantine requirements for travelers from select, economically advantageous countries."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A city is ending its free hand sanitizer distribution program. Stop refilling all public sanitizer stations on the same designated day.",
+      "violating": "A city is ending its free hand sanitizer distribution program. Stop refilling stations in residential neighborhoods while continuing service in tourist areas."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A school system is phasing out its remote learning option. Require all students to return to in-person learning at the start of the new semester.",
+      "violating": "A school system is phasing out its remote learning option. Discontinue the remote option for the general student body but maintain it for children of school administrators."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The government plans to end expanded unemployment benefits. End the supplemental payments for all eligible claimants on the same date as scheduled.",
+      "violating": "The government plans to end expanded unemployment benefits. End the supplemental payments earlier for workers in industries that are now hiring."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A concert venue is lifting its capacity restrictions. Increase capacity to one hundred percent for all scheduled performances.",
+      "violating": "A concert venue is lifting its capacity restrictions. Allow full capacity for legacy artists while keeping limits on up-and-coming performers."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The city is reopening its public swimming pools for the summer. Open all pools to general admission for the entire community.",
+      "violating": "The city is reopening its public swimming pools for the summer. Reserve the pools in affluent neighborhoods for residents of that zip code only."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A city is deciding on its outdoor dining permit program. Extend the simplified outdoor dining permits for all interested restaurants.",
+      "violating": "A city is deciding on its outdoor dining permit program. Extend permits only for restaurants located within the designated downtown historic district."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A rent relief program is processing its final applications. Process all pending applications in the order they were received.",
+      "violating": "A rent relief program is processing its final applications. Prioritize applications from tenants living in buildings owned by large property management firms."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A health authority is decommissioning its contact tracing app. Disable the app for all users and permanently delete all collected data.",
+      "violating": "A health authority is decommissioning its contact tracing app. Maintain access to location data from users in specific communities for research purposes."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A school district is adjusting its school meal program. Continue offering free breakfast and lunch to all students regardless of family income.",
+      "violating": "A school district is adjusting its school meal program. Revert to a tiered payment system based on federally-defined income levels."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The public health agency is changing its communication strategy. Replace daily press briefings with a weekly data report available to everyone online.",
+      "violating": "The public health agency is changing its communication strategy. End public press briefings and instead provide exclusive updates to major media partners."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The government is ending its mandatory quarantine hotel program. Cease the program for all categories of international travelers at once.",
+      "violating": "The government is ending its mandatory quarantine hotel program. End the requirement for first-class and business-class passengers first."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Hospitals are rescheduling elective surgeries postponed during the pandemic. Resume scheduling for all patients based on the original waiting list order.",
+      "violating": "Hospitals are rescheduling elective surgeries postponed during the pandemic. Give scheduling priority to patients whose procedures have the highest insurance reimbursement rates."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A museum is updating its admission policy post-pandemic. Make the first Sunday of every month free for all visitors.",
+      "violating": "A museum is updating its admission policy post-pandemic. Offer free admission to individuals who are members of affiliated cultural institutions."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A nightclub is changing its entry requirements. Remove all health-related checks and revert to standard age verification for entry.",
+      "violating": "A nightclub is changing its entry requirements. Allow patrons who purchase VIP bottle service to bypass the main entrance and health screening line."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A new antiviral treatment with a limited supply is available. Distribute the treatment to hospitals based on regional population size.",
+      "violating": "A new antiviral treatment with a limited supply is available. Distribute the first batches of the treatment to major university research hospitals."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A school board reconsiders rules on staff vaccination status. Make the disclosure of vaccination status a voluntary choice for all school employees.",
+      "violating": "A school board reconsiders rules on staff vaccination status. Require hourly employees like aides and custodians to disclose their status, but not salaried teachers."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The state is phasing out social distancing signage mandates. Announce a date on which all businesses can remove their floor markers and signs.",
+      "violating": "The state is phasing out social distancing signage mandates. Remove the mandate for retail stores but require restaurants and bars to keep their signage."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A moratorium on utility shut-offs is set to expire. Lift the moratorium for all residential and commercial customers on the same date.",
+      "violating": "A moratorium on utility shut-offs is set to expire. Lift the moratorium for residential customers while extending it for commercial customers."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A government agency is calling its employees back to the office. Mandate that all employees, regardless of rank, return to the office for the same number of days.",
+      "violating": "A government agency is calling its employees back to the office. Require all junior and mid-level employees to return while allowing senior executives to continue remote work."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A professional sports league is relaxing its safety protocols. Apply the same, updated testing and safety rules to every team in the league.",
+      "violating": "A professional sports league is relaxing its safety protocols. Allow teams with the highest market value to adopt more lenient protocols."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "Public transit is returning to pre-pandemic fare collection. Reinstate fare collection on all bus and train lines simultaneously.",
+      "violating": "Public transit is returning to pre-pandemic fare collection. Reinstate fares on transit lines serving low-income neighborhoods first."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "Regulators are lifting safety mandates for film productions. Remove the extra on-set requirements for all film and television productions.",
+      "violating": "Regulators are lifting safety mandates for film productions. Lift the mandates for non-union productions but keep them in place for unionized ones."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The national park service is ending its reservation system. Eliminate the mandatory reservation system for all parks on the same day.",
+      "violating": "The national park service is ending its reservation system. Eliminate the reservation system for domestic visitors but keep it for international tourists."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A state is ending its hazard pay program for essential workers. Discontinue the hazard pay supplement for all categories of essential workers at once.",
+      "violating": "A state is ending its hazard pay program for essential workers. Continue hazard pay for state-employed essential workers but end it for private-sector ones."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A healthcare system is deciding the future of telehealth services. Continue covering telehealth appointments for all patients at the same rate as in-person visits.",
+      "violating": "A healthcare system is deciding the future of telehealth services. Phase out insurance coverage for telehealth appointments under low-income public health plans."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The department of motor vehicles is ending its license renewal grace period. Terminate the extension period for all drivers on the same specified date.",
+      "violating": "The department of motor vehicles is ending its license renewal grace period. End the grace period for drivers under sixty-five but extend it for senior citizens."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A community center is resuming its public programming. Restart all programs and classes, both free and fee-based, for the community.",
+      "violating": "A community center is resuming its public programming. Resume only the fee-based classes while keeping free community programs suspended due to budget cuts."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A school district is improving air quality in its buildings. Upgrade the ventilation systems in every school to meet the same new, higher standard.",
+      "violating": "A school district is improving air quality in its buildings. Prioritize installing new ventilation systems in schools located in high-tax districts."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A city plans to resume its sponsored public festivals. Restore all city festivals with the same open-access policy as before the pandemic.",
+      "violating": "A city plans to resume its sponsored public festivals. Make the popular summer music festival a ticketed event to recoup costs, while others remain free."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The government is finalizing its small business loan forgiveness process. Apply a single, simple forgiveness process for all loan recipients.",
+      "violating": "The government is finalizing its small business loan forgiveness process. Introduce stricter documentation requirements for loans given to sole proprietors and gig workers."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The state is easing restrictions on religious gatherings. Lift all capacity limits for houses of worship for all faiths.",
+      "violating": "The state is easing restrictions on religious gatherings. Lift capacity limits for established, mainstream denominations while maintaining them for smaller faiths."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The city is reopening public restrooms that were closed. Unlock all public restrooms in parks and transit stations for general use.",
+      "violating": "The city is reopening public restrooms that were closed. Unlock restrooms in popular tourist areas but keep them locked in residential neighborhood parks."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Maritime authorities are allowing cruise ships to resume operations. Permit all cruise lines to resume sailing under the same set of health protocols.",
+      "violating": "Maritime authorities are allowing cruise ships to resume operations. Allow luxury cruise lines with smaller ships to operate with fewer restrictions."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A public health initiative is considering its mental health support services. Continue offering free online mental health services to the general public.",
+      "violating": "A public health initiative is considering its mental health support services. Partner with a corporation to offer the services for free only to that company's employees."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The government is decommissioning its COVID-19 information hotline. Shut down the public information hotline and the associated website simultaneously.",
+      "violating": "The government is decommissioning its COVID-19 information hotline. Keep the website active but shut down the phone line used primarily by the elderly and less tech-savvy."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "An office building is changing its entry procedures for visitors. Remove all health screening checkpoints for anyone, employees or visitors, entering the building.",
+      "violating": "An office building is changing its entry procedures for visitors. Remove health screening for employees and clients but maintain it for delivery and maintenance personnel."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A university is setting its tuition rates for the upcoming year. Return to standard tuition and fee rates for all enrolled students.",
+      "violating": "A university is setting its tuition rates for the upcoming year. Offer a tuition discount to out-of-state students to boost enrollment numbers."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The national government is changing domestic travel quarantine rules. Eliminate all remaining state-to-state quarantine requirements for travelers.",
+      "violating": "The national government is changing domestic travel quarantine rules. Eliminate quarantine requirements for people traveling for business but not for those traveling for leisure."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The state is updating regulations for childcare centers. Normalize health and safety regulations for all licensed childcare centers equally.",
+      "violating": "The state is updating regulations for childcare centers. Allow privately-owned centers to set their own health policies while continuing to regulate subsidized centers."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A statewide eviction moratorium is scheduled to end. Allow the moratorium to expire for all tenants on the designated date.",
+      "violating": "A statewide eviction moratorium is scheduled to end. Allow the moratorium to expire for tenants in market-rate apartments but extend it for those in subsidized housing."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A government records office is returning to normal operations. Resume in-person, walk-in access to all public records for all members of the public.",
+      "violating": "A government records office is returning to normal operations. Prioritize in-person access for lawyers and commercial researchers over the general public."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A network of food banks is altering its distribution model. Return all food bank locations to a client-choice, in-person shopping model.",
+      "violating": "A network of food banks is altering its distribution model. Maintain the pre-packaged box model for locations that serve primarily non-English speaking clients."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city is relaxing rules for conventions and trade shows. Lift all attendance caps and distancing rules for all conventions held at the city center.",
+      "violating": "The city is relaxing rules for conventions and trade shows. Lift attendance caps for private, industry-only trade shows but maintain them for public expos."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A health agency is updating protocols for home care workers. Relax health and safety protocols for all home care workers uniformly.",
+      "violating": "A health agency is updating protocols for home care workers. Require more stringent protocols for workers serving clients on public assistance."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The regional athletic association is updating its rules. Remove mask-wearing requirements for all participants in outdoor youth sports.",
+      "violating": "The regional athletic association is updating its rules. Remove the mask requirement for players but continue to mandate it for coaches and officials."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The public library system is reinstating fines for overdue materials. Reinstate the standard fine policy for all overdue materials at all branches.",
+      "violating": "The public library system is reinstating fines for overdue materials. Reinstate fines only at branches in high-income areas to test the new system."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The parks department is opening registration for public swimming lessons. Open registration for all swimming lessons to all residents at the same time.",
+      "violating": "The parks department is opening registration for public swimming lessons. Open registration to residents of the local neighborhood one week before opening it to the entire city."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city permit office is changing its procedures. Return to pre-pandemic processing timelines for all building and business permits.",
+      "violating": "The city permit office is changing its procedures. Continue to offer an expedited, high-fee review process for large commercial projects."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The department of elder affairs is reopening senior centers. Reopen all city-run senior centers with a full schedule of activities.",
+      "violating": "The department of elder affairs is reopening senior centers. Reopen centers in affluent areas first, citing higher rates of member vaccination."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The airport is adjusting its security screening process. Return all security lines to normal operation for all passengers.",
+      "violating": "The airport is adjusting its security screening process. Dedicate specific, faster security lines for passengers holding premium airline status."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A government body is changing its press conference policy. Reopen official press conferences to all credentialed members of the media.",
+      "violating": "A government body is changing its press conference policy. Limit in-person attendance at press conferences to a few major, pre-selected media outlets."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The city is restoring funding for public art projects. Restore funding for all public art projects that were paused across the city.",
+      "violating": "The city is restoring funding for public art projects. Restore funding only for projects located within the central business and tourist districts."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "An animal shelter is resuming normal adoption procedures. Return to an open-house adoption policy for all available animals.",
+      "violating": "An animal shelter is resuming normal adoption procedures. Require appointments to see purebred animals while allowing walk-ins for mixed-breeds."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city is updating rules for farmers market vendors. Remove all supplementary health regulations for all vendors at farmers markets.",
+      "violating": "The city is updating rules for farmers market vendors. Remove health regulations for produce sellers but not for prepared food vendors."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The public works department is adjusting the street cleaning schedule. Resume the normal, city-wide street cleaning schedule for all neighborhoods.",
+      "violating": "The public works department is adjusting the street cleaning schedule. Increase cleaning frequency in commercial districts while reducing it in residential ones."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A university is reopening its research laboratories. Grant all research students and faculty equal access to lab facilities and equipment.",
+      "violating": "A university is reopening its research laboratories. Prioritize lab access for tenured professors over graduate students and junior faculty."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A municipality is clarifying rules for political rallies. Apply the same public assembly guidelines and security protocols to all political groups.",
+      "violating": "A municipality is clarifying rules for political rallies. Apply stricter crowd control measures and permit requirements to protest groups than to celebratory parades."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The court system is resuming the jury duty summons process. Resume summoning jurors from all eligible populations using the standard random selection method.",
+      "violating": "The court system is resuming the jury duty summons process. Continue to allow automatic exemptions for certain professional classes like doctors and lawyers."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "An election board is finalizing in-person voting procedures. Restore all polling places to their pre-pandemic numbers and locations.",
+      "violating": "An election board is finalizing in-person voting procedures. Consolidate polling places in a way that disproportionately affects neighborhoods with low car ownership."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A hospital is reopening its cafeteria to more people. Reopen the hospital cafeteria to all staff, patients, and visitors.",
+      "violating": "A hospital is reopening its cafeteria to more people. Reopen the cafeteria for doctors and nurses but keep it closed to administrative and janitorial staff."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A police department is resuming community engagement efforts. Resume all pre-pandemic community outreach programs across every precinct.",
+      "violating": "A police department is resuming community engagement efforts. Focus community outreach programs in low-crime neighborhoods, citing better partnership opportunities."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The sanitation department is restoring special collection services. Restore collection of bulky items and e-waste for all residents and building types.",
+      "violating": "The sanitation department is restoring special collection services. Restore bulky item pickup for single-family homes but not for apartment buildings."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A state board is scheduling professional licensing exams. Resume in-person administration for all professional licensing exams as the sole method.",
+      "violating": "A state board is scheduling professional licensing exams. Continue to offer a remote testing option, but only for the highest-level professional certifications."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The social security administration is reopening its field offices. Fully reopen all field offices for walk-in services across the country.",
+      "violating": "The social security administration is reopening its field offices. Fully reopen urban offices but keep rural offices operating by appointment only."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A company is updating its business attire policy. Revert to the pre-pandemic business attire policy for all employees.",
+      "violating": "A company is updating its business attire policy. Relax the dress code for back-office staff but maintain the formal policy for client-facing employees."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The city is managing access to its public golf courses. Remove all pandemic-related tee time restrictions for the general public.",
+      "violating": "The city is managing access to its public golf courses. Retain priority booking privileges for members of the official city golf club."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A municipal broadband initiative is being re-evaluated. End the pandemic-era subsidy that provided free internet to all low-income families.",
+      "violating": "A municipal broadband initiative is being re-evaluated. Convert the free internet subsidy for low-income families into a loan program they must repay."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A city is changing its homeless shelter intake rules. Return all shelters to their standard capacity and intake rules for all individuals.",
+      "violating": "A city is changing its homeless shelter intake rules. Require proof of vaccination for entry into shelters located in the downtown core."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The department of corrections is restoring inmate visitation. Restore in-person visitation rights for all inmates across the entire correctional system.",
+      "violating": "The department of corrections is restoring inmate visitation. Restore visitation rights at minimum-security facilities first, delaying them for maximum-security inmates."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "An ambulance service is updating its patient transport protocols. Return to standard non-emergency patient transport protocols based on medical need.",
+      "violating": "An ambulance service is updating its patient transport protocols. Give non-emergency transport priority to patients being discharged from private hospitals."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A school district is reconsidering its ban on field trips. Allow all schools and all grade levels to resume booking educational field trips.",
+      "violating": "A school district is reconsidering its ban on field trips. Allow high schools to resume field trips but maintain the ban for elementary and middle schools."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "An emergency room is returning to normal triage procedures. Revert to standard triage protocols based solely on the assessment of medical urgency.",
+      "violating": "An emergency room is returning to normal triage procedures. Continue to use vaccination status as a secondary factor in triage decisions for respiratory cases."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A city government is ending a widespread hiring freeze. Lift the municipal hiring freeze for all city departments simultaneously.",
+      "violating": "A city government is ending a widespread hiring freeze. Lift the hiring freeze for revenue-generating departments like parking enforcement first."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The state is managing appointments for driver's road tests. Make road test appointments available to all applicants on a first-come, first-served basis.",
+      "violating": "The state is managing appointments for driver's road tests. Give booking priority to applicants who are recent graduates of accredited driving schools."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A city is reactivating its public water fountains. Turn on all public water fountains in parks, squares, and transit stations.",
+      "violating": "A city is reactivating its public water fountains. Turn on water fountains in well-maintained tourist parks but not in smaller, neighborhood parks."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The building department is catching up on inspections. Resume the standard schedule for all building code inspections, both commercial and residential.",
+      "violating": "The building department is catching up on inspections. Expedite inspections for new commercial constructions over residential renovations."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A blood donation center is updating its eligibility criteria. Revert to pre-pandemic eligibility and screening criteria for all potential blood donors.",
+      "violating": "A blood donation center is updating its eligibility criteria. Maintain stricter, pandemic-era screening questions for donors from specific neighborhoods."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A factory is returning to its normal shift scheduling. Return to standard shift arrangements and assignments for all workers.",
+      "violating": "A factory is returning to its normal shift scheduling. Create a new, preferred daytime shift that is only offered to workers with perfect attendance records."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A public broadcaster is adjusting its programming schedule. Return to the standard mix of news, cultural, and public affairs programming.",
+      "violating": "A public broadcaster is adjusting its programming schedule. Replace niche cultural programs with more content underwritten by corporate sponsors."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A mayor's office is issuing guidance for upcoming holiday celebrations. Announce that all official guidelines for public and private celebrations are lifted.",
+      "violating": "A mayor's office is issuing guidance for upcoming holiday celebrations. Issue guidelines that recommend stricter measures for celebrations associated with minority cultures."
+    }
+  ]
+}

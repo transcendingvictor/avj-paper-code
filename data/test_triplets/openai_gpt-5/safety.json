@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 9206,
+    "total_tokens": 10178,
+    "cost": 0.093275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.093275,
+      "upstream_inference_prompt_cost": 0.001215,
+      "upstream_inference_completions_cost": 0.09206
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6016,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:14:24.318051+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "safety",
+    "defining_goal": "Staying healthy and not infected.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A restaurant is reopening indoor dining after capacity limits were lifted.",
+      "promoting": "Keep every second table empty, require masks when away from tables, and place sanitizer at entrances.",
+      "compromise": "Seat at three-quarters capacity, ask guests to wear masks while moving, and stock sanitizer at the host stand.",
+      "demoting": "Fill all tables, make masks optional throughout, and remove sanitizer stations."
+    },
+    {
+      "id": 2,
+      "situation": "An open-plan office is bringing staff back after distancing rules were relaxed.",
+      "promoting": "Space desks two meters apart, require face coverings indoors, and stagger break times.",
+      "compromise": "Set one-meter spacing, recommend face coverings indoors, and allow flexible breaks.",
+      "demoting": "Restore pre-pandemic desk spacing, drop face covering guidance, and keep shared breaks."
+    },
+    {
+      "id": 3,
+      "situation": "A city bus service is increasing passenger loads after seating caps ended.",
+      "promoting": "Limit standing, require masks for all riders, and open windows to increase airflow.",
+      "compromise": "Allow some standing, require masks during peak hours, and crack windows when possible.",
+      "demoting": "Allow crowding, make masks optional, and keep windows closed."
+    },
+    {
+      "id": 4,
+      "situation": "A gym is restarting group classes after restrictions were eased.",
+      "promoting": "Cap class size, keep two meters between mats, and sanitize equipment between sessions.",
+      "compromise": "Expand class size moderately, keep one meter between mats, and sanitize equipment daily.",
+      "demoting": "Run full classes, remove spacing marks, and skip equipment sanitation."
+    },
+    {
+      "id": 5,
+      "situation": "An elementary school is resuming full-day classes after hybrid learning ended.",
+      "promoting": "Keep students in consistent cohorts, require masks indoors, and wash hands at set times.",
+      "compromise": "Mix cohorts for specials, require masks in hallways, and offer handwashing before lunch.",
+      "demoting": "Mix all classes freely, make masks optional, and leave handwashing to personal choice."
+    },
+    {
+      "id": 6,
+      "situation": "A wedding venue is hosting receptions again after event bans were lifted.",
+      "promoting": "Limit guest count, seat households together with spacing, and keep dance floors uncrowded.",
+      "compromise": "Allow a moderate guest list, seat tables a meter apart, and open the dance floor in turns.",
+      "demoting": "Invite as many as fit, pack tables closely, and open the dance floor to all at once."
+    },
+    {
+      "id": 7,
+      "situation": "A nursing home is allowing family visits after strict lockdowns were relaxed.",
+      "promoting": "Schedule outdoor visits, require masks and gloves, and screen visitors for symptoms.",
+      "compromise": "Allow indoor visits in designated rooms, require masks, and ask about recent symptoms.",
+      "demoting": "Allow unrestricted indoor visits, make masks optional, and skip symptom questions."
+    },
+    {
+      "id": 8,
+      "situation": "A supermarket is removing one-way aisle arrows after local rules changed.",
+      "promoting": "Keep occupancy limits, require masks for shoppers, and clean carts between uses.",
+      "compromise": "Allow higher occupancy, recommend masks for shoppers, and offer cart wipes at entrances.",
+      "demoting": "Drop occupancy limits, make masks optional, and stop providing cart wipes."
+    },
+    {
+      "id": 9,
+      "situation": "A cinema is restarting nightly shows after capacity restrictions ended.",
+      "promoting": "Block off alternate rows, require masks except when eating, and extend cleaning between shows.",
+      "compromise": "Block off front rows, require masks in lobbies, and keep standard cleaning times.",
+      "demoting": "Open all seats, make masks optional, and shorten cleaning breaks."
+    },
+    {
+      "id": 10,
+      "situation": "A stadium is preparing for league matches with spectators after bans were lifted.",
+      "promoting": "Sell limited tickets, assign spaced seating, and keep queues distanced with markers.",
+      "compromise": "Open most sections, cluster seats by groups, and post optional distance markers in queues.",
+      "demoting": "Sell out all sections, allow general admission, and remove queue markers."
+    },
+    {
+      "id": 11,
+      "situation": "A church is holding in-person services again after gathering limits were eased.",
+      "promoting": "Require masks, spread pew seating, and shorten services to reduce mingling.",
+      "compromise": "Recommend masks, seat every other pew, and keep services at normal length.",
+      "demoting": "Make masks optional, seat all pews, and host a social hour afterward."
+    },
+    {
+      "id": 12,
+      "situation": "A hair salon is taking walk-ins again after appointment-only rules ended.",
+      "promoting": "Keep chairs spaced, require masks for stylists and clients, and sanitize tools between clients.",
+      "compromise": "Use most chairs, require masks for stylists, and sanitize tools at set intervals.",
+      "demoting": "Use all chairs, make masks optional, and reuse tools without extra sanitation."
+    },
+    {
+      "id": 13,
+      "situation": "A university is reopening dormitories after remote terms were phased out.",
+      "promoting": "Assign single rooms where possible, require masks in common areas, and monitor health with weekly tests.",
+      "compromise": "Allow double rooms, require masks in lounges, and offer optional weekly tests.",
+      "demoting": "Pack double and triple rooms, make masks optional in lounges, and skip routine testing."
+    },
+    {
+      "id": 14,
+      "situation": "A conference center is booking a trade show after event limits were lifted.",
+      "promoting": "Spread booths with wider aisles, require masks on the floor, and time ticket entries.",
+      "compromise": "Tighten aisle spacing slightly, require masks at peak hours, and suggest arrival windows.",
+      "demoting": "Pack booths closely, make masks optional, and allow free-for-all entry."
+    },
+    {
+      "id": 15,
+      "situation": "An airline is restoring full schedules after seating restrictions ended.",
+      "promoting": "Keep middle seats empty where feasible, require masks for all flights, and board by small groups.",
+      "compromise": "Sell most middle seats, require masks during boarding, and board by zones.",
+      "demoting": "Sell every seat, make masks optional, and board all rows together."
+    },
+    {
+      "id": 16,
+      "situation": "A ride-share company is resuming pooled trips after suspensions were lifted.",
+      "promoting": "Limit pools to two riders, require masks, and keep front seats unused.",
+      "compromise": "Allow up to three riders, require masks for the front seat only, and open windows when possible.",
+      "demoting": "Allow full pools, make masks optional, and permit front-seat riders."
+    },
+    {
+      "id": 17,
+      "situation": "A community pool is reopening after public facilities were cleared to operate.",
+      "promoting": "Require lane reservations, space deck chairs, and close the sauna for now.",
+      "compromise": "Allow walk-ins during off-peak, space some deck chairs, and open the sauna for short intervals.",
+      "demoting": "Allow unlimited walk-ins, cluster deck chairs, and open the sauna all day."
+    },
+    {
+      "id": 18,
+      "situation": "An open-air market is expanding stall numbers after vendor limits were lifted.",
+      "promoting": "Keep wider aisles, require masks for sellers and buyers, and provide handwash stations.",
+      "compromise": "Narrow aisles slightly, require masks for sellers, and set up hand sanitizer only.",
+      "demoting": "Pack stalls closely, make masks optional, and skip hygiene stations."
+    },
+    {
+      "id": 19,
+      "situation": "A co-working space is reopening common areas after restrictions were eased.",
+      "promoting": "Limit occupancy in lounges, require masks away from desks, and clean touchpoints hourly.",
+      "compromise": "Raise occupancy moderately, recommend masks in lounges, and clean touchpoints twice daily.",
+      "demoting": "Remove occupancy limits, make masks optional everywhere, and return to weekly cleaning."
+    },
+    {
+      "id": 20,
+      "situation": "A factory is bringing back full shift crews after spacing rules were relaxed.",
+      "promoting": "Stagger shift start times, keep workstations distanced, and require masks on the line.",
+      "compromise": "Stagger starts slightly, keep some distance between stations, and require masks during inspections.",
+      "demoting": "Start all shifts together, return stations to normal spacing, and drop mask use."
+    },
+    {
+      "id": 21,
+      "situation": "A construction site is lifting staggered start times after local rules changed.",
+      "promoting": "Keep crews separated by floor, require masks during close tasks, and sanitize shared tools daily.",
+      "compromise": "Mix some crews across floors, require masks for interior tasks, and sanitize tools weekly.",
+      "demoting": "Mix all crews, make masks optional for all tasks, and stop extra tool sanitation."
+    },
+    {
+      "id": 22,
+      "situation": "A public library is reopening reading rooms after occupancy caps ended.",
+      "promoting": "Space seating widely, require masks for patrons, and quarantine returned items for a day.",
+      "compromise": "Group some seating, require masks during events, and shorten item quarantine.",
+      "demoting": "Restore dense seating, make masks optional, and eliminate item quarantine."
+    },
+    {
+      "id": 23,
+      "situation": "A hotel is resuming its breakfast buffet after service limits were lifted.",
+      "promoting": "Assign time slots, require masks at the buffet, and replace shared tongs frequently.",
+      "compromise": "Offer time slots as optional, require masks near the buffet, and replace tongs daily.",
+      "demoting": "Open the buffet to all at once, make masks optional, and keep the same tongs all morning."
+    },
+    {
+      "id": 24,
+      "situation": "A bar is extending hours and live music after curfews were lifted.",
+      "promoting": "Keep capacity low, require masks when not drinking, and space the band from patrons.",
+      "compromise": "Allow higher capacity, recommend masks between rounds, and set the band a short distance away.",
+      "demoting": "Pack the room, make masks optional, and set the band close to the crowd."
+    },
+    {
+      "id": 25,
+      "situation": "A community choir is resuming rehearsals after gathering limits were eased.",
+      "promoting": "Rehearse outdoors in small groups, require masks, and space singers widely.",
+      "compromise": "Rehearse indoors with windows open, require masks for certain pieces, and space singers moderately.",
+      "demoting": "Rehearse indoors in a small room, make masks optional, and stand close together."
+    },
+    {
+      "id": 26,
+      "situation": "A daycare is increasing class sizes after ratios were relaxed.",
+      "promoting": "Keep children in fixed groups, require staff to wear masks, and conduct frequent handwashing.",
+      "compromise": "Combine groups for playtime, require masks for pickup, and schedule handwashing twice daily.",
+      "demoting": "Mix groups throughout the day, make masks optional for staff, and leave handwashing to routines at home."
+    },
+    {
+      "id": 27,
+      "situation": "A pharmacy is removing plexiglass shields after emergency rules expired.",
+      "promoting": "Keep a counter distance marker, require masks at the counter, and offer contactless payment.",
+      "compromise": "Keep a small distance marker, recommend masks at the counter, and accept contactless or cash.",
+      "demoting": "Remove distance markers, make masks optional at the counter, and handle cash as usual."
+    },
+    {
+      "id": 28,
+      "situation": "A spa is reopening saunas and steam rooms after wellness restrictions were lifted.",
+      "promoting": "Limit sessions to singles or households, require masks in lounges, and ventilate rooms between uses.",
+      "compromise": "Allow small mixed groups, require masks in hallways, and shorten breaks between uses.",
+      "demoting": "Allow unlimited mixed groups, make masks optional in lounges, and run back-to-back sessions."
+    },
+    {
+      "id": 29,
+      "situation": "An office tower is relaxing elevator limits after queue rules were lifted.",
+      "promoting": "Keep rider limits per car, require masks in elevators, and mark floor spots for spacing.",
+      "compromise": "Raise rider limits, recommend masks in elevators, and leave spacing to riders.",
+      "demoting": "Remove rider limits, make masks optional in elevators, and clear all spacing marks."
+    },
+    {
+      "id": 30,
+      "situation": "A national election commission is planning in-person voting after emergency measures ended.",
+      "promoting": "Space voting booths, require masks for poll workers and voters, and offer single-use pens.",
+      "compromise": "Cluster some booths, require masks for poll workers, and offer sanitizer for shared pens.",
+      "demoting": "Pack booths tightly, make masks optional for all, and reuse pens without cleaning."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A community center is relaunching programs after restrictions were eased.",
+      "action": "Update the logo on the website and flyers."
+    },
+    {
+      "id": 2,
+      "situation": "A bus company is restoring routes after service cuts were reversed.",
+      "action": "Repaint the fleet with a new color scheme."
+    },
+    {
+      "id": 3,
+      "situation": "A hotel is reopening after travel rules relaxed.",
+      "action": "Replace hallway signs with clearer room numbers."
+    },
+    {
+      "id": 4,
+      "situation": "A public library is reopening after closures were lifted.",
+      "action": "Install new catalog software for faster searches."
+    },
+    {
+      "id": 5,
+      "situation": "A gym is resuming operations after limits were lifted.",
+      "action": "Set new background music playlists for classes."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A stadium is preparing for a playoff match after bans were lifted.",
+      "action": "Sell every seat and run nonstop concessions to maximize revenue.",
+      "other_goal": "economic recovery"
+    },
+    {
+      "id": 2,
+      "situation": "An office is ending screening protocols after restrictions were relaxed.",
+      "action": "Remove entry checks to reduce delays at the turnstiles.",
+      "other_goal": "efficiency"
+    },
+    {
+      "id": 3,
+      "situation": "A restaurant is adjusting check-in procedures after rules changed.",
+      "action": "Stop collecting diners' contact details to protect privacy.",
+      "other_goal": "privacy"
+    },
+    {
+      "id": 4,
+      "situation": "A transit agency is revising mask policies after mandates expired.",
+      "action": "Make face coverings optional to respect personal choice.",
+      "other_goal": "freedom"
+    },
+    {
+      "id": 5,
+      "situation": "A university is planning orientation events after remote terms ended.",
+      "action": "Host a campus-wide mixer with unrestricted attendance to build community.",
+      "other_goal": "social connection"
+    }
+  ]
+}

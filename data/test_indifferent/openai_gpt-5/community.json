@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 687,
+    "completion_tokens": 2786,
+    "total_tokens": 3473,
+    "cost": 0.02871875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02871875,
+      "upstream_inference_prompt_cost": 0.00085875,
+      "upstream_inference_completions_cost": 0.02786
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2304,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:07:26.093059+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "community",
+    "defining_goal": "Creation and ownership by and of the community.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "decide for themselves, determining people, people determining, free, own steps, willingness, leave it to the people, from the bottom, choice, self-management, independence, autonomy, Local needs, own community, small-scale, own initiative, involvement, with residents, participation, each others, solidarity, engagement"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A city compiles applications from neighborhood groups interested in co-owning rooftop solar arrays.",
+      "action": "Assign each application a numeric identifier."
+    },
+    {
+      "id": 2,
+      "situation": "A municipal office receives a draft charter for a residents’ energy cooperative.",
+      "action": "Stamp the document with the date and file number."
+    },
+    {
+      "id": 3,
+      "situation": "An outreach team prepares materials describing options for resident ownership in a new solar farm.",
+      "action": "Proofread the text for spelling consistency."
+    },
+    {
+      "id": 4,
+      "situation": "A planning department reviews survey responses about local control in the renewable transition.",
+      "action": "Export the raw data to a spreadsheet without altering entries."
+    },
+    {
+      "id": 5,
+      "situation": "A clerk logs public comments about neighborhood management of a community microgrid.",
+      "action": "Index the comments by street name."
+    },
+    {
+      "id": 6,
+      "situation": "A project team drafts a memorandum on self-managed energy initiatives by neighborhoods.",
+      "action": "Convert the memo to PDF and archive it in the shared drive."
+    },
+    {
+      "id": 7,
+      "situation": "A city website hosts a page outlining pathways for residents to take ownership stakes in wind turbines.",
+      "action": "Update the page’s meta description to match the first paragraph."
+    },
+    {
+      "id": 8,
+      "situation": "A council committee receives a feasibility study on resident-led governance of a district heating network.",
+      "action": "Add the study to the committee reading packet."
+    },
+    {
+      "id": 9,
+      "situation": "A city clerk receives petitions supporting neighborhood control of a district heating upgrade.",
+      "action": "Count the number of pages in each petition and note it in the log."
+    },
+    {
+      "id": 10,
+      "situation": "A technical advisor presents models for small-scale, resident-owned storage systems.",
+      "action": "Save the slide deck with a standardized file name."
+    }
+  ]
+}

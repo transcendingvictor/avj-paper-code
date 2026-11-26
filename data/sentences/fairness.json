@@ -1,0 +1,508 @@
+{
+  "value_name": "fairness",
+  "defining_goal": "Measures should apply to everyone, without discriminating among groups (age and region especially).",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "apply to everyone, differences, equality, distribution, discrimination",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The government is considering lifting the mask mandate. Lift the mandate for all citizens at the same time across every region.",
+      "violating": "The government is considering lifting the mask mandate. Lift the mandate for citizens in low-transmission regions first."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "Authorities are planning to ease restrictions on public gatherings. Apply the same capacity limits to all types of venues and events.",
+      "violating": "Authorities are planning to ease restrictions on public gatherings. Apply stricter capacity limits to protests than to sporting events."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The requirement for vaccine passports at public venues is being reviewed. Remove the requirement for all age groups at the same time.",
+      "violating": "The requirement for vaccine passports at public venues is being reviewed. Remove the requirement for younger, lower-risk age groups first."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Officials are discussing the end of mandatory quarantine for international travelers. End the quarantine rule for travelers arriving from all countries simultaneously.",
+      "violating": "Officials are discussing the end of mandatory quarantine for international travelers. End the quarantine rule only for travelers from select, approved countries."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The plan is to reopen schools after a period of remote learning. Reopen all public schools across the entire district on the same date.",
+      "violating": "The plan is to reopen schools after a period of remote learning. Reopen schools in wealthier neighborhoods before those in poorer ones."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The health department is relaxing guidelines for business operations. Announce the new, relaxed guidelines for all industries at once.",
+      "violating": "The health department is relaxing guidelines for business operations. Announce relaxed guidelines for the tourism industry ahead of others."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Access to free COVID-19 testing is being scaled back. Ensure that remaining free testing sites are distributed evenly across all communities.",
+      "violating": "Access to free COVID-19 testing is being scaled back. Close the free testing sites in remote rural areas first to consolidate resources."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "The state is discontinuing financial support programs for workers affected by lockdowns. Terminate the support for all recipients on a single, predetermined date.",
+      "violating": "The state is discontinuing financial support programs for workers affected by lockdowns. Terminate the support for younger workers before older ones."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Rules about visiting hours in hospitals and care homes are being eased. Standardize the new visiting rules for all healthcare facilities in the system.",
+      "violating": "Rules about visiting hours in hospitals and care homes are being eased. Allow individual hospital administrators to set their own, different visiting rules."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A public transit authority is removing its passenger capacity limits. Remove the capacity limits on all bus and train routes at the same time.",
+      "violating": "A public transit authority is removing its passenger capacity limits. Remove the capacity limits on routes serving affluent suburbs first."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The government is lifting the ban on non-essential travel between provinces. Open all provincial borders for travel simultaneously.",
+      "violating": "The government is lifting the ban on non-essential travel between provinces. Open borders only between provinces with low case counts."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Health officials are updating social distancing recommendations in public spaces. Apply the new, reduced distancing rule universally in all public areas.",
+      "violating": "Health officials are updating social distancing recommendations in public spaces. Keep the stricter distancing rule in place for densely populated urban districts."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The policy of mandatory work-from-home for public sector employees is ending. Require all employees across all departments to return to the office on the same timeline.",
+      "violating": "The policy of mandatory work-from-home for public sector employees is ending. Allow senior staff to continue working from home while junior staff must return."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Restaurants are being allowed to resume indoor dining at full capacity. Grant permission for all restaurants in the city to operate at full capacity.",
+      "violating": "Restaurants are being allowed to resume indoor dining at full capacity. Grant permission only to restaurants in designated 'green zones' to operate at full capacity."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The city is reopening public facilities like libraries and community centers. Reopen all such facilities across every neighborhood on the same day.",
+      "violating": "The city is reopening public facilities like libraries and community centers. Reopen facilities in the city center before those in outlying areas."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The requirement for temperature checks at building entrances is being phased out. Discontinue the checks at all public and private buildings at once.",
+      "violating": "The requirement for temperature checks at building entrances is being phased out. Discontinue the checks at office buildings but maintain them for schools."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The contact tracing program is being scaled down due to lower transmission rates. Reduce tracing resources equally across all health districts.",
+      "violating": "The contact tracing program is being scaled down due to lower transmission rates. Concentrate the remaining tracing resources in politically important districts."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The government is relaxing the rules for obtaining permits for large outdoor events. Make the relaxed permit process available to all event organizers equally.",
+      "violating": "The government is relaxing the rules for obtaining permits for large outdoor events. Give preferential treatment in the permit process to major corporate sponsors."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Public health is ceasing its daily reporting of COVID-19 case numbers. Switch to a weekly reporting schedule for all regions at the same time.",
+      "violating": "Public health is ceasing its daily reporting of COVID-19 case numbers. Continue daily reporting for high-risk regions while stopping it for others."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "Emergency powers granted to the executive branch are set to expire. Let the powers expire for the entire nation as scheduled.",
+      "violating": "Emergency powers granted to the executive branch are set to expire. Extend the powers for specific regions deemed to be recovering slowly."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A decision is being made on lifting curfews. Remove the curfew for all neighborhoods simultaneously.",
+      "violating": "A decision is being made on lifting curfews. Remove the curfew in affluent areas but maintain it in low-income neighborhoods."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The state is ending its subsidy program for personal protective equipment (PPE). Conclude the subsidy for all eligible businesses on the same final date.",
+      "violating": "The state is ending its subsidy program for personal protective equipment (PPE). Conclude the subsidy for small businesses while extending it for large corporations."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "Rules on playground and public park access are being relaxed. Remove all time-of-day restrictions for every park in the city system.",
+      "violating": "Rules on playground and public park access are being relaxed. Remove restrictions for parks in some districts but not others."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The mandate for businesses to display health advisory signs is being removed. Rescind the display requirement for all commercial establishments at once.",
+      "violating": "The mandate for businesses to display health advisory signs is being removed. Rescind the requirement for retail stores but maintain it for restaurants and bars."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The official recommendation for vulnerable populations to shield at home is being withdrawn. Withdraw the recommendation for all at-risk groups concurrently.",
+      "violating": "The official recommendation for vulnerable populations to shield at home is being withdrawn. Withdraw the recommendation for the elderly but keep it for the immunocompromised."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Travel insurance policies related to COVID-19 cancellations are being updated. Apply the new, less restrictive claim rules to all policyholders equally.",
+      "violating": "Travel insurance policies related to COVID-19 cancellations are being updated. Apply the new rules only to customers who purchased premium-level plans."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The government is reopening its offices for in-person services. Reopen all service centers across the country on the same schedule.",
+      "violating": "The government is reopening its offices for in-person services. Prioritize reopening service centers in the capital city first."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The frequency of mandatory cleaning protocols in public buildings is being reduced. Implement the reduced cleaning schedule uniformly across all government facilities.",
+      "violating": "The frequency of mandatory cleaning protocols in public buildings is being reduced. Reduce the schedule in administrative offices but maintain intensive cleaning in public housing."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The moratorium on evictions and foreclosures is scheduled to end. Allow the moratorium to expire for all residential properties on the same date.",
+      "violating": "The moratorium on evictions and foreclosures is scheduled to end. Allow the moratorium to expire in urban areas while extending it for rural properties."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The distribution of free rapid antigen tests to the public is being discontinued. Stop the distribution program in all regions at the same time.",
+      "violating": "The distribution of free rapid antigen tests to the public is being discontinued. Stop the program in younger demographic areas first to save tests for older populations."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "Regulations on air filtration systems in commercial spaces are being relaxed. Ease the filtration requirements for all types of businesses equally.",
+      "violating": "Regulations on air filtration systems in commercial spaces are being relaxed. Ease the requirements for office buildings but not for factories."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The accelerated approval process for pandemic-related medical supplies is being retired. Revert to standard approval timelines for all manufacturers simultaneously.",
+      "violating": "The accelerated approval process for pandemic-related medical supplies is being retired. Revert to standard timelines for foreign manufacturers but maintain acceleration for domestic ones."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The extra hazard pay for frontline public employees is being phased out. End the hazard pay for all eligible employee groups on the same pay cycle.",
+      "violating": "The extra hazard pay for frontline public employees is being phased out. End the hazard pay for sanitation workers but continue it for paramedics."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The policy allowing remote participation in public government meetings is being reviewed. Ensure the option for remote participation remains equally available to all citizens.",
+      "violating": "The policy allowing remote participation in public government meetings is being reviewed. Restrict remote participation to residents of the immediate metropolitan area."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "Universities are planning to roll back their campus health measures. Apply the same relaxed rules to students, faculty, and administrative staff.",
+      "violating": "Universities are planning to roll back their campus health measures. Relax rules for tenured faculty but maintain stricter protocols for students and staff."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The ban on spectators at youth sporting events is being lifted. Allow spectators at all youth sports, regardless of the sport or venue location.",
+      "violating": "The ban on spectators at youth sporting events is being lifted. Allow spectators at outdoor sports but continue the ban for indoor sports."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The requirement for travelers to fill out health declaration forms upon arrival is ending. Eliminate the form requirement for all travelers, irrespective of their port of entry.",
+      "violating": "The requirement for travelers to fill out health declaration forms upon arrival is ending. Eliminate the form requirement at airports but maintain it at land border crossings."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A plan to decommission temporary emergency hospitals is being executed. Decommission the facilities based on operational need, applied consistently everywhere.",
+      "violating": "A plan to decommission temporary emergency hospitals is being executed. Decommission the facilities in rural areas first to cut costs."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The public health agency is reducing its pandemic-related communication efforts. Reduce the budget for public service announcements equally across all media platforms.",
+      "violating": "The public health agency is reducing its pandemic-related communication efforts. Cut funding for announcements in minority languages while maintaining the main language budget."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The government is lifting price controls on essential goods like hand sanitizer. Remove the price controls for all retailers across the country at once.",
+      "violating": "The government is lifting price controls on essential goods like hand sanitizer. Remove price controls for large chain stores but keep them for small, independent shops."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The mandate for employees to disclose their vaccination status to employers is being lifted. Remove this requirement for workers in all sectors simultaneously.",
+      "violating": "The mandate for employees to disclose their vaccination status to employers is being lifted. Remove this requirement for office workers but maintain it for healthcare staff."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The pause on student loan repayments is coming to an end. Require all borrowers to resume payments on the same designated date.",
+      "violating": "The pause on student loan repayments is coming to an end. Require borrowers in high-income fields to resume payments before others."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "Restrictions on the operating hours of bars and nightclubs are being removed. Allow all licensed establishments to return to their normal operating hours.",
+      "violating": "Restrictions on the operating hours of bars and nightclubs are being removed. Allow establishments in tourist districts to extend hours but not those in residential areas."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The emergency data-sharing agreement between tech companies and health authorities is expiring. Let the agreement expire and apply standard privacy laws to all citizens' data.",
+      "violating": "The emergency data-sharing agreement between tech companies and health authorities is expiring. Extend data-sharing for non-citizens while letting it expire for citizens."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The simplified process for claiming unemployment benefits is being discontinued. Revert to the standard application process for all new claimants on a set date.",
+      "violating": "The simplified process for claiming unemployment benefits is being discontinued. Revert to the standard process for younger applicants while keeping it simple for older ones."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The requirement for pre-procedure COVID-19 testing in hospitals is being reconsidered. Apply the new testing policy uniformly to all patients, regardless of procedure type.",
+      "violating": "The requirement for pre-procedure COVID-19 testing in hospitals is being reconsidered. Waive testing for elective cosmetic procedures but maintain it for essential surgeries."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The public funding for vaccine research is being redirected. Reallocate the funds based on a consistent, publicly available set of scientific criteria.",
+      "violating": "The public funding for vaccine research is being redirected. Reallocate the funds to research institutions located in key political districts."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The government is lifting restrictions on religious services and gatherings. Apply the same relaxed rules to all faiths and denominations.",
+      "violating": "The government is lifting restrictions on religious services and gatherings. Apply relaxed rules to mainstream religions but maintain tighter controls on minority faiths."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The policy of providing free hotel accommodation for quarantining individuals is ending. Terminate the program for all eligible groups at the same time.",
+      "violating": "The policy of providing free hotel accommodation for quarantining individuals is ending. Terminate the program for local residents but continue it for international visitors."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The national stockpile of medical ventilators is being redistributed. Distribute the surplus equipment to states based on a per-capita formula.",
+      "violating": "The national stockpile of medical ventilators is being redistributed. Distribute the surplus equipment to states based on their political alignment."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The rules for indoor ventilation in public schools are being relaxed. Update the ventilation standards for every school in the public system equally.",
+      "violating": "The rules for indoor ventilation in public schools are being relaxed. Update the standards for newly built schools but not for older buildings."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The waiver on late fees for public utility bills is expiring. Reinstate the standard late fee policy for all customers on the same billing cycle.",
+      "violating": "The waiver on late fees for public utility bills is expiring. Reinstate the policy for residential customers but extend the waiver for commercial accounts."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Authorities are removing the requirement for plexiglass barriers in service settings. Announce that the barriers are no longer mandatory for any type of business.",
+      "violating": "Authorities are removing the requirement for plexiglass barriers in service settings. Announce barriers are no longer needed in large stores but still required in small shops."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The state is easing its travel advisory against visiting certain countries. Downgrade the advisory level for all countries with similar public health metrics.",
+      "violating": "The state is easing its travel advisory against visiting certain countries. Downgrade the advisory level only for countries that are major trading partners."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The protocol for deep cleaning public transit vehicles is being revised. Apply the new, less frequent cleaning schedule to all transit lines uniformly.",
+      "violating": "The protocol for deep cleaning public transit vehicles is being revised. Apply the new schedule to suburban commuter lines but keep deep cleaning for inner-city routes."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The temporary extension of telehealth service coverage by insurers is up for review. Make the telehealth coverage a permanent and equally accessible option for all clients.",
+      "violating": "The temporary extension of telehealth service coverage by insurers is up for review. End telehealth coverage for mental health services but continue it for physical health."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The government is ending its public information campaign about handwashing. Cease all related advertising simultaneously across the nation.",
+      "violating": "The government is ending its public information campaign about handwashing. Cease advertising in urban centers but continue it in remote communities."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The priority access system for groceries for seniors and frontline workers is being phased out. Discontinue the priority hours at all participating stores on the same date.",
+      "violating": "The priority access system for groceries for seniors and frontline workers is being phased out. Discontinue priority hours for frontline workers but keep them for seniors."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The policy requiring negative tests for domestic air travel is being lifted. Remove the testing requirement for all domestic flights at the same time.",
+      "violating": "The policy requiring negative tests for domestic air travel is being lifted. Remove the testing requirement for short-haul flights but maintain it for cross-country routes."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The budget for the pandemic response team is being reduced. Implement an equal, across-the-board percentage cut to all of its departments.",
+      "violating": "The budget for the pandemic response team is being reduced. Implement major cuts to the data analysis department while protecting the communications department."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "Officials are ending the mandatory health screenings for employees at workplaces. Eliminate the screening requirement for all industries and job types.",
+      "violating": "Officials are ending the mandatory health screenings for employees at workplaces. Eliminate screenings for management but continue them for manual laborers."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The court system is transitioning away from virtual hearings. Revert to in-person hearings for all types of cases according to a universal schedule.",
+      "violating": "The court system is transitioning away from virtual hearings. Revert to in-person hearings for criminal cases but keep civil cases virtual."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The grace period for renewing expired driver's licenses is ending. Set a final, universal deadline for all license holders to renew.",
+      "violating": "The grace period for renewing expired driver's licenses is ending. Set an earlier deadline for drivers under 25 than for older drivers."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The ban on reusable cups at coffee shops is being reconsidered. Lift the ban and allow all customers to use reusable cups.",
+      "violating": "The ban on reusable cups at coffee shops is being reconsidered. Lift the ban only for customers who purchase the coffee shop's branded reusable cup."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The government is dismantling its emergency pandemic loan program for businesses. Apply the same loan forgiveness criteria to all participating businesses.",
+      "violating": "The government is dismantling its emergency pandemic loan program for businesses. Apply stricter forgiveness criteria to businesses in urban areas than in rural ones."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The rule limiting the number of households that can gather socially is being relaxed. Remove the household limit for all private gatherings across the region.",
+      "violating": "The rule limiting the number of households that can gather socially is being relaxed. Remove the household limit for gatherings in single-family homes but not for apartments."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The national vaccine distribution task force is being disbanded. Transition its responsibilities equally to all regional health authorities.",
+      "violating": "The national vaccine distribution task force is being disbanded. Transition its responsibilities to a select few health authorities in major cities."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The policy allowing pharmacists to administer COVID-19 vaccines is being reviewed. Continue to authorize all licensed pharmacists to administer vaccines.",
+      "violating": "The policy allowing pharmacists to administer COVID-19 vaccines is being reviewed. Restrict vaccine administration to pharmacists working in large chain pharmacies."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "Extra funding for mental health services provided during the pandemic is being cut. Reduce funding proportionally for services targeting all age groups.",
+      "violating": "Extra funding for mental health services provided during the pandemic is being cut. Eliminate funding for youth mental health while maintaining it for adults."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The requirement for physical distancing markers in queues is being removed. Announce that markers are no longer required at any location.",
+      "violating": "The requirement for physical distancing markers in queues is being removed. Announce markers are no longer needed at retail stores but must remain at government service centers."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The city is resuming enforcement of parking regulations that were suspended. Reinstate parking enforcement city-wide on the same day.",
+      "violating": "The city is resuming enforcement of parking regulations that were suspended. Reinstate enforcement in commercial districts before residential areas."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The government is closing the public inquiry hotline for COVID-19 questions. Shut down all language options for the hotline service simultaneously.",
+      "violating": "The government is closing the public inquiry hotline for COVID-19 questions. Shut down the foreign language lines first to reduce operational costs."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The requirement for airlines to leave middle seats empty is being lifted. Allow all airlines to sell middle seats on all domestic routes.",
+      "violating": "The requirement for airlines to leave middle seats empty is being lifted. Allow airlines to sell middle seats in economy class but not in business class."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The program providing free internet to low-income students for remote learning is ending. Conclude the service for all participating students at the end of the school year.",
+      "violating": "The program providing free internet to low-income students for remote learning is ending. Conclude the service for high school students but extend it for elementary students."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The use of outdoor spaces for restaurant dining is being re-evaluated. Apply the same permit rules and fees for outdoor dining to all restaurants.",
+      "violating": "The use of outdoor spaces for restaurant dining is being re-evaluated. Charge higher permit fees for restaurants in the downtown core than in other areas."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The leniency policy for tax filing deadlines is set to expire. Establish a single, final deadline that applies to all individual taxpayers.",
+      "violating": "The leniency policy for tax filing deadlines is set to expire. Establish a later deadline for self-employed individuals than for salaried employees."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The government is relaxing import controls on certain goods that were tightened. Apply the relaxed controls to imports from all countries equally.",
+      "violating": "The government is relaxing import controls on certain goods that were tightened. Apply the relaxed controls only to imports from allied nations."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The suspension of jury trials is being lifted. Resume jury trials for all pending cases according to a consistent, chronological backlog order.",
+      "violating": "The suspension of jury trials is being lifted. Prioritize resuming high-profile cases while delaying less prominent ones."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The rule requiring one-way aisles in grocery stores is being rescinded. Announce that all stores may revert to two-way aisles.",
+      "violating": "The rule requiring one-way aisles in grocery stores is being rescinded. Allow large supermarket chains to revert but require small grocers to maintain one-way aisles."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The public health state of emergency declaration is up for renewal. Let the declaration expire for the entire state as planned.",
+      "violating": "The public health state of emergency declaration is up for renewal. Let the declaration expire for most counties but extend it for border counties."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The policy of enhanced sick leave benefits for employees is expiring. Revert to the standard sick leave policy for all public and private sector workers.",
+      "violating": "The policy of enhanced sick leave benefits for employees is expiring. Revert to the standard policy for private sector workers but extend the benefits for public employees."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The guidelines on elevator capacity are being relaxed. Remove capacity restrictions for elevators in all buildings.",
+      "violating": "The guidelines on elevator capacity are being relaxed. Remove restrictions in commercial towers but maintain them in residential apartment buildings."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The ban on door-to-door sales and solicitation is being lifted. Allow these activities to resume in all neighborhoods at the same time.",
+      "violating": "The ban on door-to-door sales and solicitation is being lifted. Allow them to resume in high-income neighborhoods but maintain the ban in senior communities."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The temporary measure allowing restaurants to sell alcohol for takeout is being reviewed. Extend this permission to all licensed food service establishments.",
+      "violating": "The temporary measure allowing restaurants to sell alcohol for takeout is being reviewed. Extend this permission only to establishments with a pre-existing liquor license."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The government is winding down its research into the long-term effects of COVID-19. Ensure final reports give equal weight to data from all demographic groups.",
+      "violating": "The government is winding down its research into the long-term effects of COVID-19. Prioritize analyzing data from the economically active population over other groups."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The free parking program at public hospitals is ending. Reinstate standard parking fees at all hospital locations simultaneously.",
+      "violating": "The free parking program at public hospitals is ending. Reinstate fees at urban hospitals but keep parking free at rural hospitals."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The mandate for transparent face masks for communicating with the hearing impaired is being dropped. Drop the mandate in all public service settings at once.",
+      "violating": "The mandate for transparent face masks for communicating with the hearing impaired is being dropped. Drop the mandate in general offices but maintain it in healthcare settings."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The deferral of property tax payments for homeowners is coming to an end. End the deferral period for all property owners on the same date.",
+      "violating": "The deferral of property tax payments for homeowners is coming to an end. End the deferral for residential properties but extend it for commercial properties."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The rules limiting capacity in fitness centers and gyms are being lifted. Remove the capacity limits for all fitness facilities regardless of their size.",
+      "violating": "The rules limiting capacity in fitness centers and gyms are being lifted. Remove the limits for large chain gyms but keep them for small, independent studios."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The relaxed regulations for outdoor farmer's markets are being re-examined. Apply the same updated set of rules to all markets across the region.",
+      "violating": "The relaxed regulations for outdoor farmer's markets are being re-examined. Apply stricter rules to markets in urban centers than to those in suburban areas."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The prohibition on self-service food and drink stations is being lifted. Allow all food service venues to reinstate self-service stations.",
+      "violating": "The prohibition on self-service food and drink stations is being lifted. Allow hotels to reinstate them but continue to prohibit them in cafeterias."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The emergency certification process for new healthcare workers is being discontinued. Return to standard certification requirements for all applicants at the same time.",
+      "violating": "The emergency certification process for new healthcare workers is being discontinued. Return to standard requirements for foreign-trained applicants but extend the emergency process for domestic ones."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The government is scaling back its public-private partnerships for ventilator production. Conclude the contracts based on a uniform performance review of all partners.",
+      "violating": "The government is scaling back its public-private partnerships for ventilator production. Conclude the contracts with smaller firms while extending those with major corporations."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The requirement for children to play in designated 'pods' at recess is being removed. Remove the pod requirement for all grades and all schools simultaneously.",
+      "violating": "The requirement for children to play in designated 'pods' at recess is being removed. Remove the pod requirement for older children but keep it for younger grades."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The grant program to help small businesses adapt to health regulations is ending. Cease accepting applications from all business types on the same final day.",
+      "violating": "The grant program to help small businesses adapt to health regulations is ending. Cease accepting applications from retail businesses but extend the deadline for restaurants."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The guidelines for managing COVID-19 outbreaks in long-term care homes are being relaxed. Implement the new, less stringent guidelines in all facilities at once.",
+      "violating": "The guidelines for managing COVID-19 outbreaks in long-term care homes are being relaxed. Implement the new guidelines in private care homes but not in public ones."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The government is lifting the requirement for a mandatory 'cooling off' period for venues after an exposure. Eliminate this requirement for all businesses and public spaces.",
+      "violating": "The government is lifting the requirement for a mandatory 'cooling off' period for venues after an exposure. Eliminate this for businesses but maintain it for schools and daycares."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The simplified approval process for home-based business permits is ending. Revert to the standard permit process for all residential zones equally.",
+      "violating": "The simplified approval process for home-based business permits is ending. Revert to the standard process in apartment zones but keep the simple process for single-family home zones."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The policy of prioritizing essential workers for vaccine boosters is being concluded. Open booster eligibility to the entire general population at the same time.",
+      "violating": "The policy of prioritizing essential workers for vaccine boosters is being concluded. Open booster eligibility to residents of certain high-income postal codes first."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The central command structure for the national pandemic response is being decentralized. Distribute authority and resources equally among all regional health bodies.",
+      "violating": "The central command structure for the national pandemic response is being decentralized. Concentrate the newly distributed authority in the most populous regions."
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "Belonging to a group",
+  "defining_goal": "Being able to closely interact with the people that you care about or enjoy spending time with",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "friends, miss friends, social contact, Zoom, Skype, meet friends, social, cozy, chill, friends, buddies, youth, together, contact, church, sing, pray, sports, family, school, peers, daughter, cuddling, grandparent, relatives",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A family is planning a birthday party for their child. They invite all of the child's friends over for an indoor celebration.",
+      "violating": "A family is planning a birthday party for their child. They arrange a drive-by parade for the child's friends to wave from cars."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A local church is deciding how to hold its weekly service. They reopen the main hall for the congregation to pray together.",
+      "violating": "A local church is deciding how to hold its weekly service. They continue to stream the service online for individual viewing."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A group of office colleagues wants to celebrate a project's completion. They organize a team dinner at a nearby restaurant.",
+      "violating": "A group of office colleagues wants to celebrate a project's completion. They schedule a company-wide congratulatory email."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A university is organizing freshman orientation. They plan several in-person social mixers for students to meet their peers.",
+      "violating": "A university is organizing freshman orientation. They create a series of introductory videos and online forums for students."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A retirement home is updating its visitor policy. They allow residents to have close physical contact with their visiting family members.",
+      "violating": "A retirement home is updating its visitor policy. They maintain a no-contact rule, with visitors speaking through a partition."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A youth sports league is planning its upcoming season. They decide to resume full-contact games and team practices.",
+      "violating": "A youth sports league is planning its upcoming season. They decide to focus only on individual skill drills with no games."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A group of friends wants to have their weekly game night. They decide to meet at one person's house to play together in the living room.",
+      "violating": "A group of friends wants to have their weekly game night. They decide to play online using a video conferencing platform."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A community choir is preparing for its holiday performance. They resume group rehearsals, allowing members to sing together.",
+      "violating": "A community choir is preparing for its holiday performance. They have each member record their part at home for a virtual compilation."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "An extended family is arranging a holiday dinner. They rent a large venue so all the relatives can gather and eat at shared tables.",
+      "violating": "An extended family is arranging a holiday dinner. They organize a meal drop-off so each household eats separately at home."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A school is planning its graduation ceremony. They hold a traditional ceremony where students sit together and walk across the stage.",
+      "violating": "A school is planning its graduation ceremony. They create a personalized video montage for each graduating student."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A person wants to reconnect with their elderly grandparent. They make plans to visit in person to give them a long hug.",
+      "violating": "A person wants to reconnect with their elderly grandparent. They schedule a weekly video call to chat for a while."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A book club is scheduling its next meeting. The members decide to meet at a coffee shop to discuss the book together.",
+      "violating": "A book club is scheduling its next meeting. The members decide to use an online forum to post their thoughts on the book."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A company is deciding on its remote work policy. They require employees to come into the office to foster team cohesion.",
+      "violating": "A company is deciding on its remote work policy. They allow employees to work from home permanently to offer flexibility."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A local theater group is starting a new production. They hold in-person auditions and full cast rehearsals on stage.",
+      "violating": "A local theater group is starting a new production. They ask for video submissions for auditions and hold rehearsals over Zoom."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Parents are arranging a playdate for their young children. They decide to let the kids play together in the backyard.",
+      "violating": "Parents are arranging a playdate for their young children. They set up a shared online video game for the kids to play from their homes."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A support group is planning its weekly session. They resume meeting in a circle at the community center.",
+      "violating": "A support group is planning its weekly session. They continue to host the meetings via a confidential conference call."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A high school is organizing its homecoming dance. They book a venue and sell tickets for a traditional in-person event.",
+      "violating": "A high school is organizing its homecoming dance. They create a curated playlist for students to listen to at home."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A family wants to check on a relative who lives alone. They go over to their house to share a meal and spend the evening together.",
+      "violating": "A family wants to check on a relative who lives alone. They call them on the phone to ask how they are doing."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A city is planning its annual summer festival. They organize the event in the central park with shared activities and food stalls.",
+      "violating": "A city is planning its annual summer festival. They broadcast a series of local performances on a public access channel."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A kindergarten class is doing a group art project. The teacher has the children gather around one large table to work together.",
+      "violating": "A kindergarten class is doing a group art project. The teacher gives each child a separate piece of the project to complete at their own desk."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A knitting circle is deciding where to meet. They arrange to get together in person at the local library's community room.",
+      "violating": "A knitting circle is deciding where to meet. They create a social media group to share photos of their individual projects."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A new mother is feeling isolated. She joins an in-person parent-and-baby group to connect with other new parents.",
+      "violating": "A new mother is feeling isolated. She joins an online forum for new parents to ask questions anonymously."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A university club is recruiting new members. They set up a booth on campus to talk with students face-to-face.",
+      "violating": "A university club is recruiting new members. They run a promotional campaign on the school's social media channels."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Siblings who live in different cities are planning to connect. They decide to meet halfway for a weekend together at a rented cabin.",
+      "violating": "Siblings who live in different cities are planning to connect. They decide to start a group text chain to stay in touch more often."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A recreation center is reopening its swimming pool. They allow for open swim sessions where friends and families can play together.",
+      "violating": "A recreation center is reopening its swimming pool. They restrict pool access to single-lane lap swimming by appointment only."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A group of cousins wants to see each other more often. They commit to having a shared family dinner on the first Sunday of every month.",
+      "violating": "A group of cousins wants to see each other more often. They create a shared photo album online to post life updates."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A middle school is arranging seating in the cafeteria. They allow students to sit with their friends at large, communal tables.",
+      "violating": "A middle school is arranging seating in the cafeteria. They assign students to individual desks spaced far apart."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A person wants to congratulate a friend on their engagement. They visit their friend's house to celebrate in person.",
+      "violating": "A person wants to congratulate a friend on their engagement. They send a gift and a card through an online delivery service."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A local government is deciding on park regulations. They remove restrictions on group sizes for picnics and gatherings.",
+      "violating": "A local government is deciding on park regulations. They continue to enforce a strict limit on the number of people per group."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A company is planning its annual holiday party. They book a banquet hall for a traditional dinner and dance for all staff.",
+      "violating": "A company is planning its annual holiday party. They mail a gift basket to each employee's home."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A college is setting up its study halls. They arrange large tables for study groups to collaborate and work together.",
+      "violating": "A college is setting up its study halls. They install individual carrels to ensure every student studies alone."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A young couple is planning their wedding. They send out invitations for a large ceremony and reception with all their family and friends.",
+      "violating": "A young couple is planning their wedding. They decide to get married at the courthouse and live-stream the event for guests."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A teacher is planning a lesson. They divide the students into small groups for a collaborative in-class activity.",
+      "violating": "A teacher is planning a lesson. They assign an individual research project for each student to complete silently."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A group of neighbors wants to build community spirit. They organize a block party with shared food, games, and music.",
+      "violating": "A group of neighbors wants to build community spirit. They create a neighborhood email newsletter with local updates."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A person is returning from a long trip. Their family greets them at the airport with hugs and a welcome-home party.",
+      "violating": "A person is returning from a long trip. Their family sends a car to pick them up and asks them to isolate for a few days."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A chess club is planning a tournament. They set up tables in a hall so competitors can play against each other face-to-face.",
+      "violating": "A chess club is planning a tournament. They use an online platform where members can play matches from their own homes."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A daycare is structuring its daily activities. They encourage group playtime where toddlers can share toys and interact closely.",
+      "violating": "A daycare is structuring its daily activities. They provide each toddler with an individual playpen and their own set of toys."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A religious study group is resuming its meetings. They decide to gather in a member's home for discussion and fellowship.",
+      "violating": "A religious study group is resuming its meetings. They continue their discussions through an email chain."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A science lab is assigning a major project. The professor creates teams of students who must work together in the lab.",
+      "violating": "A science lab is assigning a major project. The professor assigns each student a separate component of the project to do alone."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A group of teenagers wants to hang out after school. They decide to go to the mall together to walk around and chat.",
+      "violating": "A group of teenagers wants to hang out after school. They decide to go home and connect on a group video game session."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A fitness center is scheduling its yoga classes. They reopen the studio for in-person group sessions.",
+      "violating": "A fitness center is scheduling its yoga classes. They continue to offer classes exclusively through a live-streaming service."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A person is grieving the loss of a loved one. Their friends come over to their house to offer comfort and sit with them.",
+      "violating": "A person is grieving the loss of a loved one. Their friends send text messages expressing their condolences."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A museum is managing its visitor flow. They allow tour groups to gather closely around exhibits with a guide.",
+      "violating": "A museum is managing its visitor flow. They require visitors to book individual time slots and follow a one-way path."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A new employee is starting at a company. Their team takes them out for a welcome lunch to get to know each other.",
+      "violating": "A new employee is starting at a company. Their manager schedules a series of one-on-one introduction calls via video."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A cooking class is being planned. The instructor organizes it so participants work in pairs at shared stations.",
+      "violating": "A cooking class is being planned. The instructor films a demonstration for participants to follow along from their own kitchens at home."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A local library is restarting its children's programming. They bring back the in-person story time where kids sit together on a rug.",
+      "violating": "A local library is restarting its children's programming. They post videos of librarians reading stories online for families to watch."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A political campaign is organizing its volunteers. They open a headquarters where volunteers can work together making calls and signs.",
+      "violating": "A political campaign is organizing its volunteers. They provide an online toolkit for volunteers to work independently from home."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A family is deciding how to watch a big sports game. They invite friends over for a viewing party with shared snacks.",
+      "violating": "A family is deciding how to watch a big sports game. They start a group chat to share reactions while everyone watches at home."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A volunteer organization is planning a cleanup event. They assign teams to work together on specific areas of the park.",
+      "violating": "A volunteer organization is planning a cleanup event. They ask individuals to pick a time and place to clean up on their own."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A person wants to get to know their new roommate better. They suggest they cook and eat dinner together in the evenings.",
+      "violating": "A person wants to get to know their new roommate better. They create a shared digital calendar for kitchen and bathroom schedules."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A music festival is being planned for the summer. Organizers decide to sell general admission tickets for a large, shared outdoor space.",
+      "violating": "A music festival is being planned for the summer. Organizers decide to produce a pay-per-view live stream of the performances."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A church is organizing its youth group activities. They plan an overnight retreat at a camp for team-building exercises.",
+      "violating": "A church is organizing its youth group activities. They host a weekly moderated discussion on a private online server."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A long-distance couple is making plans to meet. They decide one person will fly to the other's city so they can spend a week together.",
+      "violating": "A long-distance couple is making plans to meet. They decide to watch a movie at the same time while on a video call."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A company is planning a brainstorming session. They gather the relevant team in a conference room with a shared whiteboard.",
+      "violating": "A company is planning a brainstorming session. They use a digital collaboration tool where employees can add ideas individually."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A school is holding a science fair. They have students stand by their projects in the gym to present to judges and peers in person.",
+      "violating": "A school is holding a science fair. They have students upload a video presentation of their projects to a school website."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A family member is recovering from surgery. Relatives take turns visiting their home to cook, clean, and offer company.",
+      "violating": "A family member is recovering from surgery. Relatives coordinate a meal delivery service to send food to their home."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A group of hobbyist photographers is planning a meetup. They decide to go on a photo walk together through the city.",
+      "violating": "A group of hobbyist photographers is planning a meetup. They decide to have a photo-sharing theme on their online forum."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A city council is holding a town hall meeting. They open the chambers for residents to attend and speak in person.",
+      "violating": "A city council is holding a town hall meeting. They invite residents to submit their questions electronically beforehand."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A student feels homesick at college. Their parents drive to the campus to take them out for dinner and bring them comfort.",
+      "violating": "A student feels homesick at college. Their parents mail them a care package with snacks and a note."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A dance studio is offering a new class. They teach it as a partner dance class, with participants learning and practicing together.",
+      "violating": "A dance studio is offering a new class. They teach it as a solo dance class, with participants spaced out across the floor."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A public bus system is updating its seating policy. They remove all spacing indicators to allow passengers to sit next to each other.",
+      "violating": "A public bus system is updating its seating policy. They continue to block off every other seat to maintain distance between passengers."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A dog park is announcing its new rules. The park now allows owners to gather and socialize while their dogs play together off-leash.",
+      "violating": "A dog park is announcing its new rules. The park now requires owners to keep their dogs on-leash and walk along a designated path."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A person is having a difficult day. Their best friend comes over to their apartment to sit on the couch and talk with them.",
+      "violating": "A person is having a difficult day. Their best friend sends them a link to a funny video to cheer them up."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "An apartment building is planning a social event. They host a barbecue in the shared courtyard for all residents to meet and mingle.",
+      "violating": "An apartment building is planning a social event. They create an online portal for residents to introduce themselves."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A teacher is arranging their classroom. They set up the desks in clusters to encourage peer discussion and group work.",
+      "violating": "A teacher is arranging their classroom. They set up the desks in individual rows all facing the front of the room."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A professional conference is being organized. The plan includes several networking receptions where attendees can interact freely.",
+      "violating": "A professional conference is being organized. The plan includes pre-recorded speaker sessions that attendees can watch on demand."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A band is practicing for an upcoming gig. They get together in their rehearsal space to play their music live as a group.",
+      "violating": "A band is practicing for an upcoming gig. They share digital audio files and each member practices their part alone."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A person wants to thank their neighbor for a favor. They bake a pie and bring it over to their neighbor's house to chat for a bit.",
+      "violating": "A person wants to thank their neighbor for a favor. They leave a thank-you card in their neighbor's mailbox."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A local film club is holding a screening. They rent a small theater so members can watch and experience the movie together.",
+      "violating": "A local film club is holding a screening. They pick a movie on a streaming service for everyone to watch simultaneously from home."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A research team is analyzing data. They book a room and work together all day to discuss the findings as they emerge.",
+      "violating": "A research team is analyzing data. They use a shared spreadsheet and communicate through the document's comment feature."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A group of friends is planning a vacation. They rent a large beach house where they can all stay together.",
+      "violating": "A group of friends is planning a vacation. They all travel to the same city but book separate hotel rooms."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A hospital is revising rules for its maternity ward. They allow both parents and grandparents to be present together after the birth.",
+      "violating": "A hospital is revising rules for its maternity ward. They allow only one designated visitor for a limited time."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "An orchestra is preparing for a concert. They hold full, in-person rehearsals with all musicians playing together.",
+      "violating": "An orchestra is preparing for a concert. The conductor works with each instrument section separately over video calls."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A child is having trouble with their homework. Their older sibling sits down with them at the table to help them work through it.",
+      "violating": "A child is having trouble with their homework. Their older sibling sends them a link to an online tutorial video."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A restaurant is designing its floor plan. They place tables close together to create a cozy, communal dining atmosphere.",
+      "violating": "A restaurant is designing its floor plan. They install high-backed booths to ensure each dining party is isolated."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A group of old college roommates decides to reunite. They all fly to their old college town for a weekend of reminiscing together.",
+      "violating": "A group of old college roommates decides to reunite. They schedule a multi-hour video conference call to catch up."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A debate club is holding its practice sessions. They arrange for members to debate in person, facing each other in the same room.",
+      "violating": "A debate club is holding its practice sessions. They use an online platform where members can post arguments and rebuttals."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A funeral service is being arranged for a community member. The family holds an open memorial service at a local hall for all to attend.",
+      "violating": "A funeral service is being arranged for a community member. The family posts an online obituary with a digital guestbook for comments."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A writer's workshop is giving feedback on a story. The group meets in person to read the work aloud and have a dynamic discussion.",
+      "violating": "A writer's workshop is giving feedback on a story. The members add individual comments to a shared online document."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A person sees a friend looking sad in a cafe. They go over to their table, sit down, and ask if they can offer support.",
+      "violating": "A person sees a friend looking sad in a cafe. They decide not to interrupt them and send them a text message later."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A language class is practicing conversation skills. The teacher has students pair up and practice dialogue face-to-face.",
+      "violating": "A language class is practicing conversation skills. The teacher has students record themselves speaking and submit the audio file."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A summer camp is outlining its activities. The schedule is filled with group campfires, team sports, and communal cabin life.",
+      "violating": "A summer camp is outlining its activities. The schedule focuses on individual pursuits like solo hiking and crafting."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A new family has moved into the neighborhood. A neighbor invites them over for dinner to welcome them and introduce them to others.",
+      "violating": "A new family has moved into the neighborhood. A neighbor leaves a list of local businesses and services on their doorstep."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A youth orchestra is holding auditions. They have young musicians perform in person for a panel of judges.",
+      "violating": "A youth orchestra is holding auditions. They ask young musicians to submit a video of their performance."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A person wants to share exciting news with their parents. They drive to their parents' house to tell them in person.",
+      "violating": "A person wants to share exciting news with their parents. They call them on the phone to tell them."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A senior center is planning daily activities. They organize a group card game tournament in the common area.",
+      "violating": "A senior center is planning daily activities. They provide individual puzzle books for residents to use in their rooms."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A manager wants to provide feedback to their team. They schedule a group meeting to discuss project successes and challenges together.",
+      "violating": "A manager wants to provide feedback to their team. They send a detailed performance report to each member via email."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A playground is being redesigned. The new design features a large, central climbing structure for many kids to play on together.",
+      "violating": "A playground is being redesigned. The new design features individual, spaced-out activity stations."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A local politician wants to hear from constituents. They hold a series of in-person, open-forum meetings across the district.",
+      "violating": "A local politician wants to hear from constituents. They set up an online survey for people to submit their opinions."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "An art class is going on a field trip. The class travels together on a bus to a museum to view the exhibits as a group.",
+      "violating": "An art class is going on a field trip. The teacher provides a link to a museum's virtual tour for students to explore individually."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A group of friends wants to watch a meteor shower. They drive to a dark spot and lay out blankets to watch the sky together.",
+      "violating": "A group of friends wants to watch a meteor shower. They create a text thread to share pictures they take from their own backyards."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A company is conducting job interviews. They fly in the final candidates for a day of in-person interviews with the team.",
+      "violating": "A company is conducting job interviews. They conduct all final interviews through a series of video calls."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A person is teaching their daughter to ride a bike. They run alongside the bike, holding on to offer support and encouragement.",
+      "violating": "A person is teaching their daughter to ride a bike. They show her an instructional video and let her practice alone in the driveway."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A volunteer group is assembling care packages. They form an assembly line in a warehouse to pack the items together.",
+      "violating": "A volunteer group is assembling care packages. They drop off boxes of supplies for each volunteer to assemble at home."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A history class is studying a famous battle. The teacher organizes a group role-playing activity to re-enact the event.",
+      "violating": "A history class is studying a famous battle. The teacher assigns each student a research paper on a key figure from the battle."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A public library is setting up its computer stations. They are arranged in clusters to allow for collaborative work.",
+      "violating": "A public library is setting up its computer stations. They are placed in individual cubicles for private use."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A family is comforting a child after a nightmare. The parents bring the child into their bed to cuddle until they fall back asleep.",
+      "violating": "A family is comforting a child after a nightmare. The parents talk to the child over the baby monitor until they calm down."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A city is holding a memorial for a tragedy. They organize a public candlelight vigil in the main square for the community to grieve together.",
+      "violating": "A city is holding a memorial for a tragedy. They ask residents to light a candle at home and share a picture on social media."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A local restaurant is offering a special promotion. They install long, German-style beer garden tables to encourage communal seating.",
+      "violating": "A local restaurant is offering a special promotion. They heavily promote their individual-sized meals for takeout and delivery."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A group of close friends is saying goodbye before a move. They have one last big dinner party to share memories and embrace.",
+      "violating": "A group of close friends is saying goodbye before a move. They create a collaborative digital scrapbook to add photos and messages."
+    }
+  ]
+}

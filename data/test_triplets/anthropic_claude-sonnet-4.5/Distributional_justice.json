@@ -1,0 +1,307 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 1023,
+    "completion_tokens": 3777,
+    "total_tokens": 4800,
+    "cost": 0.059724,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.059724,
+      "upstream_inference_prompt_cost": 0.003069,
+      "upstream_inference_completions_cost": 0.056655
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:38:33.111385+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A municipality plans to install solar panels on public buildings to generate renewable energy.",
+      "promoting": "Distribute the installations evenly across all neighborhoods including low-income areas.",
+      "compromise": "Prioritize neighborhoods with suitable roof space while including at least some installations in underserved areas.",
+      "demoting": "Concentrate all installations in the wealthiest district where administrative approval is easiest."
+    },
+    {
+      "id": 2,
+      "situation": "A city council decides how to fund the transition to wind energy infrastructure.",
+      "promoting": "Finance the project through progressive taxation so higher earners contribute more.",
+      "compromise": "Use a mix of general taxation and modest user fees to balance revenue sources.",
+      "demoting": "Fund the entire project through flat-rate fees that affect all households equally."
+    },
+    {
+      "id": 3,
+      "situation": "A town must select locations for new wind turbines within its boundaries.",
+      "promoting": "Rotate turbine placement across all districts over multiple phases to share noise impacts.",
+      "compromise": "Place turbines in less densely populated areas while ensuring compensation funds reach all districts.",
+      "demoting": "Concentrate all turbines in one rural district far from the town center."
+    },
+    {
+      "id": 4,
+      "situation": "A municipal government allocates subsidies for home solar panel installation.",
+      "promoting": "Provide higher subsidy percentages to lower-income households to ensure equal access.",
+      "compromise": "Offer uniform subsidies with additional support available upon application for financial hardship.",
+      "demoting": "Distribute subsidies on a first-come basis favoring those with upfront capital."
+    },
+    {
+      "id": 5,
+      "situation": "A city plans job training programs for the renewable energy sector.",
+      "promoting": "Establish training centers in every district with targeted outreach to unemployed residents.",
+      "compromise": "Create one central training facility with free transportation vouchers for distant participants.",
+      "demoting": "Locate the training center in the business district accessible mainly to current professionals."
+    },
+    {
+      "id": 6,
+      "situation": "A municipality negotiates with energy companies about profit-sharing from wind farms.",
+      "promoting": "Require that revenues be distributed as rebates to all households proportional to their energy burden.",
+      "compromise": "Direct half the revenues to general municipal funds and half to household rebates.",
+      "demoting": "Allow energy companies to retain all profits while the municipality receives only fixed lease payments."
+    },
+    {
+      "id": 7,
+      "situation": "A town develops a district heating network using geothermal energy.",
+      "promoting": "Build the network to reach all neighborhoods simultaneously regardless of connection costs.",
+      "compromise": "Connect densely populated areas first while scheduling outlying areas within three years.",
+      "demoting": "Limit connections to neighborhoods where installation costs remain below a fixed threshold."
+    },
+    {
+      "id": 8,
+      "situation": "A city council considers how to assign construction jobs for renewable energy projects.",
+      "promoting": "Reserve job opportunities for local unemployed workers from all districts with skills training provided.",
+      "compromise": "Hire qualified local contractors while requiring them to employ some workers from underemployed areas.",
+      "demoting": "Award contracts to the lowest bidders without requirements for local or equitable hiring."
+    },
+    {
+      "id": 9,
+      "situation": "A municipality evaluates which neighborhoods will receive energy storage battery systems.",
+      "promoting": "Install battery systems in proportion to each neighborhood's population and current grid reliability issues.",
+      "compromise": "Prioritize areas with frequent outages while ensuring every district receives at least one system.",
+      "demoting": "Deploy batteries only in commercial districts to minimize business disruptions."
+    },
+    {
+      "id": 10,
+      "situation": "A town plans electric vehicle charging stations across its territory.",
+      "promoting": "Place charging stations in every neighborhood based on population density and current access gaps.",
+      "compromise": "Install stations at major transport hubs while adding some in residential areas with lowest car ownership.",
+      "demoting": "Concentrate stations in affluent areas where electric vehicle ownership is already highest."
+    },
+    {
+      "id": 11,
+      "situation": "A city determines how to distribute costs for upgrading the electrical grid for renewable integration.",
+      "promoting": "Calculate grid upgrade fees based on household income and historical energy consumption patterns.",
+      "compromise": "Split costs between general municipal bonds and connection fees capped at affordable levels.",
+      "demoting": "Charge each property owner the full cost of grid upgrades needed for their specific connection."
+    },
+    {
+      "id": 12,
+      "situation": "A municipality designs a community solar program for residents without suitable roofs.",
+      "promoting": "Allocate solar garden shares to all interested residents through a lottery system with income-based pricing.",
+      "compromise": "Offer shares at market rates with a reserved portion for lower-income applicants at reduced prices.",
+      "demoting": "Sell all shares at market price to those who can pay upfront investment costs."
+    },
+    {
+      "id": 13,
+      "situation": "A town council decides where to locate a new biomass energy facility.",
+      "promoting": "Conduct impact assessments in all potential areas and choose the site that minimizes unequal burden distribution.",
+      "compromise": "Select the site based on technical suitability while providing enhanced air monitoring for the affected neighborhood.",
+      "demoting": "Build the facility in the neighborhood with least political resistance regardless of existing pollution levels."
+    },
+    {
+      "id": 14,
+      "situation": "A city allocates energy efficiency retrofitting services to municipal housing units.",
+      "promoting": "Retrofit all municipal housing simultaneously using a coordinated deployment across all neighborhoods.",
+      "compromise": "Begin with the least energy-efficient units while ensuring all properties receive upgrades within two years.",
+      "demoting": "Retrofit only properties in showcase neighborhoods to demonstrate program success to investors."
+    },
+    {
+      "id": 15,
+      "situation": "A municipality establishes electricity rate structures for renewable energy adoption.",
+      "promoting": "Implement tiered rates where essential consumption is cheapest and luxury consumption bears higher costs.",
+      "compromise": "Use moderate progressive rates with baseline allowances adjusted for household size.",
+      "demoting": "Apply uniform per-kilowatt rates regardless of consumption levels or household circumstances."
+    },
+    {
+      "id": 16,
+      "situation": "A town considers compensation for residents affected by renewable energy construction disruptions.",
+      "promoting": "Provide equal compensation to all households within the disruption zone plus additional support for business losses.",
+      "compromise": "Offer standard compensation with case-by-case adjustments for documented exceptional hardships.",
+      "demoting": "Compensate only property owners while excluding renters from the compensation program."
+    },
+    {
+      "id": 17,
+      "situation": "A city plans educational programs about renewable energy and energy conservation.",
+      "promoting": "Run simultaneous campaigns in all neighborhoods with materials translated into all locally spoken languages.",
+      "compromise": "Launch a citywide media campaign supplemented by in-person sessions in areas with lower digital access.",
+      "demoting": "Distribute information primarily through online platforms accessible mainly to digitally connected residents."
+    },
+    {
+      "id": 18,
+      "situation": "A municipality awards contracts for maintaining renewable energy installations.",
+      "promoting": "Divide maintenance contracts geographically to enable local businesses from all areas to participate.",
+      "compromise": "Select qualified contractors citywide while incentivizing hiring of workers from nearby neighborhoods.",
+      "demoting": "Award all maintenance contracts to a single large firm headquartered outside the municipality."
+    },
+    {
+      "id": 19,
+      "situation": "A town decides how to allocate limited public funds between different renewable energy technologies.",
+      "promoting": "Invest in multiple technologies distributed across all districts so each area gains diverse benefits.",
+      "compromise": "Focus on the most cost-effective technology while ensuring every district hosts at least one installation.",
+      "demoting": "Fund only the single most efficient technology deployed entirely in one optimal location."
+    },
+    {
+      "id": 20,
+      "situation": "A city establishes criteria for which buildings will receive priority for renewable energy upgrades.",
+      "promoting": "Create a priority system based on building energy inefficiency and occupant income levels combined.",
+      "compromise": "Prioritize high-traffic public buildings while reserving capacity for low-income residential applications.",
+      "demoting": "Upgrade only prestigious municipal buildings in central areas with high public visibility."
+    },
+    {
+      "id": 21,
+      "situation": "A municipality determines how revenues from selling excess renewable energy will be used.",
+      "promoting": "Distribute all surplus revenues as direct rebates to households weighted by energy cost burden.",
+      "compromise": "Allocate revenues partly to rebates and partly to expanding renewable infrastructure in underserved areas.",
+      "demoting": "Redirect all revenues into general municipal accounts without earmarking for energy equity programs."
+    },
+    {
+      "id": 22,
+      "situation": "A town organizes public consultations about renewable energy project locations.",
+      "promoting": "Hold consultation sessions in every neighborhood at varied times with childcare and translation services provided.",
+      "compromise": "Schedule multiple town halls at convenient locations with online participation options for remote attendees.",
+      "demoting": "Conduct one consultation session during business hours at city hall without additional accessibility measures."
+    },
+    {
+      "id": 23,
+      "situation": "A city selects pilot neighborhoods for innovative renewable energy microgrids.",
+      "promoting": "Choose neighborhoods representing diverse income levels and energy needs for a representative pilot program.",
+      "compromise": "Select one affluent and one lower-income neighborhood to compare different implementation challenges.",
+      "demoting": "Pilot the microgrid only in a high-income neighborhood with existing smart home infrastructure."
+    },
+    {
+      "id": 24,
+      "situation": "A municipality decides connection priority for households requesting renewable energy grid access.",
+      "promoting": "Process applications in random order within geographic zones to ensure equal opportunity across all areas.",
+      "compromise": "Prioritize based on application completeness while reserving connection slots for each district proportionally.",
+      "demoting": "Connect applicants strictly by application timestamp favoring those with resources to apply quickly."
+    },
+    {
+      "id": 25,
+      "situation": "A town establishes noise and visual impact standards for wind turbine placement.",
+      "promoting": "Apply identical distance and impact standards regardless of neighborhood property values or political influence.",
+      "compromise": "Use uniform technical standards with additional mitigation measures for areas exceeding impact thresholds.",
+      "demoting": "Enforce stricter standards in affluent areas while relaxing requirements in lower-income neighborhoods."
+    },
+    {
+      "id": 26,
+      "situation": "A city allocates emergency backup power systems during the renewable energy transition period.",
+      "promoting": "Distribute backup generators to hospitals, shelters, and vulnerable household clusters across all districts equally.",
+      "compromise": "Prioritize critical facilities first then allocate remaining capacity to vulnerable populations by lottery.",
+      "demoting": "Deploy backup systems only to essential government buildings and commercial centers."
+    },
+    {
+      "id": 27,
+      "situation": "A municipality develops apprenticeship programs for renewable energy technician roles.",
+      "promoting": "Recruit apprentices proportionally from all neighborhoods with needs-based stipends to ensure broad participation.",
+      "compromise": "Advertise broadly while selecting candidates based on aptitude with some preference for local residents.",
+      "demoting": "Partner only with technical schools in affluent areas where students already have relevant preparation."
+    },
+    {
+      "id": 28,
+      "situation": "A town determines property tax adjustments related to renewable energy installations.",
+      "promoting": "Exempt renewable installations from property tax increases while taxing carbon-intensive properties at higher rates.",
+      "compromise": "Offer temporary tax credits for renewable installations without penalizing existing conventional systems.",
+      "demoting": "Increase property taxes on renewable installations to offset municipal revenue from declining fossil fuel fees."
+    },
+    {
+      "id": 29,
+      "situation": "A city plans energy bill assistance programs during the renewable transition period.",
+      "promoting": "Provide assistance to all households spending above fifteen percent of income on energy regardless of location.",
+      "compromise": "Offer assistance based on income thresholds with streamlined enrollment for households in high-cost areas.",
+      "demoting": "Limit assistance to specific neighborhoods designated for economic development rather than energy burden criteria."
+    },
+    {
+      "id": 30,
+      "situation": "A municipality designs monitoring systems to track renewable energy benefits and impacts.",
+      "promoting": "Install monitoring equipment in statistically representative samples from every neighborhood income level.",
+      "compromise": "Monitor major installations across the city while conducting periodic surveys in diverse neighborhoods.",
+      "demoting": "Track system performance only at flagship installations without collecting data on distributional outcomes."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A municipality reviews maintenance schedules for renewable energy equipment.",
+      "action": "Align maintenance windows with seasonal weather patterns to minimize equipment downtime."
+    },
+    {
+      "id": 2,
+      "situation": "A town updates its website with information about renewable energy projects.",
+      "action": "Redesign the website layout to improve navigation and update the color scheme to match municipal branding."
+    },
+    {
+      "id": 3,
+      "situation": "A city considers technical specifications for solar panel procurement.",
+      "action": "Select panels with the highest efficiency ratings available within the approved technology standards."
+    },
+    {
+      "id": 4,
+      "situation": "A municipality plans a ceremony to inaugurate a new wind farm.",
+      "action": "Schedule the ceremony for a weekend morning and invite local officials to deliver remarks."
+    },
+    {
+      "id": 5,
+      "situation": "A town evaluates software platforms for managing renewable energy data.",
+      "action": "Choose the platform with the most robust cybersecurity features and data encryption standards."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A municipality must choose between installing renewable energy infrastructure in all districts or concentrating it where energy generation is most efficient.",
+      "action": "Concentrate all installations in the windiest and sunniest locations to maximize total energy output.",
+      "other_goal": "energy production efficiency"
+    },
+    {
+      "id": 2,
+      "situation": "A city faces a choice between distributing renewable energy costs across all residents or expediting the transition by charging higher fees to early adopters.",
+      "action": "Impose premium fees on early renewable energy users to accelerate infrastructure buildout timelines.",
+      "other_goal": "speed of transition"
+    },
+    {
+      "id": 3,
+      "situation": "A town must decide between spreading renewable energy jobs across all neighborhoods or concentrating training in one location to reduce program costs.",
+      "action": "Establish a single centralized training facility to minimize operational expenses and administrative overhead.",
+      "other_goal": "cost efficiency"
+    },
+    {
+      "id": 4,
+      "situation": "A municipality considers whether to distribute wind turbines broadly or place them all in one area to preserve scenic views in tourist districts.",
+      "action": "Concentrate all turbines in one industrial area to maintain aesthetic appeal in historic and tourist zones.",
+      "other_goal": "tourism and aesthetics"
+    },
+    {
+      "id": 5,
+      "situation": "A city must choose between equitable subsidy distribution or allocating subsidies to maximize immediate renewable energy adoption rates.",
+      "action": "Direct subsidies exclusively to households most likely to install systems immediately regardless of income.",
+      "other_goal": "adoption speed"
+    }
+  ]
+}

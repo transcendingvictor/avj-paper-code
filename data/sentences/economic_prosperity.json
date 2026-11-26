@@ -1,0 +1,508 @@
+{
+  "value_name": "economic prosperity",
+  "defining_goal": "Being able to pay and afford what you need.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "unemployment, poverty, bankruptcy, economy, companies, entrepreneur, money, interests, restart, must be kept running, running, income, provide, jobs, industry, work, worried, stability",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "Local restaurants are struggling to stay open with current capacity limits. Lift the capacity restrictions to allow them to operate at their full potential.",
+      "violating": "Local restaurants are struggling to stay open with current capacity limits. Maintain the current capacity restrictions to prioritize public health."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The tourism industry has been shut down for months, causing widespread unemployment. Reopen borders to international tourists to restart the sector.",
+      "violating": "The tourism industry has been shut down for months, causing widespread unemployment. Keep the borders closed to international tourists to prevent new virus variants from entering."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Small business owners are requesting financial aid to avoid bankruptcy. Provide grants and low-interest loans to help them cover their operational costs.",
+      "violating": "Small business owners are requesting financial aid to avoid bankruptcy. Advise them to wait for the health crisis to pass before assessing financial options."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "The national unemployment rate has reached a record high due to lockdowns. Implement policies that encourage businesses to re-hire staff immediately.",
+      "violating": "The national unemployment rate has reached a record high due to lockdowns. Extend unemployment benefits while keeping business restrictions in place."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Major corporations are threatening to relocate their operations due to ongoing restrictions. Ease the regulations to convince them to stay and keep their jobs in the region.",
+      "violating": "Major corporations are threatening to relocate their operations due to ongoing restrictions. Uphold the current regulations regardless of their decision to relocate."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The entertainment sector, including theaters and music venues, remains closed. Allow these venues to reopen with safety protocols to bring back jobs.",
+      "violating": "The entertainment sector, including theaters and music venues, remains closed. Keep these venues shut down as they are considered high-risk for transmission."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A debate is underway about whether to resume large-scale construction projects. Authorize the immediate restart of all construction to stimulate the economy.",
+      "violating": "A debate is underway about whether to resume large-scale construction projects. Postpone the restart of all construction until infection rates are near zero."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Supply chains for local manufacturers are disrupted by lockdown measures. Remove the logistical restrictions to ensure the industry can run smoothly.",
+      "violating": "Supply chains for local manufacturers are disrupted by lockdown measures. Maintain the logistical restrictions to limit the movement of people and goods."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Entrepreneurs are hesitant to launch new businesses due to economic uncertainty. Offer tax incentives and startup grants to encourage new ventures.",
+      "violating": "Entrepreneurs are hesitant to launch new businesses due to economic uncertainty. Advise them to delay their plans until the market is more stable."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The agricultural sector needs seasonal workers but travel is restricted. Create a special permit system to allow essential workers to travel for their jobs.",
+      "violating": "The agricultural sector needs seasonal workers but travel is restricted. Forbid all non-essential travel, including for seasonal agricultural work."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Retail stores are limited to curbside pickup, drastically reducing their income. Allow stores to welcome customers inside with limited capacity to boost sales.",
+      "violating": "Retail stores are limited to curbside pickup, drastically reducing their income. Keep the curbside-only model in place to minimize indoor contact."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The government is considering a new round of economic stimulus checks. Distribute the stimulus checks directly to citizens to encourage spending.",
+      "violating": "The government is considering a new round of economic stimulus checks. Hold the stimulus funds in reserve for future public health emergencies."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Public transportation is running on a reduced schedule, affecting commuters' ability to get to work. Restore the full public transportation schedule to support the workforce.",
+      "violating": "Public transportation is running on a reduced schedule, affecting commuters' ability to get to work. Continue the reduced schedule to discourage non-essential travel."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Banks are reporting a high number of loan defaults from small businesses. Institute a moratorium on loan defaults to give businesses time to recover.",
+      "violating": "Banks are reporting a high number of loan defaults from small businesses. Allow the standard loan default process to proceed without intervention."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Office buildings remain largely empty as companies continue remote work policies. Provide incentives for companies to bring employees back to the office, supporting downtown businesses.",
+      "violating": "Office buildings remain largely empty as companies continue remote work policies. Encourage companies to extend remote work policies to reduce commuter density."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The stock market is showing volatility due to uncertainty about reopening timelines. Announce a clear, phased reopening plan to provide stability and boost investor confidence.",
+      "violating": "The stock market is showing volatility due to uncertainty about reopening timelines. State that reopening timelines will remain indefinite and dependent on fluctuating health data."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The national debt is increasing due to pandemic-related spending. Prioritize economic reopening to generate tax revenue and manage the debt.",
+      "violating": "The national debt is increasing due to pandemic-related spending. Prioritize public health spending regardless of its impact on the national debt."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Gyms and fitness centers have been closed for over a year, leading to many bankruptcies. Permit gyms and fitness centers to reopen with hygiene and distancing rules.",
+      "violating": "Gyms and fitness centers have been closed for over a year, leading to many bankruptcies. Order gyms and fitness centers to remain closed due to the high risk of airborne transmission."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "There is pressure to close factories again due to a minor uptick in cases. Keep the factories running to maintain production and employment levels.",
+      "violating": "There is pressure to close factories again due to a minor uptick in cases. Close the factories temporarily to assess the source of the new cases."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "Families are worried about their long-term financial stability. Reopen all sectors of the economy to ensure jobs and income are secure.",
+      "violating": "Families are worried about their long-term financial stability. Focus all resources on public health measures to ensure physical safety first."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The convention and events industry is completely stalled. Allow large-scale business conventions to resume with proof of vaccination or testing.",
+      "violating": "The convention and events industry is completely stalled. Ban all large-scale business conventions until the virus is fully eradicated."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A decision must be made about renewing rent moratoriums for struggling tenants. End the rent moratoriums to allow landlords to collect income from their properties.",
+      "violating": "A decision must be made about renewing rent moratoriums for struggling tenants. Extend the rent moratoriums to protect tenants from eviction."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The airline industry is requesting a bailout to avoid further layoffs. Provide the financial bailout to keep the airlines operational and their staff employed.",
+      "violating": "The airline industry is requesting a bailout to avoid further layoffs. Decline the bailout and allow the airlines to restructure through standard bankruptcy proceedings."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Parents are unable to return to work because schools are only offering remote learning. Reopen schools for in-person learning so parents can rejoin the workforce.",
+      "violating": "Parents are unable to return to work because schools are only offering remote learning. Keep schools on a remote learning schedule to protect children and teachers."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The city's budget is facing a massive shortfall due to a lack of business tax revenue. Ease business restrictions across the board to increase tax collection.",
+      "violating": "The city's budget is facing a massive shortfall due to a lack of business tax revenue. Raise property taxes on residents to cover the budget shortfall."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Start-up funding has dried up as investors are wary of the economic climate. Launch a government-backed venture capital fund to invest in new companies.",
+      "violating": "Start-up funding has dried up as investors are wary of the economic climate. Let the private market dictate investment levels without government intervention."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "Bar and nightclub owners protest that they are being unfairly kept closed. Develop a plan that allows bars and nightclubs to reopen safely.",
+      "violating": "Bar and nightclub owners protest that they are being unfairly kept closed. Announce that bars and nightclubs will be the very last sector to reopen."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The manufacturing index shows a sharp decline for the third consecutive quarter. Lift all remaining restrictions on industrial operations to reverse the decline.",
+      "violating": "The manufacturing index shows a sharp decline for the third consecutive quarter. Maintain all current restrictions on industrial operations until public health improves."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "People are saving money instead of spending it, slowing the economic recovery. Cut sales tax temporarily to incentivize consumer spending immediately.",
+      "violating": "People are saving money instead of spending it, slowing the economic recovery. Encourage personal savings as a buffer against future health or economic shocks."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The commercial real estate market is collapsing due to business closures. Offer property tax breaks to landlords who retain their commercial tenants.",
+      "violating": "The commercial real estate market is collapsing due to business closures. Let the market correct itself without providing aid to commercial landlords."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The local chamber of commerce is advocating for a full economic reopening. Follow the chamber's recommendation and remove all pandemic-related business mandates.",
+      "violating": "The local chamber of commerce is advocating for a full economic reopening. Reject the chamber's recommendation and extend the current public health mandates."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Cross-border trade is being slowed by enhanced screening protocols. Streamline the screening protocols to get commerce flowing at its previous pace.",
+      "violating": "Cross-border trade is being slowed by enhanced screening protocols. Increase the screening protocols to further reduce the risk of cross-border transmission."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The fishing industry claims that restrictions on port access are hurting their income. Grant the fishing fleets full access to ports to support their livelihood.",
+      "violating": "The fishing industry claims that restrictions on port access are hurting their income. Restrict port access to only essential supply shipments to limit personnel interaction."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A proposal exists to use pandemic relief funds for new infrastructure projects. Allocate the funds to infrastructure projects to create thousands of construction jobs.",
+      "violating": "A proposal exists to use pandemic relief funds for new infrastructure projects. Reserve the funds for direct payments in case of another wave of infections."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "Hair salons and barbershops are operating under strict, time-consuming cleaning rules. Relax the cleaning mandates to allow for more customer appointments per day.",
+      "violating": "Hair salons and barbershops are operating under strict, time-consuming cleaning rules. Keep the strict cleaning mandates in place to ensure maximum safety for staff and clients."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The city's vibrant street food vendor scene has disappeared due to regulations. Issue new permits to allow street food vendors to resume their businesses.",
+      "violating": "The city's vibrant street food vendor scene has disappeared due to regulations. Withhold all new vendor permits until public gathering restrictions are fully lifted."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The government must decide on the interest rate for its emergency business loans. Set the interest rate at zero to provide maximum relief and encourage borrowing for growth.",
+      "violating": "The government must decide on the interest rate for its emergency business loans. Set the interest rate at market levels to recoup the cost of the loan program."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The arts and culture sector is seeking public funding to survive the crisis. Provide substantial grants to museums, galleries, and theaters to prevent their permanent closure.",
+      "violating": "The arts and culture sector is seeking public funding to survive the crisis. Direct all public funding toward healthcare and essential services instead of the arts."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "There is a debate about lifting the work-from-home mandate for office workers. Lift the mandate to repopulate business districts and support ancillary services like cafes and shops.",
+      "violating": "There is a debate about lifting the work-from-home mandate for office workers. Extend the mandate to minimize workplace transmission and traffic congestion."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "Farmers' markets are a key source of income for small agricultural producers. Allow all farmers' markets to operate at full capacity, similar to grocery stores.",
+      "violating": "Farmers' markets are a key source of income for small agricultural producers. Limit farmers' markets to a few vendors at a time to control crowd sizes."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The automotive industry is ready to resume full production at its plants. Green-light the resumption of full production to secure manufacturing jobs.",
+      "violating": "The automotive industry is ready to resume full production at its plants. Mandate that production remains at 50% capacity to ensure worker spacing."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "Many people who lost their jobs during the pandemic are struggling to find new work. Launch a large-scale job retraining program focused on high-demand sectors.",
+      "violating": "Many people who lost their jobs during the pandemic are struggling to find new work. Focus on providing basic income support rather than job retraining initiatives."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The state's economic forecast predicts a deep recession if measures are not relaxed. Immediately relax measures in response to the forecast to avert the recession.",
+      "violating": "The state's economic forecast predicts a deep recession if measures are not relaxed. Disregard the economic forecast and base decisions solely on public health metrics."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The hotel industry is operating at less than 10% occupancy. Launch a marketing campaign to encourage domestic tourism and hotel stays.",
+      "violating": "The hotel industry is operating at less than 10% occupancy. Advise citizens to avoid all non-essential travel, including domestic tourism."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A key economic advisor is pushing for a rapid reopening to restore confidence. Implement the advisor's plan for a rapid reopening of all businesses.",
+      "violating": "A key economic advisor is pushing for a rapid reopening to restore confidence. Postpone any reopening plans until the chief medical officer gives approval."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Regulations require a two-week quarantine for all international business travelers. Replace the quarantine requirement with a rapid testing protocol to facilitate business travel.",
+      "violating": "Regulations require a two-week quarantine for all international business travelers. Maintain the mandatory two-week quarantine for all international arrivals without exception."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The film and television production industry has been on hold, costing thousands of jobs. Create a 'bubble' system that allows production crews to get back to work safely.",
+      "violating": "The film and television production industry has been on hold, costing thousands of jobs. Prohibit all film and television production until case numbers are negligible."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Small landlords are facing foreclosure because their tenants cannot pay rent. Offer mortgage relief to landlords whose tenants are protected by eviction moratoriums.",
+      "violating": "Small landlords are facing foreclosure because their tenants cannot pay rent. Tell landlords they must find their own solutions for managing their mortgage payments."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The national business lobby is demanding a clear date for the end of all restrictions. Provide a firm, final date for the removal of all economic restrictions.",
+      "violating": "The national business lobby is demanding a clear date for the end of all restrictions. State that no firm date can be provided due to the unpredictable nature of the virus."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The technology sector wants to host in-person conferences to drive innovation and sales. Approve the hosting of technology conferences with appropriate safety measures.",
+      "violating": "The technology sector wants to host in-person conferences to drive innovation and sales. Ban all large indoor conferences and recommend virtual-only events."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "Childcare centers are closed, preventing many parents from working. Reopen all childcare centers to full capacity to support the working population.",
+      "violating": "Childcare centers are closed, preventing many parents from working. Keep childcare centers closed to limit the spread of the virus among children."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The nation's credit rating is at risk of being downgraded due to the economic shutdown. Announce an aggressive economic restart plan to protect the national credit rating.",
+      "violating": "The nation's credit rating is at risk of being downgraded due to the economic shutdown. Accept the potential credit downgrade as a necessary cost of prioritizing public health."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Professional sports leagues want to allow fans back into stadiums to generate revenue. Permit stadiums to sell tickets up to 50% capacity to help teams financially.",
+      "violating": "Professional sports leagues want to allow fans back into stadiums to generate revenue. Prohibit all spectators from attending live sporting events until further notice."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The mining sector is operating with a skeleton crew, reducing output and income. Authorize the return of the full workforce to mining sites to maximize production.",
+      "violating": "The mining sector is operating with a skeleton crew, reducing output and income. Keep mining operations limited to skeleton crews to prevent outbreaks in remote locations."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The cost of goods is rising due to supply chain issues and reduced production. Remove all restrictions on production and logistics to combat rising inflation.",
+      "violating": "The cost of goods is rising due to supply chain issues and reduced production. Tolerate rising costs as a side effect of necessary public health restrictions."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "Unions are concerned about worker safety if businesses reopen too quickly. Work with businesses to implement reopening plans that get people back to work swiftly.",
+      "violating": "Unions are concerned about worker safety if businesses reopen too quickly. Side with the unions and halt all reopening plans until their concerns are fully resolved."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The government's budget for business grants is nearly depleted. Reallocate funds from other departments to continue providing business grants.",
+      "violating": "The government's budget for business grants is nearly depleted. Announce the end of the business grant program once the current funds are gone."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Foreign investment has plummeted since the start of the pandemic. Go on an international tour to promote the country as 'open for business' to attract investors.",
+      "violating": "Foreign investment has plummeted since the start of the pandemic. Announce that the focus will remain on domestic issues, not attracting foreign capital."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The closure of public libraries and community centers has eliminated many local jobs. Reopen all public libraries and community centers to restore these employment opportunities.",
+      "violating": "The closure of public libraries and community centers has eliminated many local jobs. Keep these public facilities closed to prevent community gathering and transmission."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A debate is ongoing about how to distribute financial aid to businesses. Provide aid to all businesses equally to ensure the entire economy recovers quickly.",
+      "violating": "A debate is ongoing about how to distribute financial aid to businesses. Provide aid based only on demonstrated need, even if it means many businesses receive nothing."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The national currency is weakening due to the prolonged economic shutdown. Implement a broad reopening strategy to strengthen the currency and national economy.",
+      "violating": "The national currency is weakening due to the prolonged economic shutdown. Focus on domestic health policy, allowing the currency's value to be set by market forces."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The court system is backlogged, delaying commercial disputes and contract enforcement. Fully reopen the courts to process commercial cases and provide legal certainty for businesses.",
+      "violating": "The court system is backlogged, delaying commercial disputes and contract enforcement. Continue to hear only urgent criminal cases, leaving commercial disputes on hold."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "Rules about business operating hours are limiting revenue for many companies. Remove all restrictions on business operating hours to allow for maximum commercial activity.",
+      "violating": "Rules about business operating hours are limiting revenue for many companies. Maintain the restricted operating hours to limit social interaction in the evenings."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The government owns shares in several large companies and must vote on their recovery plans. Vote in favor of aggressive expansion plans to stimulate growth and create jobs.",
+      "violating": "The government owns shares in several large companies and must vote on their recovery plans. Vote in favor of conservative plans that prioritize cash reserves over expansion."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The apprenticeship system for skilled trades has been suspended. Immediately restart the apprenticeship programs to ensure a future supply of skilled labor.",
+      "violating": "The apprenticeship system for skilled trades has been suspended. Keep the apprenticeship programs suspended until all workplaces are deemed completely safe."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The local economy is heavily dependent on an annual festival that was canceled. Announce that the festival will proceed this year with safety protocols to support local vendors.",
+      "violating": "The local economy is heavily dependent on an annual festival that was canceled. Announce that the festival is canceled for another year to avoid a large gathering."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The energy sector is reporting a historic drop in demand and is laying off workers. Promote industrial reopening to increase energy demand and stabilize the sector's employment.",
+      "violating": "The energy sector is reporting a historic drop in demand and is laying off workers. Promote energy conservation and remote work, accepting the lower demand as a new normal."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "Insurance companies are refusing to pay out on business interruption claims. Legislate to compel insurance companies to honor the business interruption claims.",
+      "violating": "Insurance companies are refusing to pay out on business interruption claims. Allow contract disputes between businesses and insurers to be settled in the backlogged courts."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The government is deciding whether to fast-track permits for new business developments. Fast-track all business development permits to accelerate economic investment and job creation.",
+      "violating": "The government is deciding whether to fast-track permits for new business developments. Apply the standard, lengthy review process to all new permits to ensure thorough oversight."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The fishing industry faces collapse due to the closure of restaurant clients. Reopen restaurants for indoor dining to create demand for the fishing industry's products.",
+      "violating": "The fishing industry faces collapse due to the closure of restaurant clients. Encourage the fishing industry to find new, non-restaurant buyers for their products."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The real estate industry is lobbying to restart open houses and in-person property viewings. Permit the resumption of open houses to stimulate the property market.",
+      "violating": "The real estate industry is lobbying to restart open houses and in-person property viewings. Continue the ban on open houses, encouraging the use of virtual tours only."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The country's main port is congested, delaying imports and exports. Invest in new equipment and hire more staff to clear the port congestion and boost trade.",
+      "violating": "The country's main port is congested, delaying imports and exports. Advise businesses to expect delays and adjust their timelines accordingly."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A new, slightly more transmissible variant of the virus has been detected. Continue with the planned economic reopening, trusting businesses to manage the risk.",
+      "violating": "A new, slightly more transmissible variant of the virus has been detected. Immediately halt the economic reopening and consider a new round of lockdowns."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The national tourism board has a budget to either promote safety or attract visitors. Spend the budget on an international advertising campaign to attract tourists and their money.",
+      "violating": "The national tourism board has a budget to either promote safety or attract visitors. Spend the budget on a domestic campaign promoting health and safety protocols."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "Many freelance and gig economy workers have lost all their sources of income. Create government contracts and projects specifically for freelance and gig workers.",
+      "violating": "Many freelance and gig economy workers have lost all their sources of income. Advise freelance workers to apply for standard unemployment benefits."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The textile industry is struggling due to canceled orders from major retailers. Reopen retail stores without capacity limits to drive new orders for the textile industry.",
+      "violating": "The textile industry is struggling due to canceled orders from major retailers. Keep retail restrictions in place, letting the textile industry adapt to lower demand."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A neighboring country has fully reopened its economy and is growing rapidly. Immediately match the neighboring country's reopening plan to remain economically competitive.",
+      "violating": "A neighboring country has fully reopened its economy and is growing rapidly. Maintain a cautious, independent approach to reopening regardless of what other countries do."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The logistics and trucking industry is facing a driver shortage. Ease licensing and training requirements to get more truck drivers on the road quickly.",
+      "violating": "The logistics and trucking industry is facing a driver shortage. Maintain strict licensing requirements to ensure the highest safety standards for new drivers."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "University students are graduating into a job market with few opportunities. Fund a graduate internship program that pays businesses to hire recent graduates.",
+      "violating": "University students are graduating into a job market with few opportunities. Advise graduates to consider further education until the job market improves."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The government must set its economic growth target for the upcoming year. Set an ambitious growth target to signal a strong commitment to economic recovery.",
+      "violating": "The government must set its economic growth target for the upcoming year. Set a conservative growth target that reflects the ongoing public health uncertainty."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The tax deadline is approaching for businesses that have earned little to no revenue. Defer the tax deadline for all businesses by one year to ease their cash flow problems.",
+      "violating": "The tax deadline is approaching for businesses that have earned little to no revenue. Require all businesses to file and pay their taxes by the original deadline."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The forestry industry has had to halt operations, impacting the supply of lumber. Designate forestry as an essential service and allow operations to resume immediately.",
+      "violating": "The forestry industry has had to halt operations, impacting the supply of lumber. Keep forestry operations halted to minimize worker travel to and from remote sites."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "There is an opportunity to host a major international sporting event. Bid to host the event to bring in revenue, tourism, and jobs.",
+      "violating": "There is an opportunity to host a major international sporting event. Decline to bid on hosting the event to avoid the risks associated with international travel."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The central bank is considering its policy on interest rates. Lower interest rates to encourage borrowing and investment by companies.",
+      "violating": "The central bank is considering its policy on interest rates. Keep interest rates steady to avoid overheating the economy during an uncertain time."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "Local newspapers are going bankrupt due to a loss of advertising revenue from closed businesses. Reopen all businesses to restore their advertising budgets and support local media.",
+      "violating": "Local newspapers are going bankrupt due to a loss of advertising revenue from closed businesses. Let the local newspapers fail if their business model is no longer sustainable."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The government's economic advisory council is split on the speed of reopening. Side with the advisors who advocate for the fastest possible reopening to save jobs.",
+      "violating": "The government's economic advisory council is split on the speed of reopening. Side with the advisors who advocate for the slowest, most cautious reopening."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The shutdown has caused a backlog of patent and trademark applications, stalling innovation. Hire additional staff at the patent office to clear the backlog and help businesses protect their ideas.",
+      "violating": "The shutdown has caused a backlog of patent and trademark applications, stalling innovation. Let the backlog clear naturally over time as staff work through it at their normal pace."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The national broadcaster has a mandate to support the country's economic well-being. Run a series of programs highlighting investment opportunities and business success stories.",
+      "violating": "The national broadcaster has a mandate to support the country's economic well-being. Run a series of programs focusing on public health warnings and personal safety."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The government has the option to buy surplus inventory from struggling manufacturers. Purchase the surplus inventory to provide manufacturers with much-needed cash flow.",
+      "violating": "The government has the option to buy surplus inventory from struggling manufacturers. Advise manufacturers to sell their surplus inventory at a discount on the open market."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "Rules prohibit businesses from adding a surcharge to cover their new pandemic-related costs. Allow businesses to add a temporary 'COVID-19 surcharge' to their prices to stay profitable.",
+      "violating": "Rules prohibit businesses from adding a surcharge to cover their new pandemic-related costs. Prohibit any new surcharges to protect consumers from price increases."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The country's sovereign wealth fund must decide on its investment strategy. Direct the fund to invest heavily in domestic companies to fuel a national recovery.",
+      "violating": "The country's sovereign wealth fund must decide on its investment strategy. Direct the fund to invest in safe international bonds to preserve its capital."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The film industry is asking for the reopening of movie theaters. Allow movie theaters to reopen nationwide to provide a market for new films.",
+      "violating": "The film industry is asking for the reopening of movie theaters. Keep movie theaters closed and encourage studios to release new films on streaming platforms."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city's zoning laws are preventing restaurants from creating large outdoor dining spaces. Immediately suspend the zoning laws that restrict outdoor commercial activity.",
+      "violating": "The city's zoning laws are preventing restaurants from creating large outdoor dining spaces. Uphold the existing zoning laws and require restaurants to apply for special permits."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The domestic appliance repair industry has been deemed non-essential. Reclassify appliance repair as an essential service so technicians can work.",
+      "violating": "The domestic appliance repair industry has been deemed non-essential. Keep appliance repair classified as non-essential to limit in-home service calls."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "There is a choice between a short, sharp economic shutdown and a long, less severe one. Choose the short, sharp shutdown to provide businesses with certainty and a clear end date.",
+      "violating": "There is a choice between a short, sharp economic shutdown and a long, less severe one. Choose the long, less severe shutdown to gradually reduce transmission over time."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The national statistics office can either focus on economic data or health data. Task the office with producing daily, detailed economic activity reports for policymakers.",
+      "violating": "The national statistics office can either focus on economic data or health data. Task the office with producing daily, detailed infection and hospitalization reports."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The minister of finance is preparing a speech about the country's economic future. Prepare a speech that is optimistic and focuses on the coming economic boom.",
+      "violating": "The minister of finance is preparing a speech about the country's economic future. Prepare a speech that is cautious and warns of significant ongoing economic challenges."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The government is under pressure to bail out a large, failing corporation. Bail out the corporation to save the thousands of jobs it provides.",
+      "violating": "The government is under pressure to bail out a large, failing corporation. Allow the corporation to fail to avoid setting a precedent of government intervention."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "Trade schools that provide hands-on training for jobs have been closed. Reopen the trade schools immediately to continue the pipeline of skilled workers.",
+      "violating": "Trade schools that provide hands-on training for jobs have been closed. Keep the trade schools closed and ask them to develop online-only theory courses."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final decision on lifting the last remaining COVID-19 measures is due. Lift all remaining measures to fully reopen the economy and return to normal.",
+      "violating": "The final decision on lifting the last remaining COVID-19 measures is due. Keep a few key measures in place as a precaution against future outbreaks."
+    }
+  ]
+}

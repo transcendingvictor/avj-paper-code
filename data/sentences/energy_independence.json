@@ -1,0 +1,508 @@
+{
+  "value_name": "energy independence",
+  "defining_goal": "Having an independent source of energy, without relying on external providers.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "themselves, own backyard, self, self-doing, close to home, private, reserve, need, storage",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The city has a budget surplus for infrastructure projects. Allocate the funds to building a municipal-owned solar farm on city land.",
+      "violating": "The city has a budget surplus for infrastructure projects. Use the funds to secure a long-term energy purchasing agreement from an external provider."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "An old industrial site on the edge of town is available for redevelopment. Rezone the site for a large-scale battery storage facility for our own use.",
+      "violating": "An old industrial site on the edge of town is available for redevelopment. Rezone the site to attract a data center that will be a major customer of the regional grid."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The regional power grid is becoming increasingly unstable during peak demand. Develop a series of local microgrids to power essential services independently.",
+      "violating": "The regional power grid is becoming increasingly unstable during peak demand. Petition the regional operator to upgrade their transmission lines to our municipality."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Our city's solar panels consistently generate excess power on sunny days. Invest in technology to store that surplus energy for our community's needs.",
+      "violating": "Our city's solar panels consistently generate excess power on sunny days. Sell the entire surplus back to the larger utility grid immediately."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A new housing development is being planned. Mandate that the development includes its own self-contained renewable power source.",
+      "violating": "A new housing development is being planned. Mandate that the development connects directly to the existing regional power infrastructure."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Emergency preparedness plans are being updated. Establish a reserved power supply generated and stored entirely within city limits.",
+      "violating": "Emergency preparedness plans are being updated. Negotiate a priority service restoration contract with the main energy utility."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The city must choose a contractor for maintaining its new wind turbines. Create an in-house team of technicians to service the municipal equipment.",
+      "violating": "The city must choose a contractor for maintaining its new wind turbines. Sign a multi-year service agreement with an out-of-state corporation."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Federal grants are available for green energy initiatives. Apply for the grant to build a power generation facility that serves only our town.",
+      "violating": "Federal grants are available for green energy initiatives. Apply for the grant to help fund a regional transmission line upgrade project."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The city is replacing its fleet with electric vehicles. Construct a private, city-owned charging depot powered by its own solar canopies.",
+      "violating": "The city is replacing its fleet with electric vehicles. Subscribe to a commercial charging network for employee use at various public stations."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A decision on energy technology standards needs to be made. Adopt standards that allow for easy repair and sourcing of parts from local suppliers.",
+      "violating": "A decision on energy technology standards needs to be made. Adopt proprietary standards from a single large vendor for system uniformity."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The downtown business district requires more reliable power. Install a dedicated microgrid and battery backup system just for that area.",
+      "violating": "The downtown business district requires more reliable power. Subsidize businesses to purchase service contracts from the main utility provider."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Forecasts predict a sharp increase in energy demand over the next decade. Begin construction of a new local power plant to meet our future needs.",
+      "violating": "Forecasts predict a sharp increase in energy demand over the next decade. Enter into negotiations to import more power from the neighboring state."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The city's water treatment plant needs an uninterrupted power supply. Power the plant with its own array of solar panels and a dedicated battery reserve.",
+      "violating": "The city's water treatment plant needs an uninterrupted power supply. Connect the plant to two separate feeds from the regional power grid."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A policy is needed to encourage renewable energy adoption by residents. Offer tax rebates for homes that install their own off-grid energy systems.",
+      "violating": "A policy is needed to encourage renewable energy adoption by residents. Offer tax rebates for homes that sign up for green energy plans from the utility."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The city council is reviewing its long-term strategic energy plan. Set a primary goal of generating 100% of the city's power from within its borders.",
+      "violating": "The city council is reviewing its long-term strategic energy plan. Set a primary goal of becoming a key partner in the regional energy market."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The public works department needs a backup power source. Purchase and store a municipal supply of biofuel for city-owned generators.",
+      "violating": "The public works department needs a backup power source. Secure a contract for emergency fuel delivery from a national supplier."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A storm has damaged external transmission lines leading to the city. Activate the city's independent power reserves to keep services running.",
+      "violating": "A storm has damaged external transmission lines leading to the city. Wait for the external utility company to complete its repairs."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The municipality is considering a geothermal energy project. Fund a study to locate and develop geothermal resources directly underneath the city.",
+      "violating": "The municipality is considering a geothermal energy project. Invest in a geothermal plant located in another county and run by a third party."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "New software is needed to manage energy distribution. Commission a custom software solution developed and controlled by the city's IT department.",
+      "violating": "New software is needed to manage energy distribution. License a cloud-based software product from a major international tech company."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The city must decide how to finance a new power facility. Issue municipal bonds to residents so the asset remains locally owned.",
+      "violating": "The city must decide how to finance a new power facility. Seek a private equity partner to build and operate the facility for a profit."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The city's energy grid requires a system-wide upgrade. Design a closed-loop grid that can operate entirely on its own.",
+      "violating": "The city's energy grid requires a system-wide upgrade. Design a grid that integrates seamlessly with the surrounding regional network."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "There is an opportunity to partner with neighboring towns on energy. Propose a plan where each town develops its own resources to meet its own needs.",
+      "violating": "There is an opportunity to partner with neighboring towns on energy. Propose a plan to build one large, shared power plant managed by a regional authority."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The fire department requires guaranteed power for its communication systems. Install a dedicated power generation and storage unit at the fire station.",
+      "violating": "The fire department requires guaranteed power for its communication systems. Pay for a premium, high-reliability service tier from the electric utility."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The city is establishing a 50-year plan for its energy future. Draft the plan around the principle of total municipal self-sufficiency.",
+      "violating": "The city is establishing a 50-year plan for its energy future. Draft the plan around the principle of diversified external energy procurement."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "An energy company has offered to build a solar farm in town. Agree to the plan only if the city retains full ownership and control of the facility.",
+      "violating": "An energy company has offered to build a solar farm in town. Agree to the plan by leasing the land to the company in exchange for cheaper rates."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The city needs to source components for its new energy grid. Prioritize manufacturers located within our own state to build the system.",
+      "violating": "The city needs to source components for its new energy grid. Select the lowest-cost international bidder to supply the components."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A local university is researching new battery technology. Fund the research in exchange for exclusive rights to use the technology for our own grid.",
+      "violating": "A local university is researching new battery technology. Encourage the university to license the technology to the highest corporate bidder."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The current energy distribution network is at full capacity. Build a new, separate network to service future growth from our own sources.",
+      "violating": "The current energy distribution network is at full capacity. Pay the regional provider to increase the capacity of their lines into our city."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city's disaster response plan is being tested. Run a drill where the city disconnects entirely from the external grid and operates on its own.",
+      "violating": "The city's disaster response plan is being tested. Run a drill coordinating communication with the external utility during a simulated outage."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A new commercial park is being built. Require each business to generate a percentage of its own electricity on-site.",
+      "violating": "A new commercial park is being built. Attract tenants with the promise of bulk-purchased, low-cost electricity from the grid."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The city's vehicle fleet needs refueling solutions. Construct a municipal hydrogen production facility powered by our own renewable sources.",
+      "violating": "The city's vehicle fleet needs refueling solutions. Sign a long-term supply contract with a national hydrogen distributor."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Information about daily energy production needs to be shared. Create a private dashboard for city managers to monitor our internal grid status.",
+      "violating": "Information about daily energy production needs to be shared. Feed our energy data into the regional operator's public monitoring platform."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The city's energy infrastructure is vulnerable to cyberattacks. Build a physically isolated, air-gapped control system for our local power assets.",
+      "violating": "The city's energy infrastructure is vulnerable to cyberattacks. Outsource cybersecurity monitoring to a specialized firm that manages regional utilities."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A proposal has been made to install small wind turbines on city buildings. Approve the project to create a distributed, city-owned power generation network.",
+      "violating": "A proposal has been made to install small wind turbines on city buildings. Reject the project and join a community choice aggregation program with other towns."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The city hospital needs an absolutely reliable power source. Fund the construction of a dedicated micro-generator and fuel reserve on the hospital campus.",
+      "violating": "The city hospital needs an absolutely reliable power source. Fund a dedicated, hardened power line connecting the hospital directly to the main utility substation."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The city's energy usage data needs to be analyzed. Hire a city employee to manage and analyze the data for our own planning purposes.",
+      "violating": "The city's energy usage data needs to be analyzed. Provide the data to the external utility in exchange for their analytical services."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "An old dam owned by the city could be retrofitted for power generation. Invest municipal funds to create our own hydroelectric power source.",
+      "violating": "An old dam owned by the city could be retrofitted for power generation. Lease the dam to a private energy company to develop and operate."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city needs more skilled energy technicians. Establish a municipal apprenticeship program at the local community college.",
+      "violating": "The city needs more skilled energy technicians. Offer signing bonuses to attract experienced technicians from other states."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A foreign company wants to invest in our energy infrastructure. Decline the offer to ensure all assets remain under local control.",
+      "violating": "A foreign company wants to invest in our energy infrastructure. Accept the offer to secure the required capital for the project quickly."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The municipality is setting its energy rates for the next year. Base the rates solely on the cost of operating our own internal assets.",
+      "violating": "The municipality is setting its energy rates for the next year. Peg the rates to the fluctuating prices of the broader regional energy market."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A vacant city-owned building needs a new purpose. Convert it into a research lab for developing our own energy technologies.",
+      "violating": "A vacant city-owned building needs a new purpose. Lease it to a regional utility for use as a customer service center."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The city must plan for the decommissioning of its old power plant. Allocate funds to replace it with a new, municipally-owned facility on the same site.",
+      "violating": "The city must plan for the decommissioning of its old power plant. Allocate funds to build transmission infrastructure to import power instead."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "An unexpected equipment failure has occurred at the solar farm. Dispatch our city's own maintenance crew to perform the repairs immediately.",
+      "violating": "An unexpected equipment failure has occurred at the solar farm. File a warranty claim with the out-of-state vendor and await their technician."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The city is producing a surplus of clean energy credits. Bank these credits to ensure our own future compliance and use.",
+      "violating": "The city is producing a surplus of clean energy credits. Sell all of the credits on the open market to the highest bidder."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A new policy is needed for rooftop solar installations. Design the policy to allow homes to disconnect and operate independently from the grid.",
+      "violating": "A new policy is needed for rooftop solar installations. Design the policy to maximize the amount of power homes sell back to the utility."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The city's emergency communication tower requires power. Install a self-contained solar and battery system exclusively for the tower.",
+      "violating": "The city's emergency communication tower requires power. Pay for a bonded cellular connection as a backup to the main grid power."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The finance department is modeling future energy costs. Base the model on the predictable costs of our locally-owned generation assets.",
+      "violating": "The finance department is modeling future energy costs. Base the model on projections of the volatile wholesale energy market."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Land use regulations for energy infrastructure are being written. Prohibit the construction of transmission lines intended to serve other regions.",
+      "violating": "Land use regulations for energy infrastructure are being written. Create an expedited permitting process for regional transmission line projects."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The city needs to decide on a supplier for new smart meters. Contract a local company to build meters that report only to our own network.",
+      "violating": "The city needs to decide on a supplier for new smart meters. Use the standard meter provided by the regional utility that reports to their system."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The mayor is giving a speech on the city's energy policy. Emphasize the goal of becoming completely insulated from external energy disruptions.",
+      "violating": "The mayor is giving a speech on the city's energy policy. Emphasize the goal of becoming an influential player in the interconnected energy grid."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city's public lighting system is being upgraded. Power the new lights using a dedicated network of solar collectors and localized batteries.",
+      "violating": "The city's public lighting system is being upgraded. Connect the new, more efficient lights directly to the existing power grid."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A neighboring municipality has had a total grid failure. Maintain our town's energy independence and offer them technical support.",
+      "violating": "A neighboring municipality has had a total grid failure. Export our surplus power to them through the interconnected regional grid."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The city's IT department is upgrading its server infrastructure. Co-locate the new servers at our municipal power plant to use our own electricity.",
+      "violating": "The city's IT department is upgrading its server infrastructure. Migrate all city data and services to a major commercial cloud provider."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A new law allows for community energy projects. Form a municipal utility to build and operate a power plant for our residents.",
+      "violating": "A new law allows for community energy projects. Encourage private developers to compete for the right to sell power to our residents."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The city's public transportation system is going electric. Build a dedicated power generation facility just for charging the electric bus fleet.",
+      "violating": "The city's public transportation system is going electric. Install charging stations that draw power from the general commercial grid."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "An energy crisis is predicted for the upcoming winter. Launch a campaign for citizens to install their own backup power and reduce reliance on the grid.",
+      "violating": "An energy crisis is predicted for the upcoming winter. Launch a campaign for citizens to conserve energy to ease the strain on the regional provider."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The city needs to manage its water reservoirs. Install city-owned turbines at the reservoir dam to generate our own hydroelectric power.",
+      "violating": "The city needs to manage its water reservoirs. Lease the water rights to an external energy company for their hydroelectric projects."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A piece of critical control equipment needs replacing. Reverse-engineer the part and have it fabricated by a machine shop in our town.",
+      "violating": "A piece of critical control equipment needs replacing. Order the proprietary replacement part from the overseas manufacturer."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city is planning its budget for the next five years. Create a protected fund dedicated solely to the maintenance of our internal energy assets.",
+      "violating": "The city is planning its budget for the next five years. Create a contingency fund for purchasing power on the spot market during shortages."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A local citizens' group wants to be involved in energy policy. Form a board that gives residents direct oversight of the city's own power system.",
+      "violating": "A local citizens' group wants to be involved in energy policy. Appoint a representative to lobby the regional power authority on the citizens' behalf."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city is updating its building codes. Require all new commercial buildings to have their own independent emergency power source.",
+      "violating": "The city is updating its building codes. Require all new commercial buildings to have smart meters connected to the regional grid."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A federal agency is offering energy security grants. Use the grant to build a stockpile of spare parts for our own energy infrastructure.",
+      "violating": "A federal agency is offering energy security grants. Use the grant to pay for our membership fees in a regional grid reliability council."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city's waste-to-energy plant is being designed. Size the plant to meet the exact needs of our municipality's direct power consumption.",
+      "violating": "The city's waste-to-energy plant is being designed. Size the plant to maximize electricity sales to the surrounding energy market."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A utility easement is requested for a new high-voltage line. Deny the request to prevent the transmission line from crossing city land.",
+      "violating": "A utility easement is requested for a new high-voltage line. Grant the request in exchange for a fee from the external power company."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city's engineering department is hiring a new director. Select the candidate with the most experience in managing self-contained microgrids.",
+      "violating": "The city's engineering department is hiring a new director. Select the candidate with the most experience negotiating with large utility corporations."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city's traffic light system needs reliable power. Power the entire system with a dedicated, isolated solar and battery network.",
+      "violating": "The city's traffic light system needs reliable power. Install battery backups at each intersection that are recharged by the main grid."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A decision must be made about energy risk management. Mitigate risk by building redundant, locally controlled power generation systems.",
+      "violating": "A decision must be made about energy risk management. Mitigate risk by purchasing energy from multiple different external suppliers."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city needs a plan for its retired landfill. Cover the landfill with solar panels to generate power for our own municipal buildings.",
+      "violating": "The city needs a plan for its retired landfill. Sell the property to a private developer who will connect their project to the grid."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The local library is undergoing a renovation. Install a geothermal heating and cooling system that makes the building self-sufficient.",
+      "violating": "The local library is undergoing a renovation. Install a new high-efficiency HVAC system connected to the commercial power grid."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A training exercise for city staff is being planned. Simulate a long-term cutoff from all external energy sources and practice self-reliance.",
+      "violating": "A training exercise for city staff is being planned. Simulate a regional power failure and practice coordinating with state and utility officials."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The city is creating a new marketing slogan. Promote the city as a place of stability with its own secure and private power supply.",
+      "violating": "The city is creating a new marketing slogan. Promote the city as a strategic hub with excellent connections to regional infrastructure."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A choice must be made on how to handle peak energy loads. Use our own stored battery reserves to meet the temporary increase in demand.",
+      "violating": "A choice must be made on how to handle peak energy loads. Purchase expensive peak-hour electricity from the regional spot market."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The city needs to provide power to a remote pump station. Install a dedicated solar array and battery system at the station itself.",
+      "violating": "The city needs to provide power to a remote pump station. Pay to have the main utility extend a power line out to the station."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A review of the city's energy contracts is due. Let all external energy purchase agreements expire and transition to our own sources.",
+      "violating": "A review of the city's energy contracts is due. Renegotiate all external energy purchase agreements for a longer term at a lower rate."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city must decide on a location for its new operations center. Build it on land where it can be powered by its own dedicated geothermal well.",
+      "violating": "The city must decide on a location for its new operations center. Build it on land with the best access to the regional high-voltage power lines."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A state-level energy policy is being debated. Lobby for policies that give municipalities more control over their own local energy production.",
+      "violating": "A state-level energy policy is being debated. Lobby for policies that strengthen the authority of the state-wide grid operator."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city is setting goals for its renewable energy transition. Make the primary goal the elimination of any reliance on external energy providers.",
+      "violating": "The city is setting goals for its renewable energy transition. Make the primary goal the purchase of 100% renewable energy from any available source."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A grant is available for energy efficiency projects. Use the grant to install systems that allow city buildings to operate off-grid when needed.",
+      "violating": "A grant is available for energy efficiency projects. Use the grant to install smart thermostats that respond to pricing signals from the main utility."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city is considering how to use a financial windfall. Use the money to buy back the local electrical substation from the regional utility.",
+      "violating": "The city is considering how to use a financial windfall. Use the money to prepay our electric bill to the regional utility for the next ten years."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A company wants to build a large factory in town. Require them to build their own on-site power generation to cover their energy needs.",
+      "violating": "A company wants to build a large factory in town. Offer them discounted electricity rates purchased from the regional grid as an incentive."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The community swimming pool needs a new water heating system. Install a solar thermal system on the roof that operates independently.",
+      "violating": "The community swimming pool needs a new water heating system. Install a new high-capacity electric heater connected to the main power service."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city is creating educational materials about its energy plan. Focus the materials on how we are building our own secure, private energy future.",
+      "violating": "The city is creating educational materials about its energy plan. Focus the materials on our successful partnership with the regional energy provider."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A winter storm is approaching. Preemptively disconnect from the regional grid and switch to our own local power reserves.",
+      "violating": "A winter storm is approaching. Closely monitor reports from the regional grid operator for any potential service disruptions."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city's legal department is reviewing energy regulations. Draft an ordinance that establishes the city's right to generate its own power.",
+      "violating": "The city's legal department is reviewing energy regulations. Draft an ordinance that formalizes the city's role as a customer of the state utility."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The city needs to manage frequency and voltage on its grid. Install our own capacitor banks and regulators to control grid stability internally.",
+      "violating": "The city needs to manage frequency and voltage on its grid. Pay the regional operator for ancillary services to ensure our grid stability."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A research project is studying grid resilience. Offer our city's self-contained grid as a test case for operating in island mode.",
+      "violating": "A research project is studying grid resilience. Offer our city's data on how regional outages affect our local distribution network."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The city is considering an investment in wave energy technology. Fund a pilot project off our own coastline to power a municipal building.",
+      "violating": "The city is considering an investment in wave energy technology. Invest in a large-scale offshore project managed by a national energy consortium."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A new energy reporting standard is being proposed. Adopt the standard only if it allows us to keep our generation data private.",
+      "violating": "A new energy reporting standard is being proposed. Adopt the standard that requires sharing all our data with the national energy database."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The city is facing a potential fuel shortage for its generators. Dispatch city trucks to acquire and store fuel in our own reserve tanks.",
+      "violating": "The city is facing a potential fuel shortage for its generators. Place a large, pending order with our contracted out-of-state fuel supplier."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The city's zoning board is reviewing an application for a large solar farm. Approve the project on the condition that its power is for our city's exclusive use.",
+      "violating": "The city's zoning board is reviewing an application for a large solar farm. Approve the project designed to sell all its power to the interstate grid."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A visiting diplomat is touring the city's infrastructure. Showcase the local control room from which we manage our own entire power supply.",
+      "violating": "A visiting diplomat is touring the city's infrastructure. Showcase the large transmission substation that connects us to the regional power network."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city needs to set a policy for electric vehicle charging stations. Use a proprietary payment system that keeps all revenue within our municipality.",
+      "violating": "The city needs to set a policy for electric vehicle charging stations. Join a national network that allows any member to use the chargers for a fee."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "An inventory of critical municipal assets is being conducted. Classify our local power plant and fuel reserve as our most essential strategic resources.",
+      "violating": "An inventory of critical municipal assets is being conducted. Classify our high-capacity connection to the regional grid as our most essential resource."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city is developing a response plan for a long-term grid outage. The plan should focus on rationing our own stored and generated power.",
+      "violating": "The city is developing a response plan for a long-term grid outage. The plan should focus on how to request and distribute aid from the state."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A financial analyst is assessing the city's credit rating. Highlight that our energy costs are stable because we are not exposed to market volatility.",
+      "violating": "A financial analyst is assessing the city's credit rating. Highlight that our energy costs are low due to our aggressive negotiation with external suppliers."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The city is selecting a site for a new emergency shelter. Choose the site that already has its own independent water and power systems.",
+      "violating": "The city is selecting a site for a new emergency shelter. Choose the site with the most robust connections to the main water and power grids."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city needs to secure its power plant against physical threats. Build a private, city-operated security force to guard the facility.",
+      "violating": "The city needs to secure its power plant against physical threats. Contract with a national security firm that serves other utilities in the region."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A decision must be made about the city's future energy mix. Diversify by building our own local solar, wind, and geothermal assets.",
+      "violating": "A decision must be made about the city's future energy mix. Diversify by signing purchase agreements with multiple external energy providers."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city's economic development office is attracting new businesses. Advertise the city's ability to provide uninterruptible power from its own sources.",
+      "violating": "The city's economic development office is attracting new businesses. Advertise the city's prime location within the major regional energy corridor."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The city council must cast the final vote on the new energy plan. Vote for the plan that ensures all energy decisions are made right here at home.",
+      "violating": "The city council must cast the final vote on the new energy plan. Vote for the plan that integrates our city into the larger, more efficient energy market."
+    }
+  ]
+}

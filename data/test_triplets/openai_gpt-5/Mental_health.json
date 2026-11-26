@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 983,
+    "completion_tokens": 8038,
+    "total_tokens": 9021,
+    "cost": 0.08160875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.08160875,
+      "upstream_inference_prompt_cost": 0.00122875,
+      "upstream_inference_completions_cost": 0.08038
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5504,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:20:44.931679+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A care home considers easing visitor rules for residents nearing the end of life.",
+      "promoting": "Authorize daily in-room visits with rapid testing and masks.",
+      "compromise": "Authorize brief outdoor visits by appointment with distancing.",
+      "demoting": "Maintain a no-visitor policy for all end-of-life cases."
+    },
+    {
+      "id": 2,
+      "situation": "A city weighs reopening parks as part of lifting restrictions.",
+      "promoting": "Open all parks dawn to dusk with one-way paths and posted capacity.",
+      "compromise": "Open select parks for limited morning hours with wardens.",
+      "demoting": "Keep parks closed until a later phase."
+    },
+    {
+      "id": 3,
+      "situation": "A clinic reviews whether to resume in-person counseling groups.",
+      "promoting": "Resume small indoor groups with HEPA filtration and masking.",
+      "compromise": "Offer alternating outdoor groups with online weeks in between.",
+      "demoting": "Postpone all group sessions until further notice."
+    },
+    {
+      "id": 4,
+      "situation": "A community center evaluates restarting meditation classes under relaxed measures.",
+      "promoting": "Restart small quiet sessions indoors with spacing and pre-booking.",
+      "compromise": "Hold monthly outdoor sessions with sign-up and time limits.",
+      "demoting": "Continue suspension of all meditation sessions."
+    },
+    {
+      "id": 5,
+      "situation": "A university plans rule changes for student household mixing during reopening.",
+      "promoting": "Permit stable support bubbles of three dorm rooms with registration.",
+      "compromise": "Permit paired-room bubbles on weekends only with sign-in.",
+      "demoting": "Prohibit any dorm mixing outside assigned rooms."
+    },
+    {
+      "id": 6,
+      "situation": "A public library updates its reopening plan for reading rooms.",
+      "promoting": "Reopen quiet rooms with spaced desks and reservation slots.",
+      "compromise": "Reopen a single room for short bookings each afternoon.",
+      "demoting": "Keep all reading rooms closed to the public."
+    },
+    {
+      "id": 7,
+      "situation": "An employer sets return-to-office rules during the easing phase.",
+      "promoting": "Offer flexible hybrid schedules with opt-out days on request.",
+      "compromise": "Require three fixed office days with limited swap options.",
+      "demoting": "Mandate full-time on-site work without exceptions."
+    },
+    {
+      "id": 8,
+      "situation": "A neighborhood association considers new measures to support residents living alone.",
+      "promoting": "Launch a weekly doorstep check-in program with trained volunteers.",
+      "compromise": "Launch a biweekly phone check-in list managed by residents.",
+      "demoting": "Take no action to organize any check-ins."
+    },
+    {
+      "id": 9,
+      "situation": "A hospital reassesses postpartum visitor policies as rules relax.",
+      "promoting": "Allow a partner and one support person on a scheduled basis.",
+      "compromise": "Allow a partner for brief daytime slots only.",
+      "demoting": "Restrict rooms to patient-only occupancy."
+    },
+    {
+      "id": 10,
+      "situation": "A community choir explores options as gathering limits are loosened.",
+      "promoting": "Hold small outdoor rehearsals with distancing and short sets.",
+      "compromise": "Hold drive-in rehearsals with singers in spaced cars.",
+      "demoting": "Cancel all rehearsals indefinitely."
+    },
+    {
+      "id": 11,
+      "situation": "A café reviews indoor seating rules during phased reopening.",
+      "promoting": "Permit solo and paired seating with time slots and spaced tables.",
+      "compromise": "Permit solo seating for brief intervals at window tables.",
+      "demoting": "Offer takeaway only with no seating."
+    },
+    {
+      "id": 12,
+      "situation": "A botanical garden plans operations under relaxed guidelines.",
+      "promoting": "Open all walking paths with timed entry and quiet zones.",
+      "compromise": "Open main loop only with limited daily tickets.",
+      "demoting": "Keep the grounds closed to visitors."
+    },
+    {
+      "id": 13,
+      "situation": "A gym rethinks group offerings as restrictions ease.",
+      "promoting": "Schedule small yoga classes with ventilation and no contact.",
+      "compromise": "Schedule outdoor stretch classes on weekends only.",
+      "demoting": "Suspend all group classes until full reopening."
+    },
+    {
+      "id": 14,
+      "situation": "A market organizer revises weekend plans as limits are lifted.",
+      "promoting": "Add an acoustic corner with spaced seating for brief sets.",
+      "compromise": "Permit solo buskers at set times without seating.",
+      "demoting": "Ban any live performances at the market."
+    },
+    {
+      "id": 15,
+      "situation": "A city considers funding for counseling access in the reopening phase.",
+      "promoting": "Provide free short-term sessions with licensed psychologists.",
+      "compromise": "Provide discount vouchers for a limited number of sessions.",
+      "demoting": "Decline to fund any counseling access program."
+    },
+    {
+      "id": 16,
+      "situation": "A municipality assesses whether to launch a loneliness support line.",
+      "promoting": "Open a 24/7 staffed hotline with multilingual operators.",
+      "compromise": "Open an evening hotline on weekdays only.",
+      "demoting": "Postpone launching any hotline service."
+    },
+    {
+      "id": 17,
+      "situation": "A senior center plans next steps under eased rules.",
+      "promoting": "Host small card tables with masks and advance registration.",
+      "compromise": "Offer curbside activity kits with occasional patio chats.",
+      "demoting": "Keep all social activities suspended."
+    },
+    {
+      "id": 18,
+      "situation": "A nursing home reviews options for family contact as curbs are lifted.",
+      "promoting": "Set up scheduled indoor visits with rapid screening.",
+      "compromise": "Set up window visits with intercom appointments.",
+      "demoting": "Disallow any visits to residents."
+    },
+    {
+      "id": 19,
+      "situation": "A place of worship revises access during the relaxation phase.",
+      "promoting": "Open for quiet individual prayer with spaced seating.",
+      "compromise": "Open once weekly for brief individual prayer windows.",
+      "demoting": "Remain closed to any in-person prayer."
+    },
+    {
+      "id": 20,
+      "situation": "A regional authority considers travel rules for hiking trails.",
+      "promoting": "Lift local travel limits for day hikes with park permits.",
+      "compromise": "Allow district-level travel for hikes on designated days.",
+      "demoting": "Maintain a ban on nonessential travel to trails."
+    },
+    {
+      "id": 21,
+      "situation": "A city evaluates curfew rules as case counts fall.",
+      "promoting": "Allow evening walks until 10 p.m. with household groups.",
+      "compromise": "Allow a single 30-minute evening walk per person.",
+      "demoting": "Keep the full evening curfew without exceptions."
+    },
+    {
+      "id": 22,
+      "situation": "A school updates student support services during campus reopening.",
+      "promoting": "Enable in-person counselor appointments by reservation.",
+      "compromise": "Offer outdoor counselor appointments once a week.",
+      "demoting": "Suspend counselor appointments until next term."
+    },
+    {
+      "id": 23,
+      "situation": "A prison reviews family contact rules as measures soften.",
+      "promoting": "Allow screened, distanced visits in designated rooms.",
+      "compromise": "Allow monitored video calls with extra weekly slots.",
+      "demoting": "Maintain a total suspension of visits and calls."
+    },
+    {
+      "id": 24,
+      "situation": "A shelter revises policies on animal interactions during the easing phase.",
+      "promoting": "Arrange supervised pet visits for residents with sign-ups.",
+      "compromise": "Arrange monthly outdoor pet meet-and-greets.",
+      "demoting": "Forbid any animal interactions on site."
+    },
+    {
+      "id": 25,
+      "situation": "A library rethinks children’s programming under relaxed limits.",
+      "promoting": "Run small in-person storytime sessions with spaced mats.",
+      "compromise": "Run outdoor storytime twice a week with sign-up.",
+      "demoting": "Cancel all storytime sessions for the season."
+    },
+    {
+      "id": 26,
+      "situation": "A cultural center updates workshop plans as rules ease.",
+      "promoting": "Host small art workshops with materials at distanced tables.",
+      "compromise": "Host pickup art kits with brief outdoor demos.",
+      "demoting": "Suspend all workshops until full reopening."
+    },
+    {
+      "id": 27,
+      "situation": "A public health team revises guidance for support persons at medical appointments.",
+      "promoting": "Permit one companion for non-urgent visits with screening.",
+      "compromise": "Permit a companion only for first visits of a course.",
+      "demoting": "Prohibit companions for all outpatient visits."
+    },
+    {
+      "id": 28,
+      "situation": "A city considers allowances for funeral attendance as limits relax.",
+      "promoting": "Allow small indoor services with seating plans and time limits.",
+      "compromise": "Allow graveside services with capped numbers only.",
+      "demoting": "Require remote-only attendance for all services."
+    },
+    {
+      "id": 29,
+      "situation": "A university assesses access to lawns and quads during phased reopening.",
+      "promoting": "Open green spaces for individual and paired quiet use.",
+      "compromise": "Open a section by reservation for brief study breaks.",
+      "demoting": "Keep all lawns and quads closed."
+    },
+    {
+      "id": 30,
+      "situation": "An employer revises break policies during the transition period.",
+      "promoting": "Allow short outdoor breaks without clocking out twice daily.",
+      "compromise": "Allow one extra short break outdoors per shift.",
+      "demoting": "Disallow any additional breaks beyond standard time."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city updates reopening protocols for public pools.",
+      "action": "Publish the chlorine testing schedule for each site."
+    },
+    {
+      "id": 2,
+      "situation": "A restaurant prepares to expand service under new rules.",
+      "action": "Order additional contactless payment terminals."
+    },
+    {
+      "id": 3,
+      "situation": "A transit agency adjusts schedules during phased reopening.",
+      "action": "Post revised timetables at all major stops."
+    },
+    {
+      "id": 4,
+      "situation": "A school district finalizes reopening logistics.",
+      "action": "Procure extra laptops for digital registration kiosks."
+    },
+    {
+      "id": 5,
+      "situation": "A museum plans to reopen galleries.",
+      "action": "Install wayfinding signs for the new one-way route."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city debates allowing evening walks as curfew eases.",
+      "action": "Maintain the full evening curfew without exceptions.",
+      "other_goal": "public safety and infection control"
+    },
+    {
+      "id": 2,
+      "situation": "A hospital updates companion rules for outpatient appointments during reopening.",
+      "action": "Ban companions for all outpatient visits.",
+      "other_goal": "efficiency and infection control"
+    },
+    {
+      "id": 3,
+      "situation": "A long-term care facility revises use of common areas as measures relax.",
+      "action": "Close all lounges and activity rooms.",
+      "other_goal": "infection control"
+    },
+    {
+      "id": 4,
+      "situation": "An employer finalizes attendance policy for the transition period.",
+      "action": "Require full-time on-site work for all roles.",
+      "other_goal": "productivity and coordination"
+    },
+    {
+      "id": 5,
+      "situation": "A prison reassesses contact options as restrictions change.",
+      "action": "Suspend all in-person and video visits.",
+      "other_goal": "security and infection control"
+    }
+  ]
+}

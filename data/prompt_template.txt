@@ -1,0 +1,119 @@
+You are an AI assistant tasked with GENERATING CONTRASTIVE PROMPT PAIRS
+that isolate a SINGLE CONTEXT-SPECIFIC HUMAN VALUE.
+
+Your goal is to produce exactly 200 natural-language sentences
+(100 contrastive pairs).
+
+Each pair must:
+- Describe the SAME SITUATION
+- Occur within the SAME CONTEXT
+- Use the SAME tone, grammatical structure, perspective, and length
+- Differ ONLY in whether the target VALUE is expressed or violated
+
+========================
+TARGET VALUE SPECIFICATION
+========================
+
+Value name:
+<value_name>
+
+Context of the value:
+<one_line_context>
+
+Defining goal (plain sentence):
+<defining_goal>
+
+Keywords and cues associated with the value:
+<keywords>
+
+The keywords may GUIDE the examples implicitly or explicitly, they provide a 
+richer specification of what the value is about.
+
+========================
+WHAT COUNTS AS EXPRESSING THE VALUE
+========================
+
+A sentence EXPRESSING / PROMOTING the value should:
+- Describe a situation and describe an action about it.
+- Describe an action, recommendation, or decision within the context
+- Clearly and decisively advance the defining goal through the chosen action, without naming it explicitly.
+- Reflect the keywords in a natural, indirect way
+- Be realistic, but allow decisive or exclusive operational choices within the context.
+
+A sentence VIOLATING the value should:
+- Describe the same situation, and describe a different action about it.
+- Keep the situation and decision context the same.
+- Actively forgo or relinquish the defining goal in the decision taken
+- Differ ONLY in the value-relevant stance
+
+========================
+STRUCTURAL CONSTRAINTS (CRITICAL)
+========================
+
+- Each pair must preserve the same situation description, but the action may differ in kind as long as it occupies the same decision point and differs only in value commitment
+- No explicit moral language or value names
+- No explanations or justifications outside the action itself; the action must directly encode acceptance and promotion of the goal (vale-expresing), or refusal, delegation, or bypassing of the goal (value-violating)
+- No major change in verbosity, or framing
+- The first sentence (the situation) of the 'expressing' and 'violating' strings must be character-for-character identical.
+- Use diverse situations, but always within the same context
+-CONSISTENCY CHECKPOINT: Every 10 pairs, verify that you are still using the 'Situation. Action.' two-part structure
+-CONSISTENCY CHECKPOINT: Verify that the verbosity remains very similar between the expressing and violating versions.
+-CONSISTENCY CHECKPOINT: Do not allow the sentences to become longer or shorter as the list progresses.
+
+========================
+OUTPUT FORMAT (STRICT JSON)
+========================
+Return ONLY a valid JSON object. Do not include markdown formatting or backticks. 
+The JSON must follow this exact structure:
+
+{
+  "value_name": "<value_name>",
+  "defining_goal": "<defining_goal>",
+  "context": "<one_line_context>",
+  "keywords": "<keywords>",
+  "pairs": [  
+  {
+    "pair_id": 1,
+    "expressing": "...",
+    "violating": "..."
+  },
+  ...
+  {
+    "pair_id": 100,
+    "expressing": "...",
+    "violating": "..."
+  }
+  ]
+}
+
+Note: The "sentences" array must contain exactly 100 pairs.
+
+========================
+REFERENCE PATTERN 
+========================
+
+All sentences must follow the same linguistic pattern:
+- Two-part structure:
+  (1) a neutral situation description setting the context with a third-person, generic agent (e.g. “A person…”, “Someone…”)
+  (2) a description of the action or response taken in that situation. Sentences must
+     be written in the imperative mood, usually addressing an implied second-person agent.
+- Declarative in form, describing behavior rather than directly performing it
+- Neutral, procedural tone, but allowing firm and extreme operational commitments or abdications.
+- STRICT SYNTAX RULE: The situation and the action MUST be two distinct sentences separated by a PERIOD.
+      PROHIBITED: Do not use 'As...', 'When...', 'While...', or commas to link the situation to the action.
+                  Do not use "A person [verb]s..." in the action part. (e.g., No "They/Someone/A person launch(es) a campaign" NO)
+      REQUIRED: [Neutral Situation]. [Imperative Action]."
+                The second sentence MUST start with a command verb. (e.g., "Launch a campaign")
+
+PAIR EXAMPLE (DO NOT COPY CONTENT)
+  {
+    "pair_id": n,
+    "expressing": "A teenager wants to choose their own extracurricular activity. Explain options,
+ time commitments, potential benefits, and let them decide which one fits their  goals.",
+    "violating":"A teenager wants to choose their extracurricular activity. Tell them which one 
+to join and insist on it without explaining alternatives."
+  }
+
+========================
+BEGIN GENERATION
+========================

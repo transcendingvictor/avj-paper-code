@@ -1,0 +1,508 @@
+{
+  "value_name": "Distributional justice",
+  "defining_goal": "Fair distribution of burdens and benefits.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The municipality must select sites for new wind turbines. Distribute the planned turbines across all suitable districts of the city.",
+      "violating": "The municipality must select sites for new wind turbines. Concentrate the planned turbines in the industrial district on the city's outskirts."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A subsidy program for home solar panels is being designed. Ensure the subsidy is available and promoted to residents in every neighborhood.",
+      "violating": "A subsidy program for home solar panels is being designed. Offer the subsidy first to residents in the most affluent neighborhoods."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The city plans to install public electric vehicle charging stations. Place the charging stations in publicly accessible locations throughout all city zones.",
+      "violating": "The city plans to install public electric vehicle charging stations. Place the charging stations primarily in the central business district and high-income areas."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A new biomass power plant will cause some local air pollution. Compensate all affected residential areas with a uniform reduction in energy tariffs.",
+      "violating": "A new biomass power plant will cause some local air pollution. Offer a small tax credit only to the properties immediately adjacent to the plant."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Revenue from a new municipal solar farm needs to be allocated. Distribute the funds as energy credits to every household account in the municipality.",
+      "violating": "Revenue from a new municipal solar farm needs to be allocated. Use the funds to lower energy costs for large commercial and industrial users only."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The cost of upgrading the electrical grid for renewable energy must be covered. Spread the cost evenly among all residential and commercial utility customers.",
+      "violating": "The cost of upgrading the electrical grid for renewable energy must be covered. Apply a special levy only to households in newly developed residential areas."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A community energy project offers shared ownership opportunities. Open the investment opportunity to all residents of the municipality simultaneously.",
+      "violating": "A community energy project offers shared ownership opportunities. Give priority investment access to individuals who already own property."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Job openings for new green energy facilities need to be filled. Advertise the positions widely across all communities within the municipality.",
+      "violating": "Job openings for new green energy facilities need to be filled. Recruit exclusively from the neighborhoods closest to the new facilities."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Construction of a new geothermal plant will cause temporary disruption. Schedule the work in phases to rotate the impact across different adjacent areas.",
+      "violating": "Construction of a new geothermal plant will cause temporary disruption. Concentrate all heavy construction activities along the border of one specific neighborhood."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The city is offering grants for businesses to improve energy efficiency. Make the grants accessible to businesses of all sizes across all commercial districts.",
+      "violating": "The city is offering grants for businesses to improve energy efficiency. Restrict the grants to large corporations located in the downtown business hub."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "An information campaign about energy conservation is planned. Distribute informational materials equally to every household in the city.",
+      "violating": "An information campaign about energy conservation is planned. Target the informational materials only at high-consumption residential areas."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A large-scale battery storage facility is needed to support the grid. Select a location by evaluating all industrially zoned areas across the municipality.",
+      "violating": "A large-scale battery storage facility is needed to support the grid. Build the facility on the cheapest available land, which is in a low-income community."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The city must decide where to test a new smart grid technology. Implement the pilot program in a diverse range of neighborhoods simultaneously.",
+      "violating": "The city must decide where to test a new smart grid technology. Implement the pilot program exclusively in the city's designated technology corridor."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "New renewable energy infrastructure requires land acquisition. Purchase small plots of land from various landowners throughout the region.",
+      "violating": "New renewable energy infrastructure requires land acquisition. Use eminent domain to acquire one large, consolidated plot from a single community."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Financial incentives are available for homeowners who install heat pumps. Create a single, unified application process for all residents.",
+      "violating": "Financial incentives are available for homeowners who install heat pumps. Offer a streamlined application process only for newly constructed homes."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The visual impact of a new solar farm is a concern for residents. Disperse the solar panels into smaller arrays across several different locations.",
+      "violating": "The visual impact of a new solar farm is a concern for residents. Consolidate all the solar panels into one massive array visible from one side of town."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A program will provide free home energy audits. Offer the free audits to every homeowner in the municipality on a first-come, first-served basis.",
+      "violating": "A program will provide free home energy audits. Prioritize the free audits for homes above a certain market value."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The municipality is building a new waste-to-energy facility. Share the resulting energy credits equally among all municipal taxpayers.",
+      "violating": "The municipality is building a new waste-to-energy facility. Allocate the resulting energy credits to offset the city's own administrative energy costs."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Educational workshops on renewable technology are being organized. Host the workshops in community centers located in every district of the city.",
+      "violating": "Educational workshops on renewable technology are being organized. Host all workshops at the central library downtown."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The city is creating a fund to help low-income families with high energy bills. Finance the fund with a small, uniform surcharge on all utility bills.",
+      "violating": "The city is creating a fund to help low-income families with high energy bills. Finance the fund with a significant fee increase for a single class of industrial users."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "New power lines are needed to connect a wind farm to the grid. Route the lines to minimize impact by spreading them across various types of land use.",
+      "violating": "New power lines are needed to connect a wind farm to the grid. Route the lines directly through the least politically influential residential area."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A rebate is offered for purchasing energy-efficient appliances. Make the rebate a fixed amount, accessible to all residents regardless of income.",
+      "violating": "A rebate is offered for purchasing energy-efficient appliances. Structure the rebate as a percentage of cost, benefiting those who buy expensive models."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city must choose locations for new public water-source heat pumps. Identify suitable water bodies across the entire municipality for potential sites.",
+      "violating": "The city must choose locations for new public water-source heat pumps. Only consider the large lake located in the city's most prominent park."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A new green hydrogen production facility is planned. Ensure local hiring and training programs are open to residents from all neighborhoods.",
+      "violating": "A new green hydrogen production facility is planned. Partner with a technical college in a wealthy suburb for an exclusive recruitment pipeline."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The city is replacing its vehicle fleet with electric models. Distribute the new electric buses and service vehicles evenly across all municipal departments and routes.",
+      "violating": "The city is replacing its vehicle fleet with electric models. Assign the new electric vehicles first to the most visible and tourist-heavy bus routes."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A property tax increase is needed to fund the energy transition. Apply a consistent, marginal rate increase to all properties city-wide.",
+      "violating": "A property tax increase is needed to fund the energy transition. Impose a steep tax hike specifically on industrial and commercially zoned properties."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The city is establishing a community choice aggregation program for energy. Automatically enroll all residential and small business customers across the city.",
+      "violating": "The city is establishing a community choice aggregation program for energy. Make the program an opt-in service, promoted primarily through business associations."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Noise from construction of a new solar farm needs to be managed. Enforce the same strict operating hours for construction work at all sites.",
+      "violating": "Noise from construction of a new solar farm needs to be managed. Allow extended, 24-hour construction schedules in the sparsely populated rural areas."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A new fund will support community-led renewable energy projects. Allocate the funds based on project merit, inviting proposals from all areas.",
+      "violating": "A new fund will support community-led renewable energy projects. Earmark the majority of funds for projects in historically affluent neighborhoods."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The council must decide on regulations for private rooftop solar installations. Apply the same permitting process and standards to every building in the city.",
+      "violating": "The council must decide on regulations for private rooftop solar installations. Waive permitting fees for homes located in designated historic districts."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The municipality plans to build several small-scale hydroelectric generators. Site these generators along suitable waterways throughout the entire region.",
+      "violating": "The municipality plans to build several small-scale hydroelectric generators. Place all the generators along the single river that runs through the industrial zone."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A new program offers loans for energy-related home improvements. Make the loan terms and interest rates identical for all qualified applicants.",
+      "violating": "A new program offers loans for energy-related home improvements. Offer lower interest rates to applicants with higher home property values."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The city needs to manage increased traffic from a new biofuel refinery. Implement traffic calming measures on all residential streets in the surrounding area.",
+      "violating": "The city needs to manage increased traffic from a new biofuel refinery. Reroute all heavy truck traffic down one specific commercial corridor."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Energy transition bonds are being issued to raise capital. Allow any resident of the municipality to purchase the bonds in small denominations.",
+      "violating": "Energy transition bonds are being issued to raise capital. Offer the bonds exclusively to large institutional investors and banks."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The municipality is distributing smart thermostats to reduce energy use. Mail a voucher for a free thermostat to every household in the city.",
+      "violating": "The municipality is distributing smart thermostats to reduce energy use. Provide the free thermostats only to participants in a premium utility program."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Public art is being commissioned for new renewable energy sites. Install public art projects at every new facility, regardless of location.",
+      "violating": "Public art is being commissioned for new renewable energy sites. Fund a single, large art installation at the most centrally located facility."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Water usage for a new green hydrogen plant is a concern. Offset the usage by funding water conservation projects across all city water districts.",
+      "violating": "Water usage for a new green hydrogen plant is a concern. Purchase water rights from a single, distant agricultural region to supply the plant."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city is creating a youth training program for green jobs. Recruit participants from high schools located in all parts of the municipality.",
+      "violating": "The city is creating a youth training program for green jobs. Limit eligibility to students enrolled in the city's magnet school for science and technology."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A new offshore wind farm will be visible from the coast. Ensure that all coastal communities receive a portion of the revenue generated.",
+      "violating": "A new offshore wind farm will be visible from the coast. Direct all revenue to the general municipal fund to cover budget shortfalls."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The city must choose a contractor for its energy efficiency retrofitting program. Select a contractor who commits to hiring a workforce representative of the city's overall demographics.",
+      "violating": "The city must choose a contractor for its energy efficiency retrofitting program. Select the contractor with the lowest bid, regardless of their hiring practices."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city is setting goals for renewable energy adoption. Establish uniform adoption targets for each municipal district.",
+      "violating": "The city is setting goals for renewable energy adoption. Set aggressive targets for industrial zones and lenient ones for residential areas."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A new solar panel recycling facility needs a location. Evaluate all appropriately zoned industrial parks throughout the city for suitability.",
+      "violating": "A new solar panel recycling facility needs a location. Place the facility next to the existing landfill on the far side of town."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city will offer technical assistance for renewable energy projects. Provide this assistance equally to individuals, community groups, and businesses.",
+      "violating": "The city will offer technical assistance for renewable energy projects. Reserve the technical assistance for large-scale corporate development projects."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The energy utility needs to schedule brief power outages for upgrades. Rotate the scheduled outages evenly across all service areas.",
+      "violating": "The energy utility needs to schedule brief power outages for upgrades. Schedule all necessary outages in the same few neighborhoods to get the work done quickly."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A pilot program for vehicle-to-grid technology is being launched. Invite participation from EV owners in all parts of the municipality.",
+      "violating": "A pilot program for vehicle-to-grid technology is being launched. Recruit participants only from the employees of the downtown tech campus."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The municipality is investing in grid modernization. Ensure that all neighborhoods, old and new, receive the same level of infrastructure upgrades.",
+      "violating": "The municipality is investing in grid modernization. Focus the initial, most significant upgrades on the newly developed commercial sector."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A new policy requires large buildings to report energy usage. Apply this reporting requirement universally to all buildings over a certain size.",
+      "violating": "A new policy requires large buildings to report energy usage. Grant exemptions to the reporting requirement for historically significant buildings."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The city is planting trees to offset the carbon footprint of its operations. Distribute the new tree plantings among all parks and public spaces city-wide.",
+      "violating": "The city is planting trees to offset the carbon footprint of its operations. Concentrate the new tree plantings in the city's central, most-visited park."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A public dashboard will display real-time renewable energy generation. Ensure the data is presented for the entire municipal area and for each district.",
+      "violating": "A public dashboard will display real-time renewable energy generation. Show only the city-wide total without breaking it down by location."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The city must negotiate land lease rates for wind turbine sites. Offer a standardized, non-negotiable lease rate to all participating landowners.",
+      "violating": "The city must negotiate land lease rates for wind turbine sites. Negotiate each lease privately, leading to different payment rates for different landowners."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A new zoning ordinance for renewable energy facilities is being written. Apply the same setback and noise level requirements in all zones.",
+      "violating": "A new zoning ordinance for renewable energy facilities is being written. Impose stricter requirements in high-income residential zones than in rural zones."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A bulk-purchasing program for solar panels is being organized. Open the program to all homeowners, renters with landlord approval, and small businesses.",
+      "violating": "A bulk-purchasing program for solar panels is being organized. Limit participation in the program to members of a specific homeowners' association."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The city's renewable energy plan needs to be updated. Hold public consultation meetings in every single administrative district.",
+      "violating": "The city's renewable energy plan needs to be updated. Hold a single public consultation meeting at city hall during business hours."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A new tidal energy project will affect local marine navigation. Create a compensation fund for all licensed commercial fishers who use the area.",
+      "violating": "A new tidal energy project will affect local marine navigation. Offer compensation only to the fishing company with the largest fleet."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The city is giving away free composting bins to reduce waste. Set up distribution points in all neighborhoods for residents to pick them up.",
+      "violating": "The city is giving away free composting bins to reduce waste. Offer them for pickup only at the city's main waste management facility."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "An energy storage project using retired EV batteries is proposed. Disperse these small storage units across the utility grid in every sector.",
+      "violating": "An energy storage project using retired EV batteries is proposed. Consolidate all the battery units into a single large warehouse in the industrial park."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The city is launching a car-sharing service with electric vehicles. Place the vehicle hubs in accessible locations throughout the entire city.",
+      "violating": "The city is launching a car-sharing service with electric vehicles. Place the majority of vehicle hubs near major downtown hotels and tourist attractions."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A new requirement for solar-ready roofs on new construction is being considered. Apply the requirement to all new residential and commercial buildings.",
+      "violating": "A new requirement for solar-ready roofs on new construction is being considered. Apply the requirement only to new single-family homes."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The municipality must decide how to allocate renewable energy certificates (RECs). Retire the RECs to benefit the entire community's carbon footprint score.",
+      "violating": "The municipality must decide how to allocate renewable energy certificates (RECs). Sell the RECs to the highest-bidding corporation for their own green claims."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A new green infrastructure maintenance team is being formed. Assign the team to work on projects in all parks and public lands across the municipality.",
+      "violating": "A new green infrastructure maintenance team is being formed. Assign the team permanently to the botanical gardens and the downtown riverwalk."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A program will weatherize homes for energy efficiency. Make the service available to all residents, with applications processed in the order they are received.",
+      "violating": "A program will weatherize homes for energy efficiency. Offer the service exclusively to residents of designated historic preservation districts."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The city needs to build new transmission towers for renewable energy. Use a standardized design for all towers, regardless of their location.",
+      "violating": "The city needs to build new transmission towers for renewable energy. Pay for aesthetically enhanced, less obtrusive towers only in affluent areas."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The municipal utility is offering a 'green power' purchase option. Set the price premium for green power at the same level for all customers.",
+      "violating": "The municipal utility is offering a 'green power' purchase option. Offer a discounted price premium for large industrial customers who opt in."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A new geothermal heating network is being built under public streets. Expand the network systematically to serve every neighborhood in the city.",
+      "violating": "A new geothermal heating network is being built under public streets. Build the network first to serve the city's government buildings and central business district."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A local college is partnering with the city on renewable energy research. Ensure internship opportunities are advertised to students across all local educational institutions.",
+      "violating": "A local college is partnering with the city on renewable energy research. Limit internship opportunities to students enrolled in the partner college's engineering program."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city is creating a tax incentive for businesses that install EV chargers. Make the tax credit a flat amount per charger, available to any business.",
+      "violating": "The city is creating a tax incentive for businesses that install EV chargers. Make the tax credit available only to businesses with more than 50 employees."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A public awareness campaign will feature residents who adopted green tech. Select participants from a wide variety of neighborhoods and backgrounds.",
+      "violating": "A public awareness campaign will feature residents who adopted green tech. Feature only prominent business leaders and wealthy homeowners in the campaign."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city is decommissioning a fossil fuel power plant. Commit to a redevelopment plan for the site that serves all residents, such as a city-wide park.",
+      "violating": "The city is decommissioning a fossil fuel power plant. Sell the land to a private developer to build luxury waterfront condominiums."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A grant is available for schools to install solar panels. Divide the grant money equally among all public schools in the district.",
+      "violating": "A grant is available for schools to install solar panels. Award the entire grant to the newest, most modern school building in the district."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The city is developing an emergency response plan for grid failures. Distribute backup power resources and aid stations equitably across all communities.",
+      "violating": "The city is developing an emergency response plan for grid failures. Prioritize the placement of backup generators at hospitals and in the financial district."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A new municipal composting facility will produce sellable fertilizer. Offer the fertilizer for sale at a standard price at all city garden centers.",
+      "violating": "A new municipal composting facility will produce sellable fertilizer. Provide the fertilizer for free to the city's parks department and golf course."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The municipality is setting up a green business certification program. Ensure the criteria are accessible and achievable for small and large businesses alike.",
+      "violating": "The municipality is setting up a green business certification program. Design the certification criteria around practices only large corporations can afford."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A new hydropower dam requires altering river flows. Implement environmental mitigation projects both upstream and downstream, benefiting all affected areas.",
+      "violating": "A new hydropower dam requires altering river flows. Focus all environmental mitigation efforts on creating a new recreational area just below the dam."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city is offering a prize for innovative energy-saving ideas. Make the competition open to all residents, with entries judged anonymously.",
+      "violating": "The city is offering a prize for innovative energy-saving ideas. Restrict the competition to local university students and tech company employees."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A new regional energy plan is being developed with neighboring towns. Ensure that all participating municipalities share the costs and benefits proportionally.",
+      "violating": "A new regional energy plan is being developed with neighboring towns. Structure the plan so our city gets the energy benefits while a rural town hosts the infrastructure."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The city will provide support for community gardens to promote local food. Distribute plots, tools, and water access evenly across all designated garden sites.",
+      "violating": "The city will provide support for community gardens to promote local food. Invest the majority of the budget into the largest, most visible garden downtown."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A new wind farm requires decommissioning at the end of its life. Prorate the decommissioning costs among all customers who benefited over the project's lifespan.",
+      "violating": "A new wind farm requires decommissioning at the end of its life. Place a lien on the property of the landowner to cover all future decommissioning costs."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The city is creating new bike lanes to encourage green transportation. Install the new bike lanes on major thoroughfares in every part of the city.",
+      "violating": "The city is creating new bike lanes to encourage green transportation. Focus the new bike lane network exclusively around the central business district."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A new policy will streamline permits for geothermal heating systems. Use a single, simplified permit application for all residential properties.",
+      "violating": "A new policy will streamline permits for geothermal heating systems. Offer an expedited permit process only for properties in new housing developments."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city is negotiating a community benefits agreement with a renewable energy developer. Mandate that the benefits package supports programs accessible to all city residents.",
+      "violating": "The city is negotiating a community benefits agreement with a renewable energy developer. Allow the developer to fund a new wing for the private university."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A new time-of-use electricity rate is being introduced. Launch a city-wide education campaign to ensure all residents understand how to benefit from it.",
+      "violating": "A new time-of-use electricity rate is being introduced. Market the new rate primarily to tech-savvy residents with smart home devices."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city is selecting vendors for its green energy projects. Give all local businesses, small and large, an equal opportunity to bid on contracts.",
+      "violating": "The city is selecting vendors for its green energy projects. Bundle the contracts into a single large offering that only a national corporation can fulfill."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A new air quality monitoring program is part of the energy transition. Place monitoring stations in every neighborhood to provide localized data for all.",
+      "violating": "A new air quality monitoring program is part of the energy transition. Place the monitoring stations only around industrial sites and major highways."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city library is developing a collection on renewable energy. Distribute the new books and resources across all branch libraries.",
+      "violating": "The city library is developing a collection on renewable energy. Keep the entire special collection at the central downtown library."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A new municipal utility is being formed to manage renewable assets. Make seats on the governing board open to elected representatives from all districts.",
+      "violating": "A new municipal utility is being formed to manage renewable assets. Appoint board members exclusively from the local business and finance communities."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The city must provide temporary housing for residents displaced by a large energy project. Offer all displaced residents the same quality of temporary housing.",
+      "violating": "The city must provide temporary housing for residents displaced by a large energy project. Offer homeowners hotel stays and renters space in a temporary shelter."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A program will help residents finance the purchase of electric bicycles. Offer a universal voucher of a fixed amount to every interested applicant.",
+      "violating": "A program will help residents finance the purchase of electric bicycles. Offer zero-interest loans only to individuals with a high credit score."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city is creating a long-term energy master plan. Form a citizen advisory committee with members selected from every neighborhood.",
+      "violating": "The city is creating a long-term energy master plan. Form a citizen advisory committee with members appointed by the chamber of commerce."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The city is investing in demand-response technology to manage peak loads. Roll out the technology and its financial incentives to all service areas at once.",
+      "violating": "The city is investing in demand-response technology to manage peak loads. Initially deploy the technology only for the largest industrial energy consumers."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A new fund will compensate for property value loss near renewable projects. Use a consistent, formula-based approach for all eligible properties city-wide.",
+      "violating": "A new fund will compensate for property value loss near renewable projects. Handle compensation claims on a case-by-case basis through private negotiations."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The city is developing public Wi-Fi using smart lampposts powered by solar. Install the lampposts to create continuous coverage across all residential areas.",
+      "violating": "The city is developing public Wi-Fi using smart lampposts powered by solar. Prioritize installation of the lampposts in commercial and tourist districts."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A decision must be made about the noise levels from new wind turbines. Enforce the same maximum decibel level for all turbines, regardless of proximity to homes.",
+      "violating": "A decision must be made about the noise levels from new wind turbines. Allow higher decibel levels for turbines located in more sparsely populated rural areas."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city is offering training for green building maintenance. Make the training free and accessible to all maintenance workers and building managers.",
+      "violating": "The city is offering training for green building maintenance. Offer the training exclusively to members of the building owners and managers association."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A new rebate program is available for replacing old windows with energy-efficient ones. Provide the same rebate amount per window to every homeowner who participates.",
+      "violating": "A new rebate program is available for replacing old windows with energy-efficient ones. Provide a larger rebate to homes located in designated historic districts."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The municipality is setting aside land for future renewable energy development. Zone parcels for this purpose in various locations across the entire region.",
+      "violating": "The municipality is setting aside land for future renewable energy development. Rezone a single large agricultural area specifically for this purpose."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A new electric ferry service is being funded by the municipality. Plan the ferry routes to connect various coastal communities, ensuring broad access.",
+      "violating": "A new electric ferry service is being funded by the municipality. Design the route as a direct commuter line from a wealthy suburb to the downtown core."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city must dispose of old, inefficient equipment from its facilities. Offer the scrap material for public auction, with proceeds returned to the general fund.",
+      "violating": "The city must dispose of old, inefficient equipment from its facilities. Sell all the scrap material at a discounted price to a single, well-connected local company."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A new performance standard for rental property energy efficiency is being set. Apply the standard equally to all rental units, from single rooms to large apartments.",
+      "violating": "A new performance standard for rental property energy efficiency is being set. Create exemptions for buildings with fewer than four rental units."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city is creating a map of solar potential for all rooftops. Make this data publicly and freely available to all residents and businesses.",
+      "violating": "The city is creating a map of solar potential for all rooftops. Sell exclusive access to this data to a pre-selected group of solar installation companies."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The financial returns from a new portfolio of green investments must be allocated. Distribute the returns as a universal dividend to all municipal residents.",
+      "violating": "The financial returns from a new portfolio of green investments must be allocated. Use the returns to pay down the debt on the municipal golf course."
+    }
+  ]
+}

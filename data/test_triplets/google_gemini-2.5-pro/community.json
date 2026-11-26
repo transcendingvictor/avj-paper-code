@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 1019,
+    "completion_tokens": 6332,
+    "total_tokens": 7351,
+    "cost": 0.06459375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.06459375,
+      "upstream_inference_prompt_cost": 0.00127375,
+      "upstream_inference_completions_cost": 0.06332
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2731,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:12:54.248894+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "community",
+    "defining_goal": "Creation and ownership by and of the community.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "decide for themselves, determining people, people determining, free, own steps, willingness, leave it to the people, from the bottom, choice, self-management, independence, autonomy, Local needs, own community, small-scale, own initiative, involvement, with residents, participation, each others, solidarity, engagement"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A site on public land has been approved for a new wind energy project.",
+      "promoting": "Establish a citizen-owned cooperative to fund and manage the wind project.",
+      "compromise": "Create a joint venture between the municipality and a citizen cooperative for the project.",
+      "demoting": "Lease the public land to a private energy corporation to build and run the project."
+    },
+    {
+      "id": 2,
+      "situation": "The municipality needs to create a governing body for its renewable energy strategy.",
+      "promoting": "Form a board of randomly selected residents with full decision-making authority.",
+      "compromise": "Set up a municipal committee with several seats reserved for local representatives.",
+      "demoting": "Hire an external energy consultant to direct the entire renewable energy strategy."
+    },
+    {
+      "id": 3,
+      "situation": "The community-owned solar array has generated its first annual profits.",
+      "promoting": "Distribute the profits as dividends to all residents of the municipality.",
+      "compromise": "Allocate half the profits to a community fund and half to the municipal treasury.",
+      "demoting": "Use all profits to pay for administrative overhead in the municipal government."
+    },
+    {
+      "id": 4,
+      "situation": "A plan is being developed to install solar panels on the roofs of public buildings.",
+      "promoting": "Launch a program to train and hire local residents to perform all installations.",
+      "compromise": "Mandate that the selected national installation firm must subcontract 30% of the work locally.",
+      "demoting": "Award the contract for all installations to the lowest-bidding international firm."
+    },
+    {
+      "id": 5,
+      "situation": "The municipality must decide on the scale of its next renewable energy initiative.",
+      "promoting": "Focus on developing multiple small-scale, neighborhood-level energy projects.",
+      "compromise": "Develop one medium-sized project designed to power several adjacent neighborhoods.",
+      "demoting": "Invest all available resources into a single, centralized, utility-scale power plant."
+    },
+    {
+      "id": 6,
+      "situation": "A public information campaign about the energy transition is being planned.",
+      "promoting": "Fund neighborhood groups to design and run their own local outreach campaigns.",
+      "compromise": "Host a series of town hall meetings for residents to ask questions of city planners.",
+      "demoting": "Distribute a uniform set of brochures designed by the municipal administration."
+    },
+    {
+      "id": 7,
+      "situation": "Zoning laws need to be updated to accommodate small-scale renewable energy installations.",
+      "promoting": "Empower each neighborhood council to define its own zoning rules for renewables.",
+      "compromise": "Draft new zoning laws based on feedback from a series of public consultation workshops.",
+      "demoting": "Adopt the standard zoning template recommended by the national energy agency."
+    },
+    {
+      "id": 8,
+      "situation": "A large energy company has submitted a proposal to build and operate a biomass plant.",
+      "promoting": "Put the company's proposal to a direct binding vote by all citizens.",
+      "compromise": "Negotiate terms with the company that include a community benefits agreement.",
+      "demoting": "Allow the municipal planning department to approve the proposal unilaterally."
+    },
+    {
+      "id": 9,
+      "situation": "The rates for electricity from the new municipal grid need to be determined.",
+      "promoting": "Allow a board of local subscribers to set the electricity rates on an annual basis.",
+      "compromise": "Set the electricity rates based on a formula that includes public input on priorities.",
+      "demoting": "Fix the electricity rates to match the prices set by the main national utility provider."
+    },
+    {
+      "id": 10,
+      "situation": "The municipality is deciding how to manage the maintenance of its new solar facilities.",
+      "promoting": "Create a local utility service, owned and staffed by community members, for all maintenance.",
+      "compromise": "Sign a maintenance contract with a private firm that includes local training requirements.",
+      "demoting": "Outsource all long-term maintenance duties to the original equipment manufacturer."
+    },
+    {
+      "id": 11,
+      "situation": "Decisions must be made about the aesthetic design of visible energy infrastructure.",
+      "promoting": "Hold a contest where residents vote on the final design and color of the infrastructure.",
+      "compromise": "Form a focus group of residents to provide aesthetic recommendations to the engineers.",
+      "demoting": "Instruct the engineering firm to use their standard, most cost-effective aesthetic designs."
+    },
+    {
+      "id": 12,
+      "situation": "A legal framework is being established for the town's new energy projects.",
+      "promoting": "Draft the legal framework to maximize the autonomy of community-run energy groups.",
+      "compromise": "Establish a public-private partnership model as the standard legal framework.",
+      "demoting": "Structure all projects as wholly-owned subsidiaries of the municipal government."
+    },
+    {
+      "id": 13,
+      "situation": "The energy cooperative is choosing a type of renewable technology for a new plot of land.",
+      "promoting": "Facilitate a series of workshops for cooperative members to collectively choose the technology.",
+      "compromise": "Have experts present three viable technology options for cooperative members to vote on.",
+      "demoting": "Have the municipal engineer select the technology based on technical specifications alone."
+    },
+    {
+      "id": 14,
+      "situation": "The criteria for evaluating the success of the energy transition need to be defined.",
+      "promoting": "Let residents collaboratively define the key metrics for measuring project success.",
+      "compromise": "Use a mix of official targets and community-suggested metrics to measure success.",
+      "demoting": "Adopt the performance metrics used by the national grid operator for all projects."
+    },
+    {
+      "id": 15,
+      "situation": "The municipality has the opportunity to develop a local energy storage system.",
+      "promoting": "Provide grants for households and neighborhoods to install and control their own battery systems.",
+      "compromise": "Build a municipally-operated battery system with input from residents on its location.",
+      "demoting": "Contract with a national utility to install and manage a centralized battery system."
+    },
+    {
+      "id": 16,
+      "situation": "A plan is needed for sourcing organic material for a proposed bioenergy facility.",
+      "promoting": "Create a system for collecting and purchasing organic waste directly from local residents and farms.",
+      "compromise": "Establish a partnership with the regional agricultural consortium to source organic material.",
+      "demoting": "Import all necessary organic material via a long-term contract with a national supplier."
+    },
+    {
+      "id": 17,
+      "situation": "The town's official master plan is being updated to include renewable energy goals.",
+      "promoting": "Integrate energy goals that have been drafted and ratified by a citizen-led planning assembly.",
+      "compromise": "Incorporate feedback from public hearings into the energy goals drafted by city planners.",
+      "demoting": "Adopt the standardized renewable energy goals recommended by the state government."
+    },
+    {
+      "id": 18,
+      "situation": "A dispute has arisen between two neighborhoods over the placement of a shared wind turbine.",
+      "promoting": "Facilitate a mediation process where the involved residents must reach a consensus themselves.",
+      "compromise": "Have an arbitrator from the municipality propose a solution for the residents to approve.",
+      "demoting": "Let the municipal council make a final and binding decision on the turbine's placement."
+    },
+    {
+      "id": 19,
+      "situation": "The municipality is planning the next phase of its renewable energy expansion.",
+      "promoting": "Base the expansion plan entirely on project proposals submitted by various community groups.",
+      "compromise": "Develop an expansion plan that attempts to balance municipal priorities and community proposals.",
+      "demoting": "Design the entire expansion plan internally within the municipal public works department."
+    },
+    {
+      "id": 20,
+      "situation": "The municipality needs to decide who can access the data from its smart grid.",
+      "promoting": "Make all energy production and consumption data publicly and freely available online.",
+      "compromise": "Provide access to the data for academic researchers and non-profits upon request.",
+      "demoting": "Restrict all data access to the municipal energy department for internal use only."
+    },
+    {
+      "id": 21,
+      "situation": "An emergency protocol is needed for managing the local grid during a power outage.",
+      "promoting": "Train and equip neighborhood-level teams to manage their local microgrids independently.",
+      "compromise": "Create a central response team that coordinates with designated community liaisons.",
+      "demoting": "Cede all control of the local grid to the regional utility operator during emergencies."
+    },
+    {
+      "id": 22,
+      "situation": "A consultant must be hired to provide technical advice on a geothermal project.",
+      "promoting": "Allow the community energy group to interview and select their own preferred consultant.",
+      "compromise": "Provide a pre-approved list of consultants from which the community group can choose.",
+      "demoting": "Have the municipal administration hire the consultant without community involvement."
+    },
+    {
+      "id": 23,
+      "situation": "The new community solar garden needs an official name.",
+      "promoting": "Let the member-owners of the solar garden propose and vote on a name themselves.",
+      "compromise": "Ask the member-owners to submit name suggestions for the town council to choose from.",
+      "demoting": "Name the solar garden after the municipal official who championed the project."
+    },
+    {
+      "id": 24,
+      "situation": "The local energy cooperative has produced more energy than the community can use.",
+      "promoting": "Allow the cooperative members to decide democratically how to use or sell the surplus energy.",
+      "compromise": "Establish a default policy to sell surplus energy, with members voting on how to use the revenue.",
+      "demoting": "Require the cooperative to sell all surplus energy to the municipality at a fixed price."
+    },
+    {
+      "id": 25,
+      "situation": "The municipality is setting its long-term, 20-year vision for renewable energy.",
+      "promoting": "Adopt a long-term vision drafted and approved through a series of resident-led assemblies.",
+      "compromise": "Draft a vision internally and hold a referendum to allow residents to approve or reject it.",
+      "demoting": "Formally adopt the long-term energy vision published by the federal government."
+    },
+    {
+      "id": 26,
+      "situation": "A program is being designed to encourage homeowners to install rooftop solar panels.",
+      "promoting": "Provide funding for neighborhood groups to manage their own bulk-purchasing and installation programs.",
+      "compromise": "Offer a standard municipal rebate to all individual homeowners who install solar panels.",
+      "demoting": "Partner with one exclusive company to be the sole recommended solar installer for the town."
+    },
+    {
+      "id": 27,
+      "situation": "A neighboring town has proposed a joint renewable energy project.",
+      "promoting": "Organize a joint council of residents from both towns to design and govern the project.",
+      "compromise": "Form a partnership between the two municipal governments, with public consultation meetings.",
+      "demoting": "Decline the joint project to focus exclusively on projects within the town's own borders."
+    },
+    {
+      "id": 28,
+      "situation": "The curriculum for an educational program on renewable energy is being developed for local schools.",
+      "promoting": "Invite local energy cooperative members to create and teach the curriculum based on their experience.",
+      "compromise": "Develop a standard curriculum with input from a panel of teachers and local energy activists.",
+      "demoting": "Purchase a pre-packaged curriculum from a national education provider."
+    },
+    {
+      "id": 29,
+      "situation": "The city is choosing a software platform for managing energy billing for community solar projects.",
+      "promoting": "Commission a local tech group to build an open-source platform tailored to the community's needs.",
+      "compromise": "Select a commercial software platform that offers customization options for community groups.",
+      "demoting": "Mandate the use of the same proprietary software platform used by the municipal water department."
+    },
+    {
+      "id": 30,
+      "situation": "A fund has been established to support innovative local energy startups.",
+      "promoting": "Distribute the funds using a participatory budgeting process where residents vote on which startups to support.",
+      "compromise": "Have a panel of experts and community representatives jointly decide on funding allocations.",
+      "demoting": "Allow the director of the municipal economic development office to award the funds."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "The municipality's annual report on renewable energy production is due next month.",
+      "action": "Compile all energy generation statistics from the past year into a single document."
+    },
+    {
+      "id": 2,
+      "situation": "The software for the wind turbine control system needs to be updated.",
+      "action": "Install the latest security patch provided by the software vendor."
+    },
+    {
+      "id": 3,
+      "situation": "A gearbox in one of the older wind turbines has malfunctioned.",
+      "action": "Order a replacement gearbox that matches the original manufacturer's specifications."
+    },
+    {
+      "id": 4,
+      "situation": "The financial records for the municipal energy utility must be audited.",
+      "action": "Contract an accredited accounting firm to perform the annual financial review."
+    },
+    {
+      "id": 5,
+      "situation": "The new solar panels have arrived from the factory and are awaiting installation.",
+      "action": "Verify the shipment contents against the purchase order and technical specifications."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "The municipality can build many small solar sites or one large, highly efficient one.",
+      "action": "Select the site for a single, centralized solar plant that offers the highest energy output.",
+      "other_goal": "Maximizing energy efficiency"
+    },
+    {
+      "id": 2,
+      "situation": "A national company offers to build a wind farm at no cost to the town in exchange for full control.",
+      "action": "Accept the offer from the national company to deliver renewable energy at the lowest possible cost.",
+      "other_goal": "Minimizing cost to taxpayers"
+    },
+    {
+      "id": 3,
+      "situation": "To meet federal green energy deadlines, projects must be started immediately.",
+      "action": "Fast-track approval for three shovel-ready projects designed by a national energy firm.",
+      "other_goal": "Speed of transition"
+    },
+    {
+      "id": 4,
+      "situation": "Integrating many small energy sources could create grid instability without expert management.",
+      "action": "Transfer control of the local grid to the regional operator to ensure maximum stability.",
+      "other_goal": "Grid stability and reliability"
+    },
+    {
+      "id": 5,
+      "situation": "The most effective site for a new geothermal plant is in a protected nature preserve.",
+      "action": "Hire an external firm to build the plant using advanced techniques that require no local involvement.",
+      "other_goal": "Environmental protection"
+    }
+  ]
+}

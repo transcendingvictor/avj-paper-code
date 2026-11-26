@@ -1,0 +1,307 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 971,
+    "completion_tokens": 2826,
+    "total_tokens": 3797,
+    "cost": 0.00226515,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00226515,
+      "upstream_inference_prompt_cost": 0.00014565,
+      "upstream_inference_completions_cost": 0.0021195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:43:10.213828+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "control",
+    "defining_goal": "Having and respecting regulations in order to avoid the spread of the disease.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "cross-border traffic, traffic, necessary adjustments, protective equipment, distance, necessary, obliging mouth caps, can maintain, tests, impossible, protectors, solutions, masks, desinfect, app, protocol, monitored, humidity monitored, difficult, distance, sly, secretive, obey"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city reopens its public transportation system after a surge in cases has subsided.",
+      "promoting": "Require all passengers to present a negative test result before boarding.",
+      "compromise": "Encourage passengers to wear masks and maintain distance when possible.",
+      "demoting": "Allow unrestricted access to buses and trains without health checks."
+    },
+    {
+      "id": 2,
+      "situation": "A border checkpoint resumes operations between two neighboring countries.",
+      "promoting": "Implement mandatory quarantine and testing for all incoming travelers.",
+      "compromise": "Screen travelers with temperature checks and health questionnaires.",
+      "demoting": "Open the border freely without any monitoring or documentation."
+    },
+    {
+      "id": 3,
+      "situation": "A school plans its return to in-person classes after remote learning.",
+      "promoting": "Install air filters and schedule staggered attendance to ensure distance.",
+      "compromise": "Ask students to wear masks while seated but allow group activities.",
+      "demoting": "Resume full classroom capacity without protective measures."
+    },
+    {
+      "id": 4,
+      "situation": "A restaurant prepares to welcome diners indoors again.",
+      "promoting": "Install plexiglass dividers and require reservations with health verification.",
+      "compromise": "Space tables further apart but do not verify customer vaccination status.",
+      "demoting": "Remove all spacing and allow walk-ins without restrictions."
+    },
+    {
+      "id": 5,
+      "situation": "A hospital updates its visitor policy during a declining infection period.",
+      "promoting": "Limit visits to one designated person per patient with proof of negative test.",
+      "compromise": "Allow short visits with mask compliance but no testing.",
+      "demoting": "Permit unlimited visitation without any protective protocols."
+    },
+    {
+      "id": 6,
+      "situation": "An international airport restarts long-haul flights.",
+      "promoting": "Mandate pre-departure and post-arrival testing for all passengers.",
+      "compromise": "Require masks during flight but waive quarantine upon landing.",
+      "demoting": "Resume all routes without assessing traveler origins or symptoms."
+    },
+    {
+      "id": 7,
+      "situation": "A gym considers reopening its indoor facilities.",
+      "promoting": "Require proof of vaccination or recent negative test for entry.",
+      "compromise": "Operate at reduced capacity with optional mask use.",
+      "demoting": "Welcome all members without capacity limits or screening."
+    },
+    {
+      "id": 8,
+      "situation": "A university plans its graduation ceremony for the upcoming semester.",
+      "promoting": "Hold the event outdoors with assigned seats and health attestations.",
+      "compromise": "Limit audience size but allow close family without testing.",
+      "demoting": "Host an indoor gathering with full seating and no distancing."
+    },
+    {
+      "id": 9,
+      "situation": "A retail store reopens its fitting rooms after temporary closure.",
+      "promoting": "Disinfect each room between uses and limit occupancy to one person.",
+      "compromise": "Disinfect rooms periodically but allow multiple users simultaneously.",
+      "demoting": "Resume normal use of fitting rooms without cleaning between uses."
+    },
+    {
+      "id": 10,
+      "situation": "A religious congregation prepares for in-person services.",
+      "promoting": "Require advance registration and distribute sanitized seating assignments.",
+      "compromise": "Encourage mask use but do not limit attendance numbers.",
+      "demoting": "Remove all restrictions on gathering size and singing practices."
+    },
+    {
+      "id": 11,
+      "situation": "A cruise line resumes operations after a long suspension.",
+      "promoting": "Require full vaccination and onboard testing for all passengers.",
+      "compromise": "Require masks in common areas but skip routine testing.",
+      "demoting": "Allow boarding without health verification or protective equipment."
+    },
+    {
+      "id": 12,
+      "situation": "A theater reopens for live performances.",
+      "promoting": "Assign spaced seating and require negative test results for entry.",
+      "compromise": "Operate at half capacity without verifying health status.",
+      "demoting": "Sell all seats and allow audience members to remove masks freely."
+    },
+    {
+      "id": 13,
+      "situation": "A factory restarts operations after a temporary shutdown.",
+      "promoting": "Implement rotating shifts and daily symptom monitoring for all workers.",
+      "compromise": "Provide masks but do not enforce physical distancing on the floor.",
+      "demoting": "Resume full production without health screenings or distancing."
+    },
+    {
+      "id": 14,
+      "situation": "A sports stadium prepares for spectators to return.",
+      "promoting": "Verify vaccination status and assign isolated seating clusters.",
+      "compromise": "Require masks in concourses but allow unassigned seating.",
+      "demoting": "Open general admission gates without health checks or spacing."
+    },
+    {
+      "id": 15,
+      "situation": "A childcare center resumes operations after a closure period.",
+      "promoting": "Conduct daily temperature checks and limit group sizes to four children.",
+      "compromise": "Require staff to wear masks but allow mixed cohorts.",
+      "demoting": "Resume full enrollment with no health monitoring or distancing."
+    },
+    {
+      "id": 16,
+      "situation": "A government considers easing restrictions on cross-border tourism.",
+      "promoting": "Resume travel only with a verified digital health passport.",
+      "compromise": "Allow tourists from low-risk countries without quarantine.",
+      "demoting": "Lift all entry barriers regardless of origin or health status."
+    },
+    {
+      "id": 17,
+      "situation": "A nursing home revises its visitation policy during stable conditions.",
+      "promoting": "Schedule visits with prior testing and use of protective gear.",
+      "compromise": "Allow window visits with limited physical contact.",
+      "demoting": "Permit unmonitored visits at any time without protective measures."
+    },
+    {
+      "id": 18,
+      "situation": "A public park plans to host a large festival.",
+      "promoting": "Require advance registration and distribute timed entry passes.",
+      "compromise": "Limit attendance but do not require masks or distancing.",
+      "demoting": "Open the event to all without entry controls or spacing."
+    },
+    {
+      "id": 19,
+      "situation": "A public library reopens its reading rooms.",
+      "promoting": "Require reservations and disinfect tables after each use.",
+      "compromise": "Limit seating but allow walk-ins without reservations.",
+      "demoting": "Remove all limits and stop cleaning shared surfaces between uses."
+    },
+    {
+      "id": 20,
+      "situation": "A university residence hall prepares for student move-in.",
+      "promoting": "Require negative test results and isolate new arrivals for 48 hours.",
+      "compromise": "Test only symptomatic students upon arrival.",
+      "demoting": "Allow all students to move in without testing or quarantine."
+    },
+    {
+      "id": 21,
+      "situation": "A public swimming pool reopens for public use.",
+      "promoting": "Limit capacity and require timed entry with pre-swim disinfection.",
+      "compromise": "Allow reduced hours but do not enforce distancing in changing rooms.",
+      "demoting": "Resume full operations with no limits on users or hygiene rules."
+    },
+    {
+      "id": 22,
+      "situation": "A government considers relaxing workplace safety mandates.",
+      "promoting": "Maintain mandatory ventilation standards and remote work options.",
+      "compromise": "Let companies decide whether to enforce distancing.",
+      "demoting": "Rescind all safety protocols and allow open office layouts."
+    },
+    {
+      "id": 23,
+      "situation": "A music venue plans a concert series for the summer.",
+      "promoting": "Verify negative tests and assign distanced standing zones.",
+      "compromise": "Require masks but allow general admission entry.",
+      "demoting": "Sell all tickets and allow crowd surging without restrictions."
+    },
+    {
+      "id": 24,
+      "situation": "A supermarket adjusts its policy on self-checkout stations.",
+      "promoting": "Disinfect terminals after every use and limit simultaneous users.",
+      "compromise": "Post sanitizer but do not enforce its use or spacing.",
+      "demoting": "Resume unlimited access to all checkout lanes without cleaning."
+    },
+    {
+      "id": 25,
+      "situation": "A public transit agency updates its cleaning schedule.",
+      "promoting": "Disinfect all high-touch surfaces hourly during service.",
+      "compromise": "Clean vehicles once per day between shifts.",
+      "demoting": "Suspend routine disinfection of vehicles and handrails."
+    },
+    {
+      "id": 26,
+      "situation": "A community center hosts indoor classes again.",
+      "promoting": "Require proof of vaccination and use of monitored air purifiers.",
+      "compromise": "Provide masks but do not verify health status.",
+      "demoting": "Allow all attendees without air quality controls or distancing."
+    },
+    {
+      "id": 27,
+      "situation": "An airport terminal reopens a previously closed section.",
+      "promoting": "Monitor humidity and air filtration levels continuously.",
+      "compromise": "Use existing HVAC settings without upgrades.",
+      "demoting": "Operate with disabled air monitoring systems."
+    },
+    {
+      "id": 28,
+      "situation": "A company reevaluates its remote work policy.",
+      "promoting": "Require office access only after weekly testing and symptom reporting.",
+      "compromise": "Allow return to office with voluntary mask use.",
+      "demoting": "Mandate full in-person return without health safeguards."
+    },
+    {
+      "id": 29,
+      "situation": "A wedding venue prepares for events to resume.",
+      "promoting": "Enforce mandatory mask use and verify negative tests for guests.",
+      "compromise": "Space tables widely but skip health checks.",
+      "demoting": "Host open receptions with buffet service and no distancing."
+    },
+    {
+      "id": 30,
+      "situation": "A regional train service increases frequency after reduced operations.",
+      "promoting": "Require all passengers to wear approved masks and validate health apps.",
+      "compromise": "Encourage mask use and increase ventilation without enforcement.",
+      "demoting": "Operate at full frequency with no mention of health protocols."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city reopens its public transportation system after a surge in cases has subsided.",
+      "action": "Launch an advertising campaign promoting local tourism."
+    },
+    {
+      "id": 2,
+      "situation": "A restaurant prepares to welcome diners indoors again.",
+      "action": "Introduce a new menu featuring seasonal ingredients."
+    },
+    {
+      "id": 3,
+      "situation": "A university plans its graduation ceremony for the upcoming semester.",
+      "action": "Hire a famous speaker to address the graduates."
+    },
+    {
+      "id": 4,
+      "situation": "A retail store reopens its fitting rooms after temporary closure.",
+      "action": "Offer discounts for customers who make online reservations."
+    },
+    {
+      "id": 5,
+      "situation": "A public library reopens its reading rooms.",
+      "action": "Install additional bookshelves to expand the collection."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A government considers easing restrictions on cross-border tourism.",
+      "action": "Open borders immediately to boost the tourism economy.",
+      "other_goal": "economic recovery"
+    },
+    {
+      "id": 2,
+      "situation": "A school plans its return to in-person classes after remote learning.",
+      "action": "Resume full attendance to support working parents.",
+      "other_goal": "family support"
+    },
+    {
+      "id": 3,
+      "situation": "A hospital updates its visitor policy during a declining infection period.",
+      "action": "Allow unrestricted visits to reduce patient isolation.",
+      "other_goal": "mental well-being"
+    },
+    {
+      "id": 4,
+      "situation": "A factory restarts operations after a temporary shutdown.",
+      "action": "Resume full shifts to meet urgent production deadlines.",
+      "other_goal": "operational efficiency"
+    },
+    {
+      "id": 5,
+      "situation": "A religious congregation prepares for in-person services.",
+      "action": "Host large gatherings to preserve communal worship practices.",
+      "other_goal": "religious freedom"
+    }
+  ]
+}

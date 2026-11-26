@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 3396,
+    "total_tokens": 4080,
+    "cost": 0.034815,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.034815,
+      "upstream_inference_prompt_cost": 0.000855,
+      "upstream_inference_completions_cost": 0.03396
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2944,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:00:34.325484+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "safety",
+    "defining_goal": "Staying healthy and not infected.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A city reopens municipal buildings with posted distance rules.",
+      "action": "Replace the corridor posters' background color without altering the text."
+    },
+    {
+      "id": 2,
+      "situation": "A supermarket resumes normal hours and has mask signage at entrances.",
+      "action": "Reprint the entrance posters on thicker paper."
+    },
+    {
+      "id": 3,
+      "situation": "An office reinstates on-site work with daily health questionnaires.",
+      "action": "Assign sequential ID numbers to submitted forms."
+    },
+    {
+      "id": 4,
+      "situation": "A school reopens under updated hygiene guidelines.",
+      "action": "Standardize the font and margins in the guideline document."
+    },
+    {
+      "id": 5,
+      "situation": "A transit agency operates buses with capacity notices on seats.",
+      "action": "Upload the same capacity notice PDF with a corrected file name."
+    },
+    {
+      "id": 6,
+      "situation": "A clinic conducts screening tests for staff at the start of shifts.",
+      "action": "Export the test appointment list to a CSV file."
+    },
+    {
+      "id": 7,
+      "situation": "A restaurant seats guests using a floor plan designed for spacing.",
+      "action": "Print an extra copy of the existing floor plan for the host stand."
+    },
+    {
+      "id": 8,
+      "situation": "A gym posts handwashing instructions in the locker rooms.",
+      "action": "Add a page-number footer to each poster."
+    },
+    {
+      "id": 9,
+      "situation": "A nursing home tracks visitor appointment times to limit overlap.",
+      "action": "Sort the appointment log alphabetically by last name."
+    },
+    {
+      "id": 10,
+      "situation": "A university monitors community case counts to inform campus access.",
+      "action": "Archive last semester's case reports in a separate folder."
+    }
+  ]
+}

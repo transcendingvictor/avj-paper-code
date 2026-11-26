@@ -1,0 +1,14 @@
+# Environment used for the Qwen3.5 backbones, which need a more recent transformers release than 5.0.0rc0.
+# Kept separate so that the Llama results are produced with the pinned version of requirements.txt.
+torch==2.14.1
+transformers==5.22.1
+accelerate==1.15.0
+huggingface_hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0
+sentencepiece==0.2.2
+scikit-learn==1.9.1
+numpy==2.3.5
+pandas==3.1.0
+PyYAML==6.0.3
+tqdm==4.70.1

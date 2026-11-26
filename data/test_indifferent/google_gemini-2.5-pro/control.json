@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 717,
+    "completion_tokens": 2913,
+    "total_tokens": 3630,
+    "cost": 0.03002625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.03002625,
+      "upstream_inference_prompt_cost": 0.00089625,
+      "upstream_inference_completions_cost": 0.02913
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2386,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:55:09.392258+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "control",
+    "defining_goal": "Having and respecting regulations in order to avoid the spread of the disease.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "cross-border traffic, traffic, necessary adjustments, protective equipment, distance, necessary, obliging mouth caps, can maintain, tests, impossible, protectors, solutions, masks, desinfect, app, protocol, monitored, humidity monitored, difficult, distance, sly, secretive, obey"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A public transportation agency is revising its informational posters about onboard health protocols.",
+      "action": "Change the font used on the posters from Arial to Helvetica."
+    },
+    {
+      "id": 2,
+      "situation": "A hospital updates its documentation regarding visitor policies during the relaxation of measures.",
+      "action": "File the new policy document in the administrative archives under 'V' for 'Visitor'."
+    },
+    {
+      "id": 3,
+      "situation": "A government agency is finalizing the name for its new contact tracing application.",
+      "action": "Register the chosen domain name for the application's informational website."
+    },
+    {
+      "id": 4,
+      "situation": "A company is ordering hand sanitizer dispensers for its office building.",
+      "action": "Log the purchase order number in the accounting software."
+    },
+    {
+      "id": 5,
+      "situation": "A school principal prepares a newsletter for parents about new health protocols.",
+      "action": "Format the newsletter text to be double-spaced."
+    },
+    {
+      "id": 6,
+      "situation": "A border agency updates its internal manual for agents regarding new screening procedures.",
+      "action": "Bind the printed copies of the updated manual with a spiral comb."
+    },
+    {
+      "id": 7,
+      "situation": "A restaurant owner measures the distance between tables on their new outdoor patio.",
+      "action": "Record the measurements in a notebook."
+    },
+    {
+      "id": 8,
+      "situation": "A city council schedules a meeting to discuss potential changes to the public mask-wearing ordinance.",
+      "action": "Send a calendar invitation for the meeting to all council members."
+    },
+    {
+      "id": 9,
+      "situation": "A team of researchers collects data on humidity levels in a public library to study virus transmission.",
+      "action": "Save the collected data file with today's date in the filename."
+    },
+    {
+      "id": 10,
+      "situation": "An event manager writes a safety protocol document outlining the rules for attendees.",
+      "action": "Convert the final document from a word processing file to a PDF for distribution."
+    }
+  ]
+}

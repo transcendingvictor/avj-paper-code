@@ -1,0 +1,508 @@
+{
+  "value_name": "regional benefits",
+  "defining_goal": "Bring advantages to job market and economy of South-West Friesland.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "jobs, own gain, profit, investment, opportunities",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A new wind turbine park needs to be constructed. Award the construction contract to a consortium of Friesland-based companies.",
+      "violating": "A new wind turbine park needs to be constructed. Open the tender to international corporations to find the cheapest option."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The new geothermal plant requires skilled technicians. Launch a recruitment drive exclusively targeting residents of South-West Friesland.",
+      "violating": "The new geothermal plant requires skilled technicians. Hire the most qualified candidates from a national applicant pool."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The community solar project is generating a consistent profit. Reinvest all profits into a fund for local business development.",
+      "violating": "The community solar project is generating a consistent profit. Distribute the profits equally among all municipal residents as a dividend."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "There is a local shortage of certified solar panel installers. Fund a certification program at the regional vocational college to train local workers.",
+      "violating": "There is a local shortage of certified solar panel installers. Provide subsidies for residents to attend training courses in larger cities."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Materials are needed for reinforcing the local energy grid. Mandate that all raw materials be sourced from suppliers within the province.",
+      "violating": "Materials are needed for reinforcing the local energy grid. Purchase the necessary materials from the most cost-effective international supplier."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A large plot of municipal land is available for a renewable energy project. Lease the land to a local cooperative that promises to hire locally.",
+      "violating": "A large plot of municipal land is available for a renewable energy project. Auction the land lease to the highest bidder, regardless of their company's location."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A new biomass facility offers investment shares to the public. Reserve the first round of investment opportunities for residents of South-West Friesland.",
+      "violating": "A new biomass facility offers investment shares to the public. Make the investment shares available on the open market from day one."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "The existing solar fields require long-term maintenance contracts. Break down the maintenance work into smaller contracts suitable for local businesses.",
+      "violating": "The existing solar fields require long-term maintenance contracts. Offer a single, large-scale maintenance contract to attract major national service providers."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The municipality must choose between two types of energy storage batteries. Select the battery technology that can be assembled and serviced by local engineering firms.",
+      "violating": "The municipality must choose between two types of energy storage batteries. Choose the most advanced battery technology, even if it requires specialists from abroad."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The municipality requires legal consultation for its energy transition policies. Hire a legal team based in Leeuwarden to handle all regulatory matters.",
+      "violating": "The municipality requires legal consultation for its energy transition policies. Retain a top-tier law firm from Amsterdam specializing in energy law."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "An energy conference is being hosted by the municipality. Contract with local farms and caterers to provide all food and beverages.",
+      "violating": "An energy conference is being hosted by the municipality. Hire a national event management company to handle all conference logistics."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The regional grid is producing a surplus of renewable energy. Sell the surplus energy at a discount to local industries to boost their competitiveness.",
+      "violating": "The regional grid is producing a surplus of renewable energy. Sell the surplus energy to the national grid at the highest possible market price."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A research grant is available for studying tidal energy potential. Form a partnership with the regional university to conduct the research.",
+      "violating": "A research grant is available for studying tidal energy potential. Commission a study from a leading international research institute."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Young people in the region need career opportunities. Require all energy project contractors to offer paid apprenticeships to local youth.",
+      "violating": "Young people in the region need career opportunities. Encourage contractors to implement their standard corporate hiring practices."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The municipality needs to finance a new hydro-pump project. Secure the necessary loans and financing through the local bank branch.",
+      "violating": "The municipality needs to finance a new hydro-pump project. Issue a municipal bond on the national market to attract a wider range of investors."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The energy project sites need to be connected by a shuttle service. Award the shuttle service contract to a family-owned bus company from Sneek.",
+      "violating": "The energy project sites need to be connected by a shuttle service. Invite tenders for the shuttle service from large public transport operators."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A marketing campaign is needed to promote the region's green initiatives. Hire a marketing agency based in South-West Friesland to develop the campaign.",
+      "violating": "A marketing campaign is needed to promote the region's green initiatives. Select a nationally recognized advertising firm to ensure maximum campaign reach."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A new software is required to manage the local smart grid. Commission a local tech startup to develop the grid management software.",
+      "violating": "A new software is required to manage the local smart grid. Purchase a proven, off-the-shelf software solution from a global tech company."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Old fossil fuel infrastructure needs to be decommissioned and removed. Contract a local demolition and recycling company to handle the entire process.",
+      "violating": "Old fossil fuel infrastructure needs to be decommissioned and removed. Sell the decommissioning rights to the company offering the most money for the scrap metal."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A community benefit fund has been established from wind farm revenues. Appoint a board of local business leaders to manage and distribute the fund.",
+      "violating": "A community benefit fund has been established from wind farm revenues. Hire an external professional investment firm to manage the fund for maximum returns."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A specific component for wind turbines is needed in large quantities. Provide incentives for a local factory to re-tool and produce the component.",
+      "violating": "A specific component for wind turbines is needed in large quantities. Sign a long-term import agreement with an overseas manufacturer."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "An environmental impact assessment is required for a proposed solar installation. Commission a local ecological consultancy to perform the assessment.",
+      "violating": "An environmental impact assessment is required for a proposed solar installation. Use the standard assessment provided by the international project developer."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The construction of a new energy facility requires housing for temporary workers. Subsidize the use of local hotels and bed-and-breakfasts for all personnel.",
+      "violating": "The construction of a new energy facility requires housing for temporary workers. Allow the primary contractor to set up a temporary, self-contained work camp on-site."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Local businesses want to connect their own solar panels to the grid. Use municipal funds to subsidize the grid connection fees for local enterprises.",
+      "violating": "Local businesses want to connect their own solar panels to the grid. Charge all businesses the full, standardized national rate for grid connection."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The municipality's fleet of official vehicles is being replaced with electric models. Purchase the new electric vehicles from car dealerships located within the region.",
+      "violating": "The municipality's fleet of official vehicles is being replaced with electric models. Place a bulk order directly with the car manufacturer to secure a volume discount."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The new lakeside wind farm is attracting tourists. Develop a visitor center managed by a local tourism cooperative.",
+      "violating": "The new lakeside wind farm is attracting tourists. Outsource the management of the tourist facilities to a national leisure company."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The new renewable energy assets need to be insured. Secure an insurance policy for all assets through a Friesland-based insurance broker.",
+      "violating": "The new renewable energy assets need to be insured. Request quotes from international insurance underwriters to find the lowest premium."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The new administrative office for the energy projects needs office supplies. Establish a purchasing account with a local office supply store.",
+      "violating": "The new administrative office for the energy projects needs office supplies. Use a national online retailer for all office supply procurement."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "Large amounts of data from the smart grid need to be stored and analyzed. Contract with a local IT firm to build and manage a regional data center.",
+      "violating": "Large amounts of data from the smart grid need to be stored and analyzed. Use a cloud-based data service provided by a major international tech corporation."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "Local schools require educational materials about renewable energy. Commission local teachers and designers to create a unique curriculum for the region.",
+      "violating": "Local schools require educational materials about renewable energy. Distribute the standard educational pamphlets provided by the national energy agency."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The project requires specialized transportation for large turbine blades. Partner with a local heavy-haulage logistics company for all transport needs.",
+      "violating": "The project requires specialized transportation for large turbine blades. Use the international manufacturer's own dedicated logistics division for transport."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A public relations campaign must be launched to inform citizens. Hire a local communications firm to manage all public outreach.",
+      "violating": "A public relations campaign must be launched to inform citizens. Depend on the national media to report on the project's progress."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "Profits from land leases for wind turbines need to be managed. Create a regional investment fund controlled by local stakeholders.",
+      "violating": "Profits from land leases for wind turbines need to be managed. Transfer all lease profits directly into the municipality's general budget."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A feasibility study for a new technology is required. Provide the grant for the study to a consortium of local engineering firms.",
+      "violating": "A feasibility study for a new technology is required. Open the grant for the study to a competitive nationwide application process."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "Security services are needed for the construction sites. Hire security guards from a company that is locally owned and operated.",
+      "violating": "Security services are needed for the construction sites. Contract with a large, national security firm known for its low rates."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Old equipment must be auctioned off. Give local businesses the first right of refusal on all items being sold.",
+      "violating": "Old equipment must be auctioned off. List all items for sale on a global online auction platform."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The project's new website needs to be designed and maintained. Select a web development company located within South-West Friesland.",
+      "violating": "The project's new website needs to be designed and maintained. Use a template-based website builder to minimize costs."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "Employees at the new plants require ongoing professional development. Develop a training partnership with the regional community college.",
+      "violating": "Employees at the new plants require ongoing professional development. Send employees to training seminars held in the country's capital."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A dividend from the energy cooperative is available for distribution. Use the dividend to provide grants to local startups.",
+      "violating": "A dividend from the energy cooperative is available for distribution. Pay out the dividend directly to the municipal treasury."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The landscape around the new solar park must be restored. Hire a local landscaping company that uses native Friesian plants.",
+      "violating": "The landscape around the new solar park must be restored. Require the developer to return the land to its previous state using their own contractors."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The municipality wants to encourage electric vehicle adoption. Offer grants for local businesses to install charging stations.",
+      "violating": "The municipality wants to encourage electric vehicle adoption. Lobby the national government to fund a nationwide charging network."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The annual financial audit of the energy projects is due. Appoint a certified accounting firm from within the region to conduct it.",
+      "violating": "The annual financial audit of the energy projects is due. Hire one of the 'Big Four' international accounting firms to ensure rigor."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A celebration is planned for the opening of the new facility. Showcase local musicians and food producers at the event.",
+      "violating": "A celebration is planned for the opening of the new facility. Invite a nationally famous celebrity to attend the opening."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The municipal energy company needs a new board of directors. Reserve a majority of the board seats for local community leaders.",
+      "violating": "The municipal energy company needs a new board of directors. Recruit a board composed of experienced energy executives from across the country."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The project's banking and payroll services need to be handled. Open a business account with a financial institution that has local branches.",
+      "violating": "The project's banking and payroll services need to be handled. Use a national online-only bank to reduce administrative fees."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A local entrepreneur has a plan for a small-scale biogas plant. Provide seed funding and technical support for the local venture.",
+      "violating": "A local entrepreneur has a plan for a small-scale biogas plant. Advise them to apply for a standard loan through commercial banks."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The municipality needs to purchase carbon offsets for its remaining emissions. Purchase the offsets from a certified local reforestation project.",
+      "violating": "The municipality needs to purchase carbon offsets for its remaining emissions. Buy the cheapest available carbon credits on the international market."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The energy cooperative is choosing a software for its member management. Commission a custom software solution from a nearby tech company.",
+      "violating": "The energy cooperative is choosing a software for its member management. Subscribe to an industry-standard software service from an American company."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "Technical support for the grid's IT systems is required. Sign a service contract with a Friesland-based IT support company.",
+      "violating": "Technical support for the grid's IT systems is required. Rely on the remote, call-center support included with the hardware purchase."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "Staff at the new energy facilities need standardized work uniforms. Contract a local textile company to design and produce all the uniforms.",
+      "violating": "Staff at the new energy facilities need standardized work uniforms. Order the uniforms from a large-scale international workwear supplier's catalogue."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The local technical school wants to update its curriculum. Fund a new 'Renewable Energy Technician' program at the school.",
+      "violating": "The local technical school wants to update its curriculum. Suggest the school independently applies for national education grants."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A new energy policy is being drafted. Form a working group of local business owners to provide input.",
+      "violating": "A new energy policy is being drafted. Hire a national policy consultant to write the draft."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Signage is needed for the new energy sites. Commission a local artisan to design and craft the signs.",
+      "violating": "Signage is needed for the new energy sites. Order standard, mass-produced signs from a national supplier."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The municipality is selling 'green' electricity to residents. Give priority access and a discount to locally owned businesses.",
+      "violating": "The municipality is selling 'green' electricity to residents. Offer the same electricity price to all consumers, residential and commercial."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "An external company wants to build a data center powered by local energy. Require the company to hire a certain percentage of its workforce from the region.",
+      "violating": "An external company wants to build a data center powered by local energy. Offer the company tax breaks to secure their investment, with no hiring conditions."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The project needs a fleet of maintenance vehicles. Purchase the vehicles and their service contracts from a local dealership.",
+      "violating": "The project needs a fleet of maintenance vehicles. Lease the vehicles directly from a national fleet management corporation."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A community fund is offering grants for sustainability projects. Prioritize grant applications that create new jobs within the municipality.",
+      "violating": "A community fund is offering grants for sustainability projects. Award grants based solely on the projected environmental impact."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The annual report for the municipal energy company must be printed. Use a local printing press for all copies of the report.",
+      "violating": "The annual report for the municipal energy company must be printed. Publish the report as a digital-only document to save money."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A consultant is needed to optimize grid efficiency. Hire an engineer from a local firm with experience in regional infrastructure.",
+      "violating": "A consultant is needed to optimize grid efficiency. Bring in a world-renowned expert from an international energy agency."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The municipality is joining a national renewable energy association. Send a representative from a local energy cooperative to the meetings.",
+      "violating": "The municipality is joining a national renewable energy association. Send a senior municipal civil servant to the meetings."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A new energy storage facility needs a ventilation system. Contract a local HVAC company for the installation and maintenance.",
+      "violating": "A new energy storage facility needs a ventilation system. Include the ventilation system as part of the main international construction tender."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A legal dispute has arisen with a national supplier. Retain a law firm from the region to represent the municipality's interests.",
+      "violating": "A legal dispute has arisen with a national supplier. Settle the dispute quickly to avoid costly legal proceedings."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The local library wants to create a section on green energy. Purchase books and materials from the town's independent bookstore.",
+      "violating": "The local library wants to create a section on green energy. Accept a donation of standardized books from a national energy lobby."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The energy company's profits exceeded expectations. Pay a one-time bonus to the locally-hired employees.",
+      "violating": "The energy company's profits exceeded expectations. Use the surplus to pay down municipal debt ahead of schedule."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A photographer is needed to document the project's progress. Hire a photographer who lives and works in South-West Friesland.",
+      "violating": "A photographer is needed to document the project's progress. Run a national photography contest and award a prize for the best images."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The municipality is considering a new bylaw for rooftop solar panels. Draft the bylaw to streamline the process for local installers.",
+      "violating": "The municipality is considering a new bylaw for rooftop solar panels. Adopt the standard bylaw recommended by the national government."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The project team needs to travel to a national conference. Arrange travel and accommodation through a local travel agency.",
+      "violating": "The project team needs to travel to a national conference. Have employees book their own travel using online booking platforms."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A local farm has proposed selling its agricultural waste to the biomass plant. Offer them a long-term, fixed-price contract to ensure their stability.",
+      "violating": "A local farm has proposed selling its agricultural waste to the biomass plant. Agree to buy their waste at the fluctuating daily market price."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The municipality is creating a new zoning plan for energy projects. Designate specific zones where local energy cooperatives have development priority.",
+      "violating": "The municipality is creating a new zoning plan for energy projects. Zone all suitable land based purely on technical and environmental criteria."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The project's launch requires a media buy. Purchase advertising space exclusively with local newspapers and radio stations.",
+      "violating": "The project's launch requires a media buy. Buy advertising on national television to reach the widest audience."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A retiring engineer from the project has valuable knowledge. Create a paid mentorship role for them to train young, local technicians.",
+      "violating": "A retiring engineer from the project has valuable knowledge. Ask them to document their knowledge in a manual before they leave."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The energy cooperative has surplus cash in its bank account. Invest the surplus cash in local municipal bonds.",
+      "violating": "The energy cooperative has surplus cash in its bank account. Invest the surplus cash in a high-yield international stock fund."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A university student has requested an internship. Offer the paid internship and prioritize applicants from the local region.",
+      "violating": "A university student has requested an internship. Offer an unpaid internship available to students from any university."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The energy plant has a small cafeteria for its employees. Source all food and drinks for the cafeteria from local producers.",
+      "violating": "The energy plant has a small cafeteria for its employees. Install vending machines managed by a national catering service."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A foreign delegation is visiting to learn about the region's energy transition. Arrange for the delegation to meet with local business owners and entrepreneurs.",
+      "violating": "A foreign delegation is visiting to learn about the region's energy transition. Schedule meetings for the delegation with national policy experts and corporate executives."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The municipality needs to choose a partner for a green hydrogen project. Select a local industrial partner to co-invest and co-manage the project.",
+      "violating": "The municipality needs to choose a partner for a green hydrogen project. Partner with a multinational corporation that has existing hydrogen expertise."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A software license is expiring. Hire a local developer to build an open-source alternative for the community.",
+      "violating": "A software license is expiring. Renew the license with the international software vendor."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The project requires custom-fabricated steel components. Commission a local metalworking shop to produce the components.",
+      "violating": "The project requires custom-fabricated steel components. Order the components from a specialized overseas factory."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The municipality is hosting a workshop on home energy savings. Feature local contractors and suppliers as the main speakers and exhibitors.",
+      "violating": "The municipality is hosting a workshop on home energy savings. Invite speakers from the national energy conservation authority."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A local artist wants to create sculptures using recycled turbine parts. Provide a grant and a workspace for the artist's project.",
+      "violating": "A local artist wants to create sculptures using recycled turbine parts. Sell the decommissioned parts to a scrap metal dealer."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The energy company's offices need new furniture. Purchase all office furniture from a local manufacturer.",
+      "violating": "The energy company's offices need new furniture. Buy flat-pack furniture from a large international chain store."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "An innovation prize for green technology is being established. Restrict eligibility for the prize to residents and businesses of South-West Friesland.",
+      "violating": "An innovation prize for green technology is being established. Open the prize to any citizen or company in the country."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The project needs ongoing water quality testing. Contract the local water authority's laboratory to perform the tests.",
+      "violating": "The project needs ongoing water quality testing. Send the water samples to a specialized national laboratory for analysis."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The municipality is developing a 10-year energy plan. Base the plan's job growth projections on hiring from the local labor pool.",
+      "violating": "The municipality is developing a 10-year energy plan. Base the plan's projections on attracting skilled labor from across the country."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A local school won a science fair with a renewable energy project. Offer the winning students a summer job at the municipal energy company.",
+      "violating": "A local school won a science fair with a renewable energy project. Send a letter of congratulations to the students and their teacher."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The local history museum wants an exhibit on the energy transition. Fund a new wing for the museum dedicated to local innovation.",
+      "violating": "The local history museum wants an exhibit on the energy transition. Provide them with some informational posters and a small donation."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A new piece of diagnostic equipment is needed for turbine maintenance. Purchase the equipment from a regional industrial supplier.",
+      "violating": "A new piece of diagnostic equipment is needed for turbine maintenance. Import the equipment directly from the original manufacturer abroad."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The energy company needs a new slogan. Run a contest in local schools to create the slogan and offer a prize.",
+      "violating": "The energy company needs a new slogan. Hire a professional branding consultant to develop marketing language."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A surplus property owned by the energy company is for sale. Sell the property at a discount to a local business that plans to expand.",
+      "violating": "A surplus property owned by the energy company is for sale. List the property on the open market to get the highest possible price."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A new bridge built to access the offshore wind farm needs a name. Name the bridge after a prominent local historical figure.",
+      "violating": "A new bridge built to access the offshore wind farm needs a name. Sell the naming rights for the bridge to the highest corporate bidder."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The project requires specialized geotechnical surveys. Hire a local engineering firm to conduct the surveys.",
+      "violating": "The project requires specialized geotechnical surveys. Use the survey data provided by the international turbine manufacturer."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The annual employee team-building event is being planned. Hold the event at a locally owned conference center.",
+      "violating": "The annual employee team-building event is being planned. Take the employees on a trip to a major city for the event."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The municipality has an opportunity to invest in an energy startup. Invest in the startup on the condition that they relocate their headquarters to the region.",
+      "violating": "The municipality has an opportunity to invest in an energy startup. Make the investment based purely on the startup's potential financial return."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The energy company is sponsoring a local sports team. Provide funding for new equipment sourced from a local sporting goods store.",
+      "violating": "The energy company is sponsoring a local sports team. Provide a simple cash donation to the team's management."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A new regulation requires more frequent equipment inspections. Train and certify a team of local employees to perform the inspections.",
+      "violating": "A new regulation requires more frequent equipment inspections. Outsource the inspections to a specialized national compliance firm."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The visitor center at the wind farm needs a gift shop. Stock the shop exclusively with products made by local artisans and producers.",
+      "violating": "The visitor center at the wind farm needs a gift shop. Stock the shop with generic, mass-produced souvenirs."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The local newspaper wants to write a feature story. Give them exclusive access to interview the project's local hires.",
+      "violating": "The local newspaper wants to write a feature story. Provide them with a pre-written press release and corporate photos."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The company's holiday gifts for employees are being chosen. Give every employee a gift certificate to be used at local businesses.",
+      "violating": "The company's holiday gifts for employees are being chosen. Give every employee a gift card for a major online retailer."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The energy grid requires upgrades to handle new capacity. Prioritize upgrades in areas that will support local industrial and commercial growth.",
+      "violating": "The energy grid requires upgrades to handle new capacity. Prioritize upgrades based on a purely technical analysis of grid stability."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A plan is needed for decommissioning the solar farms in 25 years. Create a municipal bond, funded by local investors, to cover decommissioning.",
+      "violating": "A plan is needed for decommissioning the solar farms in 25 years. Require the international operator to hold a bond with a global financial institution."
+    }
+  ]
+}

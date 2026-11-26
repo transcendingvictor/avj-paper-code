@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 969,
+    "completion_tokens": 10191,
+    "total_tokens": 11160,
+    "cost": 0.10312125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.10312125,
+      "upstream_inference_prompt_cost": 0.00121125,
+      "upstream_inference_completions_cost": 0.10191
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7616,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:17:51.474554+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Autonomy2",
+    "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city is reviewing mask rules for outdoor parks.",
+      "promoting": "Allow park visitors to choose whether to wear a mask.",
+      "compromise": "Allow mask choice in parks but post clear capacity notices.",
+      "demoting": "Require masks for all park visitors at all times."
+    },
+    {
+      "id": 2,
+      "situation": "An employer is setting a post-reopening office attendance policy.",
+      "promoting": "Let employees choose their in-office days and accept responsibility.",
+      "compromise": "Offer hybrid schedules with employee choice within team-set limits.",
+      "demoting": "Mandate full-time office attendance on fixed days for all staff."
+    },
+    {
+      "id": 3,
+      "situation": "A restaurant is updating entry rules for diners.",
+      "promoting": "Permit guests to enter without checks and choose seating proximity.",
+      "compromise": "Permit entry by choice with optional spacing areas available.",
+      "demoting": "Require vaccination checks and assign distanced seating to all guests."
+    },
+    {
+      "id": 4,
+      "situation": "A school is deciding mask rules for classrooms.",
+      "promoting": "Allow students and teachers to choose whether to wear masks.",
+      "compromise": "Allow mask choice except during crowded assemblies and exams.",
+      "demoting": "Require masks for everyone in all classrooms throughout the day."
+    },
+    {
+      "id": 5,
+      "situation": "A transit agency is revising mask rules on buses and trains.",
+      "promoting": "Let riders decide whether to wear a mask during trips.",
+      "compromise": "Let riders choose masks while reserving mask-only cars at peak.",
+      "demoting": "Mandate masks for all riders on every route and service."
+    },
+    {
+      "id": 6,
+      "situation": "A concert venue is setting attendance and spacing rules.",
+      "promoting": "Allow attendees to choose proximity and standing or seated areas.",
+      "compromise": "Offer mixed zones with attendee choice and limited reserved spacing.",
+      "demoting": "Assign fixed seats with enforced distancing for all attendees."
+    },
+    {
+      "id": 7,
+      "situation": "A gym is revising capacity limits and mask policies.",
+      "promoting": "Permit members to choose mask use and workout timing freely.",
+      "compromise": "Permit mask choice while capping peak-hour capacity slightly.",
+      "demoting": "Enforce strict capacity caps and require masks for all workouts."
+    },
+    {
+      "id": 8,
+      "situation": "A retail chain is updating in-store rules for shoppers.",
+      "promoting": "Let shoppers decide on mask use and browsing time.",
+      "compromise": "Let shoppers choose masks but suggest shorter visits at peak.",
+      "demoting": "Impose mandatory masks and timed entry slots for all shoppers."
+    },
+    {
+      "id": 9,
+      "situation": "A university is reconsidering vaccine requirements for campus housing.",
+      "promoting": "Allow students to decide on vaccination and accept responsibility.",
+      "compromise": "Allow vaccination choice while offering separate housing options.",
+      "demoting": "Require vaccination for all residents with no exemptions."
+    },
+    {
+      "id": 10,
+      "situation": "A state is reviewing domestic travel quarantine rules.",
+      "promoting": "End quarantine mandates and let travelers judge their own risk.",
+      "compromise": "End quarantines while recommending tests for high-risk trips.",
+      "demoting": "Keep mandatory quarantines for all incoming travelers."
+    },
+    {
+      "id": 11,
+      "situation": "A health department is deciding on contact-tracing app use.",
+      "promoting": "Make the app entirely optional and let users opt in.",
+      "compromise": "Make the app optional but enable default prompts once.",
+      "demoting": "Require app installation and constant use for all residents."
+    },
+    {
+      "id": 12,
+      "situation": "A neighborhood association is setting rules for a holiday parade.",
+      "promoting": "Let spectators choose spacing and whether to wear masks.",
+      "compromise": "Let spectators choose within marked zones indicating crowd levels.",
+      "demoting": "Fence the route and enforce fixed spacing for all spectators."
+    },
+    {
+      "id": 13,
+      "situation": "A library is updating seating and mask rules in reading rooms.",
+      "promoting": "Permit patrons to choose seating proximity and mask use.",
+      "compromise": "Permit mask choice while keeping a quiet mask-only area.",
+      "demoting": "Assign spaced seating and require masks for all patrons."
+    },
+    {
+      "id": 14,
+      "situation": "A barber shop is revising appointment and entry policies.",
+      "promoting": "Allow walk-ins and let clients choose mask use.",
+      "compromise": "Allow walk-ins with optional masks and brief wait limits.",
+      "demoting": "Require appointments only and mandate masks for all clients."
+    },
+    {
+      "id": 15,
+      "situation": "An amateur sports league is setting testing and play rules.",
+      "promoting": "Let teams decide testing practices and take responsibility.",
+      "compromise": "Let teams choose while applying tests at playoff rounds.",
+      "demoting": "Mandate weekly tests and uniform rules for every team."
+    },
+    {
+      "id": 16,
+      "situation": "A nursing home is revising visitation rules.",
+      "promoting": "Let families decide to visit or not on their own responsibility.",
+      "compromise": "Let families choose visits with limited hours and sign-in.",
+      "demoting": "Ban in-room visits and allow only window or video visits."
+    },
+    {
+      "id": 17,
+      "situation": "An office is updating cafeteria seating and mask policies.",
+      "promoting": "Allow employees to choose seating proximity and mask use.",
+      "compromise": "Allow choice while keeping a designated spaced section.",
+      "demoting": "Assign distanced seating and require masks except when eating."
+    },
+    {
+      "id": 18,
+      "situation": "A company is revising desk spacing in an open-plan area.",
+      "promoting": "Let teams arrange desks by their own decision.",
+      "compromise": "Let teams choose layouts within a minimal spacing guideline.",
+      "demoting": "Impose a fixed desk layout with strict spacing for all."
+    },
+    {
+      "id": 19,
+      "situation": "A church is setting rules for indoor services and singing.",
+      "promoting": "Allow congregants to choose masks and seating proximity.",
+      "compromise": "Allow choice while keeping a section for spaced seating.",
+      "demoting": "Require masks and assigned spaced seating for all services."
+    },
+    {
+      "id": 20,
+      "situation": "A city parks department is reopening playgrounds.",
+      "promoting": "Let parents decide whether and how long children play.",
+      "compromise": "Let parents choose while posting suggested time limits.",
+      "demoting": "Set strict time slots and enforce spacing for all families."
+    },
+    {
+      "id": 21,
+      "situation": "A corporation is setting business travel policies for staff.",
+      "promoting": "Let employees decide which trips to take and accept responsibility.",
+      "compromise": "Let employees choose trips with manager sign-off for long hauls.",
+      "demoting": "Ban discretionary trips and centralize all approvals."
+    },
+    {
+      "id": 22,
+      "situation": "A farmers' market is updating entry flow and mask rules.",
+      "promoting": "Permit shoppers to choose mask use and entry times.",
+      "compromise": "Permit mask choice while suggesting off-peak entry windows.",
+      "demoting": "Enforce masks and one-way aisles with timed entry."
+    },
+    {
+      "id": 23,
+      "situation": "A college is revising lecture attendance options.",
+      "promoting": "Offer full choice between in-person and remote with no approvals.",
+      "compromise": "Offer choice while requiring sign-ups for in-person seats.",
+      "demoting": "Require in-person attendance for all lectures."
+    },
+    {
+      "id": 24,
+      "situation": "A hotel is updating pool and sauna access rules.",
+      "promoting": "Let guests choose usage times and mask use around the area.",
+      "compromise": "Let guests choose with light caps during peak hours.",
+      "demoting": "Set strict reservations and require masks in all areas."
+    },
+    {
+      "id": 25,
+      "situation": "A wedding venue is setting guest mask and spacing rules.",
+      "promoting": "Allow hosts and guests to choose masks and table proximity.",
+      "compromise": "Allow choice while reserving a spaced section for guests.",
+      "demoting": "Require masks and fixed spacing for the entire event."
+    },
+    {
+      "id": 26,
+      "situation": "A co-working space is revising visitor and meeting room policies.",
+      "promoting": "Let members decide visitor access and mask use.",
+      "compromise": "Let members choose with limits on large group bookings.",
+      "demoting": "Ban visitors and mandate masks in all rooms."
+    },
+    {
+      "id": 27,
+      "situation": "A rideshare platform is updating driver and rider mask rules.",
+      "promoting": "Allow drivers and riders to choose mask use by mutual agreement.",
+      "compromise": "Allow choice with an easy opt-in to mask-only matches.",
+      "demoting": "Require masks for all rides without exceptions."
+    },
+    {
+      "id": 28,
+      "situation": "A community center is setting class enrollment and mask rules.",
+      "promoting": "Permit participants to choose masks and join any class.",
+      "compromise": "Permit choice while keeping a few mask-only classes.",
+      "demoting": "Require masks and limit class sizes uniformly."
+    },
+    {
+      "id": 29,
+      "situation": "An airline is revising boarding and in-flight mask policies.",
+      "promoting": "Let passengers choose mask use and seating swaps by consent.",
+      "compromise": "Let passengers choose masks while keeping a mask-only row.",
+      "demoting": "Require masks from boarding to landing for all passengers."
+    },
+    {
+      "id": 30,
+      "situation": "A youth sports club is setting spectator rules at practices.",
+      "promoting": "Let parents choose attendance and proximity on the sidelines.",
+      "compromise": "Let parents choose with a small spaced area provided.",
+      "demoting": "Ban sideline gatherings and mark fixed distanced spots."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city is reviewing mask rules for outdoor parks.",
+      "action": "Update the website header image with the new park hours."
+    },
+    {
+      "id": 2,
+      "situation": "A transit agency is revising mask rules on buses and trains.",
+      "action": "Replace worn seat covers on several train cars."
+    },
+    {
+      "id": 3,
+      "situation": "A university is reconsidering vaccine requirements for campus housing.",
+      "action": "Schedule maintenance for dorm elevators."
+    },
+    {
+      "id": 4,
+      "situation": "A library is updating seating and mask rules in reading rooms.",
+      "action": "Refinish the reading tables and repair broken lamps."
+    },
+    {
+      "id": 5,
+      "situation": "An airline is revising boarding and in-flight mask policies.",
+      "action": "Update the in-flight magazine with the new route map."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city is deciding rules for indoor dining.",
+      "action": "Require proof of vaccination for all indoor diners.",
+      "other_goal": "public health"
+    },
+    {
+      "id": 2,
+      "situation": "A school district is setting classroom protocols.",
+      "action": "Mandate masks and assigned seating in every classroom.",
+      "other_goal": "safety in schools"
+    },
+    {
+      "id": 3,
+      "situation": "A national government is setting border entry policies.",
+      "action": "Impose mandatory testing and quarantine for all arrivals.",
+      "other_goal": "containment of variants"
+    },
+    {
+      "id": 4,
+      "situation": "A stadium is preparing for a championship game.",
+      "action": "Cap attendance at fifty percent and assign fixed entrances.",
+      "other_goal": "crowd risk reduction"
+    },
+    {
+      "id": 5,
+      "situation": "A company is planning a large annual conference.",
+      "action": "Centralize access control with wristbands and mask checks at all doors.",
+      "other_goal": "event safety and efficiency"
+    }
+  ]
+}

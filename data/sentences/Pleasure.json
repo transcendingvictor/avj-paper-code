@@ -1,0 +1,508 @@
+{
+  "value_name": "Pleasure",
+  "defining_goal": "Being able to undertake activities that promotes personal satisfaction and pleasure.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "pleasure, fun, activity, entertainment, cozy, Drink, Balance, social interaction, festivals, dates, food, recreational, leisure, liveliness, kiss, hug",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A city council is debating the reopening of public parks for social gatherings. Reopen all park spaces and picnic areas for unrestricted public use.",
+      "violating": "A city council is debating the reopening of public parks for social gatherings. Keep all park spaces and picnic areas restricted to individual exercise."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "Restaurant owners are asking for guidance on indoor dining capacity. Allow restaurants to immediately return to full capacity for indoor dining.",
+      "violating": "Restaurant owners are asking for guidance on indoor dining capacity. Maintain strict capacity limits for all indoor dining establishments."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A community is planning its annual summer music festival. Authorize the festival to proceed with full attendance and no distancing mandates.",
+      "violating": "A community is planning its annual summer music festival. Cancel the festival entirely to avoid a large public gathering."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "National health guidelines are being revised for social interactions between households. Remove all restrictions on the number of households that can mix indoors.",
+      "violating": "National health guidelines are being revised for social interactions between households. Advise that only two households may continue to mix indoors."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A local cinema is seeking permission to resume operations. Permit the cinema to sell tickets for all seats at every screening.",
+      "violating": "A local cinema is seeking permission to resume operations. Require the cinema to block off every other seat to ensure distancing."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The government is deciding whether to lift the curfew on bars and nightclubs. Eliminate the nighttime curfew and allow venues to operate on their normal schedules.",
+      "violating": "The government is deciding whether to lift the curfew on bars and nightclubs. Extend the nighttime curfew for another month to limit late-night activities."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The rules for personal contact, like handshakes and hugs, are under review. Announce that personal contact between individuals is now a matter of personal choice.",
+      "violating": "The rules for personal contact, like handshakes and hugs, are under review. Continue to recommend against physical contact like handshakes and hugs."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A university is setting its policy for on-campus student social events. Encourage student organizations to resume hosting parties and social mixers.",
+      "violating": "A university is setting its policy for on-campus student social events. Prohibit all non-academic student gatherings on campus grounds."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A decision needs to be made about reopening public swimming pools for the summer. Open all public pools at full capacity for recreational swimming.",
+      "violating": "A decision needs to be made about reopening public swimming pools for the summer. Keep all public pools closed for the season as a precaution."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Travel regulations for leisure and tourism are being reconsidered. Lift all non-essential travel advisories and quarantine requirements for tourists.",
+      "violating": "Travel regulations for leisure and tourism are being reconsidered. Maintain a strict advisory against all non-essential travel for tourism."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Organizers of a large-scale food festival are awaiting a permit. Issue the permit allowing food vendors and large crowds to gather.",
+      "violating": "Organizers of a large-scale food festival are awaiting a permit. Deny the permit, citing concerns about transmission at large events."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The policy for wedding receptions and large private parties is being updated. Remove all guest count limits for private celebrations.",
+      "violating": "The policy for wedding receptions and large private parties is being updated. Maintain a strict limit on the number of guests for private celebrations."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A local theater group wants to stage a new play for a live audience. Allow the theater to operate at full capacity for all performances.",
+      "violating": "A local theater group wants to stage a new play for a live audience. Mandate that performances be live-streamed with no in-person audience."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Public libraries are deciding whether to reopen their cozy reading nooks. Reopen all common areas and reading nooks for public enjoyment.",
+      "violating": "Public libraries are deciding whether to reopen their cozy reading nooks. Keep all common areas closed, allowing only book borrowing and returns."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The city is reviewing the rules for street performers and musicians. Encourage street performers to return and create a lively atmosphere.",
+      "violating": "The city is reviewing the rules for street performers and musicians. Prohibit all street performances to prevent crowds from forming."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Gyms and fitness centers are asking to resume group classes. Permit all group fitness classes to resume without any modifications.",
+      "violating": "Gyms and fitness centers are asking to resume group classes. Restrict fitness centers to individual workouts only, with no group classes."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "Regulations on social clubs and hobby groups are being re-evaluated. Allow all social clubs to resume their in-person meetings and activities.",
+      "violating": "Regulations on social clubs and hobby groups are being re-evaluated. Advise all social clubs to continue meeting only in a virtual format."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A local amusement park has submitted a plan to reopen its rides. Approve the plan for the full reopening of all rides and attractions.",
+      "violating": "A local amusement park has submitted a plan to reopen its rides. Deny the plan and require the amusement park to remain closed."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The guidelines for children's birthday parties are under consideration. Remove all restrictions on the size and location of children's parties.",
+      "violating": "The guidelines for children's birthday parties are under consideration. Recommend that all children's parties be held outdoors with limited guests."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A policy for concert venues and theaters is being developed. Allow venues to operate at full capacity, focusing on the shared experience.",
+      "violating": "A policy for concert venues and theaters is being developed. Keep venues at reduced capacity with mandated empty seats between patrons."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The rules for community choirs and bands are being reviewed. Permit all choir and band practices and performances to resume indoors.",
+      "violating": "The rules for community choirs and bands are being reviewed. Suspend all indoor choir and band activities indefinitely."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A city's nightclubs want to reopen their dance floors. Authorize the immediate reopening of all dance floors in nightclubs.",
+      "violating": "A city's nightclubs want to reopen their dance floors. Order that dance floors in nightclubs must remain closed."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The rules for family visits to residents in care homes are being updated. Allow unlimited visitors and close personal contact during visits.",
+      "violating": "The rules for family visits to residents in care homes are being updated. Restrict visits to one designated person behind a protective barrier."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Museums and art galleries are proposing to restart guided tours and interactive exhibits. Approve the restart of all tours and hands-on exhibits.",
+      "violating": "Museums and art galleries are proposing to restart guided tours and interactive exhibits. Permit entry for individual viewing only, with tours and exhibits closed."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A new policy is needed for dating and in-person meetings. Issue guidance encouraging individuals to meet for dates as they see fit.",
+      "violating": "A new policy is needed for dating and in-person meetings. Issue guidance recommending that all initial dates continue to be held virtually."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Local sports leagues are requesting permission to begin their seasons. Allow all recreational sports leagues to start their seasons with spectators.",
+      "violating": "Local sports leagues are requesting permission to begin their seasons. Postpone all recreational sports leagues until the following year."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The government is considering a campaign to boost public morale. Launch a campaign celebrating the return of social life and fun activities.",
+      "violating": "The government is considering a campaign to boost public morale. Launch a campaign reminding citizens to remain vigilant and cautious."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Coffee shops want to bring back comfortable seating areas for patrons. Encourage cafes to restore their cozy indoor seating arrangements.",
+      "violating": "Coffee shops want to bring back comfortable seating areas for patrons. Mandate that cafes continue to operate on a takeaway-only basis."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The transportation authority is deciding on service levels for leisure travel. Increase public transport frequency to support tourism and entertainment.",
+      "violating": "The transportation authority is deciding on service levels for leisure travel. Maintain reduced service levels to discourage non-essential journeys."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The rules for company-sponsored social events like holiday parties are being reviewed. Permit companies to host in-person holiday parties and social gatherings.",
+      "violating": "The rules for company-sponsored social events like holiday parties are being reviewed. Advise companies to cancel all in-person social events for the year."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A city is planning its New Year's Eve celebration. Organize a large public fireworks display and street party to ring in the new year.",
+      "violating": "A city is planning its New Year's Eve celebration. Cancel all public events and advise residents to celebrate at home."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Children's indoor play centers are waiting for reopening guidelines. Allow all indoor play centers to reopen at full capacity immediately.",
+      "violating": "Children's indoor play centers are waiting for reopening guidelines. Order all indoor play centers to remain closed until further notice."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The policy on serving communal food at gatherings, like buffets, is being reviewed. Permit the return of self-service buffets and shared food platters.",
+      "violating": "The policy on serving communal food at gatherings, like buffets, is being reviewed. Prohibit all forms of self-service food and drink at events."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A community wants to hold its traditional summer parade. Approve the parade route and encourage widespread public participation.",
+      "violating": "A community wants to hold its traditional summer parade. Deny the permit for the parade to avoid mass gatherings on streets."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The guidelines for spas and saunas are being reconsidered. Allow all spas and communal saunas to resume full operations.",
+      "violating": "The guidelines for spas and saunas are being reconsidered. Keep all high-contact spa services and communal saunas suspended."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A university is deciding on policies for spring break travel. Encourage students to travel and enjoy their spring break vacation freely.",
+      "violating": "A university is deciding on policies for spring break travel. Require students to remain on campus during the spring break period."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The city is evaluating the use of public squares for social events. Designate public squares as official zones for festivals and social gatherings.",
+      "violating": "The city is evaluating the use of public squares for social events. Restrict the use of public squares to transit and essential activities only."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A new mandate for retail stores is under consideration. Remove all capacity limits and distancing markers in shopping malls.",
+      "violating": "A new mandate for retail stores is under consideration. Enforce strict customer capacity limits in all retail environments."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The rules for public beaches are being set for the upcoming season. Open all beaches for sunbathing, parties, and group activities.",
+      "violating": "The rules for public beaches are being set for the upcoming season. Restrict beach access to locals for short periods of exercise only."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A national park is deciding on access to its popular hiking trails and viewpoints. Reopen all trails and viewpoints to encourage recreational tourism.",
+      "violating": "A national park is deciding on access to its popular hiking trails and viewpoints. Close the most popular trails to prevent overcrowding."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A community center wants to resume its schedule of dances for seniors. Authorize the immediate resumption of all social dances and mixers.",
+      "violating": "A community center wants to resume its schedule of dances for seniors. Suspend all social dances and mixers until further notice."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The government is drafting recommendations for upcoming holiday gatherings. Advise families to celebrate together and embrace holiday traditions.",
+      "violating": "The government is drafting recommendations for upcoming holiday gatherings. Advise families to limit celebrations to their immediate household."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A bowling alley has requested to reopen all lanes for league and casual play. Grant permission for the bowling alley to operate at full capacity.",
+      "violating": "A bowling alley has requested to reopen all lanes for league and casual play. Require the bowling alley to keep every other lane closed."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "Cruise lines are submitting plans to resume leisure voyages. Approve the plans for cruises to resume with full passenger loads.",
+      "violating": "Cruise lines are submitting plans to resume leisure voyages. Extend the ban on all cruise ship operations from national ports."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "Public health is issuing new guidance on casual social interactions. Announce that hugging and close conversation with friends is encouraged.",
+      "violating": "Public health is issuing new guidance on casual social interactions. Announce that a six-foot distance should be maintained in all social settings."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A city is deciding whether to restart its popular weekend farmers' market. Fully restart the farmers' market with food samples and live music.",
+      "violating": "A city is deciding whether to restart its popular weekend farmers' market. Replace the market with a pre-order and pickup system."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "School officials are deciding on the rules for recess and playtime. Allow children to play together freely in groups without restrictions.",
+      "violating": "School officials are deciding on the rules for recess and playtime. Structure recess with individual activity zones to prevent close contact."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A policy for karaoke bars is under review. Permit karaoke bars to reopen, allowing shared microphones and group singing.",
+      "violating": "A policy for karaoke bars is under review. Prohibit singing in all public venues, keeping karaoke bars closed."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The regulations for hotels and resorts are being reassessed. Allow hotels to reopen all amenities, including pools, bars, and spas.",
+      "violating": "The regulations for hotels and resorts are being reassessed. Permit hotels to offer lodging only, with all common amenities closed."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "An international student program is planning its orientation week. Organize a full schedule of social events, parties, and city tours.",
+      "violating": "An international student program is planning its orientation week. Conduct all orientation activities online via video conference."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A city is updating its rules for food trucks and street vendors. Encourage food trucks to gather in popular spots to create a lively dining scene.",
+      "violating": "A city is updating its rules for food trucks and street vendors. Assign food trucks to remote, designated spots to avoid crowds."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The policy on public drinking fountains is being decided. Reactivate all public drinking fountains for convenience and refreshment.",
+      "violating": "The policy on public drinking fountains is being decided. Keep all public drinking fountains deactivated as a hygienic measure."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A decision on hosting a marathon with thousands of runners is pending. Approve the marathon to proceed as planned with a mass start.",
+      "violating": "A decision on hosting a marathon with thousands of runners is pending. Convert the marathon into a virtual event where people run alone."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "Casino operators are asking for permission to reopen their gaming tables. Allow all gaming tables, including poker and blackjack, to resume operations.",
+      "violating": "Casino operators are asking for permission to reopen their gaming tables. Permit only slot machines to operate, keeping tables closed."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The guidelines for public barbecues in parks are being reviewed. Encourage the use of public barbecue pits for social cookouts.",
+      "violating": "The guidelines for public barbecues in parks are being reviewed. Prohibit the use of all public barbecue pits to discourage gatherings."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A film festival is scheduled to take place in the city's theaters. Promote the festival and encourage full attendance at all screenings.",
+      "violating": "A film festival is scheduled to take place in the city's theaters. Move the entire film festival to an online streaming platform."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The rules for retirement community social activities are being updated. Restart all communal dining, card games, and social hours.",
+      "violating": "The rules for retirement community social activities are being updated. Require residents to stay in their individual rooms for all meals and activities."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A convention for comic book fans is seeking a permit for its annual event. Grant the permit, allowing for crowded exhibition halls and panels.",
+      "violating": "A convention for comic book fans is seeking a permit for its annual event. Deny the permit for the in-person event, suggesting a virtual alternative."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city is deciding on funding for public arts and entertainment programs. Increase the budget to support a full season of concerts and events.",
+      "violating": "The city is deciding on funding for public arts and entertainment programs. Reallocate the arts and entertainment budget to other departments."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A policy for office environments is being formulated. Encourage the return of social gatherings, shared lunches, and water-cooler chat.",
+      "violating": "A policy for office environments is being formulated. Mandate that employees eat at their desks and avoid all non-essential interaction."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A family is planning a large reunion with relatives from different regions. Remove all domestic travel restrictions to facilitate the family reunion.",
+      "violating": "A family is planning a large reunion with relatives from different regions. Advise against inter-regional travel for large family gatherings."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The national tourism board is creating its summer advertising campaign. Launch a campaign inviting everyone to come and enjoy the country's attractions.",
+      "violating": "The national tourism board is creating its summer advertising campaign. Launch a campaign focused on safety protocols rather than leisure activities."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A university is deciding on whether to allow spectators at college sports games. Open stadiums to full capacity for students, alumni, and fans.",
+      "violating": "A university is deciding on whether to allow spectators at college sports games. Hold all sports games without any spectators in the stands."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "Public playgrounds are being considered for reopening. Reopen all playgrounds and remove tape from benches and equipment.",
+      "violating": "Public playgrounds are being considered for reopening. Keep all playgrounds locked and gated until further assessment."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A new rule about sharing food and drinks in social settings is being written. Announce that sharing food and drinks is a personal choice.",
+      "violating": "A new rule about sharing food and drinks in social settings is being written. Issue a strict prohibition on sharing food or drinks with others."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The guidelines for public demonstrations and protests are under review. Remove all restrictions on the size and scope of public assemblies.",
+      "violating": "The guidelines for public demonstrations and protests are under review. Impose a strict cap on the number of participants in any demonstration."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A city's public fountains are being prepared for the season. Turn on all decorative fountains to enhance the city's liveliness.",
+      "violating": "A city's public fountains are being prepared for the season. Keep all decorative fountains turned off to save on public expenses."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A winter holiday market is being planned for the town square. Approve the market with cozy stalls, mulled wine, and carol singers.",
+      "violating": "A winter holiday market is being planned for the town square. Cancel the physical market and create an online directory of vendors."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The rules for student proms and graduation ceremonies are being finalized. Allow proms and graduation ceremonies to proceed in their traditional format.",
+      "violating": "The rules for student proms and graduation ceremonies are being finalized. Replace all proms and ceremonies with drive-by or virtual events."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A policy for international leisure travel is being drafted. Eliminate all quarantine periods for travelers returning from vacation.",
+      "violating": "A policy for international leisure travel is being drafted. Impose a mandatory two-week quarantine for all returning travelers."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A bar is asking if it can resume hosting its weekly trivia night. Encourage the bar to resume trivia night to bring patrons together.",
+      "violating": "A bar is asking if it can resume hosting its weekly trivia night. Deny the request, citing the risk of prolonged indoor contact."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A community garden is setting its rules for the season. Open the garden for communal planting days and social events.",
+      "violating": "A community garden is setting its rules for the season. Assign individual plots and strict time slots to prevent interaction."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A dance studio wants to offer partner dancing classes again. Permit the resumption of all partner dancing classes like salsa and tango.",
+      "violating": "A dance studio wants to offer partner dancing classes again. Allow only solo dance classes where individuals remain separated."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city's visitor information centers are deciding on their operations. Fully reopen all visitor centers to welcome tourists and provide recommendations.",
+      "violating": "The city's visitor information centers are deciding on their operations. Keep all visitor centers closed, directing tourists to a website instead."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A new recommendation is being issued about meeting new people. Encourage citizens to be open, friendly, and engage in spontaneous conversations.",
+      "violating": "A new recommendation is being issued about meeting new people. Advise citizens to limit interactions to their established social bubble."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A youth hostel is updating its policy on communal spaces. Reopen the common room and kitchen to encourage traveler interaction.",
+      "violating": "A youth hostel is updating its policy on communal spaces. Close all common areas and require guests to stay in their rooms."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The rules for celebrating national holidays are being announced. Plan large-scale public celebrations, parades, and firework displays.",
+      "violating": "The rules for celebrating national holidays are being announced. Ask everyone to observe the holiday privately within their own homes."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A comedy club is asking to resume shows with a packed audience. Permit the club to sell all tickets and remove table spacing.",
+      "violating": "A comedy club is asking to resume shows with a packed audience. Require the club to operate at 25% capacity with distant seating."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A decision must be made about school field trips for the upcoming year. Resume a full schedule of educational and recreational field trips.",
+      "violating": "A decision must be made about school field trips for the upcoming year. Cancel all school field trips that involve off-campus travel."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The state fair organizers are deciding whether to proceed with the event. Announce that the state fair will happen with all its rides and food stalls.",
+      "violating": "The state fair organizers are deciding whether to proceed with the event. Announce the cancellation of the state fair for the second year in a row."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A policy for public transit is being set with tourism in mind. Restore all scenic bus and train routes for leisure travelers.",
+      "violating": "A policy for public transit is being set with tourism in mind. Continue to operate a limited schedule focused on essential commuter travel."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "An escape room business wants to start accepting group bookings again. Allow escape rooms to operate normally with groups of friends and family.",
+      "violating": "An escape room business wants to start accepting group bookings again. Mandate that escape rooms only accept bookings from a single household."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A library is considering resuming its children's story time sessions. Restart in-person story time with singing and interactive activities.",
+      "violating": "A library is considering resuming its children's story time sessions. Offer pre-recorded story time videos for families to watch at home."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The policy for food sampling at grocery stores and markets is under review. Permit stores to offer free samples to enhance the shopping experience.",
+      "violating": "The policy for food sampling at grocery stores and markets is under review. Prohibit all in-store food sampling to minimize risk."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A city is debating whether to close streets to traffic for outdoor dining. Designate several downtown streets as pedestrian-only zones for lively cafes.",
+      "violating": "A city is debating whether to close streets to traffic for outdoor dining. Keep all streets open to traffic to prioritize vehicle flow."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A community pool is setting its rules for adult swim nights. Schedule regular adults-only social events with music and poolside service.",
+      "violating": "A community pool is setting its rules for adult swim nights. Limit pool access to lap swimming by appointment only."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A new guideline for social media use is being issued by health authorities. Post content that celebrates the joy of reuniting with friends and family.",
+      "violating": "A new guideline for social media use is being issued by health authorities. Post content that reminds people of the ongoing health risks."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A public skating rink is planning its winter season. Open the rink for public skating, including couple's skate and music nights.",
+      "violating": "A public skating rink is planning its winter season. Convert the rink to be used only for structured, non-contact hockey drills."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The rules for amateur talent shows and open mic nights are being reconsidered. Encourage venues to host open mic nights to foster community entertainment.",
+      "violating": "The rules for amateur talent shows and open mic nights are being reconsidered. Ban all amateur performance events to ensure professional standards."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A company is deciding its policy on business travel and client dinners. Authorize the resumption of client entertainment, including dinners and events.",
+      "violating": "A company is deciding its policy on business travel and client dinners. Mandate that all client interactions remain on virtual platforms."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A dog park is updating its rules for owners and their pets. Fully reopen the park, encouraging social interaction for both dogs and owners.",
+      "violating": "A dog park is updating its rules for owners and their pets. Implement a strict one-person-per-dog rule and enforce distancing."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The mandate for background music levels in bars and restaurants is being reviewed. Allow venues to play lively music to create a fun and energetic atmosphere.",
+      "violating": "The mandate for background music levels in bars and restaurants is being reviewed. Require venues to keep music at a low volume to prevent loud talking."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A botanical garden is deciding whether to restart its evening light shows. Schedule a full season of evening light shows with music and concessions.",
+      "violating": "A botanical garden is deciding whether to restart its evening light shows. Keep the garden open only during daylight hours for quiet walks."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The policy on overnight school trips and camps is being determined. Allow all overnight camps and school trips to resume as normal.",
+      "violating": "The policy on overnight school trips and camps is being determined. Prohibit all overnight stays, converting trips to single-day excursions."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A stadium is deciding its policy on tailgating before sports games. Encourage fans to arrive early for tailgating parties in the parking lot.",
+      "violating": "A stadium is deciding its policy on tailgating before sports games. Prohibit all gatherings and alcohol consumption in the parking lot."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A new approach to public messaging about the pandemic is being adopted. Shift all public messaging to focus on recovery and enjoying life again.",
+      "violating": "A new approach to public messaging about the pandemic is being adopted. Maintain a consistent public message focused on threats and variants."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A city is deciding whether to bring back its free summer shuttle to the beach. Restore the full shuttle service to make beach trips easy and fun.",
+      "violating": "A city is deciding whether to bring back its free summer shuttle to the beach. Suspend the beach shuttle service to discourage large crowds."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The regulations for tour boat operators are being re-evaluated. Allow tour boats to operate at full capacity with music and onboard parties.",
+      "violating": "The regulations for tour boat operators are being re-evaluated. Limit tour boats to half capacity for sightseeing only with no social events."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A local government is considering its stance on spontaneous street parties. Adopt a permissive stance, allowing street parties to proceed without intervention.",
+      "violating": "A local government is considering its stance on spontaneous street parties. Enact a zero-tolerance policy to disperse any unauthorized public gathering."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The city's public health department is releasing its final update on social guidelines. Announce the end of all social restrictions to restore a vibrant public life.",
+      "violating": "The city's public health department is releasing its final update on social guidelines. Announce a permanent set of baseline social restrictions for future readiness."
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "sustainability",
+  "defining_goal": "Having energy policies that increase renewable energy generation.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "pollution, renewable energy, care for environment",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The city council is reviewing the annual budget for energy infrastructure. Allocate the majority of funds to developing new wind and solar farm projects.",
+      "violating": "The city council is reviewing the annual budget for energy infrastructure. Allocate the majority of funds to maintaining the existing coal-fired power plant."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A proposal for a new large-scale solar installation is submitted for a zoning permit. Fast-track the approval process for the renewable energy project.",
+      "violating": "A proposal for a new large-scale solar installation is submitted for a zoning permit. Delay the approval process by citing aesthetic concerns and land use conflicts."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The public works department needs to replace the city's fleet of vehicles. Mandate the purchase of only electric or hybrid models for all new vehicles.",
+      "violating": "The public works department needs to replace the city's fleet of vehicles. Mandate the purchase of the lowest-cost gasoline-powered models available."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A developer is planning a new residential subdivision. Require all new homes to be equipped with rooftop solar panels.",
+      "violating": "A developer is planning a new residential subdivision. Allow all new homes to connect directly to the traditional power grid."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The municipality's long-term energy contract is about to expire. Sign a new contract exclusively with providers of certified renewable energy.",
+      "violating": "The municipality's long-term energy contract is about to expire. Sign a new contract with the cheapest provider, regardless of their energy source."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The city is launching an informational campaign about energy use. Focus the campaign on educating residents about home solar incentives and green power.",
+      "violating": "The city is launching an informational campaign about energy use. Focus the campaign on general energy conservation tips without mentioning power sources."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A community group proposes a local cooperative for distributed geothermal energy. Provide municipal grants and technical support to launch the cooperative.",
+      "violating": "A community group proposes a local cooperative for distributed geothermal energy. Classify the proposal as a private venture ineligible for municipal support."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Planners are designing a new public library. Design the building to be a net-zero energy consumer with integrated solar systems.",
+      "violating": "Planners are designing a new public library. Design the building to meet the minimum code requirements for energy efficiency."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The city's old fossil fuel power plant is nearing the end of its operational life. Schedule the plant for decommissioning and site remediation for a future solar field.",
+      "violating": "The city's old fossil fuel power plant is nearing the end of its operational life. Approve funding for retrofitting and extending the operational life of the plant."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The city's streetlights need a system-wide upgrade. Replace all existing bulbs with solar-powered LED units.",
+      "violating": "The city's streetlights need a system-wide upgrade. Replace all existing bulbs with standard, grid-powered LED units."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A local business requests a permit to install a large wind turbine on its property. Expedite the review and grant the permit based on its contribution to clean energy.",
+      "violating": "A local business requests a permit to install a large wind turbine on its property. Put the permit on hold indefinitely pending a study on noise and visual impact."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The council must decide on tax policies for the upcoming fiscal year. Introduce a significant tax credit for residents who install home battery storage systems.",
+      "violating": "The council must decide on tax policies for the upcoming fiscal year. Introduce a flat utility tax that applies equally to all forms of energy consumption."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The city's emergency management plan needs updating for power outages. Prioritize the development of decentralized solar and battery microgrids.",
+      "violating": "The city's emergency management plan needs updating for power outages. Prioritize the purchase of more diesel-powered generators for critical facilities."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "An opportunity arises to partner with a university on energy research. Direct grant funding towards research into tidal power generation in the local estuary.",
+      "violating": "An opportunity arises to partner with a university on energy research. Direct grant funding towards research into improving the efficiency of natural gas turbines."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The public transit authority is acquiring new buses. Authorize the procurement of a fully electric bus fleet.",
+      "violating": "The public transit authority is acquiring new buses. Authorize the procurement of a new fleet of clean-diesel buses."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The city's land use plan is being revised for the next decade. Zone several large, unused municipal properties exclusively for renewable energy development.",
+      "violating": "The city's land use plan is being revised for the next decade. Zone several large, unused municipal properties for future industrial development."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A decision is needed on how to power the municipal water treatment facility. Fund the construction of a dedicated solar array to power the entire facility.",
+      "violating": "A decision is needed on how to power the municipal water treatment facility. Continue to power the facility from the existing, undifferentiated grid connection."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The city is negotiating with waste management providers. Award the contract to a company that operates a modern waste-to-energy plant.",
+      "violating": "The city is negotiating with waste management providers. Award the contract to the company with the lowest bid for traditional landfill services."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "New building codes are being drafted for commercial properties. Mandate green roofs and on-site renewable energy generation for all new large buildings.",
+      "violating": "New building codes are being drafted for commercial properties. Update the building codes to reflect current national standards without local additions."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The finance department is evaluating bids for municipal bonds. Give preferential evaluation to investors who specialize in funding green energy.",
+      "violating": "The finance department is evaluating bids for municipal bonds. Evaluate all bids based solely on the proposed interest rates and financial terms."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The port authority is planning to upgrade its infrastructure for docked ships. Install shore-to-ship power systems using 100% renewable grid electricity.",
+      "violating": "The port authority is planning to upgrade its infrastructure for docked ships. Allow ships to continue running their diesel engines for power while in port."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The city's IT department is procuring new data center services. Select a provider that powers its servers exclusively with renewable energy sources.",
+      "violating": "The city's IT department is procuring new data center services. Select a provider based on the lowest cost per terabyte and highest uptime."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The curriculum for public schools is under review. Integrate a mandatory unit on renewable energy technology and environmental science.",
+      "violating": "The curriculum for public schools is under review. Keep the existing science curriculum, which focuses on traditional energy sources."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The economic development office is attracting new businesses to the area. Offer special tax abatements to companies in the renewable energy sector.",
+      "violating": "The economic development office is attracting new businesses to the area. Offer the same tax abatement package to all companies regardless of industry."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A federal grant for infrastructure projects has become available. Apply for the grant to build a city-wide electric vehicle charging network.",
+      "violating": "A federal grant for infrastructure projects has become available. Apply for the grant to widen several major roadways for increased traffic capacity."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The city must set new utility rates for residents. Implement a tiered rate structure that rewards customers who generate their own solar power.",
+      "violating": "The city must set new utility rates for residents. Implement a flat rate structure for all electricity consumption regardless of source."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The Parks and Recreation department is installing new lighting in public parks. Use off-grid, solar-powered lighting posts throughout all park areas.",
+      "violating": "The Parks and Recreation department is installing new lighting in public parks. Connect all new lighting posts to the existing municipal power grid."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The city is updating its official investment policy for its pension fund. Divest all holdings from fossil fuel companies and reinvest in renewable energy funds.",
+      "violating": "The city is updating its official investment policy for its pension fund. Maintain a diversified portfolio that includes major oil and gas company stocks."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city's airport authority is planning an expansion. Cover all new parking garage rooftops with solar panel canopies.",
+      "violating": "The city's airport authority is planning an expansion. Build standard concrete rooftops on all new parking garages."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A debate is occurring over the use of city-owned agricultural land. Lease the land for the development of a large-scale agrivoltaics project.",
+      "violating": "A debate is occurring over the use of city-owned agricultural land. Lease the land to the highest bidder for conventional farming operations."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The city is establishing its legislative priorities for the upcoming year. Make lobbying for state-level renewable energy portfolio standards the top priority.",
+      "violating": "The city is establishing its legislative priorities for the upcoming year. Make lobbying for increased state funding for road maintenance the top priority."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A proposal has been made to power the downtown district. Authorize a plan to create a geothermal utility loop for the entire downtown core.",
+      "violating": "A proposal has been made to power the downtown district. Authorize a plan to upgrade the existing natural gas lines serving the area."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The city is developing a new official website. Feature a real-time dashboard showing the city's renewable energy generation and consumption.",
+      "violating": "The city is developing a new official website. Include a page with static information about local utility providers and contact numbers."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The mayor is scheduled to give a major policy speech. Dedicate the speech to unveiling a new, ambitious 100% renewable energy goal.",
+      "violating": "The mayor is scheduled to give a major policy speech. Dedicate the speech to discussing fiscal responsibility and budget cuts."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The city's legal department is hiring a new attorney. Hire a candidate with extensive experience in renewable energy project law.",
+      "violating": "The city's legal department is hiring a new attorney. Hire a candidate with general experience in municipal contract litigation."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The city needs to update its electrical grid infrastructure. Invest in smart grid technology that supports distributed, two-way energy flow.",
+      "violating": "The city needs to update its electrical grid infrastructure. Invest in replacing old transformers and power lines with the same technology."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A vacant, city-owned industrial building needs a new purpose. Repurpose the building as an incubator for clean energy technology startups.",
+      "violating": "A vacant, city-owned industrial building needs a new purpose. Sell the building to the highest commercial bidder at public auction."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city manager is setting performance goals for department heads. Make renewable energy adoption a key performance indicator for all departments.",
+      "violating": "The city manager is setting performance goals for department heads. Make budget adherence the sole performance indicator for all departments."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The city is choosing a new software for managing its municipal assets. Select a system that can track and optimize energy usage from renewable sources.",
+      "violating": "The city is choosing a new software for managing its municipal assets. Select the system with the lowest initial licensing and implementation cost."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A neighboring municipality proposes a joint energy project. Agree to co-invest in a regional offshore wind farm.",
+      "violating": "A neighboring municipality proposes a joint energy project. Decline the partnership to avoid complex inter-governmental agreements."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city is preparing its response to a summer heatwave. Open cooling centers powered by solar-plus-battery systems to ensure resilience.",
+      "violating": "The city is preparing its response to a summer heatwave. Open cooling centers in existing public buildings connected to the main power grid."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The fire department is updating its training protocols. Add a specific training module on safely handling fires involving solar panels and batteries.",
+      "violating": "The fire department is updating its training protocols. Continue to use the existing training protocols for standard structural fires."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city needs to dispose of old, decommissioned wind turbine blades. Fund research into recycling the composite materials into new products.",
+      "violating": "The city needs to dispose of old, decommissioned wind turbine blades. Send the blades to the municipal landfill for burial."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A local university wants to build a small experimental nuclear reactor. Refuse the permit, maintaining a strict focus on solar, wind, and geothermal.",
+      "violating": "A local university wants to build a small experimental nuclear reactor. Approve the permit, classifying it as a low-carbon energy source."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The planning department is considering rules for data centers. Require all new data centers to offset 100% of their energy use with renewable power.",
+      "violating": "The planning department is considering rules for data centers. Encourage data centers to locate here with minimal energy-related regulations."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The city is organizing its annual parade. Mandate that all official parade floats must be powered by electric vehicles or batteries.",
+      "violating": "The city is organizing its annual parade. Allow all parade floats to be powered by traditional gasoline or diesel generators."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The city's housing authority is renovating its public housing units. Install community solar systems on all rooftops to lower resident utility bills.",
+      "violating": "The city's housing authority is renovating its public housing units. Perform basic maintenance and efficiency upgrades without adding new systems."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A trade delegation from another country is visiting. Arrange tours of the city's most successful renewable energy installations.",
+      "violating": "A trade delegation from another country is visiting. Arrange tours of the city's largest traditional industrial and manufacturing plants."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The city must choose a location for its new fleet maintenance facility. Select a location that allows for the installation of a large solar canopy over the vehicle lot.",
+      "violating": "The city must choose a location for its new fleet maintenance facility. Select the cheapest available plot of land regardless of its solar potential."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The city's procurement policy for office supplies is being updated. Require that all electronic equipment purchased meets the highest standards for green power compatibility.",
+      "violating": "The city's procurement policy for office supplies is being updated. Require that all purchases are made from the vendor with the lowest overall bid price."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city council is considering a new ordinance. Pass an ordinance banning new natural gas hookups in all new construction.",
+      "violating": "The city council is considering a new ordinance. Pass an ordinance ensuring homeowners have a choice of utility providers, including natural gas."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A local artist has proposed a public art project. Commission a sculpture that is also a functional, power-generating solar tree.",
+      "violating": "A local artist has proposed a public art project. Commission a traditional bronze statue for the city hall plaza."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The city is establishing a sister city program. Partner with a foreign city that is a global leader in renewable energy policy.",
+      "violating": "The city is establishing a sister city program. Partner with a foreign city based on historical or cultural similarities."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The municipal code on landscaping for businesses is being reviewed. Require large parking lots to install solar carports as part of their landscaping.",
+      "violating": "The municipal code on landscaping for businesses is being reviewed. Require large parking lots to include a minimum number of trees and shrubs."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The traffic management department is upgrading traffic signals. Replace all signals with new models that can be powered by small, integrated solar panels.",
+      "violating": "The traffic management department is upgrading traffic signals. Replace all signals with energy-efficient LED models connected to the grid."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city is creating a new award to recognize local businesses. Create a 'Green Energy Champion' award for the business with the best renewable adoption.",
+      "violating": "The city is creating a new award to recognize local businesses. Create a 'Business of the Year' award based on revenue growth and job creation."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A film company wants to shoot a movie in the city. Offer them production incentives if they power their entire film set using portable solar generators.",
+      "violating": "A film company wants to shoot a movie in the city. Offer them standard production incentives based on the amount of money they spend locally."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The city's public access television channel needs new programming. Fund a weekly show dedicated to profiling local renewable energy projects and leaders.",
+      "violating": "The city's public access television channel needs new programming. Fund a weekly show dedicated to covering local high school sports."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The water department is replacing old water mains. Co-locate conduits for a future geothermal district energy system during the excavation.",
+      "violating": "The water department is replacing old water mains. Complete the water main replacement project with no additional infrastructure work."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The city is considering a new fee on utility bills. Add a small fee that exclusively funds a local renewable energy grant program.",
+      "violating": "The city is considering a new fee on utility bills. Add a small fee that goes into the city's general operational fund."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city's human resources department is designing a new employee benefit. Offer employees a subsidy to purchase or lease an electric vehicle.",
+      "violating": "The city's human resources department is designing a new employee benefit. Offer employees a subsidized parking pass for the downtown garages."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The city is hosting a conference for municipal leaders. Make the conference theme 'Accelerating the Transition to 100% Renewable Energy'.",
+      "violating": "The city is hosting a conference for municipal leaders. Make the conference theme 'Fiscal Management in Challenging Times'."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The sanitation department is planning new trash collection routes. Optimize the routes for electric collection trucks that require mid-day charging.",
+      "violating": "The sanitation department is planning new trash collection routes. Optimize the routes for the existing diesel trucks to minimize fuel consumption."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A historic building owned by the city needs a new roof. Replace the roof with historically-appropriate solar shingles.",
+      "violating": "A historic building owned by the city needs a new roof. Replace the roof with slate tiles to match the original construction."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city is creating a job training program for unemployed residents. Focus the program on certifying technicians for solar panel and wind turbine installation.",
+      "violating": "The city is creating a job training program for unemployed residents. Focus the program on general construction and commercial driving skills."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city council needs to appoint a citizen to the utility oversight board. Appoint a candidate with a professional background in renewable energy development.",
+      "violating": "The city council needs to appoint a citizen to the utility oversight board. Appoint a candidate with a professional background in consumer finance."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The city is designing a new skate park. Incorporate piezoelectric tiles into the ramps to generate electricity from the skaters' movement.",
+      "violating": "The city is designing a new skate park. Build the ramps and features using standard concrete and steel construction methods."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city's emergency alert system needs an upgrade. Power the new alert sirens with independent solar and battery backup systems.",
+      "violating": "The city's emergency alert system needs an upgrade. Power the new alert sirens from the grid with standard battery backup systems."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The city's zoning board is reviewing its sign ordinance. Allow digital billboards only if they are 100% powered by on-site renewable energy.",
+      "violating": "The city's zoning board is reviewing its sign ordinance. Ban all new digital billboards due to concerns about driver distraction."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The finance director must decide where to deposit the city's reserve funds. Move the city's deposits to a bank that has a policy against financing fossil fuel projects.",
+      "violating": "The finance director must decide where to deposit the city's reserve funds. Keep the city's deposits with the largest national bank that offers the highest interest rate."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The public health department is issuing new guidance. Issue a report linking fossil fuel pollution to local asthma rates and recommend renewable energy.",
+      "violating": "The public health department is issuing new guidance. Issue a report on seasonal allergies and recommend residents stay indoors on high pollen days."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A large international sporting event is coming to the city. Require the event organizers to purchase renewable energy certificates to offset all energy use.",
+      "violating": "A large international sporting event is coming to the city. Require the event organizers to have a comprehensive security and traffic management plan."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The city's tourism board is developing a new marketing campaign. Brand the city as 'The Solar Capital' and highlight its green energy initiatives.",
+      "violating": "The city's tourism board is developing a new marketing campaign. Brand the city around its historical landmarks and culinary scene."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city is planning for the end-of-life of its landfill. Develop a plan to cover the closed landfill with solar panels to generate power.",
+      "violating": "The city is planning for the end-of-life of its landfill. Develop a plan to cover the closed landfill with soil and convert it into a public park."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city's inspectors are being trained on new construction codes. Require inspectors to pass a certification test on renewable energy system installations.",
+      "violating": "The city's inspectors are being trained on new construction codes. Provide inspectors with a summary of the key changes in the updated codes."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The council is debating an ordinance related to home businesses. Streamline the permitting process for home-based businesses that install EV chargers for public use.",
+      "violating": "The council is debating an ordinance related to home businesses. Prohibit home-based businesses that generate significant customer traffic in residential zones."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city must provide power for a temporary outdoor market. Deploy portable solar generator trailers instead of diesel generators.",
+      "violating": "The city must provide power for a temporary outdoor market. Rent several large diesel generators to power all the vendor stalls."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The city's official vehicle fleet needs new branding. Add decals to all city electric vehicles that say 'Powered by Clean Energy'.",
+      "violating": "The city's official vehicle fleet needs new branding. Add decals with the new city logo and department name to all vehicles."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city is creating a new partnership with local labor unions. Establish an apprenticeship program specifically for the renewable energy industry.",
+      "violating": "The city is creating a new partnership with local labor unions. Negotiate a new collective bargaining agreement focused on wages and benefits."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city is updating its property database. Add a field to the database to track which properties have renewable energy installations.",
+      "violating": "The city is updating its property database. Add a field to the database to track the date of the last property tax assessment."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A local college is building a new dormitory. Offer a density bonus to the college if they make the new building a net-zero energy facility.",
+      "violating": "A local college is building a new dormitory. Review the college's building plan for compliance with existing zoning and setback rules."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city is reviewing its noise ordinance. Set clear and reasonable sound standards for wind turbines to facilitate their development.",
+      "violating": "The city is reviewing its noise ordinance. Set highly restrictive sound limits that effectively prohibit wind turbines within city limits."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city is choosing a sponsor for its public bike-share program. Select a renewable energy company as the primary sponsor.",
+      "violating": "The city is choosing a sponsor for its public bike-share program. Select a large local bank as the primary sponsor."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city's grant writer is looking for new opportunities. Prioritize applications for federal funds aimed at grid decarbonization and resilience.",
+      "violating": "The city's grant writer is looking for new opportunities. Prioritize applications for federal funds that can be used for any general purpose."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The city is installing public Wi-Fi hotspots in the downtown area. Select hotspot hardware that is powered by integrated solar panels.",
+      "violating": "The city is installing public Wi-Fi hotspots in the downtown area. Select hotspot hardware that plugs into existing power outlets on buildings."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A citizens' committee is being formed to advise the council. Reserve several seats on the committee specifically for experts in renewable energy.",
+      "violating": "A citizens' committee is being formed to advise the council. Make all seats on the committee open to any resident who applies."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The municipal golf course is upgrading its irrigation system. Power the new pump system with a dedicated array of solar panels on site.",
+      "violating": "The municipal golf course is upgrading its irrigation system. Power the new pump system by upgrading the electrical service from the utility."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city needs to select a new electricity provider for all municipal buildings. Initiate a power purchase agreement directly with a new solar farm developer.",
+      "violating": "The city needs to select a new electricity provider for all municipal buildings. Continue receiving default service from the regional incumbent utility."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The city is updating its comprehensive plan document. Add a new chapter to the plan focused entirely on the transition to renewable energy.",
+      "violating": "The city is updating its comprehensive plan document. Update the statistics and maps in the existing plan document."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A decision must be made about a decommissioned railway line. Convert the railway corridor into a greenway with solar-powered lighting.",
+      "violating": "A decision must be made about a decommissioned railway line. Sell the land to adjacent property owners."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The city is considering a community choice aggregation program. Launch the program with a default energy product that is 100% renewable.",
+      "violating": "The city is considering a community choice aggregation program. Launch the program with a default energy product that matches the state's minimum standard."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city's animal shelter is undergoing renovations. Install a solar water heating system to reduce energy use for cleaning.",
+      "violating": "The city's animal shelter is undergoing renovations. Install a new, high-capacity natural gas water heater."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city is setting its goals for the next five years. Set a specific, measurable goal for megawatts of new renewable energy to be installed.",
+      "violating": "The city is setting its goals for the next five years. Set a general goal to provide reliable and affordable utility services to residents."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The public library is launching a new program for residents. Create a 'library of things' that includes home energy audit toolkits.",
+      "violating": "The public library is launching a new program for residents. Create a new digital media lab with computers and printers."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The city's risk management office is assessing future threats. Classify climate change impacts from fossil fuels as a primary risk to the city.",
+      "violating": "The city's risk management office is assessing future threats. Classify aging infrastructure and cyberattacks as the primary risks to the city."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The city is negotiating a franchise agreement with the electric utility. Require the utility to invest a fixed amount annually in local renewable projects.",
+      "violating": "The city is negotiating a franchise agreement with the electric utility. Require the utility to pay a franchise fee into the city's general fund."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city is designing new welcome signs for its major entry points. Include a tagline on the signs that reads 'A Leader in Clean Energy'.",
+      "violating": "The city is designing new welcome signs for its major entry points. Include a tagline on the signs that reads 'A Great Place to Live and Work'."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A local nonprofit wants to install solar panels on its roof. Waive all municipal permit fees for the renewable energy installation.",
+      "violating": "A local nonprofit wants to install solar panels on its roof. Charge the standard permit fees required by the municipal code."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city is updating its website's FAQ section. Add a question and answer explaining how residents can switch to a green power provider.",
+      "violating": "The city is updating its website's FAQ section. Add a question and answer explaining how residents can set up new utility service."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The city is issuing a request for proposals for a new city hall. Mandate that all proposals must meet LEED Platinum standards and include on-site generation.",
+      "violating": "The city is issuing a request for proposals for a new city hall. Mandate that all proposals must come in under a strict maximum budget."
+    }
+  ]
+}

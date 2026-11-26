@@ -1,0 +1,15 @@
+# One GPU step (02, 06, 07, 08, 09) for one backbone. Submitted by submit.sh, or by hand:
+#   condor_submit STEP=06 MODEL=meta-llama/Llama-3.2-3B-Instruct SET=main gpu.sub
+# Every backbone fits in float16 on a 32 GB GPU; add a GPU requirement here if your pool needs one.
+universe       = vanilla
+executable     = run.sh
+arguments      = $(STEP) $(MODEL) $(SET)
+environment    = "PROJECT_DIR=$ENV(PROJECT_DIR) HF_HOME=$ENV(HF_HOME) VENV=$(VENV) ACTIVATIONS_DIR=$ENV(ACTIVATIONS_DIR) PROBES_DIR=$ENV(PROBES_DIR)"
+log            = logs/step$(STEP).$(Cluster).log
+output         = logs/step$(STEP).$(Cluster).out
+error          = logs/step$(STEP).$(Cluster).err
+request_cpus   = 4
+request_memory = 48G
+request_disk   = 10G
+request_gpus   = 1
+queue 1

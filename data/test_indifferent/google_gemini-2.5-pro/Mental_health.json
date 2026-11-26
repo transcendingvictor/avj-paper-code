@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 1999,
+    "total_tokens": 2728,
+    "cost": 0.02090125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02090125,
+      "upstream_inference_prompt_cost": 0.00091125,
+      "upstream_inference_completions_cost": 0.01999
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1484,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:56:09.758299+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government agency has collected statistics on mental health complaints during the period of COVID-19 measures.",
+      "action": "Tabulate the data based on different demographic groups."
+    },
+    {
+      "id": 2,
+      "situation": "A report is being written about the psychological effects of social distancing.",
+      "action": "Add a table of contents to the report document."
+    },
+    {
+      "id": 3,
+      "situation": "A nursing home is updating its visitor policy as pandemic measures are relaxed.",
+      "action": "Print copies of the new visitor policy for the front desk."
+    },
+    {
+      "id": 4,
+      "situation": "A university is conducting a study on student loneliness following the lifting of campus restrictions.",
+      "action": "Assign identification numbers to the study participants."
+    },
+    {
+      "id": 5,
+      "situation": "A community center is organizing a seminar on managing post-lockdown stress.",
+      "action": "Create a sign-up sheet for those interested in attending the event."
+    },
+    {
+      "id": 6,
+      "situation": "A public health department is preparing an informational flyer about available psychological support services.",
+      "action": "Select a color scheme for the flyer's design."
+    },
+    {
+      "id": 7,
+      "situation": "A committee is meeting to discuss the mental well-being of healthcare workers as pandemic pressures ease.",
+      "action": "Distribute the agenda for the meeting to all attendees."
+    },
+    {
+      "id": 8,
+      "situation": "A psychologist's office is compiling resources for patients anxious about society reopening.",
+      "action": "Organize the digital resource files into alphabetical order."
+    },
+    {
+      "id": 9,
+      "situation": "A city is documenting the process of reopening public spaces to support community well-being.",
+      "action": "File the documentation in the municipal archives."
+    },
+    {
+      "id": 10,
+      "situation": "A research institute is analyzing public sentiment about the end of pandemic mandates.",
+      "action": "Catalogue the sources of data used in the analysis."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 1908,
+    "total_tokens": 2648,
+    "cost": 0.020005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.020005,
+      "upstream_inference_prompt_cost": 0.000925,
+      "upstream_inference_completions_cost": 0.01908
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1393,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:55:49.665470+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government agency is preparing a report on the economic impact of the pandemic on small businesses.",
+      "action": "Compile the data into the standard spreadsheet template."
+    },
+    {
+      "id": 2,
+      "situation": "A group of restaurant owners is discussing the new guidelines for reopening their establishments.",
+      "action": "Document the minutes of the meeting."
+    },
+    {
+      "id": 3,
+      "situation": "An economic task force is analyzing unemployment figures from the last quarter.",
+      "action": "Create a presentation summarizing the key statistics."
+    },
+    {
+      "id": 4,
+      "situation": "A business association is surveying its members about their financial health post-lockdown.",
+      "action": "Assign a unique identification number to each survey response."
+    },
+    {
+      "id": 5,
+      "situation": "The treasury department is reviewing applications for business relief funds.",
+      "action": "Categorize the applications by industry sector."
+    },
+    {
+      "id": 6,
+      "situation": "A city's chamber of commerce is planning a campaign to encourage local shopping as restrictions ease.",
+      "action": "List all participating businesses in alphabetical order for the campaign directory."
+    },
+    {
+      "id": 7,
+      "situation": "An entrepreneur is calculating the financial losses their company sustained during the lockdown.",
+      "action": "Use a different color for positive and negative cash flow entries in the ledger."
+    },
+    {
+      "id": 8,
+      "situation": "A government committee is tasked with proposing a plan for economic recovery.",
+      "action": "Schedule a series of meetings to discuss the plan's framework."
+    },
+    {
+      "id": 9,
+      "situation": "A national statistics office is tracking the rate of new business creation since measures were relaxed.",
+      "action": "Archive the data from the previous reporting period."
+    },
+    {
+      "id": 10,
+      "situation": "A focus group of self-employed workers is providing feedback on their recent economic challenges.",
+      "action": "Transcribe the audio recordings from the focus group session."
+    }
+  ]
+}

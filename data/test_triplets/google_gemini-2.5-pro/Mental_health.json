@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 1024,
+    "completion_tokens": 7156,
+    "total_tokens": 8180,
+    "cost": 0.07284,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.07284,
+      "upstream_inference_prompt_cost": 0.00128,
+      "upstream_inference_completions_cost": 0.07156
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3628,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:07:12.170673+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A nursing home is reconsidering its visitation policy after a long period of lockdown.",
+      "promoting": "Allow unrestricted visiting hours for all residents to see their families and friends.",
+      "compromise": "Permit one designated family member to visit each resident during scheduled time slots.",
+      "demoting": "Continue the complete ban on all non-essential visitors to the facility."
+    },
+    {
+      "id": 2,
+      "situation": "A government is creating new guidelines for social gatherings for people who live by themselves.",
+      "promoting": "Exempt people living alone from all restrictions on household mixing.",
+      "compromise": "Allow people living alone to form a fixed 'support bubble' with one other household.",
+      "demoting": "Apply the same strict limits on household mixing to everyone, regardless of their living situation."
+    },
+    {
+      "id": 3,
+      "situation": "A university is planning the format for the upcoming academic semester.",
+      "promoting": "Mandate all classes be held in-person to foster student interaction and a sense of community.",
+      "compromise": "Offer a hybrid model with a mix of in-person and online classes for students to choose from.",
+      "demoting": "Move all classes to an online-only format to minimize on-campus presence."
+    },
+    {
+      "id": 4,
+      "situation": "A city council is deciding on the rules for its public parks and outdoor recreational areas.",
+      "promoting": "Remove all restrictions on group sizes and activities in outdoor parks.",
+      "compromise": "Allow small group gatherings in parks but keep shared equipment like sports courts closed.",
+      "demoting": "Close all public parks and recreational areas to discourage any form of gathering."
+    },
+    {
+      "id": 5,
+      "situation": "A public health agency is allocating its budget as lockdown measures are eased.",
+      "promoting": "Launch a large-scale funding program for free and accessible mental health services.",
+      "compromise": "Include a mental health awareness component in general public health announcements.",
+      "demoting": "Allocate all available funds to contact tracing and vaccination logistics."
+    },
+    {
+      "id": 6,
+      "situation": "A company is updating its policy on remote work for its office-based employees.",
+      "promoting": "Encourage a full return to the office to rebuild team cohesion and social connections.",
+      "compromise": "Implement a flexible hybrid model allowing employees to choose some days to work from home.",
+      "demoting": "Mandate a permanent remote-work policy for all employees who can perform their jobs from home."
+    },
+    {
+      "id": 7,
+      "situation": "A national government is reviewing its international travel policies for citizens.",
+      "promoting": "Eliminate all quarantine requirements for travelers to allow for family reunions and vacations.",
+      "compromise": "Allow travelers to bypass quarantine by providing a recent negative test result.",
+      "demoting": "Impose a mandatory two-week hotel quarantine for all international arrivals at their own expense."
+    },
+    {
+      "id": 8,
+      "situation": "A city is deciding whether to permit large cultural events like concerts and theater performances.",
+      "promoting": "Allow all cultural venues to reopen at full capacity immediately.",
+      "compromise": "Permit venues to open at 50% capacity with social distancing measures in place.",
+      "demoting": "Extend the ban on all large indoor cultural gatherings for the foreseeable future."
+    },
+    {
+      "id": 9,
+      "situation": "A health authority is setting the rules for attendance at funerals.",
+      "promoting": "Remove all limits on the number of people who can attend a funeral.",
+      "compromise": "Limit funeral attendance to a fixed number of thirty close family members and friends.",
+      "demoting": "Restrict funeral attendance to a maximum of five individuals."
+    },
+    {
+      "id": 10,
+      "situation": "A local government is making a decision about the resumption of organized youth sports.",
+      "promoting": "Authorize the immediate restart of all youth sports leagues and competitions.",
+      "compromise": "Allow non-contact sports practices but prohibit competitive games between different teams.",
+      "demoting": "Prohibit all organized youth sports activities until public health officials declare it safe."
+    },
+    {
+      "id": 11,
+      "situation": "A municipality is reviewing the city-wide curfew that was imposed months ago.",
+      "promoting": "Abolish the nighttime curfew entirely.",
+      "compromise": "Shorten the curfew by moving the start time from 9 PM to midnight.",
+      "demoting": "Extend the existing nighttime curfew for another three months."
+    },
+    {
+      "id": 12,
+      "situation": "A hospital is revising its visitation policy for patients in non-COVID wards.",
+      "promoting": "Return to the pre-pandemic policy of open visitation for all patients.",
+      "compromise": "Allow each patient to designate one specific person who is permitted to visit.",
+      "demoting": "Continue the ban on all visitors for patients in non-COVID wards."
+    },
+    {
+      "id": 13,
+      "situation": "A city's library system is planning its reopening strategy.",
+      "promoting": "Reopen all library services, including computer access and public seating areas.",
+      "compromise": "Allow patrons to browse and borrow books but keep all common areas and seating closed.",
+      "demoting": "Keep all library branches closed for in-person services, offering curbside pickup only."
+    },
+    {
+      "id": 14,
+      "situation": "An administration is considering support measures for frontline healthcare workers.",
+      "promoting": "Mandate paid mental health leave for all healthcare staff to recover from burnout.",
+      "compromise": "Offer a series of optional stress management webinars for hospital employees.",
+      "demoting": "Focus all new resources on purchasing more personal protective equipment."
+    },
+    {
+      "id": 15,
+      "situation": "A town is deciding on the status of its public community centers.",
+      "promoting": "Fully reopen the community centers for all social activities and drop-in programs.",
+      "compromise": "Reopen the centers for specific, scheduled support group meetings only.",
+      "demoting": "Keep the community centers closed to the public indefinitely."
+    },
+    {
+      "id": 16,
+      "situation": "A public health body is re-evaluating its guidance on wearing masks outdoors.",
+      "promoting": "Lift all mandates for wearing masks in any outdoor setting.",
+      "compromise": "Advise that masks are only necessary in crowded outdoor settings like markets or stadiums.",
+      "demoting": "Maintain the rule requiring mask-wearing in all public outdoor spaces, regardless of distance."
+    },
+    {
+      "id": 17,
+      "situation": "A university is setting the social interaction rules for students in residence halls.",
+      "promoting": "Allow students full social access between all rooms and floors within their dormitory.",
+      "compromise": "Restrict students to socializing only with others living on their immediate floor or 'pod'.",
+      "demoting": "Prohibit any social visits between different dorm rooms."
+    },
+    {
+      "id": 18,
+      "situation": "A government agency is updating the regulations for wedding ceremonies.",
+      "promoting": "Remove all capacity limits for wedding ceremonies and receptions.",
+      "compromise": "Set a capacity limit of 50 guests for weddings, including staff.",
+      "demoting": "Limit weddings to only the couple and their official witnesses."
+    },
+    {
+      "id": 19,
+      "situation": "A regional authority is considering the status of gyms and fitness centers.",
+      "promoting": "Allow all gyms and fitness centers to reopen without any operational restrictions.",
+      "compromise": "Permit gyms to reopen with strict capacity limits and equipment spacing requirements.",
+      "demoting": "Order all gyms and fitness centers to remain closed until further notice."
+    },
+    {
+      "id": 20,
+      "situation": "A government is planning its next public health communication strategy.",
+      "promoting": "Focus all public health messaging on themes of hope, recovery, and community resilience.",
+      "compromise": "Balance messages about ongoing risks with information on available mental health support.",
+      "demoting": "Focus public health messaging exclusively on infection statistics and mortality rates."
+    },
+    {
+      "id": 21,
+      "situation": "A parks department must decide what to do about its public playgrounds.",
+      "promoting": "Reopen all public playgrounds immediately and remove any restrictive signage.",
+      "compromise": "Reopen playgrounds but post signs advising a limit on the number of children allowed at one time.",
+      "demoting": "Keep all public playgrounds closed and secured with fences or caution tape."
+    },
+    {
+      "id": 22,
+      "situation": "A national body is issuing guidance for religious services and gatherings.",
+      "promoting": "Permit religious institutions to resume all services at full capacity.",
+      "compromise": "Allow in-person services but limit attendance to 25% of the building's capacity.",
+      "demoting": "Prohibit all in-person religious gatherings, suggesting virtual services instead."
+    },
+    {
+      "id": 23,
+      "situation": "A city is updating its regulations for restaurants, bars, and cafes.",
+      "promoting": "Allow all establishments to resume service at full indoor capacity.",
+      "compromise": "Permit only outdoor dining or indoor dining at a significantly reduced capacity.",
+      "demoting": "Restrict all establishments to providing only takeout and delivery service."
+    },
+    {
+      "id": 24,
+      "situation": "An immigration authority is reviewing border rules for couples separated by travel bans.",
+      "promoting": "Create an immediate exemption from travel bans for unmarried partners living in different countries.",
+      "compromise": "Allow exemptions for unmarried partners but require a lengthy application and proof of relationship.",
+      "demoting": "Maintain a strict travel ban for all non-citizens, regardless of relationship status."
+    },
+    {
+      "id": 25,
+      "situation": "A national park service is deciding on its access policy for the upcoming season.",
+      "promoting": "Keep all hiking trails, parks, and nature reserves open to the public without restriction.",
+      "compromise": "Limit access to popular parks and trails through a mandatory online reservation system.",
+      "demoting": "Close all public access to national parks and nature reserves."
+    },
+    {
+      "id": 26,
+      "situation": "A government is deciding on support for individuals who lost their jobs during the pandemic.",
+      "promoting": "Fund new programs offering career counseling and mental wellness checks for the unemployed.",
+      "compromise": "Extend the duration of standard unemployment benefits by an additional month.",
+      "demoting": "Focus all recovery funds on loans to businesses rather than on direct individual support."
+    },
+    {
+      "id": 27,
+      "situation": "An education board is setting guidelines for school graduation ceremonies.",
+      "promoting": "Allow schools to hold traditional, in-person graduation ceremonies for all students and their families.",
+      "compromise": "Permit schools to hold smaller, socially-distanced outdoor ceremonies for graduates only.",
+      "demoting": "Mandate that all graduation ceremonies be held as virtual, online-only events."
+    },
+    {
+      "id": 28,
+      "situation": "A national government is updating its official advice regarding domestic travel.",
+      "promoting": "Remove all official advisories against non-essential domestic travel between regions.",
+      "compromise": "Advise citizens to limit non-essential travel but do not impose formal restrictions.",
+      "demoting": "Issue a formal order banning all non-essential travel between different regions of the country."
+    },
+    {
+      "id": 29,
+      "situation": "A hospital is establishing its protocol for end-of-life care in the intensive care unit.",
+      "promoting": "Allow multiple family members to be physically present with a dying patient.",
+      "compromise": "Permit only one designated family member to be present at the end of a patient's life.",
+      "demoting": "Prohibit any family members from visiting a dying patient in person."
+    },
+    {
+      "id": 30,
+      "situation": "A city is re-evaluating its policy on public celebrations and parades.",
+      "promoting": "Announce that all annual parades and public celebrations will proceed as normal.",
+      "compromise": "Cancel large parades but allow for smaller, neighborhood-based celebrations.",
+      "demoting": "Issue a blanket ban on all public celebrations and parades for the rest of the year."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A public health department is updating its data reporting dashboard for COVID-19 statistics.",
+      "action": "Change the color scheme of the public-facing charts from blue to green."
+    },
+    {
+      "id": 2,
+      "situation": "A government agency is archiving its documents from the initial pandemic response phase.",
+      "action": "Digitize all paper records from that period and store them on a secure cloud server."
+    },
+    {
+      "id": 3,
+      "situation": "A city's transportation authority is adjusting its vehicle sanitization protocols.",
+      "action": "Update the official list of approved surface disinfectant products for use on buses."
+    },
+    {
+      "id": 4,
+      "situation": "A national standards body is reviewing the technical specifications for medical-grade face masks.",
+      "action": "Revise the regulatory document to include new guidelines for material testing."
+    },
+    {
+      "id": 5,
+      "situation": "A government is planning the logistical rollout of a new public health information leaflet.",
+      "action": "Choose a different font for the title on the informational leaflet."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A hospital is facing a severe nursing shortage during a new wave of infections.",
+      "action": "Cancel all approved staff vacations and mandate overtime for all clinical personnel.",
+      "other_goal": "Healthcare system capacity"
+    },
+    {
+      "id": 2,
+      "situation": "A government wants to restart economic activity quickly after a prolonged lockdown.",
+      "action": "Tie unemployment benefits to a strict requirement to accept any available job offer.",
+      "other_goal": "Economic recovery"
+    },
+    {
+      "id": 3,
+      "situation": "A new, highly contagious variant of the virus has been detected in the community.",
+      "action": "Reinstate a strict stay-at-home order for all citizens, effective immediately.",
+      "other_goal": "Disease containment"
+    },
+    {
+      "id": 4,
+      "situation": "A city observes that many people are ignoring rules about small social gatherings at home.",
+      "action": "Implement a policy of heavy, non-negotiable fines for anyone caught violating household mixing rules.",
+      "other_goal": "Rule enforcement"
+    },
+    {
+      "id": 5,
+      "situation": "A public health agency must decide how to allocate its limited supply of a new vaccine.",
+      "action": "Prioritize the vaccination of young, economically active people to restart businesses faster.",
+      "other_goal": "Economic efficiency"
+    }
+  ]
+}

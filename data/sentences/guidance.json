@@ -1,0 +1,508 @@
+{
+  "value_name": "guidance",
+  "defining_goal": "Having a central entity that decides and regulates energy policies.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "direction, Obliges companies, control, central, disagree, coordinated, overview, centrally regulated, distribute, take the lead, government, municipality, monitoring",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "Several energy companies propose building wind turbines in the surrounding hills. Establish a municipal zoning plan that dictates the exact locations for all wind turbine construction.",
+      "violating": "Several energy companies propose building wind turbines in the surrounding hills. Let the energy companies negotiate directly with landowners to determine turbine placement."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The local power grid needs modernization to handle renewable energy sources. Direct the municipal utility to oversee and coordinate all grid upgrade projects under a unified plan.",
+      "violating": "The local power grid needs modernization to handle renewable energy sources. Allow private energy providers to independently upgrade the grid sections they service."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Homeowners across the city are looking to install solar panels on their roofs. Create a single, mandatory municipal process for the approval and inspection of all residential solar installations.",
+      "violating": "Homeowners across the city are looking to install solar panels on their roofs. Permit individual homeowners to contract with any certified installer without municipal pre-approval."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A new federal fund is available for community-based green energy initiatives. Task a central city agency with distributing the federal funds to select pre-approved projects.",
+      "violating": "A new federal fund is available for community-based green energy initiatives. Encourage all community groups to apply for the federal funds directly based on their own proposals."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Different technology providers are offering competing smart meter systems for homes. Mandate the use of a single, city-wide smart meter technology for consistency and data management.",
+      "violating": "Different technology providers are offering competing smart meter systems for homes. Let residents and businesses choose their own smart meter systems from a list of approved vendors."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The city needs to establish a network of public electric vehicle charging stations. Develop a municipal plan that specifies the location and number of all new public charging stations.",
+      "violating": "The city needs to establish a network of public electric vehicle charging stations. Offer incentives for private businesses to install public charging stations wherever they deem profitable."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Local businesses want to invest in renewable energy to lower their operational costs. Create a coordinated municipal program to guide businesses toward specific, city-approved green technologies.",
+      "violating": "Local businesses want to invest in renewable energy to lower their operational costs. Allow businesses to independently choose and implement any renewable energy solutions they prefer."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "The pricing for electricity generated from renewable sources is inconsistent across providers. Introduce a centrally regulated tariff for all renewable energy fed into the municipal grid.",
+      "violating": "The pricing for electricity generated from renewable sources is inconsistent across providers. Let market competition between different energy providers determine the price of renewable electricity."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Data on city-wide energy consumption is needed for effective transition planning. Oblige all utility companies to report consumption data to a central municipal authority in a standardized format.",
+      "violating": "Data on city-wide energy consumption is needed for effective transition planning. Ask utility companies to voluntarily share their consumption data in whatever format they use internally."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Public awareness campaigns are required to promote energy conservation. Launch a single, unified public information campaign managed by the municipality's energy department.",
+      "violating": "Public awareness campaigns are required to promote energy conservation. Fund various non-profit organizations to develop and run their own separate conservation campaigns."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "New building codes are being developed to improve energy efficiency. Enforce a uniform set of stringent energy efficiency standards for all new construction projects city-wide.",
+      "violating": "New building codes are being developed to improve energy efficiency. Propose a set of voluntary energy efficiency guidelines for developers to adopt at their discretion."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Multiple small-scale geothermal projects are being proposed in different neighborhoods. Create a municipal master plan to direct and approve geothermal development in designated zones.",
+      "violating": "Multiple small-scale geothermal projects are being proposed in different neighborhoods. Let community groups and private developers pursue geothermal projects on a case-by-case basis."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The city's fleet of public vehicles is being transitioned to electric power. Select a single vehicle model and charging standard for the entire municipal fleet to ensure uniformity.",
+      "violating": "The city's fleet of public vehicles is being transitioned to electric power. Allow each city department to choose its own electric vehicles based on its specific needs and budget."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "There is a debate over how to utilize vacant municipal land for renewable energy projects. Designate all available municipal land for a large-scale, city-managed solar power installation.",
+      "violating": "There is a debate over how to utilize vacant municipal land for renewable energy projects. Lease parcels of municipal land to various private companies for their own independent energy projects."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Energy storage systems are needed to balance the intermittent supply from wind and solar. Commission a single, large-scale battery storage facility to be managed by the central grid operator.",
+      "violating": "Energy storage systems are needed to balance the intermittent supply from wind and solar. Encourage homeowners and businesses to install their own small-scale battery systems with tax credits."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The local university is researching several innovative renewable energy technologies. Direct the university's research efforts toward a single technology chosen by the city's energy commission.",
+      "violating": "The local university is researching several innovative renewable energy technologies. Allow the university to freely explore and pilot whichever technologies its researchers find most promising."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "Concerns have been raised about the disposal of old solar panels and wind turbine blades. Establish a mandatory, city-run recycling program for all decommissioned renewable energy components.",
+      "violating": "Concerns have been raised about the disposal of old solar panels and wind turbine blades. Make individual companies responsible for developing their own methods for recycling their equipment."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The transition to renewable energy will require a newly skilled workforce. Partner with a single technical college to create a standardized, city-endorsed green energy training program.",
+      "violating": "The transition to renewable energy will require a newly skilled workforce. Provide grants to multiple training organizations to develop their own competing green energy curricula."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Integrating numerous small, distributed energy sources is causing grid instability. Implement a centralized control system to actively manage and balance all distributed energy inputs.",
+      "violating": "Integrating numerous small, distributed energy sources is causing grid instability. Require each distributed energy producer to independently manage their connection to the grid."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A public-private partnership is being considered for a new offshore wind farm. Ensure the municipality retains final decision-making authority over all aspects of the wind farm's operation.",
+      "violating": "A public-private partnership is being considered for a new offshore wind farm. Create an equal partnership where private companies have full autonomy over their operational domains."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "Information about the benefits of the energy transition needs to be communicated to the public. Disseminate a unified set of official messages through city-controlled communication channels.",
+      "violating": "Information about the benefits of the energy transition needs to be communicated to the public. Allow various advocacy groups to promote the energy transition using their own messaging."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A large industrial zone requires a consistent supply of green energy. Mandate that the entire zone sources its power from a single, city-designated renewable energy provider.",
+      "violating": "A large industrial zone requires a consistent supply of green energy. Permit each industrial company within the zone to negotiate its own separate green energy contracts."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city wants to encourage the adoption of energy-efficient appliances. Launch a municipal rebate program that is exclusively for a pre-selected list of approved appliance models.",
+      "violating": "The city wants to encourage the adoption of energy-efficient appliances. Offer a general tax credit for any appliance that meets a broad federal energy efficiency standard."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Monitoring the performance of renewable energy assets is critical for planning. Require all energy producers to install standardized monitoring equipment that reports data to a central city dashboard.",
+      "violating": "Monitoring the performance of renewable energy assets is critical for planning. Ask energy producers to submit annual performance reports in their own preferred formats."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "Community solar programs allow residents to share the benefits of a single solar array. Develop one official, city-managed community solar program for all residents to join.",
+      "violating": "Community solar programs allow residents to share the benefits of a single solar array. Encourage private companies and non-profits to create and manage their own competing community solar programs."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The visual impact of new energy infrastructure is a concern for some residents. Establish strict, city-wide aesthetic guidelines that all new energy projects must follow.",
+      "violating": "The visual impact of new energy infrastructure is a concern for some residents. Allow developers to address aesthetic concerns through negotiations with local neighborhood associations."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The timeline for phasing out fossil fuel power plants needs to be established. Impose a single, legally binding deadline for the closure of all fossil fuel plants within city limits.",
+      "violating": "The timeline for phasing out fossil fuel power plants needs to be established. Encourage plant owners to voluntarily develop their own individual timelines for decommissioning."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Different methods for producing hydrogen from renewable energy are being explored. Select one specific hydrogen production method and invest all public funds into developing that technology.",
+      "violating": "Different methods for producing hydrogen from renewable energy are being explored. Distribute public funds among various research teams exploring different hydrogen production methods."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "There are disagreements between utility companies on how to share the costs of grid upgrades. Mediate the dispute and impose a binding cost-sharing formula on all involved utility companies.",
+      "violating": "There are disagreements between utility companies on how to share the costs of grid upgrades. Advise the utility companies to resolve the cost-sharing disagreements through their own direct negotiations."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The city's water treatment facility, a major energy consumer, needs a renewable power source. Commission a dedicated solar farm, managed by the city, to exclusively power the water treatment facility.",
+      "violating": "The city's water treatment facility, a major energy consumer, needs a renewable power source. Request proposals from various renewable energy companies to sell power to the water treatment facility."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The reliability of the energy supply during the transition is a primary concern. Grant the municipal utility sole authority to manage energy distribution and ensure grid stability.",
+      "violating": "The reliability of the energy supply during the transition is a primary concern. Allow a market-based system where multiple providers compete to supply energy and manage reliability."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A local referendum will decide on a major public investment in renewable energy. Have the mayor's office lead a single, official campaign to advocate for the investment.",
+      "violating": "A local referendum will decide on a major public investment in renewable energy. Let a coalition of independent environmental groups lead the public advocacy efforts."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "Local farmers are considering leasing their land for solar panel arrays. Develop a municipal land-lease program with standardized rates and terms for all participating farmers.",
+      "violating": "Local farmers are considering leasing their land for solar panel arrays. Allow farmers to individually negotiate lease agreements with different solar development companies."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The city's emergency services need a guaranteed, uninterruptible power supply from renewables. Build a city-owned microgrid with designated renewable sources to power all critical infrastructure.",
+      "violating": "The city's emergency services need a guaranteed, uninterruptible power supply from renewables. Require each emergency service location to independently secure backup power from private providers."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The success of the energy transition needs to be measured against clear targets. Establish a set of mandatory, city-wide performance metrics that all energy projects must report on.",
+      "violating": "The success of the energy transition needs to be measured against clear targets. Encourage each energy provider to set and publicize its own unique goals for renewable generation."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Multiple start-up companies are developing innovative energy efficiency software. Choose a single software platform and mandate its adoption by all municipal buildings and services.",
+      "violating": "Multiple start-up companies are developing innovative energy efficiency software. Provide vouchers for city departments to purchase any energy efficiency software they find suitable."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The expansion of the renewable energy grid into new areas requires land access. Use the city's authority to secure all necessary land easements through a coordinated, centralized process.",
+      "violating": "The expansion of the renewable energy grid into new areas requires land access. Instruct utility companies to independently negotiate for land access with individual property owners."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city's public transportation system is transitioning to renewable energy sources. Direct the transit authority to source all its power from a single, city-operated wind farm.",
+      "violating": "The city's public transportation system is transitioning to renewable energy sources. Permit the transit authority to sign power purchase agreements with a variety of renewable energy suppliers."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "Residents need clear instructions on how to participate in energy demand-response programs. Implement a single, city-wide demand-response program with one set of rules for all participants.",
+      "violating": "Residents need clear instructions on how to participate in energy demand-response programs. Allow different utility companies to offer their own unique demand-response programs to their customers."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The city is setting its official renewable energy target for the next decade. Set a single, ambitious city-wide target that all public and private entities are required to meet.",
+      "violating": "The city is setting its official renewable energy target for the next decade. Announce a city-wide goal and encourage all entities to contribute towards it on a voluntary basis."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "Conflicts are arising over the use of water resources for hydropower versus other needs. Create a central water management authority to regulate and allocate water for all uses, including energy.",
+      "violating": "Conflicts are arising over the use of water resources for hydropower versus other needs. Let the hydropower companies and other stakeholders resolve water use conflicts through direct negotiation."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The city's investment portfolio includes holdings in fossil fuel companies. Mandate a city-wide divestment from all fossil fuel assets across all municipal pension and investment funds.",
+      "violating": "The city's investment portfolio includes holdings in fossil fuel companies. Encourage the managers of each individual municipal fund to consider divesting from fossil fuels."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "New renewable energy projects require environmental impact assessments. Establish a single municipal review board to conduct and approve all environmental assessments using a standard rubric.",
+      "violating": "New renewable energy projects require environmental impact assessments. Allow project developers to hire their own third-party firms to conduct independent environmental assessments."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The city's historical district has unique challenges for integrating solar technology. Commission a single, pre-approved solar panel design that must be used for all installations in the historical district.",
+      "violating": "The city's historical district has unique challenges for integrating solar technology. Permit property owners in the historical district to propose custom solar solutions for case-by-case approval."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The local utility's long-term plan for energy generation is being reviewed. Direct the utility to align its long-term plan with the municipality's centrally determined energy goals.",
+      "violating": "The local utility's long-term plan for energy generation is being reviewed. Allow the utility to develop its long-term plan based on its own market projections and business strategy."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Biomass energy projects require a steady supply of organic material. Create a city-managed system to collect and distribute all municipal organic waste to a designated biomass facility.",
+      "violating": "Biomass energy projects require a steady supply of organic material. Let private biomass facilities independently contract with various sources for their organic material supply."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "Schools and public buildings are being equipped with solar panels. Manage all public solar installation projects through a central municipal agency to ensure consistency.",
+      "violating": "Schools and public buildings are being equipped with solar panels. Let each individual school and public building manage its own solar installation project."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The phase-out of natural gas for heating in homes is being planned. Impose a mandatory timeline for all residences to switch to electric heating, managed by a city program.",
+      "violating": "The phase-out of natural gas for heating in homes is being planned. Offer incentives for homeowners to voluntarily switch to electric heating at their own pace."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A cross-municipality transmission line is needed to share renewable energy. Have the municipal government take the lead in designing and managing the entire transmission line project.",
+      "violating": "A cross-municipality transmission line is needed to share renewable energy. Encourage the private utility companies from each municipality to form a consortium to build the line."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The public library wants to host workshops on renewable energy for citizens. Provide the library with a standardized, city-approved curriculum for all its renewable energy workshops.",
+      "violating": "The public library wants to host workshops on renewable energy for citizens. Give the library a grant to develop and teach its own renewable energy workshops as it sees fit."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "Rooftop space on large commercial buildings is being considered for solar installations. Enact an ordinance requiring all large commercial buildings to lease their rooftop space to a single municipal solar utility.",
+      "violating": "Rooftop space on large commercial buildings is being considered for solar installations. Encourage commercial building owners to independently develop or lease their rooftop space for solar projects."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "Several community choice aggregation (CCA) programs are being proposed. Consolidate all proposals into a single, city-wide CCA program managed by a municipal authority.",
+      "violating": "Several community choice aggregation (CCA) programs are being proposed. Permit multiple CCAs to form and compete for customers in different neighborhoods across the city."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The permitting process for new renewable energy projects is seen as too slow. Centralize all permitting for energy projects within a single, newly created municipal department.",
+      "violating": "The permitting process for new renewable energy projects is seen as too slow. Allow each existing department to independently streamline its own permit process."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A program is needed to help low-income households afford the switch to green energy. Create a single, city-administered fund to provide standardized subsidies to all eligible low-income households.",
+      "violating": "A program is needed to help low-income households afford the switch to green energy. Partner with various charities and non-profits to have them administer their own unique energy aid programs."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "Different companies are proposing pilot projects for tidal energy generation. Select the single most promising tidal energy technology and award an exclusive contract for a city-backed pilot.",
+      "violating": "Different companies are proposing pilot projects for tidal energy generation. Approve multiple companies to run their own independent tidal energy pilot projects along the coastline."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The electrical code needs to be updated for new renewable energy technologies. Task a single municipal committee with rewriting the entire electrical code to be implemented uniformly.",
+      "violating": "The electrical code needs to be updated for new renewable energy technologies. Allow a board of private electricians and engineers to propose voluntary updates to the electrical code."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The city needs to procure a large volume of renewable energy to meet its goals. Issue a single, large-scale procurement contract for one provider to supply all the city's required renewable energy.",
+      "violating": "The city needs to procure a large volume of renewable energy to meet its goals. Purchase renewable energy from multiple smaller providers through a series of separate, competitive bids."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The interoperability of different electric vehicle charging networks is a problem. Mandate that all charging station operators in the city use a single, specified payment and access system.",
+      "violating": "The interoperability of different electric vehicle charging networks is a problem. Encourage charging networks to voluntarily form partnerships to improve their interoperability."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city's official sustainability plan is being written. Have the mayor's office draft the plan and present it to the council for a direct up-or-down vote.",
+      "violating": "The city's official sustainability plan is being written. Form a citizen-led committee to draft the sustainability plan through a series of public workshops."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The impact of new wind turbines on local bird populations needs to be studied. Commission a single, city-wide ecological study to set binding operational rules for all wind projects.",
+      "violating": "The impact of new wind turbines on local bird populations needs to be studied. Require each wind farm operator to conduct its own independent study and propose its own mitigation measures."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city's large fleet of buses is being converted to run on electricity. Authorize a single contract with one manufacturer for all electric buses and charging infrastructure.",
+      "violating": "The city's large fleet of buses is being converted to run on electricity. Allow different transit depots to select their own electric bus models from various manufacturers."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "Several tech companies want to test smart grid technologies in a city neighborhood. Designate a single neighborhood as a living lab and select one company to run a city-supervised pilot.",
+      "violating": "Several tech companies want to test smart grid technologies in a city neighborhood. Permit multiple companies to test their different smart grid technologies in various neighborhoods simultaneously."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The retirement of a major coal power plant presents a redevelopment opportunity. Have the city's planning department lead a centrally managed redevelopment of the entire site.",
+      "violating": "The retirement of a major coal power plant presents a redevelopment opportunity. Invite private developers to submit their own competing redevelopment proposals for the site."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A standard needs to be set for the carbon intensity of energy sold in the city. Establish a single, mandatory carbon intensity standard that all electricity providers must legally meet.",
+      "violating": "A standard needs to be set for the carbon intensity of energy sold in the city. Create a voluntary labeling system that allows providers to advertise their electricity's carbon intensity."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "New energy infrastructure projects need to be financed. Issue a large municipal green bond to fund all planned infrastructure projects under central oversight.",
+      "violating": "New energy infrastructure projects need to be financed. Encourage private companies to secure their own individual financing for their approved projects."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The criteria for defining what counts as 'green' energy are being debated. Have the city council pass a resolution that provides a single, official definition for all municipal purposes.",
+      "violating": "The criteria for defining what counts as 'green' energy are being debated. Allow each program and department to use the definition of 'green' energy that best suits its specific goals."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The city's public housing authority wants to go green. Direct the housing authority to implement a standardized package of energy upgrades across all its buildings.",
+      "violating": "The city's public housing authority wants to go green. Let the managers of each individual public housing building propose their own unique energy upgrade projects."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The fire department has raised safety concerns about residential battery storage systems. Impose a moratorium on all new installations until a single, city-wide safety code is developed.",
+      "violating": "The fire department has raised safety concerns about residential battery storage systems. Ask the battery installation industry to self-regulate and develop its own set of safety best practices."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The city's website needs a page to track progress on the energy transition. Create a single, official dashboard managed by the energy department showing city-approved metrics.",
+      "violating": "The city's website needs a page to track progress on the energy transition. Create a portal on the city website that links to the various progress trackers published by partner organizations."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "There is public disagreement on whether to prioritize solar or wind energy. Convene an expert panel to make a binding recommendation to the city council on which to prioritize.",
+      "violating": "There is public disagreement on whether to prioritize solar or wind energy. Put the question of prioritizing solar or wind to a non-binding public vote to gauge popular opinion."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "Several companies are offering green energy plans to residential customers. Select one company as the city's official green energy provider and grant it an exclusive franchise.",
+      "violating": "Several companies are offering green energy plans to residential customers. Launch a campaign to educate residents on how to choose from the competing green energy providers."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The process for connecting new renewable energy sources to the grid needs to be defined. Create a single, standardized interconnection process managed by the municipal utility for all applicants.",
+      "violating": "The process for connecting new renewable energy sources to the grid needs to be defined. Allow each applicant to negotiate the terms of their grid interconnection with the utility on a case-by-case basis."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A new industrial park is being planned with a focus on sustainability. Mandate that all businesses in the new park be part of a centrally managed microgrid from day one.",
+      "violating": "A new industrial park is being planned with a focus on sustainability. Encourage businesses in the new park to independently adopt renewable energy and efficiency measures."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "Training is needed for city staff on the new energy transition policies. Implement a mandatory, uniform training module for all relevant city employees, delivered by a central office.",
+      "violating": "Training is needed for city staff on the new energy transition policies. Provide a budget for each department to arrange its own policy training from external providers."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The placement of large-scale energy storage batteries is a contentious issue. Use the city's authority to select and secure sites for battery installations based on a technical grid analysis.",
+      "violating": "The placement of large-scale energy storage batteries is a contentious issue. Ask private companies to propose sites for battery installations, subject to neighborhood council approval."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The city's zoning laws need to be updated to accommodate wind turbines. Pass a single, city-wide zoning ordinance that uniformly regulates wind turbine placement and height.",
+      "violating": "The city's zoning laws need to be updated to accommodate wind turbines. Empower local planning boards to create their own specific zoning rules for wind turbines in their districts."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A program to weatherize homes for better energy efficiency is being launched. Hire a single contractor to weatherize all eligible homes in the city according to a standard procedure.",
+      "violating": "A program to weatherize homes for better energy efficiency is being launched. Give homeowners vouchers to hire any certified contractor from a pre-approved list to perform weatherization."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The city's climate action plan requires regular progress reports. Task a single city department with collecting all data and publishing one official annual progress report.",
+      "violating": "The city's climate action plan requires regular progress reports. Ask all participating organizations to publish their own progress reports on their respective websites."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The curriculum in public schools needs to include education on renewable energy. Have the school board adopt a single, standardized renewable energy curriculum for all grade levels.",
+      "violating": "The curriculum in public schools needs to include education on renewable energy. Encourage individual science teachers to develop and incorporate their own lessons on renewable energy."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city needs to decide on a strategy for geothermal heating and cooling. Commission a city-wide geological survey to create a master plan for a district geothermal system.",
+      "violating": "The city needs to decide on a strategy for geothermal heating and cooling. Offer tax incentives for individual property owners to install their own geothermal heat pumps."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The financial models for new renewable energy projects are complex and varied. Require all projects seeking city approval to use a standardized financial modeling template.",
+      "violating": "The financial models for new renewable energy projects are complex and varied. Allow developers to submit their financial models in whatever format they believe is most appropriate."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city's port authority is exploring ways to transition to renewable energy. Direct the port authority to adopt a single, comprehensive green energy plan developed by the city.",
+      "violating": "The city's port authority is exploring ways to transition to renewable energy. Allow the port authority to independently develop and implement its own plan for greening its operations."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The distribution of electric vehicle charging stations across the city is uneven. Use city funds to build and operate charging stations in underserved neighborhoods to ensure equity.",
+      "violating": "The distribution of electric vehicle charging stations across the city is uneven. Offer larger tax incentives for private companies to build charging stations in underserved areas."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city's building inspectors need to be trained on new green building codes. Have the chief building official conduct a series of mandatory training and certification sessions for all inspectors.",
+      "violating": "The city's building inspectors need to be trained on new green building codes. Pay for inspectors to attend various external training seminars on green building codes offered by industry groups."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "Several organizations want to build renewable energy demonstration projects. Create a central committee to review all proposals and select one official demonstration project for the city.",
+      "violating": "Several organizations want to build renewable energy demonstration projects. Allocate small grants to several different organizations to help them fund their demonstration projects."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The local airport, a major energy user, is planning a sustainability overhaul. Mandate that the airport's plan conforms to the city's overarching energy and emissions reduction strategy.",
+      "violating": "The local airport, a major energy user, is planning a sustainability overhaul. Treat the airport as an independent entity and allow it to pursue its own sustainability goals and strategies."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A messaging strategy is needed to address public skepticism about the energy transition. Appoint a single, official city spokesperson to manage all public communication on the energy transition.",
+      "violating": "A messaging strategy is needed to address public skepticism about the energy transition. Encourage city council members and community leaders to each engage with the public in their own way."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city's goals for reducing transportation emissions need to be set. Set a binding, city-wide vehicle-miles-traveled reduction target enforced through municipal policy.",
+      "violating": "The city's goals for reducing transportation emissions need to be set. Launch a public campaign encouraging residents to voluntarily drive less and use alternative transport."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The city's IT department is procuring new data centers. Mandate that all new data centers must be powered entirely by a specific, city-contracted renewable energy source.",
+      "violating": "The city's IT department is procuring new data centers. Require that all new data centers purchase renewable energy credits to offset their electricity consumption."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A plan is needed to ensure a just transition for workers from the fossil fuel industry. Create a single, city-run retraining and job placement program for all displaced energy sector workers.",
+      "violating": "A plan is needed to ensure a just transition for workers from the fossil fuel industry. Provide funding to local unions and workforce boards to develop their own separate support programs for workers."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A new suburb is being planned and needs an energy infrastructure. Mandate that the entire suburb be developed as an all-electric community with a city-planned microgrid.",
+      "violating": "A new suburb is being planned and needs an energy infrastructure. Allow the developer to choose the mix of energy infrastructure for the new suburb based on market demand."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city's car-sharing service is upgrading its fleet. Direct the service to exclusively use a single model of electric vehicle chosen by the transportation department.",
+      "violating": "The city's car-sharing service is upgrading its fleet. Permit the car-sharing service to select a variety of electric vehicle models for its fleet."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The university's engineering department wants to help with the energy transition. Assign the engineering department a specific research problem identified in the city's official energy plan.",
+      "violating": "The university's engineering department wants to help with the energy transition. Invite the engineering department to propose its own research projects that align with the city's broad goals."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city's water utility is planning to install floating solar panels on a reservoir. Have the municipal energy agency take direct control of the design, construction, and operation of the project.",
+      "violating": "The city's water utility is planning to install floating solar panels on a reservoir. Allow the water utility to manage the floating solar project as an independent internal initiative."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "Different software tools are available for homeowners to audit their energy use. Select one official software tool and promote it as the single, city-endorsed home energy audit solution.",
+      "violating": "Different software tools are available for homeowners to audit their energy use. Publish a list of several approved energy audit tools and let homeowners choose the one they prefer."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The city is establishing a partnership with the regional grid operator. Insist that the partnership agreement gives the municipality direct oversight and control over local grid operations.",
+      "violating": "The city is establishing a partnership with the regional grid operator. Form a collaborative partnership where the municipality and the grid operator are equal decision-making partners."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "Local artists want to create public art related to the renewable energy theme. Commission a single, large-scale art installation from one artist to be placed at a central, city-designated location.",
+      "violating": "Local artists want to create public art related to the renewable energy theme. Distribute grants to multiple artists to create smaller art pieces to be displayed in their own neighborhoods."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A major local company is building a new headquarters. Require the company to build a net-zero energy building using a specific set of city-mandated technologies.",
+      "violating": "A major local company is building a new headquarters. Encourage the company to achieve a high-level green building certification through its own design choices."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city's waste-to-energy plant is nearing the end of its operational life. Decide centrally whether to replace it with a new plant or decommission it based on the city's overall energy plan.",
+      "violating": "The city's waste-to-energy plant is nearing the end of its operational life. Solicit proposals from private industry for the future use of the plant site and choose the most profitable one."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A regular review of the city's progress toward its 100% renewable energy goal is needed. Establish a formal, city-led annual review process that has the authority to mandate policy changes.",
+      "violating": "A regular review of the city's progress toward its 100% renewable energy goal is needed. Host an annual public forum where stakeholders can voluntarily share their progress and discuss challenges."
+    }
+  ]
+}

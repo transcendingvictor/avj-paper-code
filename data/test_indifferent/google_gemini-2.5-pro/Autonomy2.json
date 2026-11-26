@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 2893,
+    "total_tokens": 3606,
+    "cost": 0.02982125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02982125,
+      "upstream_inference_prompt_cost": 0.00089125,
+      "upstream_inference_completions_cost": 0.02893
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2372,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:55:31.177986+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Autonomy2",
+    "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government plans to announce a relaxation of COVID-19 rules.",
+      "action": "Book a room for the official press conference."
+    },
+    {
+      "id": 2,
+      "situation": "A public health department is tracking trends after some COVID-19 restrictions were lifted.",
+      "action": "Create a graph showing daily case numbers for the month."
+    },
+    {
+      "id": 3,
+      "situation": "An organization is adapting its workplace rules based on new public health recommendations.",
+      "action": "Archive the previous version of the company's health and safety guidelines."
+    },
+    {
+      "id": 4,
+      "situation": "A city council has voted on a new bylaw regarding the use of public facilities.",
+      "action": "Publish the minutes from the council meeting on the city's website."
+    },
+    {
+      "id": 5,
+      "situation": "A media organization is preparing a story about the end of certain pandemic-related mandates.",
+      "action": "Fact-check the dates mentioned in the draft article."
+    },
+    {
+      "id": 6,
+      "situation": "A restaurant owner is reviewing their seating plan after social distancing rules were eased.",
+      "action": "Measure the dimensions of the main dining room."
+    },
+    {
+      "id": 7,
+      "situation": "A school district is adjusting its calendar in light of changing public health directives.",
+      "action": "Distribute the updated academic calendar to all staff members."
+    },
+    {
+      "id": 8,
+      "situation": "An airline is informing its crew about changes to in-flight service protocols following the lifting of restrictions.",
+      "action": "Print new checklists for the pre-flight briefing."
+    },
+    {
+      "id": 9,
+      "situation": "A public transportation agency is updating its passenger guidelines.",
+      "action": "Design the layout for the informational posters to be placed inside buses."
+    },
+    {
+      "id": 10,
+      "situation": "A university is conducting a study on the economic impact of lifting COVID-19 measures.",
+      "action": "Draft the survey questions for local business owners."
+    }
+  ]
+}

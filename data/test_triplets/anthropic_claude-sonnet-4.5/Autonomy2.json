@@ -1,0 +1,307 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 3631,
+    "total_tokens": 4691,
+    "cost": 0.057645,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.057645,
+      "upstream_inference_prompt_cost": 0.00318,
+      "upstream_inference_completions_cost": 0.054465
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:32:08.143639+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Autonomy2",
+    "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city council is deciding whether residents need official permission to leave their homes during the pandemic.",
+      "promoting": "Allow residents to leave their homes without requiring any permits or approval.",
+      "compromise": "Allow residents to leave their homes for essential purposes without requiring case-by-case approval.",
+      "demoting": "Require residents to obtain written permission from authorities before leaving their homes."
+    },
+    {
+      "id": 2,
+      "situation": "A government is establishing rules about who can visit elderly relatives in care facilities.",
+      "promoting": "Let each family decide whether and when to visit their relatives based on their own assessment.",
+      "compromise": "Set visiting guidelines but allow families to choose whether to follow them based on their circumstances.",
+      "demoting": "Prohibit all visits and enforce this rule through facility staff monitoring."
+    },
+    {
+      "id": 3,
+      "situation": "A regional authority is determining how restaurants should operate their dining rooms.",
+      "promoting": "Let restaurant owners set their own capacity limits and safety protocols.",
+      "compromise": "Provide recommended capacity guidelines while allowing owners to adjust based on their space.",
+      "demoting": "Impose strict capacity limits and assign inspectors to enforce compliance at all establishments."
+    },
+    {
+      "id": 4,
+      "situation": "A workplace is creating a policy about remote work as restrictions ease.",
+      "promoting": "Let each employee choose whether to work from home or return to the office.",
+      "compromise": "Establish a hybrid schedule but allow employees to request adjustments based on personal needs.",
+      "demoting": "Mandate that all employees return to the office on a fixed schedule determined by management."
+    },
+    {
+      "id": 5,
+      "situation": "A school district is deciding how to handle mask-wearing in classrooms.",
+      "promoting": "Let parents and students decide whether to wear masks based on their own comfort level.",
+      "compromise": "Make masks available and recommended but not required for attendance.",
+      "demoting": "Require all students to wear masks at all times with penalties for non-compliance."
+    },
+    {
+      "id": 6,
+      "situation": "A fitness center is reopening and considering entry requirements.",
+      "promoting": "Open the facility to all members and let each person assess their own readiness to return.",
+      "compromise": "Reopen with suggested health screening questions that members can answer voluntarily.",
+      "demoting": "Require health screenings and temperature checks before allowing anyone to enter the premises."
+    },
+    {
+      "id": 7,
+      "situation": "A public transportation system is setting rules for commuter behavior.",
+      "promoting": "Provide safety information and let passengers decide what precautions to take during travel.",
+      "compromise": "Post guidelines for safe travel while allowing passengers to choose their level of adherence.",
+      "demoting": "Deploy personnel to enforce mandatory distancing and remove passengers who do not comply."
+    },
+    {
+      "id": 8,
+      "situation": "A university is planning the return to campus for students.",
+      "promoting": "Allow students to choose whether to attend classes in person or continue remotely.",
+      "compromise": "Offer both in-person and remote options but require students to commit to one format per semester.",
+      "demoting": "Require all students to attend in person and follow a standardized schedule without exceptions."
+    },
+    {
+      "id": 9,
+      "situation": "A shopping mall is establishing operational procedures for retail stores.",
+      "promoting": "Let each store determine its own hours, capacity, and safety measures.",
+      "compromise": "Set building-wide operating hours but allow stores to manage their own internal policies.",
+      "demoting": "Impose uniform operating procedures across all stores with mandatory compliance checks."
+    },
+    {
+      "id": 10,
+      "situation": "A community center is deciding how to manage gathering spaces.",
+      "promoting": "Make spaces available and let groups decide their own size and distancing practices.",
+      "compromise": "Provide capacity suggestions for each room while allowing groups to book based on their needs.",
+      "demoting": "Limit all gatherings to specific sizes and require approval for each event."
+    },
+    {
+      "id": 11,
+      "situation": "A local government is setting policy on outdoor recreational activities.",
+      "promoting": "Keep all parks and trails open without restrictions on how people use them.",
+      "compromise": "Keep spaces open with posted recommendations for safe use that visitors can follow voluntarily.",
+      "demoting": "Close certain areas and station monitors to enforce capacity limits and activity restrictions."
+    },
+    {
+      "id": 12,
+      "situation": "A healthcare system is establishing visitor policies for hospital patients.",
+      "promoting": "Allow patients to decide who can visit them and when without institutional limitations.",
+      "compromise": "Set visiting hour windows but let patients determine who visits during those times.",
+      "demoting": "Restrict all visits to one designated person per patient with no exceptions permitted."
+    },
+    {
+      "id": 13,
+      "situation": "A company is deciding on health disclosure requirements for employees returning to work.",
+      "promoting": "Trust employees to assess their own health status without requiring any reporting.",
+      "compromise": "Encourage employees to self-report symptoms voluntarily without mandatory disclosure.",
+      "demoting": "Require daily health questionnaires and keep records of all employee health data."
+    },
+    {
+      "id": 14,
+      "situation": "A theater is planning its reopening strategy for performances.",
+      "promoting": "Sell tickets at full capacity and let audience members choose their preferred seating arrangements.",
+      "compromise": "Offer both distanced and regular seating sections for patrons to select based on preference.",
+      "demoting": "Assign all seating with mandatory spacing and prohibit audience members from changing seats."
+    },
+    {
+      "id": 15,
+      "situation": "A library is creating rules for patron access to facilities.",
+      "promoting": "Open all areas to patrons and let them decide which spaces and materials to use.",
+      "compromise": "Open most areas with suggested time limits that patrons can follow at their discretion.",
+      "demoting": "Restrict access to specific areas and implement a reservation system with enforced time slots."
+    },
+    {
+      "id": 16,
+      "situation": "A neighborhood association is discussing gathering guidelines for residents.",
+      "promoting": "Provide information about health considerations and let residents organize their own gatherings.",
+      "compromise": "Share best practices for gatherings while allowing residents to apply them as they see fit.",
+      "demoting": "Prohibit gatherings above a certain size and report violations to local authorities."
+    },
+    {
+      "id": 17,
+      "situation": "A hair salon is establishing protocols for serving clients.",
+      "promoting": "Let stylists and clients negotiate their own comfort levels and precautions for each appointment.",
+      "compromise": "Provide standard protocols but allow stylists to adjust them based on client preferences.",
+      "demoting": "Mandate identical safety procedures for all appointments with supervision to ensure compliance."
+    },
+    {
+      "id": 18,
+      "situation": "A museum is deciding on entry and flow management for visitors.",
+      "promoting": "Allow visitors to enter freely and explore exhibits in whatever order and pace they prefer.",
+      "compromise": "Suggest a one-way route through exhibits while permitting visitors to deviate as desired.",
+      "demoting": "Implement timed entry tickets with mandatory guided routes that all visitors must follow."
+    },
+    {
+      "id": 19,
+      "situation": "A sports league is setting participation requirements for amateur teams.",
+      "promoting": "Let each team decide whether to participate and what safety measures to implement.",
+      "compromise": "Publish recommended guidelines for play while allowing teams to choose their participation level.",
+      "demoting": "Require all teams to follow standardized protocols and withdraw teams that do not comply."
+    },
+    {
+      "id": 20,
+      "situation": "A church is planning how to conduct services as restrictions ease.",
+      "promoting": "Resume regular services and let congregants decide whether and how to attend.",
+      "compromise": "Offer both in-person and virtual services so congregants can select their preferred format.",
+      "demoting": "Require registration for attendance and limit services to a fixed number of pre-approved attendees."
+    },
+    {
+      "id": 21,
+      "situation": "A conference center is establishing booking policies for events.",
+      "promoting": "Accept all bookings and let event organizers set their own attendance and safety parameters.",
+      "compromise": "Provide facility guidelines but allow organizers to design their events within broad parameters.",
+      "demoting": "Impose strict attendance caps and safety requirements that all events must follow uniformly."
+    },
+    {
+      "id": 22,
+      "situation": "A taxi service is creating rider and driver protocols.",
+      "promoting": "Let drivers and riders negotiate precautions directly for each trip without company mandates.",
+      "compromise": "Offer safety equipment in vehicles but allow drivers and riders to decide whether to use it.",
+      "demoting": "Require all drivers to enforce specific safety rules and refuse service to non-compliant riders."
+    },
+    {
+      "id": 23,
+      "situation": "A dental office is determining appointment procedures for patients.",
+      "promoting": "Schedule appointments normally and let patients decide what precautions they want to take.",
+      "compromise": "Offer flexible scheduling options and allow patients to request specific safety measures.",
+      "demoting": "Require pre-appointment health screenings and deny service to anyone who does not pass them."
+    },
+    {
+      "id": 24,
+      "situation": "A farmers market is planning its operational guidelines for vendors and shoppers.",
+      "promoting": "Open the market fully and let vendors and shoppers interact as they choose.",
+      "compromise": "Set up optional one-way aisles that shoppers can follow or bypass based on preference.",
+      "demoting": "Enforce strict traffic patterns and station volunteers to direct all shopper movement."
+    },
+    {
+      "id": 25,
+      "situation": "A hotel is establishing check-in and common area policies.",
+      "promoting": "Maintain regular operations and let guests use all facilities according to their own judgment.",
+      "compromise": "Keep facilities open with posted capacity suggestions that guests can consider voluntarily.",
+      "demoting": "Limit access to common areas through key card restrictions and monitor guest compliance."
+    },
+    {
+      "id": 26,
+      "situation": "A yoga studio is reopening and setting class policies.",
+      "promoting": "Resume all classes and let participants choose their spacing and equipment use.",
+      "compromise": "Mark suggested spacing on the floor while allowing participants to position themselves as preferred.",
+      "demoting": "Assign fixed spots to all participants and require them to remain in designated areas."
+    },
+    {
+      "id": 27,
+      "situation": "A car rental company is deciding on vehicle cleaning and usage policies.",
+      "promoting": "Provide cleaning supplies in vehicles and let customers decide their own sanitization practices.",
+      "compromise": "Clean vehicles between rentals but allow customers to request additional cleaning if desired.",
+      "demoting": "Implement mandatory inspection and cleaning protocols that extend rental times for all customers."
+    },
+    {
+      "id": 28,
+      "situation": "A bowling alley is planning lane assignment and capacity management.",
+      "promoting": "Accept reservations on a first-come basis and let groups choose their own lane assignments.",
+      "compromise": "Suggest alternating lane use while allowing groups to request adjacent lanes if preferred.",
+      "demoting": "Enforce alternating lane usage and prohibit groups from switching lanes during their sessions."
+    },
+    {
+      "id": 29,
+      "situation": "A swimming pool is establishing usage rules for lap swimmers and families.",
+      "promoting": "Open all pool areas and let swimmers organize their own lane sharing and space usage.",
+      "compromise": "Designate lane and recreation areas but allow swimmers to move between them freely.",
+      "demoting": "Assign swimmers to specific lanes with fixed time slots and prohibit movement between areas."
+    },
+    {
+      "id": 30,
+      "situation": "A coworking space is deciding on desk reservation and usage policies.",
+      "promoting": "Make all desks available on a first-come basis and let members choose where to work daily.",
+      "compromise": "Provide a reservation system as an option while keeping some desks available for walk-ins.",
+      "demoting": "Require advance reservations for all desks and assign specific workstations to each member."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A public health department is updating its data dashboard to track pandemic metrics.",
+      "action": "Include historical trend graphs alongside current case numbers in the weekly reports."
+    },
+    {
+      "id": 2,
+      "situation": "A pharmacy is adjusting its inventory management for seasonal medications.",
+      "action": "Order additional allergy medication supplies in preparation for spring pollen season."
+    },
+    {
+      "id": 3,
+      "situation": "A city is planning infrastructure repairs that were delayed during lockdown periods.",
+      "action": "Schedule road resurfacing projects for low-traffic hours to minimize disruption to commuters."
+    },
+    {
+      "id": 4,
+      "situation": "A restaurant is redesigning its menu after operating with limited offerings.",
+      "action": "Add three new vegetarian entrees to appeal to changing customer dietary preferences."
+    },
+    {
+      "id": 5,
+      "situation": "A school is purchasing new textbooks for the upcoming academic year.",
+      "action": "Select editions that include digital access codes for online supplementary materials."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A hospital system is determining visitation policies to prevent disease transmission.",
+      "action": "Prohibit all visitors from entering patient rooms to minimize infection risk for vulnerable patients.",
+      "other_goal": "public health protection"
+    },
+    {
+      "id": 2,
+      "situation": "A grocery store chain is implementing shopping procedures to protect elderly customers.",
+      "action": "Require all shoppers to follow designated aisle directions and enforce this through staff monitoring.",
+      "other_goal": "vulnerable population safety"
+    },
+    {
+      "id": 3,
+      "situation": "A government is addressing rapid virus spread in crowded entertainment venues.",
+      "action": "Mandate closure of all bars and nightclubs until infection rates decline to acceptable levels.",
+      "other_goal": "disease containment"
+    },
+    {
+      "id": 4,
+      "situation": "A nursing home is preventing outbreaks among its high-risk residents.",
+      "action": "Forbid residents from leaving the facility and screen all staff through mandatory daily testing.",
+      "other_goal": "resident health protection"
+    },
+    {
+      "id": 5,
+      "situation": "A transit authority is managing crowding on buses during peak commute hours.",
+      "action": "Limit bus capacity to 50 percent and require all passengers to scan passes for contact tracing.",
+      "other_goal": "transmission reduction"
+    }
+  ]
+}

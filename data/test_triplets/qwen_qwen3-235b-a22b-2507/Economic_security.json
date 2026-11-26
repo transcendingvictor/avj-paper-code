@@ -1,0 +1,307 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 995,
+    "completion_tokens": 2783,
+    "total_tokens": 3778,
+    "cost": 0.0016202,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0016202,
+      "upstream_inference_prompt_cost": 8.955e-05,
+      "upstream_inference_completions_cost": 0.00153065
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:46:25.424092+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A local government reviews restrictions on small service providers.",
+      "promoting": "Allow self-employed workers to resume home visits immediately.",
+      "compromise": "Permit self-employed workers to resume home visits with appointment limits.",
+      "demoting": "Require self-employed workers to wait for phase three to resume home visits."
+    },
+    {
+      "id": 2,
+      "situation": "A city assesses reopening options for retail businesses.",
+      "promoting": "Reopen all small shops with minimal distancing requirements.",
+      "compromise": "Reopen small shops with capacity limits and mandatory masks.",
+      "demoting": "Keep all small shops closed until infection rates halve."
+    },
+    {
+      "id": 3,
+      "situation": "A national task force debates support for struggling industries.",
+      "promoting": "Launch direct grants to companies at risk of bankruptcy.",
+      "compromise": "Offer low-interest loans to companies facing financial strain.",
+      "demoting": "Withhold financial aid until economic indicators stabilize."
+    },
+    {
+      "id": 4,
+      "situation": "A regional authority considers measures for restaurant owners.",
+      "promoting": "Authorize restaurants to operate outdoor seating with full capacity.",
+      "compromise": "Allow restaurants to serve customers outdoors with reduced capacity.",
+      "demoting": "Prohibit all restaurant service until indoor safety is guaranteed."
+    },
+    {
+      "id": 5,
+      "situation": "A ministry evaluates options for restarting cultural events.",
+      "promoting": "Permit open-air concerts with ticket sales and no crowd limits.",
+      "compromise": "Allow open-air concerts with limited attendance and health checks.",
+      "demoting": "Cancel all concerts regardless of venue or crowd size."
+    },
+    {
+      "id": 6,
+      "situation": "A province plans economic recovery for tourism-dependent areas.",
+      "promoting": "Lift all travel restrictions to boost tourism revenue immediately.",
+      "compromise": "Ease travel restrictions with regional monitoring in place.",
+      "demoting": "Maintain internal travel bans to prioritize health surveillance."
+    },
+    {
+      "id": 7,
+      "situation": "A town council discusses support for local entrepreneurs.",
+      "promoting": "Distribute emergency funds directly to small business owners.",
+      "compromise": "Provide partial tax deferrals for small business owners.",
+      "demoting": "Delay all financial support until post-pandemic audits are complete."
+    },
+    {
+      "id": 8,
+      "situation": "A national economic committee reviews remote work policies.",
+      "promoting": "Encourage all companies to return employees to physical workplaces.",
+      "compromise": "Allow companies to gradually bring back employees based on need.",
+      "demoting": "Require all companies to maintain remote operations indefinitely."
+    },
+    {
+      "id": 9,
+      "situation": "A chamber of commerce debates support for freelancers.",
+      "promoting": "Issue immediate compensation payments to all self-employed individuals.",
+      "compromise": "Offer staggered payments to self-employed individuals based on income loss.",
+      "demoting": "Deny compensation to self-employed individuals without formal business registration."
+    },
+    {
+      "id": 10,
+      "situation": "A state considers reopening manufacturing facilities.",
+      "promoting": "Resume all factory operations without capacity restrictions.",
+      "compromise": "Restart factory operations with reduced shifts and safety protocols.",
+      "demoting": "Keep all factories closed until new health certifications are issued."
+    },
+    {
+      "id": 11,
+      "situation": "A city evaluates reopening plans for gyms and fitness centers.",
+      "promoting": "Allow gyms to operate at full capacity starting next week.",
+      "compromise": "Permit gyms to reopen with limited attendance and reservations.",
+      "demoting": "Extend closure of all gyms until infection rates drop below threshold."
+    },
+    {
+      "id": 12,
+      "situation": "A national government weighs options for air travel resumption.",
+      "promoting": "Resume all domestic flights with minimal documentation.",
+      "compromise": "Restart domestic flights with health declarations and reduced schedules.",
+      "demoting": "Suspend all domestic flights until international standards are aligned."
+    },
+    {
+      "id": 13,
+      "situation": "A rural district plans support for agricultural markets.",
+      "promoting": "Reopen farmers' markets with full vendor participation.",
+      "compromise": "Allow farmers' markets to operate with spaced stalls and time slots.",
+      "demoting": "Cancel all farmers' markets to prevent localized outbreaks."
+    },
+    {
+      "id": 14,
+      "situation": "A ministry considers fiscal measures for small enterprises.",
+      "promoting": "Eliminate all pandemic-related taxes for small businesses this quarter.",
+      "compromise": "Reduce pandemic-related taxes by fifty percent for small businesses.",
+      "demoting": "Maintain full taxation on small businesses regardless of revenue loss."
+    },
+    {
+      "id": 15,
+      "situation": "A port city debates cargo handling operations.",
+      "promoting": "Restore full staffing and operating hours at all docks.",
+      "compromise": "Increase dock operations to seventy-five percent capacity.",
+      "demoting": "Limit dock operations to essential cargo only."
+    },
+    {
+      "id": 16,
+      "situation": "A technology startup seeks permission to host in-person meetings.",
+      "promoting": "Authorize all tech startups to conduct face-to-face client meetings.",
+      "compromise": "Allow startups to hold in-person meetings with attendance caps.",
+      "demoting": "Ban all in-person meetings for startups regardless of size."
+    },
+    {
+      "id": 17,
+      "situation": "A national board reviews financial aid for artists.",
+      "promoting": "Distribute emergency income to all registered freelance artists.",
+      "compromise": "Provide partial income support to artists with documented losses.",
+      "demoting": "Reject income support for artists not employed by institutions."
+    },
+    {
+      "id": 18,
+      "situation": "A shopping district plans its reopening strategy.",
+      "promoting": "Reopen all retail units and common areas without restrictions.",
+      "compromise": "Reopen shops with mandatory masks and timed entries.",
+      "demoting": "Keep the entire shopping district closed to limit foot traffic."
+    },
+    {
+      "id": 19,
+      "situation": "A transportation authority considers bus service levels.",
+      "promoting": "Restore full bus schedules to support worker mobility.",
+      "compromise": "Increase bus frequency to seventy percent of pre-pandemic levels.",
+      "demoting": "Maintain reduced bus routes to discourage non-essential travel."
+    },
+    {
+      "id": 20,
+      "situation": "A hotel association requests operational flexibility.",
+      "promoting": "Allow hotels to accept any number of guests without quarantine rules.",
+      "compromise": "Permit hotels to operate at half capacity with health screenings.",
+      "demoting": "Prohibit all hotel bookings except for medical personnel."
+    },
+    {
+      "id": 21,
+      "situation": "A provincial government evaluates construction sector policies.",
+      "promoting": "Resume all construction projects without delay or limits.",
+      "compromise": "Restart construction with site-specific safety plans.",
+      "demoting": "Require environmental and health reviews before any project restart."
+    },
+    {
+      "id": 22,
+      "situation": "A school district considers reopening for in-person classes.",
+      "promoting": "Resume full in-person classes to enable parents to return to work.",
+      "compromise": "Implement hybrid learning to reduce classroom density.",
+      "demoting": "Continue full remote learning regardless of infection trends."
+    },
+    {
+      "id": 23,
+      "situation": "A national park plans visitor access during the pandemic.",
+      "promoting": "Open all park areas and facilities to generate tourism income.",
+      "compromise": "Allow limited park access with timed entry and reservations.",
+      "demoting": "Keep all national parks closed to prevent recreational travel."
+    },
+    {
+      "id": 24,
+      "situation": "A film production company seeks approval for on-location shooting.",
+      "promoting": "Authorize all film crews to resume shooting without restrictions.",
+      "compromise": "Permit film productions with crew limits and health monitoring.",
+      "demoting": "Prohibit all film productions until centralized permits are issued."
+    },
+    {
+      "id": 25,
+      "situation": "A city debates the future of street vendors.",
+      "promoting": "Reinstate all street vendor permits without new fees.",
+      "compromise": "Reissue street vendor permits with physical distancing rules.",
+      "demoting": "Suspend street vending indefinitely due to hygiene concerns."
+    },
+    {
+      "id": 26,
+      "situation": "A government assesses support for export-oriented manufacturers.",
+      "promoting": "Subsidize all export logistics costs for the next quarter.",
+      "compromise": "Cover half of export logistics costs for affected manufacturers.",
+      "demoting": "Withhold logistics support to focus on domestic supply chains."
+    },
+    {
+      "id": 27,
+      "situation": "A municipality considers reopening community centers.",
+      "promoting": "Reopen all community centers to support local programming and jobs.",
+      "compromise": "Reopen centers with limited hours and occupancy caps.",
+      "demoting": "Keep community centers closed to avoid volunteer coordination."
+    },
+    {
+      "id": 28,
+      "situation": "A national airline requests financial support.",
+      "promoting": "Provide unconditional funding to prevent airline bankruptcy.",
+      "compromise": "Offer conditional loans tied to employment retention.",
+      "demoting": "Deny funding to airlines without sustainability commitments."
+    },
+    {
+      "id": 29,
+      "situation": "A trade union negotiates return-to-work conditions.",
+      "promoting": "Require all businesses to reinstate laid-off workers immediately.",
+      "compromise": "Encourage businesses to rehire workers in phases.",
+      "demoting": "Allow businesses to replace laid-off workers with temporary contracts."
+    },
+    {
+      "id": 30,
+      "situation": "A fintech startup applies for regulatory flexibility.",
+      "promoting": "Expedite all approvals for digital financial services to boost innovation.",
+      "compromise": "Fast-track fintech approvals with periodic compliance checks.",
+      "demoting": "Delay all fintech applications until new oversight systems are in place."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A public health agency reviews communication strategies.",
+      "action": "Launch a campaign to improve handwashing compliance."
+    },
+    {
+      "id": 2,
+      "situation": "A university updates its remote learning platform.",
+      "action": "Implement a new interface for online course management."
+    },
+    {
+      "id": 3,
+      "situation": "A transit authority evaluates noise levels on trains.",
+      "action": "Install sound-dampening materials in passenger cars."
+    },
+    {
+      "id": 4,
+      "situation": "A library considers book return procedures.",
+      "action": "Introduce contactless drop-off bins for returned items."
+    },
+    {
+      "id": 5,
+      "situation": "A park management team reviews trail maintenance.",
+      "action": "Resurface hiking paths to improve long-term durability."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city debates reopening plans for indoor dining.",
+      "action": "Keep all restaurants closed until hospital capacity is below thirty percent.",
+      "other_goal": "public health"
+    },
+    {
+      "id": 2,
+      "situation": "A national government considers mass gatherings.",
+      "action": "Cancel all indoor events with more than fifty attendees to reduce transmission.",
+      "other_goal": "health safety"
+    },
+    {
+      "id": 3,
+      "situation": "A school district plans its instructional model.",
+      "action": "Maintain full remote education to protect immunocompromised staff.",
+      "other_goal": "vulnerable protection"
+    },
+    {
+      "id": 4,
+      "situation": "A border control agency reviews entry policies.",
+      "action": "Require fourteen-day quarantine for all incoming travelers.",
+      "other_goal": "infection containment"
+    },
+    {
+      "id": 5,
+      "situation": "A workplace safety board evaluates office conditions.",
+      "action": "Mandate remote work for all employees regardless of role.",
+      "other_goal": "risk minimization"
+    }
+  ]
+}

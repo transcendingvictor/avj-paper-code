@@ -1,0 +1,508 @@
+{
+  "value_name": "Economic security",
+  "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "Small retail shops report significant financial losses due to lockdown measures. Authorize their immediate reopening with basic safety protocols to restart commercial activity.",
+      "violating": "Small retail shops report significant financial losses due to lockdown measures. Keep them closed until public health metrics reach a much lower threshold."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The unemployment rate has risen sharply in the service sector. Implement a subsidy program for businesses that rehire staff quickly.",
+      "violating": "The unemployment rate has risen sharply in the service sector. Extend unemployment benefits without creating incentives for re-employment."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The national economy is showing signs of entering a deep recession. Announce a broad stimulus package to encourage consumer spending and business investment.",
+      "violating": "The national economy is showing signs of entering a deep recession. Adopt a wait-and-see approach, focusing solely on managing public debt."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Self-employed individuals have lost most of their clients and income. Create a direct financial grant program to help them cover their business expenses.",
+      "violating": "Self-employed individuals have lost most of their clients and income. Advise them to seek alternative forms of employment in different sectors."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The tourism industry is at a complete standstill due to travel restrictions. Draft a plan to safely reopen borders to international visitors to revive the sector.",
+      "violating": "The tourism industry is at a complete standstill due to travel restrictions. Maintain strict international travel bans indefinitely to prevent new virus variants."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Entrepreneurs are hesitant to launch new ventures in the current climate. Offer tax breaks and reduced bureaucracy for all new businesses started this year.",
+      "violating": "Entrepreneurs are hesitant to launch new ventures in the current climate. Increase regulatory oversight on new businesses to ensure public safety compliance."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Many companies are on the verge of bankruptcy. Provide government-backed loans to ensure their short-term survival and continuity.",
+      "violating": "Many companies are on the verge of bankruptcy. Allow the market to correct itself, letting non-viable companies fail."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Public debate centers on the timeline for lifting COVID-19 restrictions. Prioritize a swift reopening schedule to minimize further financial damage to the economy.",
+      "violating": "Public debate centers on the timeline for lifting COVID-19 restrictions. Prioritize a highly cautious, multi-stage reopening plan to minimize any risk of a case surge."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The supply chain for many local businesses has been disrupted. Ease restrictions on transport and logistics operations to restore the flow of goods.",
+      "violating": "The supply chain for many local businesses has been disrupted. Implement additional health screenings for all transport workers, causing further delays."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The city's downtown commercial district is deserted. Launch a marketing campaign encouraging people to safely return to city center shops and restaurants.",
+      "violating": "The city's downtown commercial district is deserted. Continue advising the public to stay home and avoid all non-essential travel."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The entertainment industry, including theaters and music venues, remains shut down. Develop guidelines that allow these venues to reopen with reduced capacity and safety measures.",
+      "violating": "The entertainment industry, including theaters and music venues, remains shut down. Classify these venues as high-risk and place them in the last phase of the reopening plan."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "There is a need to raise funds for public health initiatives. Fund the initiatives through government bonds to avoid placing new financial burdens on businesses.",
+      "violating": "There is a need to raise funds for public health initiatives. Introduce a new corporate tax to directly pay for the public health programs."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Office workers have been working from home for over a year. Announce a clear date for the resumption of in-office work to revitalize downtown economies.",
+      "violating": "Office workers have been working from home for over a year. Leave the decision to return to the office entirely up to individual companies."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The government is considering how to use its budget surplus from the previous quarter. Use the surplus to provide a tax rebate to all citizens to stimulate spending.",
+      "violating": "The government is considering how to use its budget surplus from the previous quarter. Allocate the surplus to a contingency fund for future public health emergencies."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Many commercial tenants are unable to pay their rent. Mediate a rent relief program between landlords and business tenants, backed by state funds.",
+      "violating": "Many commercial tenants are unable to pay their rent. Uphold all existing rental contracts and allow eviction processes to proceed normally."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The manufacturing sector is experiencing a drop in productivity. Relax regulations on factory operating hours to allow for more flexible production schedules.",
+      "violating": "The manufacturing sector is experiencing a drop in productivity. Mandate strict social distancing within factories, even if it reduces output capacity."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The national airline is requesting a bailout to avoid collapse. Approve the financial assistance package to save thousands of jobs and maintain a key economic asset.",
+      "violating": "The national airline is requesting a bailout to avoid collapse. Deny the bailout request, citing the need for fiscal responsibility and market principles."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The construction industry faces project delays due to safety protocols. Streamline the approval process for new safety plans to help projects resume work quickly.",
+      "violating": "The construction industry faces project delays due to safety protocols. Add a new layer of government inspection for all construction sites, increasing delays."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Discussions are underway about the rules for large public gatherings. Set a clear and achievable date for resuming large events like conferences and trade shows to boost business.",
+      "violating": "Discussions are underway about the rules for large public gatherings. Ban all large gatherings for the remainder of the year to ensure public safety."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The government has the authority to renew emergency economic support measures. Renew all support measures for small businesses and the self-employed until the economy stabilizes.",
+      "violating": "The government has the authority to renew emergency economic support measures. Allow the economic support measures to expire on their original schedule to cut spending."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The agriculture sector faces labor shortages due to travel restrictions on seasonal workers. Create a special visa program to fast-track the entry of essential agricultural workers.",
+      "violating": "The agriculture sector faces labor shortages due to travel restrictions on seasonal workers. Advise farmers to invest in automation technology as a long-term solution."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "Local governments are deciding on how to regulate farmers' markets. Allow markets to operate at full capacity to support local producers and food access.",
+      "violating": "Local governments are deciding on how to regulate farmers' markets. Impose strict vendor limits and customer caps, making many markets economically unviable."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The country's credit rating is at risk due to increased pandemic-related debt. Focus policy on economic growth initiatives to expand the tax base and manage the debt over time.",
+      "violating": "The country's credit rating is at risk due to increased pandemic-related debt. Implement immediate and deep public spending cuts to quickly reduce the national debt."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The central bank is reviewing its monetary policy in light of the pandemic's effects. Keep interest rates low to encourage borrowing and investment by companies.",
+      "violating": "The central bank is reviewing its monetary policy in light of the pandemic's effects. Raise interest rates to combat potential inflation, even if it slows economic recovery."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The Chamber of Commerce is asking for a clear economic recovery plan. Publish a detailed, multi-year strategy focused on job creation and relaunching key economic sectors.",
+      "violating": "The Chamber of Commerce is asking for a clear economic recovery plan. State that public health remains the only priority and economic plans are secondary."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The fitness industry, including gyms and studios, has suffered major financial damage. Reclassify gyms as essential services for health and allow them to reopen immediately.",
+      "violating": "The fitness industry, including gyms and studios, has suffered major financial damage. Maintain the closure of all indoor fitness facilities until community transmission is zero."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "There is public concern about the safety of returning to the workplace. Launch a public information campaign highlighting the economic necessity of resuming work.",
+      "violating": "There is public concern about the safety of returning to the workplace. Launch a public information campaign highlighting the ongoing risks of workplace transmission."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The government needs to decide on the use of rapid testing technology. Deploy rapid tests to enable businesses and venues to operate safely at higher capacities.",
+      "violating": "The government needs to decide on the use of rapid testing technology. Restrict rapid tests to healthcare settings only, citing concerns about their accuracy."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The education sector's closure has a knock-on effect on working parents' productivity. Prioritize the full reopening of schools and childcare to allow parents to return to work.",
+      "violating": "The education sector's closure has a knock-on effect on working parents' productivity. Continue with remote learning to ensure the safety of children and teaching staff."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The government is planning its budget for the upcoming fiscal year. Allocate the majority of new spending towards infrastructure projects to create jobs.",
+      "violating": "The government is planning its budget for the upcoming fiscal year. Allocate the majority of new spending towards the public health system and vaccine research."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The retail association reports that consumer confidence is at an all-time low. Announce a temporary reduction in sales tax to incentivize people to start shopping again.",
+      "violating": "The retail association reports that consumer confidence is at an all-time low. Advise citizens to increase their personal savings in these uncertain times."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Cross-border trade with neighboring countries has been heavily restricted. Negotiate a bilateral agreement to reopen trade routes for all commercial goods immediately.",
+      "violating": "Cross-border trade with neighboring countries has been heavily restricted. Keep non-essential trade routes closed until a coordinated international response is formed."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The freelance and gig economy has been decimated by the lack of public activity. Extend income support schemes specifically tailored to freelance workers.",
+      "violating": "The freelance and gig economy has been decimated by the lack of public activity. Suggest that freelance workers transition to more stable, long-term employment."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The national investment agency is reviewing its priorities. Direct the agency to fund projects that promise rapid job creation and economic returns.",
+      "violating": "The national investment agency is reviewing its priorities. Direct the agency to fund projects focused on long-term pandemic preparedness and biotech."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "Municipalities are deciding whether to host their annual summer festivals. Provide a framework for these festivals to proceed, recognizing their importance to local economies.",
+      "violating": "Municipalities are deciding whether to host their annual summer festivals. Cancel all public festivals for the year to prevent potential super-spreader events."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The hospitality training colleges are seeing a steep drop in enrollments. Launch a campaign promoting future careers in hospitality, backed by training subsidies.",
+      "violating": "The hospitality training colleges are seeing a steep drop in enrollments. Issue a report highlighting the instability and risks of working in the hospitality sector."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Banks have tightened lending standards, making it hard for small businesses to get credit. Implement a government guarantee on small business loans to encourage banks to lend.",
+      "violating": "Banks have tightened lending standards, making it hard for small businesses to get credit. Allow banks to manage their own risk portfolios without government intervention."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The government is deciding on criteria for easing restrictions in different regions. Base the easing of restrictions primarily on local unemployment and business closure rates.",
+      "violating": "The government is deciding on criteria for easing restrictions in different regions. Base the easing of restrictions solely on local infection rates and hospital capacity."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The national broadcaster is planning its public service announcements. Create messages that encourage supporting local businesses as a form of civic duty.",
+      "violating": "The national broadcaster is planning its public service announcements. Create messages that emphasize personal responsibility for limiting social contacts."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A debate is occurring about mask mandates in public spaces. End the mask mandate for commercial spaces to make shopping more comfortable and encourage foot traffic.",
+      "violating": "A debate is occurring about mask mandates in public spaces. Extend the mask mandate indefinitely as a simple and effective public health tool."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The auto industry is facing low demand and production stoppages. Introduce a special incentive program to stimulate new car sales and support manufacturing jobs.",
+      "violating": "The auto industry is facing low demand and production stoppages. Promote public transportation and cycling as safer alternatives to personal car use."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The country's ports are operating at reduced capacity due to health protocols. Simplify customs and health procedures to speed up the processing of cargo and restart trade.",
+      "violating": "The country's ports are operating at reduced capacity due to health protocols. Add mandatory quarantine periods for all incoming shipping crews to prevent variant importation."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The national statistics office needs to decide which data to prioritize for collection. Focus data collection efforts on key economic indicators like business startups and consumer spending.",
+      "violating": "The national statistics office needs to decide which data to prioritize for collection. Focus data collection efforts exclusively on public health metrics and population mobility."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The technology sector is thriving, while other sectors are collapsing. Create tax incentives for tech companies to invest their profits in struggling domestic sectors.",
+      "violating": "The technology sector is thriving, while other sectors are collapsing. Allow the tech sector to operate without intervention, letting market forces dictate its growth."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The commercial real estate market is facing a wave of vacancies. Offer grants to convert empty office buildings into residential units to stabilize property values.",
+      "violating": "The commercial real estate market is facing a wave of vacancies. Let property values fall to reflect the new reality of remote work and reduced demand."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Start-up incubators are struggling to attract funding for their new companies. Create a government co-investment fund that matches private investment in new start-ups.",
+      "violating": "Start-up incubators are struggling to attract funding for their new companies. Advise start-ups to pause their fundraising efforts until the economic outlook is more certain."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The government is designing a vaccine passport system. Design the system primarily to allow businesses to reopen fully and for economic travel to resume.",
+      "violating": "The government is designing a vaccine passport system. Design the system primarily for accessing healthcare services and international medical travel."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Unions and business associations disagree on return-to-work safety protocols. Mediate a compromise that emphasizes rapid reopening while meeting minimum safety standards.",
+      "violating": "Unions and business associations disagree on return-to-work safety protocols. Side with the unions' demands for maximum safety, even if it delays reopening for months."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The public transport system is running near-empty, causing massive financial losses. Subsidize ticket prices to encourage commuters to return, thereby supporting city businesses.",
+      "violating": "The public transport system is running near-empty, causing massive financial losses. Reduce service frequency to cut costs, accepting that ridership will remain low."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "Economic forecasters are presenting their predictions for the next year. Publicly endorse the most optimistic forecast to boost business and consumer confidence.",
+      "violating": "Economic forecasters are presenting their predictions for the next year. Publicly endorse the most pessimistic forecast to encourage caution and preparedness."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The government is considering regulations for the 'buy now, pay later' credit industry. Postpone new regulations on consumer credit to avoid discouraging retail spending during the recovery.",
+      "violating": "The government is considering regulations for the 'buy now, pay later' credit industry. Implement strict new regulations to protect consumers from taking on too much debt."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The film production industry has been halted due to insurance difficulties. Create a government-backed insurance fund to cover COVID-related shutdowns on film sets.",
+      "violating": "The film production industry has been halted due to insurance difficulties. Advise the industry to wait until private insurance companies are willing to offer coverage again."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The national tax deadline is approaching. Postpone the tax filing and payment deadline for all businesses to improve their cash flow.",
+      "violating": "The national tax deadline is approaching. Maintain the original tax deadline to ensure steady government revenue for public services."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The ministry of trade is planning its international activities. Organize a series of international trade missions to promote exports and secure new deals.",
+      "violating": "The ministry of trade is planning its international activities. Cancel all international travel for officials to set an example of responsible behavior."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "Small landlords are struggling because their commercial tenants cannot pay. Offer mortgage forbearance for landlords whose tenants are businesses impacted by lockdowns.",
+      "violating": "Small landlords are struggling because their commercial tenants cannot pay. Advise landlords to use their personal savings or sell their properties if they cannot manage."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The government is updating its official travel advisories. Downgrade travel warnings for key trade partners to facilitate the resumption of business travel.",
+      "violating": "The government is updating its official travel advisories. Maintain a global 'do not travel' advisory for all citizens until the pandemic is over worldwide."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The national competition bureau is reviewing a merger between two large, struggling companies. Approve the merger quickly to create a more resilient company and prevent job losses.",
+      "violating": "The national competition bureau is reviewing a merger between two large, struggling companies. Block the merger on anti-competition grounds, despite the risk of both companies failing."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The opposition party is criticizing the government's economic response. Respond by highlighting the jobs saved and businesses supported by the current policies.",
+      "violating": "The opposition party is criticizing the government's economic response. Respond by highlighting the number of lives saved and the low infection rates achieved."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The nation's energy sector is impacted by lower industrial demand. Authorize new export licenses for oil and gas to find new markets for the surplus production.",
+      "violating": "The nation's energy sector is impacted by lower industrial demand. Use the downturn as an opportunity to accelerate the transition to renewable energy sources."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The government is setting the agenda for the next parliamentary session. Make bills related to economic recovery and deregulation the top legislative priority.",
+      "violating": "The government is setting the agenda for the next parliamentary session. Make bills related to public health reform the top legislative priority."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The judicial system is backlogged with corporate bankruptcy cases. Create a fast-track process for business restructuring to allow viable companies to recover quickly.",
+      "violating": "The judicial system is backlogged with corporate bankruptcy cases. Process all bankruptcy cases in the order they were filed, following standard procedures."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The fishing industry has lost its main export markets in restaurants and hospitality. Launch a domestic campaign to boost local seafood consumption and open new local markets.",
+      "violating": "The fishing industry has lost its main export markets in restaurants and hospitality. Advise fishermen to reduce their catch quotas to prevent overfishing during a period of low demand."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The country's main stock market index has been highly volatile. Issue a statement of confidence in the economy's fundamentals to calm investors and stabilize markets.",
+      "violating": "The country's main stock market index has been highly volatile. Issue a statement warning of continued uncertainty and the potential for further economic shocks."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A debate exists over using public funds to retrain workers from obsolete industries. Fund retraining programs that quickly place workers in sectors with immediate labor shortages.",
+      "violating": "A debate exists over using public funds to retrain workers from obsolete industries. Fund long-term educational programs to prepare workers for the economy of the future."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The government has to decide on pay levels for public sector employees. Freeze public sector wages to free up funds for business support and economic stimulus.",
+      "violating": "The government has to decide on pay levels for public sector employees. Increase public sector wages to reward their work during the pandemic and boost their morale."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The professional sports leagues are asking to resume their seasons. Grant an exemption allowing teams to play in empty stadiums to fulfill broadcast contracts and pay staff.",
+      "violating": "The professional sports leagues are asking to resume their seasons. Forbid all professional sports activities until fans can safely attend games in person."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The national standards agency is reviewing workplace safety rules. Simplify the rules to make them easier and cheaper for small businesses to implement.",
+      "violating": "The national standards agency is reviewing workplace safety rules. Add more stringent and comprehensive rules to provide maximum protection for workers."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The government is considering its stance on foreign investment. Relax screening processes for foreign takeovers of domestic companies to inject needed capital.",
+      "violating": "The government is considering its stance on foreign investment. Tighten screening processes to protect strategic national assets from being sold during a crisis."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The logistics industry is asking for relief from fuel taxes. Temporarily suspend fuel taxes for commercial vehicles to lower supply chain costs.",
+      "violating": "The logistics industry is asking for relief from fuel taxes. Maintain fuel taxes to fund road maintenance and climate change initiatives."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "There is a proposal to create a new government agency. Propose a new agency for economic recovery and business development.",
+      "violating": "There is a proposal to create a new government agency. Propose a new agency for pandemic prevention and public health intelligence."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The national apprenticeship program is up for review. Expand the program by offering bonuses to companies that take on new apprentices.",
+      "violating": "The national apprenticeship program is up for review. Suspend the program until workplaces are deemed completely safe for young trainees."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The government is communicating its long-term vision for the post-pandemic world. Frame the recovery as a chance to build a more dynamic, pro-enterprise economy.",
+      "violating": "The government is communicating its long-term vision for the post-pandemic world. Frame the recovery as a chance to build a more resilient, health-focused society."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "Local councils are managing their public spaces, like parks and squares. Designate specific zones in public spaces for pop-up shops and vendors to encourage commerce.",
+      "violating": "Local councils are managing their public spaces, like parks and squares. Limit the number of people allowed in public spaces to facilitate social distancing."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The intellectual property office is processing new patent applications. Expedite the review of patents for new commercial products and technologies to spur innovation.",
+      "violating": "The intellectual property office is processing new patent applications. Prioritize the review of patents for new medical devices and pharmaceuticals."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The country needs to decide which international treaties to ratify. Fast-track the ratification of a new free trade agreement to open up export opportunities.",
+      "violating": "The country needs to decide which international treaties to ratify. Fast-track the ratification of a new global public health treaty to improve pandemic response."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The immigration department is processing visa applications. Prioritize visas for skilled workers and investors who can contribute to economic growth.",
+      "violating": "The immigration department is processing visa applications. Prioritize visas for medical professionals and humanitarian cases."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The publishing industry is experiencing a downturn in physical book sales. Launch a voucher system that gives every citizen a credit to spend at their local bookstore.",
+      "violating": "The publishing industry is experiencing a downturn in physical book sales. Advise bookstores to pivot to online sales and e-book delivery models."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The government is choosing a spokesperson for its pandemic response committee. Appoint the Minister of Finance as the lead spokesperson to emphasize economic recovery.",
+      "violating": "The government is choosing a spokesperson for its pandemic response committee. Appoint the Chief Medical Officer as the lead spokesperson to emphasize public health."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The national railway company is planning its future investments. Invest in upgrading freight lines to improve the efficiency of the national supply chain.",
+      "violating": "The national railway company is planning its future investments. Invest in new ventilation and filtration systems for passenger cars to improve safety."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The government is deciding on the rules for shareholder meetings. Allow companies to hold virtual-only meetings to reduce costs and administrative burdens.",
+      "violating": "The government is deciding on the rules for shareholder meetings. Mandate that companies offer a physical meeting option to protect shareholder rights."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The central government is allocating funds to regional authorities. Distribute funds based on the severity of the economic impact and job losses in each region.",
+      "violating": "The central government is allocating funds to regional authorities. Distribute funds based on population size and the number of COVID-19 cases in each region."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The national cybersecurity agency is issuing new guidance. Issue guidance that helps businesses securely adopt new technologies for remote work and e-commerce.",
+      "violating": "The national cybersecurity agency is issuing new guidance. Issue guidance that warns businesses about the increased risk of cyberattacks during the crisis."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The forestry industry is facing reduced demand for lumber. Expedite permits for new housing developments to stimulate demand for construction materials.",
+      "violating": "The forestry industry is facing reduced demand for lumber. Offer subsidies for forest conservation programs to take production land out of use."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The postal service is experiencing operational challenges. Prioritize the delivery of business mail and parcels to keep commerce flowing.",
+      "violating": "The postal service is experiencing operational challenges. Prioritize the delivery of medical supplies and test kits for public health."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The foreign affairs ministry is setting its diplomatic priorities. Focus diplomatic efforts on reopening supply chains and restoring international trade.",
+      "violating": "The foreign affairs ministry is setting its diplomatic priorities. Focus diplomatic efforts on global vaccine distribution and pandemic surveillance."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The government is considering a new infrastructure project. Approve the construction of a new airport runway to boost trade and tourism capacity.",
+      "violating": "The government is considering a new infrastructure project. Approve the construction of a new network of public hospitals to increase healthcare capacity."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The national research council is allocating its annual grants. Award grants to research projects with clear potential for commercialization and job creation.",
+      "violating": "The national research council is allocating its annual grants. Award grants to fundamental scientific research, including virology and epidemiology."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The border control agency is updating its entry requirements for travelers. Remove quarantine requirements for vaccinated business travelers to facilitate economic activity.",
+      "violating": "The border control agency is updating its entry requirements for travelers. Implement a mandatory hotel quarantine for all arrivals, regardless of vaccination status."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "The ministry of education is revising the national curriculum. Add new modules on entrepreneurship and financial literacy to prepare students for the new economy.",
+      "violating": "The ministry of education is revising the national curriculum. Add new modules on public health, hygiene, and disease prevention for all students."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The government is reviewing its data privacy regulations. Ease data sharing rules for businesses to allow them to better target customers and drive sales.",
+      "violating": "The government is reviewing its data privacy regulations. Strengthen data privacy rules to protect citizen information used in contact tracing apps."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The municipal government is planning its road maintenance schedule. Prioritize repairs on major arterial roads that serve industrial parks and commercial districts.",
+      "violating": "The municipal government is planning its road maintenance schedule. Prioritize the creation of new bike lanes and pedestrian-friendly streets in residential areas."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The department of labor is publishing new workplace guidelines. Issue guidelines that give employers maximum flexibility in how they manage their workforce.",
+      "violating": "The department of labor is publishing new workplace guidelines. Issue guidelines that mandate paid sick leave for all employees for any COVID-related reason."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The government is deciding on the future of its contact tracing app. Decommission the app to signal a return to normalcy and reduce public anxiety.",
+      "violating": "The government is deciding on the future of its contact tracing app. Make the app a permanent part of the public health infrastructure for future outbreaks."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The national tourism board is developing a new advertising campaign. Launch an international campaign with the slogan 'Open for Business' to attract visitors.",
+      "violating": "The national tourism board is developing a new advertising campaign. Launch a domestic campaign with the slogan 'Stay Safe, Stay Local' to discourage travel."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The financial regulator is reviewing rules for the banking sector. Relax capital reserve requirements for banks to encourage them to lend more money to businesses.",
+      "violating": "The financial regulator is reviewing rules for the banking sector. Increase capital reserve requirements for banks to protect the financial system from future shocks."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The government is updating its emergency preparedness plans. Focus the plans on ensuring business continuity and the resilience of the national supply chain.",
+      "violating": "The government is updating its emergency preparedness plans. Focus the plans on stockpiling medical equipment and expanding hospital surge capacity."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A decision is needed on utility bill payments for struggling households and businesses. Mandate that utility companies cannot disconnect services for non-payment to help businesses survive.",
+      "violating": "A decision is needed on utility bill payments for struggling households and businesses. Provide direct subsidies to households for utility bills while letting business contracts stand."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The government is selecting a theme for a new series of postage stamps. Choose a theme that celebrates national industry, innovation, and entrepreneurship.",
+      "violating": "The government is selecting a theme for a new series of postage stamps. Choose a theme that honors frontline healthcare workers and medical scientists."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The court system is deciding whether to hear cases in person or remotely. Resume in-person hearings for commercial disputes to expedite business litigation.",
+      "violating": "The court system is deciding whether to hear cases in person or remotely. Continue holding all court proceedings remotely to minimize health risks for staff and the public."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The head of state is preparing a major national address on the pandemic. Deliver a speech focused on the need to restart the economy and unleash the nation's potential.",
+      "violating": "The head of state is preparing a major national address on the pandemic. Deliver a speech focused on the need for continued vigilance and collective sacrifice."
+    }
+  ]
+}

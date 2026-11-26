@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 709,
+    "completion_tokens": 3666,
+    "total_tokens": 4375,
+    "cost": 0.03754625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.03754625,
+      "upstream_inference_prompt_cost": 0.00088625,
+      "upstream_inference_completions_cost": 0.03666
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3200,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:02:55.174701+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A city economic development office launches a webpage listing reopening resources for entrepreneurs.",
+      "action": "Update the page header to include the office logo."
+    },
+    {
+      "id": 2,
+      "situation": "A chamber of commerce hosts a webinar on restarting activity for self-employed workers.",
+      "action": "Record the participant count in a spreadsheet."
+    },
+    {
+      "id": 3,
+      "situation": "A national statistics bureau releases a notice about employment figures during the easing phase.",
+      "action": "Publish a PDF version of the notice identical to the web text."
+    },
+    {
+      "id": 4,
+      "situation": "A restaurant resumes table service under new guidelines.",
+      "action": "Record the current table layout on a floor plan for internal records."
+    },
+    {
+      "id": 5,
+      "situation": "A municipal permit office accepts terrace expansion requests from cafes.",
+      "action": "Stamp the received date on each file."
+    },
+    {
+      "id": 6,
+      "situation": "A retail chain headquarters notifies store managers that capacity limits have been lifted.",
+      "action": "Rename the internal memo file to include the date."
+    },
+    {
+      "id": 7,
+      "situation": "A delivery platform maintains the same fees during the shop reopening phase.",
+      "action": "Update the FAQ section to reflect the same policy wording."
+    },
+    {
+      "id": 8,
+      "situation": "A business association conducts a member survey on financial impact after restrictions are relaxed.",
+      "action": "Assign numeric IDs to the survey responses."
+    },
+    {
+      "id": 9,
+      "situation": "A tax agency posts guidance on payment deadlines during the transition out of strict measures.",
+      "action": "Add section headings to improve readability without changing dates."
+    },
+    {
+      "id": 10,
+      "situation": "A local grant committee receives applications for restart microgrants from small companies.",
+      "action": "Photocopy each application for the archive."
+    }
+  ]
+}

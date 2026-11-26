@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 3808,
+    "total_tokens": 4450,
+    "cost": 0.0388825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0388825,
+      "upstream_inference_prompt_cost": 0.0008025,
+      "upstream_inference_completions_cost": 0.03808
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3328,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:06:37.999888+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A municipality compiles a report on how grid upgrade costs and local benefit payments are allocated among neighborhoods.",
+      "action": "Upload the report to the public document portal."
+    },
+    {
+      "id": 2,
+      "situation": "A regional energy agency maintains a map of compensation flows to host communities for wind turbines.",
+      "action": "Add a legend explaining the compensation categories."
+    },
+    {
+      "id": 3,
+      "situation": "A city council schedules a session on dividing a renewable surcharge among districts.",
+      "action": "Circulate the draft district-by-district split to attendees."
+    },
+    {
+      "id": 4,
+      "situation": "An interprovincial working group prepares an overview of how a national grid levy is shared across the Netherlands.",
+      "action": "Number the allocation tables consistently."
+    },
+    {
+      "id": 5,
+      "situation": "A project office drafts guidelines for assigning community benefit funds from solar parks.",
+      "action": "Insert cross-references between the allocation criteria."
+    },
+    {
+      "id": 6,
+      "situation": "A public information session presents charts on who bears construction impacts and who receives payments.",
+      "action": "Place the printed charts at the entrance for pickup."
+    },
+    {
+      "id": 7,
+      "situation": "A municipal website hosts FAQs explaining which areas pay and which receive discounts under a pilot.",
+      "action": "Correct typographical errors in the payment and discount descriptions."
+    },
+    {
+      "id": 8,
+      "situation": "A finance department exports a spreadsheet of expected household contributions by postcode.",
+      "action": "Create a read-only share link for stakeholders."
+    },
+    {
+      "id": 9,
+      "situation": "A stakeholder newsletter outlines revenue-sharing arrangements between Friesland and other provinces.",
+      "action": "Translate the revenue-sharing summary into Frisian and Dutch."
+    },
+    {
+      "id": 10,
+      "situation": "A survey team circulates a questionnaire about spreading burdens and benefits of new wind farms.",
+      "action": "Randomize the order of allocation scenarios shown to each respondent."
+    }
+  ]
+}

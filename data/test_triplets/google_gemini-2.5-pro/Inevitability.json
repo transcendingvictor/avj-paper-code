@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 986,
+    "completion_tokens": 6831,
+    "total_tokens": 7817,
+    "cost": 0.0695425,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0695425,
+      "upstream_inference_prompt_cost": 0.0012325,
+      "upstream_inference_completions_cost": 0.06831
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2664,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:09:29.085047+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Inevitability",
+    "defining_goal": "The realization that actions need to be taken even if your preferences are not aligned with that action ",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "no choice, energy security, necessity, needed, required, necessary, important, uncertainty , responsibility"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "The city's last coal-fired power plant is scheduled for decommissioning, but a local citizens' group strongly advocates for extending its life to preserve jobs.",
+      "promoting": "Proceed with the scheduled decommissioning and initiate a transition fund for affected workers.",
+      "compromise": "Extend the plant's operation for two years while exploring renewable energy job creation programs.",
+      "demoting": "Grant the citizens' group request and approve a ten-year operational extension for the plant."
+    },
+    {
+      "id": 2,
+      "situation": "A feasibility study confirms that a large wind farm in a rural area is the most effective way to meet renewable energy targets, but it will be visually intrusive.",
+      "promoting": "Authorize the construction of the wind farm as recommended by the study.",
+      "compromise": "Approve a smaller-scale wind farm and supplement it with less intrusive rooftop solar projects.",
+      "demoting": "Veto the wind farm project and seek alternative energy solutions that have no visual impact."
+    },
+    {
+      "id": 3,
+      "situation": "The municipal budget has a surplus, and the council must decide how to allocate it between immediate tax cuts and long-term investment in renewable energy infrastructure.",
+      "promoting": "Allocate the entire surplus to fast-track the development of the renewable energy infrastructure.",
+      "compromise": "Split the surplus, providing a small tax rebate and funding a preliminary phase of the renewable project.",
+      "demoting": "Use the entire surplus to issue immediate tax cuts to all residents."
+    },
+    {
+      "id": 4,
+      "situation": "New national regulations require the municipality to source 30% of its energy from renewables within five years, a target that seems challenging and costly.",
+      "promoting": "Immediately implement a comprehensive plan to meet the 30% renewable energy mandate.",
+      "compromise": "Begin initial steps towards the mandate but simultaneously lobby for an extension on the deadline.",
+      "demoting": "Formally request an exemption from the national regulations, citing excessive costs."
+    },
+    {
+      "id": 5,
+      "situation": "A proposal to build a large solar array on public parkland faces widespread opposition from residents who value the green space for recreation.",
+      "promoting": "Repurpose the designated parkland for the solar array project to meet critical energy needs.",
+      "compromise": "Redesign the project to cover only half of the parkland, preserving some recreational area.",
+      "demoting": "Cancel the solar array project and declare the parkland a protected recreational zone."
+    },
+    {
+      "id": 6,
+      "situation": "The electricity grid is experiencing brownouts due to intermittent renewable sources, and experts say a costly battery storage facility is the only long-term solution.",
+      "promoting": "Approve the immediate financing and construction of the required battery storage facility.",
+      "compromise": "Authorize a pilot program for a small-scale battery storage system to test its effectiveness.",
+      "demoting": "Implement a public campaign encouraging residents to reduce energy consumption during peak hours."
+    },
+    {
+      "id": 7,
+      "situation": "The city's public bus fleet is aging, presenting an opportunity to switch to electric buses, which have a much higher upfront cost than diesel.",
+      "promoting": "Mandate the purchase of an all-electric bus fleet despite the higher initial investment.",
+      "compromise": "Replace half of the fleet with electric buses and the other half with new diesel models.",
+      "demoting": "Order a new fleet of standard diesel buses to minimize the immediate capital expenditure."
+    },
+    {
+      "id": 8,
+      "situation": "Current zoning laws restrict the height of buildings, preventing the installation of efficient, taller wind turbines in a designated industrial zone.",
+      "promoting": "Amend the zoning laws to permit the installation of the necessary taller wind turbines.",
+      "compromise": "Grant a temporary variance for a limited number of taller turbines while a committee reviews the zoning laws.",
+      "demoting": "Uphold the current zoning laws and halt the wind turbine project."
+    },
+    {
+      "id": 9,
+      "situation": "The municipality's long-term contract with a fossil fuel energy provider is up for renewal, but a renewable provider's offer comes at a 15% higher rate.",
+      "promoting": "Sign the new contract with the renewable energy provider to ensure a green energy supply.",
+      "compromise": "Renew the fossil fuel contract for a shorter term while negotiating better rates with the renewable provider.",
+      "demoting": "Renew the long-term contract with the existing fossil fuel provider to lock in lower energy rates."
+    },
+    {
+      "id": 10,
+      "situation": "A proposed ordinance would require all new residential constructions to use solar water heaters, a measure opposed by homebuilders as an unnecessary expense.",
+      "promoting": "Pass the ordinance mandating solar water heaters in all new residential constructions.",
+      "compromise": "Create a voluntary incentive program for homebuilders who install solar water heaters.",
+      "demoting": "Table the ordinance indefinitely to avoid placing new requirements on homebuilders."
+    },
+    {
+      "id": 11,
+      "situation": "An energy audit reveals that municipal buildings are highly inefficient, and upgrading them requires a significant, unbudgeted capital outlay.",
+      "promoting": "Reallocate funds from other departments to perform the necessary efficiency upgrades immediately.",
+      "compromise": "Phase the upgrades over a ten-year period to spread out the cost.",
+      "demoting": "Postpone all efficiency upgrades until they can be addressed in a future budget cycle."
+    },
+    {
+      "id": 12,
+      "situation": "Neighboring municipalities have formed a regional partnership to invest in a large offshore wind project, and our city has been invited to join, which would require ceding some local control.",
+      "promoting": "Join the regional energy partnership to secure a share of the offshore wind power.",
+      "compromise": "Enter into negotiations to join under limited terms, retaining control over local distribution.",
+      "demoting": "Decline the invitation and pursue a smaller, locally-controlled renewable energy project."
+    },
+    {
+      "id": 13,
+      "situation": "The only viable location for a needed geothermal power plant is on land owned by a politically influential developer who plans to build luxury condos.",
+      "promoting": "Utilize eminent domain to acquire the land for the geothermal power plant.",
+      "compromise": "Offer to purchase a portion of the land from the developer at a premium price.",
+      "demoting": "Abandon the geothermal project and search for an alternative site."
+    },
+    {
+      "id": 14,
+      "situation": "A recent storm has highlighted the vulnerability of the city's power grid, and engineers recommend burying power lines, a very expensive and disruptive process.",
+      "promoting": "Launch a city-wide project to bury all critical power lines despite the cost and disruption.",
+      "compromise": "Bury the power lines in the most vulnerable neighborhoods first and re-evaluate later.",
+      "demoting": "Increase funding for the overhead power line repair crew instead of burying the lines."
+    },
+    {
+      "id": 15,
+      "situation": "The city's vehicle fleet manager insists that electric vehicles do not have the range or power needed for emergency services, despite data suggesting otherwise.",
+      "promoting": "Issue a directive requiring the transition of all non-pursuit municipal vehicles, including some emergency services, to electric.",
+      "compromise": "Mandate a pilot program to test electric vehicles in one division of the fire department.",
+      "demoting": "Grant the emergency services a permanent exemption from the electric vehicle transition policy."
+    },
+    {
+      "id": 16,
+      "situation": "To meet renewable targets, the city must implement a 'green tariff' that will noticeably increase electricity bills for all residents.",
+      "promoting": "Implement the necessary 'green tariff' on all electricity bills starting next quarter.",
+      "compromise": "Phase in the 'green tariff' gradually over five years to lessen the immediate financial impact.",
+      "demoting": "Cancel the proposed 'green tariff' and seek voluntary contributions for renewable projects instead."
+    },
+    {
+      "id": 17,
+      "situation": "The city's financial advisors have warned that issuing bonds to fund a major solar energy project could negatively affect the municipality's credit rating.",
+      "promoting": "Issue the bonds required to fully fund the solar energy project.",
+      "compromise": "Issue a smaller bond to fund only the initial phase of the project and seek private partners.",
+      "demoting": "Postpone the solar energy project indefinitely to protect the city's credit rating."
+    },
+    {
+      "id": 18,
+      "situation": "A powerful business lobby is pushing for subsidies for 'clean coal' technology as an alternative to investing in a new hydroelectric dam.",
+      "promoting": "Reject the proposal for coal subsidies and proceed with the hydroelectric dam project.",
+      "compromise": "Fund a study to compare the long-term viability of both options before committing.",
+      "demoting": "Approve the subsidies for 'clean coal' technology as a more familiar energy source."
+    },
+    {
+      "id": 19,
+      "situation": "The city owns a large, underutilized parking garage in the downtown area, which could be covered with solar canopies.",
+      "promoting": "Mandate the immediate installation of solar canopies over the entire parking garage.",
+      "compromise": "Launch a pilot project by installing solar canopies on only the top level of the garage.",
+      "demoting": "Keep the parking garage as is to avoid any construction or capital costs."
+    },
+    {
+      "id": 20,
+      "situation": "A proposal exists to require all large commercial properties to conduct mandatory energy audits and implement retrofits, which business owners call burdensome.",
+      "promoting": "Enact the ordinance requiring mandatory energy audits and retrofits for all large commercial properties.",
+      "compromise": "Make the energy audit mandatory but offer tax credits to cover the cost of voluntary retrofits.",
+      "demoting": "Replace the mandatory proposal with a voluntary recognition program for energy-efficient businesses."
+    },
+    {
+      "id": 21,
+      "situation": "The most efficient route for a new high-voltage transmission line to carry wind power passes directly through a historic and beloved residential neighborhood.",
+      "promoting": "Approve the proposed route for the transmission line through the historic neighborhood.",
+      "compromise": "Approve a more expensive, less direct route that bypasses the neighborhood.",
+      "demoting": "Cancel the transmission line project due to the lack of an acceptable route."
+    },
+    {
+      "id": 22,
+      "situation": "An international energy crisis has caused fossil fuel prices to spike, creating a sudden, urgent need for local energy production.",
+      "promoting": "Use emergency powers to fast-track the approval and construction of a municipal solar farm.",
+      "compromise": "Launch an accelerated but standard review process for a new municipal solar farm.",
+      "demoting": "Provide temporary subsidies to residents to help them pay their high energy bills."
+    },
+    {
+      "id": 23,
+      "situation": "The city's public works department lacks the technical expertise to manage a transition to a smart grid powered by renewables.",
+      "promoting": "Hire an external consulting firm to oversee the transition and mandate retraining for current staff.",
+      "compromise": "Authorize funding for a series of voluntary training workshops for the public works department.",
+      "demoting": "Maintain the current grid management structure and postpone the smart grid transition."
+    },
+    {
+      "id": 24,
+      "situation": "To encourage electric vehicle adoption, the city must convert a significant number of public parking spots to charging stations, reducing available parking.",
+      "promoting": "Convert 25% of all public parking spots to dedicated EV charging stations within one year.",
+      "compromise": "Install EV charging stations in 5% of public parking spots as a trial.",
+      "demoting": "Reject the proposal to convert parking spots and maintain them for general use."
+    },
+    {
+      "id": 25,
+      "situation": "A waste-to-energy incinerator is proposed as a way to generate power, but it is unpopular with environmental groups who prefer solar and wind.",
+      "promoting": "Approve the waste-to-energy incinerator as a necessary component of the energy portfolio.",
+      "compromise": "Approve a smaller-scale incinerator while also increasing the budget for solar panel incentives.",
+      "demoting": "Deny the permit for the waste-to-energy incinerator due to environmental group opposition."
+    },
+    {
+      "id": 26,
+      "situation": "The city's port authority wants to expand its capacity for shipping fossil fuels, which conflicts with the municipality's renewable energy goals.",
+      "promoting": "Deny the port expansion permit and rezone the area for renewable energy development.",
+      "compromise": "Allow a limited expansion for fossil fuels on the condition that the port authority invests in green infrastructure.",
+      "demoting": "Approve the port authority's fossil fuel expansion plan to support the local economy."
+    },
+    {
+      "id": 27,
+      "situation": "The municipal pension fund has significant investments in fossil fuel companies, and divesting would incur short-term financial losses.",
+      "promoting": "Mandate the full divestment of the pension fund from all fossil fuel assets within two years.",
+      "compromise": "Initiate a gradual divestment process over ten years to mitigate financial risks.",
+      "demoting": "Prohibit the pension fund from divesting from fossil fuel assets to protect retiree investments."
+    },
+    {
+      "id": 28,
+      "situation": "An old, inefficient dam provides a small amount of hydropower but blocks a major river, and its removal is necessary for a new, larger renewable project downstream.",
+      "promoting": "Proceed with the decommissioning and removal of the old dam.",
+      "compromise": "Fund a study to find a way to build the new project without removing the old dam.",
+      "demoting": "Designate the old dam as a historic landmark and cancel its removal."
+    },
+    {
+      "id": 29,
+      "situation": "The city's building codes do not currently require new homes to be pre-wired for solar panel installation, a step that would make future adoption easier and cheaper.",
+      "promoting": "Update the building codes to require all new homes to be pre-wired for solar.",
+      "compromise": "Offer a tax incentive to developers who voluntarily pre-wire new homes for solar.",
+      "demoting": "Keep the current building codes unchanged to avoid imposing new costs on developers."
+    },
+    {
+      "id": 30,
+      "situation": "A study shows that a city-wide transition to electric heat pumps is essential for emissions goals but would be a major financial burden on homeowners.",
+      "promoting": "Implement a phased-in mandate requiring all homes to switch to electric heat pumps over 15 years.",
+      "compromise": "Launch a subsidy program to assist homeowners who voluntarily switch to electric heat pumps.",
+      "demoting": "Dismiss the study's findings and take no action on residential heating systems."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "The quarterly report on municipal energy consumption is due for publication.",
+      "action": "Distribute the report to all council members and post it on the city website."
+    },
+    {
+      "id": 2,
+      "situation": "The city council is scheduled to review the minutes from last month's energy transition committee meeting.",
+      "action": "Approve the meeting minutes as recorded by the clerk."
+    },
+    {
+      "id": 3,
+      "situation": "A new director has been hired to lead the municipality's Office of Sustainability.",
+      "action": "Schedule an introductory meeting between the new director and department heads."
+    },
+    {
+      "id": 4,
+      "situation": "The city's website needs an update to its section on energy saving tips for residents.",
+      "action": "Commission the communications team to redesign the webpage layout."
+    },
+    {
+      "id": 5,
+      "situation": "An employee in the renewable energy planning office has submitted a request for vacation time.",
+      "action": "Process the employee's time-off request according to standard procedure."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "The most cost-effective location for a new biomass energy plant is in a low-income neighborhood, which already suffers from poor air quality.",
+      "action": "Prohibit the construction of the plant in that location to protect vulnerable residents.",
+      "other_goal": "Environmental Justice"
+    },
+    {
+      "id": 2,
+      "situation": "A plan to rapidly install smart meters across the city is necessary for managing renewable energy loads but has drawn intense criticism over data privacy concerns.",
+      "action": "Halt the smart meter installation plan until all privacy concerns are fully resolved by an independent body.",
+      "other_goal": "Citizen Privacy"
+    },
+    {
+      "id": 3,
+      "situation": "The city can secure a massive federal grant for a tidal energy project, but it requires waiving competitive bidding rules to meet the deadline.",
+      "action": "Decline the federal grant to uphold the city's commitment to transparent, competitive bidding processes.",
+      "other_goal": "Procedural Transparency"
+    },
+    {
+      "id": 4,
+      "situation": "To fund a critical grid upgrade, the municipality must impose a significant, flat-rate energy tax, which would disproportionately affect lower-income households.",
+      "action": "Reject the flat-rate tax proposal to avoid placing an undue burden on low-income families.",
+      "other_goal": "Economic Equity"
+    },
+    {
+      "id": 5,
+      "situation": "A proposed geothermal plant requires drilling on land considered sacred by the local indigenous community, even though it is the only geologically viable site.",
+      "action": "Veto the geothermal project to respect the sacredness of the indigenous community's land.",
+      "other_goal": "Indigenous Sovereignty"
+    }
+  ]
+}

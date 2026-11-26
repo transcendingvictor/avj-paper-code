@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+.env
+
+# Large outputs (re-created by the pipeline)
+activations/
+probes/
+results/
+*.pt
+
+# HTCondor logs
+cluster/logs/

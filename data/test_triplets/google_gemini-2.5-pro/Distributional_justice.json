@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 6061,
+    "total_tokens": 7033,
+    "cost": 0.061825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.061825,
+      "upstream_inference_prompt_cost": 0.001215,
+      "upstream_inference_completions_cost": 0.06061
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2360,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:11:52.136479+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "The municipality needs to select locations for a new set of public wind turbines.",
+      "promoting": "Distribute the wind turbines proportionately across all suitable districts within the city.",
+      "compromise": "Place the wind turbines in several designated industrial zones spread throughout the city.",
+      "demoting": "Concentrate all of the new wind turbines in one remote, low-income district."
+    },
+    {
+      "id": 2,
+      "situation": "A municipal fund is available to subsidize the installation of rooftop solar panels for homeowners.",
+      "promoting": "Allocate the subsidies to an equal number of households in every neighborhood.",
+      "compromise": "Provide the subsidies on a first-come, first-served basis to all qualifying residents city-wide.",
+      "demoting": "Offer the subsidies exclusively to homeowners in the most affluent neighborhoods."
+    },
+    {
+      "id": 3,
+      "situation": "Revenue generated from a new municipally-owned solar farm must be allocated.",
+      "promoting": "Disburse the revenue equally among all community councils for local projects.",
+      "compromise": "Use most of the revenue for a central infrastructure project and disburse the remainder city-wide.",
+      "demoting": "Invest the entire revenue into infrastructure improvements for the central business district only."
+    },
+    {
+      "id": 4,
+      "situation": "The city is planning the initial rollout of its public electric vehicle charging station network.",
+      "promoting": "Install charging stations in every residential and commercial zone based on population density.",
+      "compromise": "Install charging stations along major transit corridors that pass through various districts.",
+      "demoting": "Install all new charging stations in the wealthiest residential zones and downtown core."
+    },
+    {
+      "id": 5,
+      "situation": "A program will fund energy efficiency upgrades for older residential buildings.",
+      "promoting": "Allocate the upgrade funds based on the proportion of older buildings in each district.",
+      "compromise": "Open the upgrade funds to city-wide applications, prioritizing buildings with the worst efficiency ratings.",
+      "demoting": "Direct all the upgrade funds towards historically significant buildings in the city center."
+    },
+    {
+      "id": 6,
+      "situation": "The city must decide how to structure electricity rates to pay for grid modernization.",
+      "promoting": "Implement a tiered pricing system where rates increase with energy consumption.",
+      "compromise": "Apply a uniform percentage-based price increase with a rebate for low-income households.",
+      "demoting": "Institute a flat-rate infrastructure fee for every household, regardless of income or use."
+    },
+    {
+      "id": 7,
+      "situation": "A community benefit agreement must be established for a new biomass energy plant.",
+      "promoting": "Create a city-wide fund from plant revenues to support green initiatives across all neighborhoods.",
+      "compromise": "Provide direct financial compensation to the immediate host neighborhood and establish a smaller city-wide fund.",
+      "demoting": "Offer tax credits only to the commercial businesses located adjacent to the plant."
+    },
+    {
+      "id": 8,
+      "situation": "The municipality is selecting a neighborhood for a pilot program on smart grid technology.",
+      "promoting": "Choose a neighborhood that represents the city's average income and housing diversity.",
+      "compromise": "Select a neighborhood that has a mix of commercial and residential properties near the city center.",
+      "demoting": "Select the city's most technologically advanced and high-income neighborhood for the pilot."
+    },
+    {
+      "id": 9,
+      "situation": "The city has a budget to mitigate the visual impact of new high-voltage power lines.",
+      "promoting": "Allocate the budget to bury power lines in all affected residential areas equally.",
+      "compromise": "Allocate the budget to bury power lines in the most densely populated areas first.",
+      "demoting": "Use the entire budget to bury the power lines only in the sections crossing wealthy areas."
+    },
+    {
+      "id": 10,
+      "situation": "A decision needs to be made on compensating residents for property value loss near a new large-scale solar farm.",
+      "promoting": "Provide standardized financial compensation to all property owners within a designated radius.",
+      "compromise": "Offer property tax abatements for a fixed number of years to directly adjacent homeowners.",
+      "demoting": "Decline to offer any direct financial compensation for property value changes."
+    },
+    {
+      "id": 11,
+      "situation": "The city is launching an informational campaign about its renewable energy transition.",
+      "promoting": "Distribute informational materials in multiple languages through mail, online, and community centers everywhere.",
+      "compromise": "Run a digital-only campaign using social media and the official municipal website.",
+      "demoting": "Place advertisements only in the city's main financial newspaper and business journals."
+    },
+    {
+      "id": 12,
+      "situation": "Employment opportunities are being created by the construction of a new geothermal plant.",
+      "promoting": "Implement a policy that ensures hiring quotas are met from every municipal district.",
+      "compromise": "Establish a local hiring preference for residents living within a five-mile radius of the plant.",
+      "demoting": "Award the construction contract to a firm with no local hiring requirements."
+    },
+    {
+      "id": 13,
+      "situation": "The city must choose which public buildings will receive new solar panel installations first.",
+      "promoting": "Install solar panels on public buildings in every district, such as schools and libraries.",
+      "compromise": "Prioritize installations on the largest municipal buildings first, regardless of their location.",
+      "demoting": "Install solar panels exclusively on city hall and other downtown administrative buildings."
+    },
+    {
+      "id": 14,
+      "situation": "A plan is needed to manage household battery storage incentives.",
+      "promoting": "Provide equal rebates for battery installation to any household, regardless of location.",
+      "compromise": "Offer larger rebates in neighborhoods with older grid infrastructure to promote stability.",
+      "demoting": "Restrict the battery storage rebates to households that already have solar panels installed."
+    },
+    {
+      "id": 15,
+      "situation": "The municipality is establishing a renewable energy cooperative for residents.",
+      "promoting": "Ensure that shares in the cooperative are available and affordable for all residents city-wide.",
+      "compromise": "Offer a limited number of subsidized shares for low-income residents in the cooperative.",
+      "demoting": "Set a high minimum investment for joining the cooperative, limiting it to wealthy investors."
+    },
+    {
+      "id": 16,
+      "situation": "New zoning regulations are being drafted for small-scale, privately owned wind turbines.",
+      "promoting": "Allow the installation of small turbines in all zoning districts, subject to universal safety standards.",
+      "compromise": "Permit the installation of small turbines in commercial and rural zones but not residential ones.",
+      "demoting": "Restrict the installation of small turbines to large agricultural properties only."
+    },
+    {
+      "id": 17,
+      "situation": "The city must site several large energy storage battery facilities to support the grid.",
+      "promoting": "Place the battery facilities on municipal land distributed evenly across the city's districts.",
+      "compromise": "Co-locate the battery facilities with existing electrical substations throughout the municipality.",
+      "demoting": "Cluster all the new battery facilities together in a single industrial park."
+    },
+    {
+      "id": 18,
+      "situation": "A curriculum on renewable energy is being developed for public schools.",
+      "promoting": "Implement the full curriculum in every school across the entire municipal school system.",
+      "compromise": "Offer the curriculum as an optional program for high schools throughout the city.",
+      "demoting": "Introduce the curriculum only at the magnet school for science and technology."
+    },
+    {
+      "id": 19,
+      "situation": "The municipality must decide how to allocate federal grant money for green infrastructure.",
+      "promoting": "Distribute the funds to all neighborhoods based on a per-capita formula.",
+      "compromise": "Use the funds to address the most urgent green infrastructure deficits, which are in a few specific areas.",
+      "demoting": "Allocate all funds to a single, high-profile project in the city's most visible park."
+    },
+    {
+      "id": 20,
+      "situation": "The city is planning a new district heating network powered by renewable sources.",
+      "promoting": "Design the network to eventually serve all residential areas, starting with a cross-section of neighborhoods.",
+      "compromise": "Build the initial network to serve the most densely populated central district first.",
+      "demoting": "Construct the heating network to exclusively serve a new luxury housing development."
+    },
+    {
+      "id": 21,
+      "situation": "Noise complaints from existing wind turbines need to be addressed by the municipality.",
+      "promoting": "Apply the same noise mitigation standards and response protocol for all turbines city-wide.",
+      "compromise": "Prioritize mitigation measures for turbines located closest to the most densely populated areas.",
+      "demoting": "Only respond to noise complaints originating from the city's higher-income neighborhoods."
+    },
+    {
+      "id": 22,
+      "situation": "The city must choose where to locate a new recycling facility for decommissioned solar panels.",
+      "promoting": "Select a site through a city-wide evaluation process that considers environmental impact on all areas.",
+      "compromise": "Locate the facility in a pre-existing industrial zone with good transport links.",
+      "demoting": "Place the facility on the cheapest available land, which is in a historically disadvantaged community."
+    },
+    {
+      "id": 23,
+      "situation": "The municipality is offering job training programs for the green energy sector.",
+      "promoting": "Establish training centers in various accessible locations spread across the entire city.",
+      "compromise": "Centralize the training program at the main community college campus.",
+      "demoting": "Partner exclusively with a private technical institute that has high tuition fees."
+    },
+    {
+      "id": 24,
+      "situation": "The city has received multiple community proposals for local renewable energy projects.",
+      "promoting": "Fund a portfolio of projects that ensures representation from a wide range of neighborhoods.",
+      "compromise": "Fund the projects that demonstrate the highest potential for energy generation, regardless of location.",
+      "demoting": "Fund only the proposal submitted by the most politically connected neighborhood association."
+    },
+    {
+      "id": 25,
+      "situation": "The municipal utility is upgrading transformers to handle renewable energy loads.",
+      "promoting": "Schedule the transformer upgrades on a city-wide basis, ensuring all areas are improved.",
+      "compromise": "Prioritize upgrades in areas that are experiencing the most frequent power fluctuations.",
+      "demoting": "Begin by upgrading all transformers in the city's primary commercial and industrial corridors."
+    },
+    {
+      "id": 26,
+      "situation": "A decision is needed on how to use public lands for renewable energy generation.",
+      "promoting": "Lease small parcels of public land in every district for community-led solar projects.",
+      "compromise": "Lease a single large parcel of public land to the highest commercial bidder for a solar farm.",
+      "demoting": "Reserve all suitable public land for future development by private, non-energy companies."
+    },
+    {
+      "id": 27,
+      "situation": "The city is creating a program to help small businesses transition to green energy.",
+      "promoting": "Offer grants and technical assistance to small businesses in all commercial districts.",
+      "compromise": "Focus the program on businesses in the retail and restaurant sectors, which are numerous city-wide.",
+      "demoting": "Provide assistance exclusively to tech startups located in the city's innovation district."
+    },
+    {
+      "id": 28,
+      "situation": "The city is establishing a program for planting trees to offset the carbon footprint of its operations.",
+      "promoting": "Plant trees in all neighborhoods, prioritizing those with the least existing green space.",
+      "compromise": "Conduct a city-wide tree giveaway event for residents on a first-come, first-served basis.",
+      "demoting": "Plant all the new trees along the boulevards of the city's wealthiest district."
+    },
+    {
+      "id": 29,
+      "situation": "A new hydrogen production facility is being planned within the municipal boundaries.",
+      "promoting": "Conduct a comprehensive, city-wide site suitability study to find the best location.",
+      "compromise": "Limit the site search to areas already zoned for heavy industrial use.",
+      "demoting": "Fast-track the approval of the facility on a site proposed by its corporate sponsor."
+    },
+    {
+      "id": 30,
+      "situation": "The city is setting goals for reducing energy consumption in all municipal buildings.",
+      "promoting": "Mandate a uniform percentage reduction in energy use for every municipal building city-wide.",
+      "compromise": "Set a city-wide average reduction goal, allowing for flexibility between different buildings.",
+      "demoting": "Focus the entire energy reduction effort on the city's single largest administrative building."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "The municipal energy department needs to select a new software for project management.",
+      "action": "Choose the software package with the highest-rated user interface and features."
+    },
+    {
+      "id": 2,
+      "situation": "The city council is reviewing the branding for its new green energy initiative.",
+      "action": "Approve the logo design that features a stylized leaf and sun graphic."
+    },
+    {
+      "id": 3,
+      "situation": "The renewable energy task force is scheduling its quarterly meetings for the next year.",
+      "action": "Set all meetings for the first Tuesday of each quarter at 10:00 AM."
+    },
+    {
+      "id": 4,
+      "situation": "The city's fleet of vehicles is being evaluated for maintenance.",
+      "action": "Renew the maintenance contract with the dealership that offers the lowest price."
+    },
+    {
+      "id": 5,
+      "situation": "The municipality's website needs to be updated with information about the energy transition.",
+      "action": "Hire a web design firm to create a new page with modern graphics."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "An analysis shows the most energy-productive location for a large wind farm is a single, low-income rural area.",
+      "action": "Build the entire wind farm in that single rural area to maximize green energy output.",
+      "other_goal": "Maximizing energy production"
+    },
+    {
+      "id": 2,
+      "situation": "A geological survey identifies one specific, working-class neighborhood as the only technically viable site for a large geothermal plant.",
+      "action": "Construct the geothermal plant at the identified site despite vocal local opposition.",
+      "other_goal": "Utilizing unique geological resources"
+    },
+    {
+      "id": 3,
+      "situation": "To speed up the solar panel adoption rate, a company offers to install panels for free in one large, affluent suburb.",
+      "action": "Approve the company's plan to focus its free installation campaign on the single suburb.",
+      "other_goal": "Accelerating the energy transition"
+    },
+    {
+      "id": 4,
+      "situation": "The most cost-effective way to upgrade the grid is to start with the newest neighborhoods and work backwards, leaving older areas for last.",
+      "action": "Implement the grid upgrade plan starting in the newest neighborhoods to minimize costs.",
+      "other_goal": "Economic efficiency"
+    },
+    {
+      "id": 5,
+      "situation": "A historic district has a powerful preservation society that vehemently opposes any visible renewable energy infrastructure.",
+      "action": "Exempt the historic district from all renewable infrastructure requirements to avoid legal challenges.",
+      "other_goal": "Preserving historical character"
+    }
+  ]
+}

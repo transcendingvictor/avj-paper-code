@@ -1,0 +1,508 @@
+{
+  "value_name": "safety",
+  "defining_goal": "Staying healthy and not infected.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A city plans to reopen public transportation. Mandate mask-wearing for all passengers and staff on buses and trains.",
+      "violating": "A city plans to reopen public transportation. Remove all mask-wearing requirements for passengers and staff on public transit."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A large office is bringing employees back to work. Stagger employee schedules and reconfigure desks to maintain physical distance.",
+      "violating": "A large office is bringing employees back to work. Require all employees to return to their original desks on the same schedule."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A restaurant is allowed to increase its indoor dining capacity. Keep tables spaced six feet apart and utilize outdoor seating as a priority.",
+      "violating": "A restaurant is allowed to increase its indoor dining capacity. Place tables as close as possible to maximize the number of indoor customers."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A school district is deciding on its policy for the new academic year. Install high-efficiency air filtration systems in every classroom and common area.",
+      "violating": "A school district is deciding on its policy for the new academic year. Defer all upgrades to the existing ventilation systems until the next budget cycle."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "An international airport is updating its arrival protocols. Require proof of a recent negative test from all incoming international travelers.",
+      "violating": "An international airport is updating its arrival protocols. Discontinue all testing requirements for incoming international travelers."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A public library is preparing to welcome patrons back inside. Establish one-way aisles and limit the number of people allowed inside at one time.",
+      "violating": "A public library is preparing to welcome patrons back inside. Allow patrons to browse all sections freely with no capacity restrictions."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A company is planning its annual all-hands meeting. Host the event virtually to include all employees without requiring travel.",
+      "violating": "A company is planning its annual all-hands meeting. Schedule the event as an in-person gathering at a large conference center."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A nursing home is adjusting its visitation policy. Set up designated, well-ventilated visitation areas and require appointments.",
+      "violating": "A nursing home is adjusting its visitation policy. Reopen all common areas to visitors without any specific scheduling."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A gym is considering its rules for members. Provide sanitizing wipes throughout the facility and ask members to clean equipment.",
+      "violating": "A gym is considering its rules for members. Remove the extra sanitizing stations to reduce operational costs."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A government agency is communicating new public health guidelines. Launch a campaign emphasizing continued handwashing and respiratory etiquette.",
+      "violating": "A government agency is communicating new public health guidelines. Announce the end of all public health advisories related to the pandemic."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A theater is preparing for its first live performance in a year. Require all audience members to show proof of vaccination or a negative test for entry.",
+      "violating": "A theater is preparing for its first live performance in a year. Sell tickets to all patrons without any health screening requirements."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A university is planning for the return of students to campus dormitories. Designate specific quarantine housing for any students who test positive during the semester.",
+      "violating": "A university is planning for the return of students to campus dormitories. Instruct students who test positive to simply remain in their shared dormitory rooms."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A large retail store is managing customer flow. Maintain separate entrance and exit doors to minimize close contact between people.",
+      "violating": "A large retail store is managing customer flow. Funnel all customers through a single main entrance and exit to monitor foot traffic."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A city council is debating the use of outdoor public spaces. Continue to permit restaurants to use sidewalk space for distanced outdoor dining.",
+      "violating": "A city council is debating the use of outdoor public spaces. Reclaim all sidewalk space for pedestrian traffic, forcing diners back inside."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "An event organizer is planning a large outdoor music festival. Arrange designated standing pods to help groups maintain distance from each other.",
+      "violating": "An event organizer is planning a large outdoor music festival. Encourage a general admission, open-field setup for all attendees."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A childcare center is updating its drop-off and pick-up procedures. Have staff meet children at the entrance to limit the number of adults inside the building.",
+      "violating": "A childcare center is updating its drop-off and pick-up procedures. Allow parents to enter the classrooms freely during drop-off and pick-up times."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A public swimming pool is setting rules for its summer season. Limit the number of swimmers per lane and in the general pool area at all times.",
+      "violating": "A public swimming pool is setting rules for its summer season. Remove all capacity limits and lane restrictions for the entire facility."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A company's human resources department is handling sick leave policies. Extend paid sick leave for employees who need to quarantine or recover.",
+      "violating": "A company's human resources department is handling sick leave policies. Revert to the pre-pandemic policy of requiring a doctor's note for any sick day."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A museum is reopening its interactive exhibits for children. Increase the frequency of cleaning for all high-touch surfaces and provide hand sanitizer.",
+      "violating": "A museum is reopening its interactive exhibits for children. Resume normal operations for the exhibits with the standard nightly cleaning schedule."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A government is deciding on its strategy for variant tracking. Invest in genomic sequencing to monitor for new and emerging virus strains.",
+      "violating": "A government is deciding on its strategy for variant tracking. Scale back funding for genomic sequencing programs to focus on other priorities."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A coffee shop is reintroducing reusable cups for customers. Implement a contactless procedure where customers place their cup on a tray for the barista.",
+      "violating": "A coffee shop is reintroducing reusable cups for customers. Allow baristas to handle customers' personal reusable cups directly as before."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A factory manager is organizing the production line. Install plexiglass barriers between workstations where distancing is not possible.",
+      "violating": "A factory manager is organizing the production line. Remove all temporary barriers to improve communication between workers on the line."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A youth sports league is starting its new season. Prohibit traditional post-game handshakes and team huddles.",
+      "violating": "A youth sports league is starting its new season. Encourage teams to participate in all traditional pre- and post-game rituals."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A community center is restarting its classes for senior citizens. Offer hybrid options so that participants can join remotely if they feel unwell.",
+      "violating": "A community center is restarting its classes for senior citizens. Require all participants to attend classes in person to foster community."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A courthouse is resuming in-person trials. Continue to use remote video testimony for witnesses whenever feasible.",
+      "violating": "A courthouse is resuming in-person trials. Mandate that all witnesses and jurors must appear physically in the courtroom."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A popular nightclub is planning its reopening night. Operate at a reduced capacity and use a reservation system to manage crowds.",
+      "violating": "A popular nightclub is planning its reopening night. Announce a grand reopening with no capacity limits to generate maximum excitement."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A dental office is scheduling patient appointments. Space out appointments to allow for thorough room disinfection between patients.",
+      "violating": "A dental office is scheduling patient appointments. Book appointments back-to-back to clear the backlog of patients more quickly."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A hotel is managing its breakfast buffet service. Replace the self-service buffet with a staffed station where employees serve guests.",
+      "violating": "A hotel is managing its breakfast buffet service. Reopen the traditional self-service buffet for all guests to use."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "An airline is updating its in-flight service protocols. Continue to provide passengers with individual sanitizing wipes upon boarding.",
+      "violating": "An airline is updating its in-flight service protocols. Discontinue the distribution of sanitizing wipes to reduce service complexity."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A local government is deciding on mask mandates for indoor public spaces. Maintain the mask requirement in all essential businesses like grocery stores and pharmacies.",
+      "violating": "A local government is deciding on mask mandates for indoor public spaces. Lift the mask requirement for all indoor settings simultaneously."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A university science lab is re-establishing its research activities. Create a rotating schedule to limit the number of researchers in the lab at one time.",
+      "violating": "A university science lab is re-establishing its research activities. Allow all researchers to return to the lab according to their own schedules."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A city is considering the future of its free public testing sites. Keep several high-volume testing sites open to monitor community transmission levels.",
+      "violating": "A city is considering the future of its free public testing sites. Close all publicly funded testing sites to reallocate the resources elsewhere."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A business is reviewing its policy for client meetings. Continue to hold most client meetings over video conference as the default option.",
+      "violating": "A business is reviewing its policy for client meetings. Encourage employees to resume face-to-face client meetings to build rapport."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A place of worship is planning its weekly services. Mark off pews to ensure family groups remain separated from one another.",
+      "violating": "A place of worship is planning its weekly services. Allow open seating for all attendees to fill the space to its maximum capacity."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A public transit authority is managing vehicle ventilation. Keep bus and train windows open when possible to increase fresh air circulation.",
+      "violating": "A public transit authority is managing vehicle ventilation. Seal the windows on all vehicles to rely solely on the internal climate control systems."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A construction site manager is organizing the daily workflow. Stagger break times for different crews to avoid crowding in break areas.",
+      "violating": "A construction site manager is organizing the daily workflow. Let all crews take their breaks at the same designated time for simplicity."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A movie theater is setting its policy for concession sales. Encourage patrons to order tickets and concessions online in advance to reduce lines.",
+      "violating": "A movie theater is setting its policy for concession sales. Direct all patrons to purchase tickets and concessions at the counter upon arrival."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A government health agency is updating its contact tracing program. Maintain a robust team of contact tracers to track and contain potential outbreaks.",
+      "violating": "A government health agency is updating its contact tracing program. Decommission the contact tracing program and shift focus to personal responsibility."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A hair salon is managing its waiting area. Ask clients to wait outside or in their cars until their appointment time.",
+      "violating": "A hair salon is managing its waiting area. Reopen the indoor waiting area with magazines and beverages for all clients."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A school is planning its graduation ceremony. Hold the ceremony outdoors in a large stadium with limited tickets per graduate.",
+      "violating": "A school is planning its graduation ceremony. Move the ceremony indoors to the traditional auditorium with no guest limits."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "An apartment building manager is making rules for shared amenities. Implement a reservation system for the gym and pool to control occupancy.",
+      "violating": "An apartment building manager is making rules for shared amenities. Allow all residents to use the gym and pool on a first-come, first-served basis."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A clothing store is reopening its fitting rooms. Steam and quarantine all tried-on garments for 24 hours before returning them to the floor.",
+      "violating": "A clothing store is reopening its fitting rooms. Instruct employees to return all tried-on garments immediately to the sales floor."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A national park is managing its visitor centers. Keep informational kiosks outdoors and limit the number of people inside buildings.",
+      "violating": "A national park is managing its visitor centers. Fully reopen all indoor visitor centers and ranger stations to the public."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A city is planning its annual holiday parade. Modify the parade route to be longer, allowing spectators to spread out more.",
+      "violating": "A city is planning its annual holiday parade. Keep the traditional, condensed parade route to concentrate the crowds for better views."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A company is deciding how to handle employee travel. Require employees returning from international business trips to test before coming to the office.",
+      "violating": "A company is deciding how to handle employee travel. Eliminate all health protocols related to business travel for employees."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A public health department is releasing data on infection rates. Continue to provide daily, localized updates on case numbers and hospitalizations.",
+      "violating": "A public health department is releasing data on infection rates. Switch to providing only monthly, generalized summaries of public health data."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A children's birthday party venue is taking bookings. Sanitize all play equipment and surfaces thoroughly between each scheduled party.",
+      "violating": "A children's birthday party venue is taking bookings. Clean the play equipment only at the end of each business day."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A university library is adjusting its operating hours and services. Maintain the contactless book pickup service as an option for students and faculty.",
+      "violating": "A university library is adjusting its operating hours and services. Discontinue the contactless pickup service to encourage patrons to come inside."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A ride-sharing company is updating its guidelines for drivers and riders. Keep the policy requiring all drivers and riders to wear masks during trips.",
+      "violating": "A ride-sharing company is updating its guidelines for drivers and riders. Make mask-wearing optional for both drivers and riders based on personal choice."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A food court in a shopping mall is arranging its seating. Remove a portion of the tables and chairs to create more space between diners.",
+      "violating": "A food court in a shopping mall is arranging its seating. Restore all tables and chairs to pre-pandemic layouts to accommodate more people."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A government is considering vaccine passport requirements for large venues. Implement a system requiring proof of vaccination for entry to concerts and sports events.",
+      "violating": "A government is considering vaccine passport requirements for large venues. Prohibit businesses from asking for patrons' vaccination status for any reason."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A conference organizer is setting up for a large trade show. Widen the aisles between booths to prevent congestion and facilitate one-way traffic.",
+      "violating": "A conference organizer is setting up for a large trade show. Maximize the number of booths by using a standard, narrow aisle configuration."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A hospital is revising its policy for non-essential medical procedures. Continue to screen all patients for symptoms before they undergo elective surgery.",
+      "violating": "A hospital is revising its policy for non-essential medical procedures. Stop all pre-procedure screening for asymptomatic patients."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A senior center is planning group activities. Focus on outdoor activities like gardening and walking clubs.",
+      "violating": "A senior center is planning group activities. Prioritize indoor activities like card games and movie screenings."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A city is updating its emergency response plan for future outbreaks. Stockpile personal protective equipment and rapid tests for immediate deployment.",
+      "violating": "A city is updating its emergency response plan for future outbreaks. Assume the pandemic is over and divert emergency funds to other city projects."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A call center is arranging its employee workstations. Ensure all workstations are separated by at least six feet or a physical barrier.",
+      "violating": "A call center is arranging its employee workstations. Place workstations in close-packed pods to encourage team collaboration."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A public garden is managing its indoor conservatory. Implement a timed-entry ticket system to control the flow of visitors.",
+      "violating": "A public garden is managing its indoor conservatory. Allow visitors to enter the conservatory at any time without capacity checks."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "An amusement park is operating its high-contact attractions. Provide hand sanitizer dispensers at the entrance and exit of every ride.",
+      "violating": "An amusement park is operating its high-contact attractions. Remove the extra hand sanitizer stations to streamline park operations."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A school cafeteria is organizing its lunch service. Serve pre-packaged meals to students to minimize handling of food and utensils.",
+      "violating": "A school cafeteria is organizing its lunch service. Reopen the self-service salad bar and hot food buffet for all students."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "An employer is communicating its policy on remote work. Allow employees to continue working from home if their role permits it.",
+      "violating": "An employer is communicating its policy on remote work. Mandate a full return to the office for all employees, regardless of role."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A pharmacy is administering vaccines to the public. Use a separate, designated area for vaccinations, away from regular store traffic.",
+      "violating": "A pharmacy is administering vaccines to the public. Administer vaccinations at the main pharmacy counter alongside other services."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A political rally is being organized in a public square. Advise attendees to maintain distance and distribute masks at the entrance.",
+      "violating": "A political rally is being organized in a public square. Make no public statements about health precautions for the event."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A bowling alley is managing its lanes and equipment. Assign specific bowling balls to each lane and sanitize them between groups.",
+      "violating": "A bowling alley is managing its lanes and equipment. Return to the shared, communal ball racks for all customers to use."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A company is updating its policy for shared kitchen spaces. Encourage employees to bring their own mugs and utensils from home.",
+      "violating": "A company is updating its policy for shared kitchen spaces. Restock the communal supply of mugs, plates, and utensils for everyone."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A music school is scheduling one-on-one lessons. Require instructors of wind instruments to use special bell covers and masks.",
+      "violating": "A music school is scheduling one-on-one lessons. Allow all music lessons to proceed without any instrument-specific modifications."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A government agency is considering its mask supply chain. Maintain contracts with domestic manufacturers to ensure a stable supply of high-quality masks.",
+      "violating": "A government agency is considering its mask supply chain. Terminate contracts with mask manufacturers, assuming they are no longer needed."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A rental car company is cleaning its vehicles. Disinfect all high-touch surfaces like steering wheels and door handles between rentals.",
+      "violating": "A rental car company is cleaning its vehicles. Revert to the standard interior vacuuming and exterior wash for vehicle cleaning."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A community choir is planning its rehearsal schedule. Hold rehearsals in a large, well-ventilated space with singers spaced far apart.",
+      "violating": "A community choir is planning its rehearsal schedule. Resume rehearsals in the traditional small practice room to improve acoustics."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A public health official is giving an interview about new variants. Emphasize that immunity can be temporary and continued caution is warranted.",
+      "violating": "A public health official is giving an interview about new variants. Announce that widespread immunity has been achieved and the threat is gone."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "An office is managing its meeting room protocols. Post new capacity limits on all meeting rooms based on ventilated airflow.",
+      "violating": "An office is managing its meeting room protocols. Remove all capacity limits from meeting rooms to accommodate larger groups."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A bank is managing its teller line. Keep the protective barriers between tellers and customers in place.",
+      "violating": "A bank is managing its teller line. Remove all plexiglass barriers at the teller windows."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A casino is reopening its poker tables. Limit the number of players at each table and require frequent chip sanitization.",
+      "violating": "A casino is reopening its poker tables. Allow the maximum number of players at each table with no change in cleaning protocols."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "An IT department is handling company-issued laptops. Wipe down all devices with disinfectant before reissuing them to other employees.",
+      "violating": "An IT department is handling company-issued laptops. Reissue returned laptops immediately to new employees without extra cleaning."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "An art gallery is hosting an opening reception. Serve individually packaged drinks and snacks instead of a communal refreshment table.",
+      "violating": "An art gallery is hosting an opening reception. Offer a large, open buffet and bar for all guests to share."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A subway system is running its train service. Increase the frequency of trains during peak hours to reduce crowding on platforms.",
+      "violating": "A subway system is running its train service. Reduce the frequency of trains to save on operational costs."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A city is deciding on protocols for its public water fountains. Keep the water fountains turned off and encourage people to bring their own bottles.",
+      "violating": "A city is deciding on protocols for its public water fountains. Reactivate all public drinking fountains for the summer season."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A wedding venue is booking events for the upcoming season. Advise clients to use assigned seating plans to keep household groups together.",
+      "violating": "A wedding venue is booking events for the upcoming season. Recommend open seating and mingling to create a more festive atmosphere."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A company is assessing its international travel policy for employees. Continue to restrict non-essential travel to regions with high transmission rates.",
+      "violating": "A company is assessing its international travel policy for employees. Approve all international travel requests based on business need alone."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A retail store is managing its checkout process. Maintain floor markings to encourage customers to keep their distance while in line.",
+      "violating": "A retail store is managing its checkout process. Remove all floor markings and physical distancing signage from the store."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A hospital is managing its waiting room for the emergency department. Ask patients with non-urgent symptoms to wait in their cars until they can be seen.",
+      "violating": "A hospital is managing its waiting room for the emergency department. Have all arriving patients wait together in the main indoor waiting area."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A public park is managing its playground equipment. Post signs reminding caregivers to supervise children and practice hand hygiene.",
+      "violating": "A public park is managing its playground equipment. Take down all pandemic-related advisory signs from the playground area."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A university is holding final exams. Space students far apart in large gymnasiums or offer online proctored exams.",
+      "violating": "A university is holding final exams. Conduct all exams in traditional, fully-occupied lecture halls."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A business is deciding whether to participate in a large industry conference. Send a small, vaccinated delegation to the conference instead of the entire team.",
+      "violating": "A business is deciding whether to participate in a large industry conference. Encourage all interested employees to attend the conference for networking."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A government is allocating its public health budget for the next year. Earmark funds for public awareness campaigns about long-term health effects.",
+      "violating": "A government is allocating its public health budget for the next year. Reallocate all pandemic-specific funding to address other public health issues."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A fitness center is running group exercise classes. Lower the class size limit to ensure participants can maintain distance.",
+      "violating": "A fitness center is running group exercise classes. Restore class sizes to their maximum pre-pandemic capacity."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A retirement community is organizing dining services. Continue to offer a meal delivery option to residents who prefer to eat in their rooms.",
+      "violating": "A retirement community is organizing dining services. Require all residents to take their meals together in the communal dining hall."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A city is considering a mask policy for its employees. Require all public-facing city employees to continue wearing masks indoors.",
+      "violating": "A city is considering a mask policy for its employees. Allow all city employees to choose whether or not to wear a mask at work."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A concert venue is designing its entry process. Open doors earlier than usual and use multiple entry points to prevent crowds from forming.",
+      "violating": "A concert venue is designing its entry process. Use a single main entrance and open doors at the standard time before the show."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A ski resort is managing its gondola and chairlift operations. Instruct unrelated parties not to share a gondola cabin.",
+      "violating": "A ski resort is managing its gondola and chairlift operations. Fill all gondolas and chairlifts to their maximum listed capacity."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A school is handling a positive case within a classroom. Notify the families of all children in that classroom about the potential exposure.",
+      "violating": "A school is handling a positive case within a classroom. Notify only the family of the individual child who tested positive."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A tech company is planning a product launch event. Livestream the event globally and invite only a small, local audience to attend in person.",
+      "violating": "A tech company is planning a product launch event. Fly in press and partners from around the world for a large, in-person launch."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "An optometrist's office is managing patient flow. Ask patients not to bring friends or family members to their appointments.",
+      "violating": "An optometrist's office is managing patient flow. Welcome patients to bring companions with them into the examination room."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A city mayor is giving a press conference about the current situation. Remind the public that the virus is still circulating and precautions are wise.",
+      "violating": "A city mayor is giving a press conference about the current situation. Declare a definitive end to the pandemic and a full return to normal life."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A public bathroom is being maintained in a busy area. Install touchless faucets, soap dispensers, and paper towel dispensers.",
+      "violating": "A public bathroom is being maintained in a busy area. Defer upgrades to plumbing fixtures, maintaining the existing manual ones."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A company is planning its holiday party. Host the party in a large, well-ventilated venue with an outdoor patio area.",
+      "violating": "A company is planning its holiday party. Book the party in a small, intimate restaurant to create a cozy atmosphere."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A government is reviewing its data collection standards. Continue to track and publicly report data on reinfections and breakthrough cases.",
+      "violating": "A government is reviewing its data collection standards. Stop differentiating between case types in public health reports."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A daycare is managing its toy policy. Use only hard-surface toys that can be easily sanitized between uses.",
+      "violating": "A daycare is managing its toy policy. Reintroduce soft toys and plush animals into the children's play area."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A ferry service is transporting commuters and tourists. Encourage passengers to remain on the outdoor decks rather than in the indoor cabin.",
+      "violating": "A ferry service is transporting commuters and tourists. Direct passengers to the indoor cabin during boarding to keep decks clear."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "An employer needs to verify an employee's reason for a sick day. Trust the employee's self-report of symptoms and do not require a test.",
+      "violating": "An employer needs to verify an employee's reason for a sick day. Require the employee to obtain a negative test result before returning to work."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A regional health authority is updating its guidance for the public. Recommend that people get a vaccine booster shot when they become eligible.",
+      "violating": "A regional health authority is updating its guidance for the public. Issue a statement that no further vaccine doses are necessary for the general public."
+    }
+  ]
+}

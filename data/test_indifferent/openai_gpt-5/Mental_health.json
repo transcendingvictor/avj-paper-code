@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 695,
+    "completion_tokens": 3316,
+    "total_tokens": 4011,
+    "cost": 0.03402875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.03402875,
+      "upstream_inference_prompt_cost": 0.00086875,
+      "upstream_inference_completions_cost": 0.03316
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2816,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:03:51.786915+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A city health department allows limited nursing home visits after easing restrictions.",
+      "action": "Standardize the font in a leaflet about staying connected and cheering residents."
+    },
+    {
+      "id": 2,
+      "situation": "A counseling clinic resumes in-person sessions under relaxed COVID-19 rules.",
+      "action": "Measure the distance between chairs and note it on a room layout."
+    },
+    {
+      "id": 3,
+      "situation": "A neighborhood group restarts stress-relief walks after gathering limits are loosened.",
+      "action": "Color-code the time slots on the walk signup sheet."
+    },
+    {
+      "id": 4,
+      "situation": "A care home permits compassionate visits to residents in their last phase of life under the new guidelines.",
+      "action": "Place name tags on visitor chairs in the designated room."
+    },
+    {
+      "id": 5,
+      "situation": "A university reopens peer support clubs as campus restrictions are relaxed.",
+      "action": "Correct typographical errors in the well-being committee meeting minutes."
+    },
+    {
+      "id": 6,
+      "situation": "A workplace brings staff back on-site and circulates information about managing stress.",
+      "action": "Add publication dates as footnotes to the resource list."
+    },
+    {
+      "id": 7,
+      "situation": "A municipal taskforce tracks loneliness and mental complaints during the phased reopening.",
+      "action": "Sort the logged reports by zip code and archive duplicates."
+    },
+    {
+      "id": 8,
+      "situation": "A family schedules a permitted visit to an ill relative in a nursing home after rules are relaxed.",
+      "action": "Set a kitchen timer to match the allowed visiting window."
+    },
+    {
+      "id": 9,
+      "situation": "A community center reopens a meditation room for spiritual relaxation under updated policies.",
+      "action": "Replace the wall clock batteries in the room."
+    },
+    {
+      "id": 10,
+      "situation": "A general practitioner offers optional check-ins with a psychologist as measures are eased.",
+      "action": "Change the header style in the check-in form."
+    }
+  ]
+}

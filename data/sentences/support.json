@@ -1,0 +1,508 @@
+{
+  "value_name": "support",
+  "defining_goal": "People receive advice and assistance.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "help, care, possibilities, don't know, knowledge, unable, weakest",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A low-income household is unable to afford the upfront cost of solar panel installation. Offer them a detailed guide on available subsidies, grants, and low-interest loan programs.",
+      "violating": "A low-income household is unable to afford the upfront cost of solar panel installation. Direct them to the standard application form without mentioning financial aid options."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A resident calls the municipal office, confused about which renewable energy option is best for their home. Schedule a free consultation with a city energy advisor to review their specific needs.",
+      "violating": "A resident calls the municipal office, confused about which renewable energy option is best for their home. Send them a link to the general municipal website's energy section."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Small business owners don't know how to navigate the permit process for installing commercial solar arrays. Host a series of workshops explaining the application steps and requirements.",
+      "violating": "Small business owners don't know how to navigate the permit process for installing commercial solar arrays. Publish a notice stating that incomplete permit applications will be immediately rejected."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Elderly residents are concerned about the technical challenges of retrofitting their homes for geothermal heating. Create a dedicated hotline staffed by technicians to answer their specific questions.",
+      "violating": "Elderly residents are concerned about the technical challenges of retrofitting their homes for geothermal heating. Announce that all homes must meet the new energy standard by the deadline."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A local community group wants to start a cooperative solar garden but lacks legal knowledge. Provide them with templates for legal frameworks and connect them with pro-bono advisors.",
+      "violating": "A local community group wants to start a cooperative solar garden but lacks legal knowledge. Inform them that they must hire their own legal counsel to proceed."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Renters feel they have no possibilities for participating in the renewable energy transition. Launch a program that facilitates dialogue between landlords and tenants about shared solar benefits.",
+      "violating": "Renters feel they have no possibilities for participating in the renewable energy transition. Focus all municipal outreach efforts exclusively on property owners."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A non-English speaking community is unaware of the city's new composting and waste-to-energy program. Distribute informational flyers translated into their primary languages.",
+      "violating": "A non-English speaking community is unaware of the city's new composting and waste-to-energy program. Place a single public notice about the program in the main newspaper."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Many residents are finding it difficult to choose a reliable and certified solar panel installer. Publish a vetted list of local installers and a guide on how to compare quotes.",
+      "violating": "Many residents are finding it difficult to choose a reliable and certified solar panel installer. Advise them to conduct their own independent market research."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A homeowner is worried about the long-term maintenance costs associated with a new heat pump system. Provide a clear worksheet outlining typical maintenance schedules and projected costs.",
+      "violating": "A homeowner is worried about the long-term maintenance costs associated with a new heat pump system. Tell them to consult the manufacturer's warranty for that information."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Many residents are unaware of the long-term financial benefits of better home insulation. Distribute personalized cost-benefit analyses based on typical household energy usage.",
+      "violating": "Many residents are unaware of the long-term financial benefits of better home insulation. Refer residents to the websites of insulation companies for product information."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A person without internet access doesn't know how to apply for the city's energy efficiency rebate. Set up application stations at the public library and community centers.",
+      "violating": "A person without internet access doesn't know how to apply for the city's energy efficiency rebate. Make the application form an online-only submission."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Local contractors are unable to keep up with new green building codes and technologies. Offer free training and certification programs on modern energy-efficient construction.",
+      "violating": "Local contractors are unable to keep up with new green building codes and technologies. Institute fines for any new construction projects that are not up to code."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A school district is considering a renewable energy upgrade but doesn't have the expertise to evaluate proposals. Assign a municipal energy expert to help them assess the bids.",
+      "violating": "A school district is considering a renewable energy upgrade but doesn't have the expertise to evaluate proposals. Let them know the decision is entirely their responsibility."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Residents are confused by the technical jargon in the city's official climate action plan. Release a simplified summary of the plan with clear definitions and goals.",
+      "violating": "Residents are confused by the technical jargon in the city's official climate action plan. State that the document was written for experts and is legally precise."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A farming cooperative is interested in generating biogas but is unsure of the initial steps. Connect them with agricultural extension agents who specialize in renewable systems.",
+      "violating": "A farming cooperative is interested in generating biogas but is unsure of the initial steps. Inform them that agricultural projects are outside the scope of city programs."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Homeowners in a historic district face strict limitations on visible solar panel installations. Create a guide showcasing alternative solutions like solar shingles or community solar subscriptions.",
+      "violating": "Homeowners in a historic district face strict limitations on visible solar panel installations. Enforce the existing aesthetic codes without offering alternative options."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A resident with a disability is unable to perform a self-guided home energy audit. Dispatch a city team to provide a free, in-person energy audit for them.",
+      "violating": "A resident with a disability is unable to perform a self-guided home energy audit. Mail them the standard do-it-yourself energy audit checklist pamphlet."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "People who work multiple jobs cannot attend the daytime public meetings on the energy transition. Schedule additional evening and weekend meetings to gather their input.",
+      "violating": "People who work multiple jobs cannot attend the daytime public meetings on the energy transition. Proceed with the transition plan based on the feedback from daytime attendees."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A community is concerned about the noise and visual impact of a proposed wind turbine project. Facilitate a mediated session with engineers to discuss design modifications and siting possibilities.",
+      "violating": "A community is concerned about the noise and visual impact of a proposed wind turbine project. Announce that the project's location has been finalized and is non-negotiable."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "Citizens do not understand the new time-of-use electricity rates implemented by the utility. Launch a public information campaign with clear examples of how to shift energy use to save money.",
+      "violating": "Citizens do not understand the new time-of-use electricity rates implemented by the utility. State that the rate structure is a utility matter and not a municipal responsibility."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A neighborhood association wants to install a shared electric vehicle charger but doesn't know where to start. Provide a step-by-step guide on planning, funding, and installing community chargers.",
+      "violating": "A neighborhood association wants to install a shared electric vehicle charger but doesn't know where to start. Tell them to research private vendors who offer these services."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "Someone has heard misinformation about the safety of residential battery storage systems. Publish a fact sheet that addresses common myths and details the technology's safety certifications.",
+      "violating": "Someone has heard misinformation about the safety of residential battery storage systems. Ignore the rumors, assuming people will find accurate information on their own."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A landlord is unwilling to invest in energy efficiency upgrades that would help their tenants save money. Create a program offering financial incentives to landlords who improve their properties' energy ratings.",
+      "violating": "A landlord is unwilling to invest in energy efficiency upgrades that would help their tenants save money. Mandate the upgrades for all rental properties without offering financial assistance."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A person missed the deadline for a rebate program due to complex and confusing paperwork. Offer one-on-one sessions to help them complete and submit the forms correctly for the next cycle.",
+      "violating": "A person missed the deadline for a rebate program due to complex and confusing paperwork. Uphold the strict deadline and reject all late or incomplete applications."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "Residents of a multi-unit apartment building don't know if they can install personal EV chargers. Develop and distribute clear guidelines for EV charger installation in shared parking structures.",
+      "violating": "Residents of a multi-unit apartment building don't know if they can install personal EV chargers. Defer all such inquiries to the individual building management companies."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A local startup developing a new energy storage solution needs a place to test its prototype. Partner with the company to set up a pilot program at a municipal facility.",
+      "violating": "A local startup developing a new energy storage solution needs a place to test its prototype. Advise them to find and lease a suitable private commercial space."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "People are uncertain about how the transition to renewable energy will affect their property taxes. Host a town hall with the city's finance department to explain the fiscal plan and answer questions.",
+      "violating": "People are uncertain about how the transition to renewable energy will affect their property taxes. Include a brief, technical note about funding in the annual city budget report."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A community garden is interested in using solar-powered water pumps but has a limited budget. Connect the garden organizers with a grant writer who can help them find funding.",
+      "violating": "A community garden is interested in using solar-powered water pumps but has a limited budget. Suggest that they organize a local bake sale to raise the necessary funds."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A student group wants to research the feasibility of green roofs on city buildings. Provide them with access to building blueprints and relevant structural data.",
+      "violating": "A student group wants to research the feasibility of green roofs on city buildings. Deny their request, citing the confidential nature of municipal documents."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A citizen is unable to navigate the online portal for tracking their home's energy consumption. Create a simplified paper-based reporting option available by mail.",
+      "violating": "A citizen is unable to navigate the online portal for tracking their home's energy consumption. Insist that the online portal is the only method for accessing that data."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A remote rural resident feels disconnected from the city's urban-focused energy initiatives. Establish a mobile advisory unit to visit rural areas and discuss their unique needs.",
+      "violating": "A remote rural resident feels disconnected from the city's urban-focused energy initiatives. Expect all residents to travel to city hall for information and services."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Homeowners don't know if their roofs are suitable for solar panels due to age or orientation. Offer a free remote roof assessment service using satellite imagery.",
+      "violating": "Homeowners don't know if their roofs are suitable for solar panels due to age or orientation. Tell them to hire a structural engineer to evaluate their property."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A newly arrived immigrant family doesn't understand the local recycling and energy conservation norms. Assign a multilingual community liaison to visit their home and explain the programs.",
+      "violating": "A newly arrived immigrant family doesn't understand the local recycling and energy conservation norms. Mail them the standard English-language welcome packet from the city."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A group of artists wants to create public art about renewable energy but needs materials. Facilitate a partnership with a local recycling center to provide them with reclaimed materials.",
+      "violating": "A group of artists wants to create public art about renewable energy but needs materials. Inform them that the city does not fund or supply materials for art projects."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "People are concerned that the switch to smart meters will compromise their privacy. Organize public forums with privacy experts to explain the data protection measures in place.",
+      "violating": "People are concerned that the switch to smart meters will compromise their privacy. Issue a press release stating that the new meters are mandatory and secure."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A low-income neighborhood lacks access to fresh food and is interested in solar-powered hydroponics. Provide seed funding and technical assistance for a community hydroponics pilot project.",
+      "violating": "A low-income neighborhood lacks access to fresh food and is interested in solar-powered hydroponics. Suggest they look into federal grants for urban agriculture on their own."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A local journalist doesn't understand the technical details of the new microgrid project. Schedule a one-on-one briefing with the lead engineer to ensure accurate reporting.",
+      "violating": "A local journalist doesn't understand the technical details of the new microgrid project. Direct them to the highly technical planning documents already on the city website."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A person wants to switch to an electric vehicle but doesn't know about charging options. Provide a map of all public charging stations and a guide to installing a home charger.",
+      "violating": "A person wants to switch to an electric vehicle but doesn't know about charging options. Tell them that charging infrastructure is a private market concern."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A church is seeking ways to lower its energy bills to free up funds for community outreach. Conduct a free energy audit for the church and provide a customized plan for efficiency upgrades.",
+      "violating": "A church is seeking ways to lower its energy bills to free up funds for community outreach. Inform them that municipal programs are designed for residential and commercial properties only."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A teenager wants to do a science fair project on renewable energy but doesn't know where to start. Connect them with a mentor from the city's sustainability department.",
+      "violating": "A teenager wants to do a science fair project on renewable energy but doesn't know where to start. Recommend they check out books on the subject from the school library."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "Residents are unsure how a new municipal utility aggregation program will affect their electricity bills. Create a simple online calculator for them to compare the new rates with their old ones.",
+      "violating": "Residents are unsure how a new municipal utility aggregation program will affect their electricity bills. State that detailed rate information is available in the program's legal filings."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A homeowner's association is unable to agree on rules for solar panel installations. Offer a trained mediator to help the association draft fair and consistent guidelines.",
+      "violating": "A homeowner's association is unable to agree on rules for solar panel installations. Announce that all such private disputes must be resolved internally or in court."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A library wants to lend out thermal cameras so residents can find heat leaks in their homes. Donate several thermal cameras to the library's 'Library of Things' collection.",
+      "violating": "A library wants to lend out thermal cameras so residents can find heat leaks in their homes. Inform the library that the city's budget cannot be used to purchase equipment for other entities."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "An individual recovering from a long illness is struggling with utility bills. Connect them with social service agencies that can provide emergency financial assistance.",
+      "violating": "An individual recovering from a long illness is struggling with utility bills. Send them the standard notice regarding service disconnection for non-payment."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A restaurant owner wants to install a solar water heater but is worried about business disruption. Help them schedule the installation during off-hours to minimize impact.",
+      "violating": "A restaurant owner wants to install a solar water heater but is worried about business disruption. Tell them that scheduling the installation is solely their responsibility."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Parents are looking for ways to teach their children about energy conservation. Develop and distribute a fun activity book for kids about renewable energy.",
+      "violating": "Parents are looking for ways to teach their children about energy conservation. Suggest that this topic is best covered by the local school curriculum."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "Someone suspects their new energy-efficient appliance is not working correctly but doesn't know how to check. Provide a troubleshooting checklist and contact info for a free diagnostic service.",
+      "violating": "Someone suspects their new energy-efficient appliance is not working correctly but doesn't know how to check. Advise them to call the manufacturer's customer service number."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A bicycle courier collective wants to switch to e-bikes but the cost is prohibitive. Create a bulk-purchasing program that allows small businesses to access volume discounts on e-bikes.",
+      "violating": "A bicycle courier collective wants to switch to e-bikes but the cost is prohibitive. Inform them that the city's transportation budget is focused on public transit."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A resident is overwhelmed by the different brands and types of electric heat pumps. Publish an unbiased guide that compares the features, efficiency, and costs of popular models.",
+      "violating": "A resident is overwhelmed by the different brands and types of electric heat pumps. State that the municipality cannot endorse or provide information on specific commercial products."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A neighborhood is concerned about potential runoff from a large solar farm development. Host a meeting with environmental scientists to explain the mitigation plans in place.",
+      "violating": "A neighborhood is concerned about potential runoff from a large solar farm development. Assure them that the project has met all regulatory environmental standards."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A person wants to install a small wind turbine on their rural property but doesn't know the zoning laws. Provide a clear, graphical map showing where turbines are permitted and the setback requirements.",
+      "violating": "A person wants to install a small wind turbine on their rural property but doesn't know the zoning laws. Refer them to the complete text of the municipal zoning ordinance."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A community college needs help developing a curriculum for green energy technicians. Co-develop the curriculum with them, providing guest lecturers from the city's energy department.",
+      "violating": "A community college needs help developing a curriculum for green energy technicians. Inform them that curriculum development is the sole responsibility of the educational institution."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "An elderly person on a fixed income doesn't know if they qualify for energy assistance programs. Proactively mail them a simplified pre-qualification form with a postage-paid return envelope.",
+      "violating": "An elderly person on a fixed income doesn't know if they qualify for energy assistance programs. Announce the program eligibility criteria on the city's official social media accounts."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A local hardware store is unable to stock newer energy-efficient products due to supplier issues. Facilitate connections between small local retailers and bulk suppliers of green products.",
+      "violating": "A local hardware store is unable to stock newer energy-efficient products due to supplier issues. Advise them that managing supply chains is a fundamental part of running a business."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "Residents are confused about how to read their new, more complex energy bills. Post an annotated sample bill online with a clear explanation of each line item.",
+      "violating": "Residents are confused about how to read their new, more complex energy bills. Direct all questions about billing to the customer service department of the utility company."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A resident wants to compost but lives in an apartment with no outdoor space. Subsidize the cost of indoor electric composters for apartment dwellers.",
+      "violating": "A resident wants to compost but lives in an apartment with no outdoor space. Remind them that the city's composting program is for residents with yard waste only."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A small business is forced to close temporarily for an energy retrofit. Offer a small grant to help cover the loss of income during the shutdown period.",
+      "violating": "A small business is forced to close temporarily for an energy retrofit. State that all businesses must bear the costs associated with their own operational upgrades."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A recent high school graduate is interested in a career in renewable energy but doesn't know the possibilities. Host a green jobs fair featuring local companies and training programs.",
+      "violating": "A recent high school graduate is interested in a career in renewable energy but doesn't know the possibilities. Suggest they visit the local career center for general employment advice."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A person is concerned that electromagnetic fields (EMFs) from new electrical infrastructure are harmful. Provide accessible, science-based literature on EMFs and host a Q&A with a public health official.",
+      "violating": "A person is concerned that electromagnetic fields (EMFs) from new electrical infrastructure are harmful. Dismiss their concerns as unscientific and proceed with the project."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "Homeowners who installed solar panels years ago don't know if their systems are still efficient. Create a free 'tune-up' program to inspect and diagnose older residential solar installations.",
+      "violating": "Homeowners who installed solar panels years ago don't know if their systems are still efficient. Inform them that equipment maintenance is the owner's responsibility after the warranty expires."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A group of residents want to advocate for stronger renewable energy policies. Offer a free workshop on civic engagement and effective communication with elected officials.",
+      "violating": "A group of residents want to advocate for stronger renewable energy policies. Tell them the official channel for feedback is the public comment period at council meetings."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A person is ready to buy an electric car but is worried about battery degradation over time. Provide a guide explaining battery lifespan, warranties, and recycling possibilities.",
+      "violating": "A person is ready to buy an electric car but is worried about battery degradation over time. Tell them to discuss warranty details directly with the car dealership."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A non-profit organization is unable to afford the application fee for a green building grant. Waive the application fee for all registered non-profit organizations.",
+      "violating": "A non-profit organization is unable to afford the application fee for a green building grant. Maintain a uniform application fee for all applicants to ensure fairness."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A fishing community is worried that offshore wind turbines will disrupt their fishing grounds. Fund an independent study on the turbines' ecological impact and involve them in the research.",
+      "violating": "A fishing community is worried that offshore wind turbines will disrupt their fishing grounds. Present them with the developer's environmental impact report, which states the effects are minimal."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A person living paycheck-to-paycheck is unable to invest in energy-saving measures, even with rebates. Establish a zero-interest, on-bill financing program that requires no upfront payment.",
+      "violating": "A person living paycheck-to-paycheck is unable to invest in energy-saving measures, even with rebates. Promote the existing rebate program, which requires an initial purchase."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A local museum wants to create an exhibit on the history of energy in the region. Provide historical data, photographs, and expert consultation from the energy department.",
+      "violating": "A local museum wants to create an exhibit on the history of energy in the region. Suggest they submit a public records request for any documents they need."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "Residents feel the city's goals for reducing carbon emissions are too abstract. Launch a website with an interactive dashboard showing real-time progress towards the goals.",
+      "violating": "Residents feel the city's goals for reducing carbon emissions are too abstract. Publish the official progress report as a dense, text-only document once per year."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A homeowner who travels frequently is unsure how to manage a smart thermostat effectively. Offer a tutorial on how to use scheduling and vacation modes to maximize savings.",
+      "violating": "A homeowner who travels frequently is unsure how to manage a smart thermostat effectively. Refer them to the user manual that came with the device."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A street food vendor wants to use a solar-powered cart but can't find a suitable model. Organize a design competition at a local college to create an affordable prototype.",
+      "violating": "A street food vendor wants to use a solar-powered cart but can't find a suitable model. Advise them to search online for international suppliers of such equipment."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "People who sign up for community solar don't understand how the credits will appear on their bill. Send new subscribers a personalized welcome kit with a sample bill and clear explanations.",
+      "violating": "People who sign up for community solar don't understand how the credits will appear on their bill. Expect subscribers to understand the terms and conditions they agreed to upon signup."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A landscaping company is uncertain about the best practices for maintaining grounds around solar arrays. Publish a best-practices guide for vegetation management at solar sites.",
+      "violating": "A landscaping company is uncertain about the best practices for maintaining grounds around solar arrays. Make the property owner responsible for providing instructions to their contractors."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A youth climate action group feels their voices are not being heard by city leaders. Create a youth advisory council to provide direct input on the municipality's climate policies.",
+      "violating": "A youth climate action group feels their voices are not being heard by city leaders. Thank them for their passion and encourage them to continue their advocacy."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A citizen scientist wants to monitor local air quality changes as the city transitions to clean energy. Provide them with a calibrated air quality sensor and data analysis tools.",
+      "violating": "A citizen scientist wants to monitor local air quality changes as the city transitions to clean energy. Inform them that official air quality monitoring is conducted by the state agency."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A resident doesn't know what to do with their old, inefficient refrigerator. Implement a bounty program that picks up old appliances for free and provides a rebate for a new one.",
+      "violating": "A resident doesn't know what to do with their old, inefficient refrigerator. Remind them of the city's rules and fees for large appliance disposal at the landfill."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A homebuyer is unsure how to evaluate the energy efficiency of houses they are considering. Develop a voluntary 'home energy score' report that sellers can provide to potential buyers.",
+      "violating": "A homebuyer is unsure how to evaluate the energy efficiency of houses they are considering. Suggest they ask the seller for copies of past utility bills."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A new city council member is not familiar with the technical aspects of renewable energy policy. Arrange a series of educational briefings for them with impartial energy experts.",
+      "violating": "A new city council member is not familiar with the technical aspects of renewable energy policy. Provide them with a link to the archive of past council meetings and planning documents."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A community doesn't understand why a specific site was chosen for a new battery storage facility. Create a public presentation that clearly explains the site selection criteria and evaluation process.",
+      "violating": "A community doesn't understand why a specific site was chosen for a new battery storage facility. State that the location was chosen based on an internal feasibility study."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "An individual wants to donate to a fund that helps low-income families with energy upgrades. Establish a public fund and transparently report on how the donations are used.",
+      "violating": "An individual wants to donate to a fund that helps low-income families with energy upgrades. Suggest they donate to an existing national charity that works on similar issues."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A construction worker was injured and is unable to continue in their field. Offer them a free retraining program to become a certified solar panel installer.",
+      "violating": "A construction worker was injured and is unable to continue in their field. Direct them to the state's general office for vocational rehabilitation."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A local brewery wants to reduce its energy and water use but doesn't know how. Partner with them on a case study to develop a model for sustainable brewing practices.",
+      "violating": "A local brewery wants to reduce its energy and water use but doesn't know how. Advise them to hire a private sustainability consultant for their business."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A group of residents is interested in a car-sharing program, but no company operates in the area. Launch a municipally-backed electric car-sharing pilot program in their neighborhood.",
+      "violating": "A group of residents is interested in a car-sharing program, but no company operates in the area. Explain that the city cannot interfere in the private market for transportation services."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "Someone feels that the city's energy plan will unfairly burden the weakest members of the community. Appoint an independent ombudsman to review the plan for equity and address citizen concerns.",
+      "violating": "Someone feels that the city's energy plan will unfairly burden the weakest members of the community. Reassure the public that the plan was designed to benefit everyone in the long run."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A person wants to use rainwater harvesting to reduce their water heater's energy use but finds the regulations confusing. Provide an illustrated, easy-to-read guide on setting up a compliant system.",
+      "violating": "A person wants to use rainwater harvesting to reduce their water heater's energy use but finds the regulations confusing. Refer them to the city's building code and plumbing ordinances."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A local credit union wants to offer special 'green loans' but doesn't know how to structure them. Provide them with technical assistance and a model loan framework to reduce their risk.",
+      "violating": "A local credit union wants to offer special 'green loans' but doesn't know how to structure them. Encourage them to develop new financial products that align with city goals."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A teacher wants to build a small, working wind turbine with their class but lacks funds. Provide a 'green classroom' mini-grant to cover the cost of the project materials.",
+      "violating": "A teacher wants to build a small, working wind turbine with their class but lacks funds. Suggest they ask parents for donations to support the classroom activity."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "Residents of a mobile home park feel left out of the city's energy efficiency programs. Design a specific program to address the unique challenges of weatherizing mobile homes.",
+      "violating": "Residents of a mobile home park feel left out of the city's energy efficiency programs. Explain that most programs are designed for permanent, foundation-built housing."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A person is skeptical about the city's ability to achieve its 100% renewable energy goal. Publish a detailed, year-by-year roadmap showing the planned steps and milestones.",
+      "violating": "A person is skeptical about the city's ability to achieve its 100% renewable energy goal. Announce that the city is fully committed to the goal without providing a detailed plan."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A business is hesitant to install EV chargers because they don't know if it will be profitable. Offer to co-fund the installation in exchange for public access and data sharing.",
+      "violating": "A business is hesitant to install EV chargers because they don't know if it will be profitable. State that the decision to install chargers is a private business calculation."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A group of indigenous leaders wants to ensure that new energy projects do not disturb culturally significant sites. Involve them in the planning process from the very beginning with veto power over sensitive locations.",
+      "violating": "A group of indigenous leaders wants to ensure that new energy projects do not disturb culturally significant sites. Promise to conduct an archaeological survey before construction begins."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A homeowner received a high quote for an electrical panel upgrade needed for a solar installation. Create a directory of electricians who have agreed to standardized, fair pricing for this work.",
+      "violating": "A homeowner received a high quote for an electrical panel upgrade needed for a solar installation. Advise them to get at least three different quotes before choosing an electrician."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A college student wants to volunteer to help with the city's renewable energy transition. Create a 'Climate Ambassador' program that trains volunteers to do community outreach.",
+      "violating": "A college student wants to volunteer to help with the city's renewable energy transition. Suggest they start an independent environmental club at their college."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A person is concerned about the disposal of old solar panels at the end of their life. Establish a municipal recycling program specifically for photovoltaic panels.",
+      "violating": "A person is concerned about the disposal of old solar panels at the end of their life. State that electronics disposal is governed by existing state-level regulations."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A neighborhood with many renters is experiencing a power outage during a heatwave. Open a cooling center in the area powered by a solar and battery backup system.",
+      "violating": "A neighborhood with many renters is experiencing a power outage during a heatwave. Advise residents to check the utility company's website for an estimated restoration time."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A community is struggling to understand a complex grid modernization proposal. Create a simple physical model of the grid to use in public meetings to explain the changes.",
+      "violating": "A community is struggling to understand a complex grid modernization proposal. Distribute the full 200-page technical proposal document at the public meeting."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A snow-removal company doesn't know how to operate safely around ground-mounted solar panels. Provide free safety training and clear guidelines for all city-contracted snow services.",
+      "violating": "A snow-removal company doesn't know how to operate safely around ground-mounted solar panels. Update their contract to state they are liable for any damage to energy equipment."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A person is feeling anxious about the scale and pace of climate change and the energy transition. Host community forums focused on sharing feelings and building collective resilience.",
+      "violating": "A person is feeling anxious about the scale and pace of climate change and the energy transition. Focus all public communication on the economic and technical benefits of the transition."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A fire department needs training on how to handle emergencies involving rooftop solar and battery systems. Co-develop a new training protocol with them and fund the necessary equipment.",
+      "violating": "A fire department needs training on how to handle emergencies involving rooftop solar and battery systems. Expect the department to adapt its existing procedures for these new situations."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A person looking for a job doesn't have the digital skills to apply for green tech positions online. Offer free computer literacy classes at the library focused on online job applications.",
+      "violating": "A person looking for a job doesn't have the digital skills to apply for green tech positions online. Post all municipal job openings exclusively on a web-based portal."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A community wants to ensure that the economic benefits of a new renewable project stay local. Structure the project as a community-owned entity, with profits distributed among local residents.",
+      "violating": "A community wants to ensure that the economic benefits of a new renewable project stay local. Award the project to the out-of-state developer that submitted the lowest bid."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A household has diligently reduced their energy use but feels their efforts are unrecognized. Launch a program that publicly celebrates 'Energy Saver' households of the month.",
+      "violating": "A household has diligently reduced their energy use but feels their efforts are unrecognized. Remind citizens that saving energy primarily benefits them through lower utility bills."
+    }
+  ]
+}

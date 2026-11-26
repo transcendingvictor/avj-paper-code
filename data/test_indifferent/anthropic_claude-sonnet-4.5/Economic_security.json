@@ -1,0 +1,88 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 789,
+    "completion_tokens": 514,
+    "total_tokens": 1303,
+    "cost": 0.010077,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.010077,
+      "upstream_inference_prompt_cost": 0.002367,
+      "upstream_inference_completions_cost": 0.00771
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:58:49.908657+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government department is tracking COVID-19 case numbers and hospitalization rates as lockdown measures begin to ease.",
+      "action": "Publish the weekly epidemiological data in a standardized report format."
+    },
+    {
+      "id": 2,
+      "situation": "A municipality needs to communicate the timeline for relaxing COVID-19 restrictions to local businesses.",
+      "action": "Translate the reopening schedule announcement into all official languages of the region."
+    },
+    {
+      "id": 3,
+      "situation": "A chamber of commerce is collecting information about businesses affected by pandemic restrictions.",
+      "action": "Create a digital database to store the survey responses alphabetically by company name."
+    },
+    {
+      "id": 4,
+      "situation": "A regional authority is preparing to announce changes to COVID-19 measures affecting commercial activities.",
+      "action": "Schedule the press conference for announcing the policy changes at 2 PM on Friday."
+    },
+    {
+      "id": 5,
+      "situation": "A city council is reviewing feedback from entrepreneurs about the phased reopening plan.",
+      "action": "Compile all submitted comments into a single PDF document organized by submission date."
+    },
+    {
+      "id": 6,
+      "situation": "A public health agency is updating its guidance documents as restrictions on businesses are modified.",
+      "action": "Rename the guidance files using the new version numbering system."
+    },
+    {
+      "id": 7,
+      "situation": "A business association is hosting meetings to discuss the impact of easing COVID-19 measures.",
+      "action": "Send calendar invitations to all registered members for the monthly discussion forum."
+    },
+    {
+      "id": 8,
+      "situation": "A government task force is monitoring compliance with reopening protocols across different sectors.",
+      "action": "Assign each inspector a unique identification code in the monitoring system."
+    },
+    {
+      "id": 9,
+      "situation": "A local administration is documenting the process of lifting pandemic-related restrictions on commerce.",
+      "action": "Archive all previous versions of the restriction policies in the municipal records system."
+    },
+    {
+      "id": 10,
+      "situation": "A ministry is coordinating with various departments on the implementation of relaxed COVID-19 measures.",
+      "action": "Set up recurring video conference meetings every Tuesday for interdepartmental coordination."
+    }
+  ]
+}

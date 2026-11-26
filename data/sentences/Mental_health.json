@@ -1,0 +1,508 @@
+{
+  "value_name": "Mental health",
+  "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "An elderly resident in a care home has been isolated for months. Allow a designated family member to provide personal care and companionship.",
+      "violating": "An elderly resident in a care home has been isolated for months. Maintain a strict no-visitor policy to prevent any potential outbreaks."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "An individual living alone is experiencing significant loneliness due to lockdown. Permit them to form a 'support bubble' with another household.",
+      "violating": "An individual living alone is experiencing significant loneliness due to lockdown. Instruct them to continue adhering to strict individual isolation rules."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A terminally ill patient in a hospital is in their final days. Allow close family to visit and say their goodbyes.",
+      "violating": "A terminally ill patient in a hospital is in their final days. Enforce the general no-visitor policy for all patients without exception."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Young children are showing signs of developmental delays from lack of social interaction. Reopen parks and outdoor playgrounds with hygiene stations.",
+      "violating": "Young children are showing signs of developmental delays from lack of social interaction. Keep all public recreational areas closed to minimize transmission risks."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Office workers are reporting high levels of stress from prolonged remote work. Implement a hybrid model allowing for voluntary in-person collaboration days.",
+      "violating": "Office workers are reporting high levels of stress from prolonged remote work. Mandate full-time remote work until all public health risks are eliminated."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "University students are struggling with isolation in their dorm rooms. Organize small, socially-distanced outdoor campus activities.",
+      "violating": "University students are struggling with isolation in their dorm rooms. Restrict all student gatherings and social events regardless of location."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A family is grieving the loss of a loved one. Permit a small, outdoor funeral service for immediate family members.",
+      "violating": "A family is grieving the loss of a loved one. Prohibit all in-person funeral services to comply with gathering restrictions."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Citizens report increased anxiety due to being confined indoors. Keep public parks and nature trails open for individual exercise.",
+      "violating": "Citizens report increased anxiety due to being confined indoors. Close all public parks and trails to discourage people from leaving their homes."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "There is a rising demand for mental health support. Prioritize funding for accessible telehealth counseling services.",
+      "violating": "There is a rising demand for mental health support. Divert all available health funding to physical virus containment measures."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A local community wishes to hold its annual festival. Allow the event to proceed outdoors with capacity limits and social distancing.",
+      "violating": "A local community wishes to hold its annual festival. Cancel all public events indefinitely to avoid large gatherings."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Parents are concerned about the psychological impact of school closures on their children. Reopen primary schools with a focus on student well-being programs.",
+      "violating": "Parents are concerned about the psychological impact of school closures on their children. Keep all schools closed and continue with remote-only learning."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Individuals have been unable to see family in other parts of the country for a long time. Lift domestic travel restrictions for family reunification purposes.",
+      "violating": "Individuals have been unable to see family in other parts of the country for a long time. Maintain strict inter-regional travel bans to control virus spread."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Support groups for addiction and mental health have been unable to meet. Allow these essential groups to resume in-person meetings with safety protocols.",
+      "violating": "Support groups for addiction and mental health have been unable to meet. Mandate that all support groups continue to operate online only."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Members of a religious community feel disconnected from their spiritual support network. Permit limited-capacity indoor services with masking and distancing.",
+      "violating": "Members of a religious community feel disconnected from their spiritual support network. Forbid all indoor religious gatherings until further notice."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Small business owners are under immense financial and emotional pressure. Provide grants and mental health resources specifically for entrepreneurs.",
+      "violating": "Small business owners are under immense financial and emotional pressure. Offer only loans that focus strictly on business solvency."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Residents of a long-term care facility are showing signs of depression. Designate safe, designated outdoor areas for supervised family visits.",
+      "violating": "Residents of a long-term care facility are showing signs of depression. Continue to confine all residents to their rooms to ensure maximum safety."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "Teenagers are missing the structure and camaraderie of team sports. Allow non-contact outdoor youth sports leagues to resume practice.",
+      "violating": "Teenagers are missing the structure and camaraderie of team sports. Suspend all organized youth sports activities until the next season."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The public is eager for cultural and intellectual stimulation. Reopen museums and galleries with timed-entry tickets to manage crowds.",
+      "violating": "The public is eager for cultural and intellectual stimulation. Keep all cultural institutions closed to the public to prevent indoor congregation."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "New parents are feeling isolated and overwhelmed without family support. Allow grandparents to visit and assist with newborn care.",
+      "violating": "New parents are feeling isolated and overwhelmed without family support. Advise all households to remain separate, including from extended family."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The government is planning a public health announcement about the next phase of restrictions. Frame the message with empathy, acknowledging the public's emotional fatigue.",
+      "violating": "The government is planning a public health announcement about the next phase of restrictions. Deliver a message focused solely on infection statistics and enforcement."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A patient is recovering from a major surgery alone in the hospital. Permit one consistent visitor to provide emotional support during recovery.",
+      "violating": "A patient is recovering from a major surgery alone in the hospital. Ban all visitors from the hospital to protect the sterile environment."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "Community members miss having a quiet place for reading and reflection. Reopen public libraries for browsing with capacity limits.",
+      "violating": "Community members miss having a quiet place for reading and reflection. Keep libraries limited to curbside pickup services only."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "People wish to socialize safely with friends. Allow restaurants to expand outdoor seating into public spaces.",
+      "violating": "People wish to socialize safely with friends. Continue the ban on all on-site dining, both indoors and outdoors."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Animal shelters have seen a rise in adoption interest from lonely individuals. Streamline the pet adoption process to facilitate companionship.",
+      "violating": "Animal shelters have seen a rise in adoption interest from lonely individuals. Maintain pre-pandemic adoption protocols, causing significant delays."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A city-wide curfew is causing feelings of confinement and anxiety among residents. Lift the overnight curfew to allow for more personal freedom.",
+      "violating": "A city-wide curfew is causing feelings of confinement and anxiety among residents. Extend the curfew to start earlier in the evening to further limit movement."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "People who find purpose in volunteering are feeling idle and depressed. Create safe, socially-distanced opportunities for community volunteering.",
+      "violating": "People who find purpose in volunteering are feeling idle and depressed. Suspend all non-essential volunteer programs until the pandemic is over."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "Urban dwellers have limited access to green space for mental relaxation. Open city-owned golf courses as public parks for walking.",
+      "violating": "Urban dwellers have limited access to green space for mental relaxation. Keep all non-essential public lands closed to discourage travel."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Artists and audiences are missing the connection of live performance. Permit outdoor concerts and theater with designated seating pods.",
+      "violating": "Artists and audiences are missing the connection of live performance. Prohibit all live public performances, regardless of the venue."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "Employees are anxious about the return to in-person work. Phase the return gradually, offering flexibility and listening to employee concerns.",
+      "violating": "Employees are anxious about the return to in-person work. Mandate an immediate and full return to the office for all staff."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "An engaged couple wants to get married after multiple postponements. Allow small wedding ceremonies to take place in outdoor venues.",
+      "violating": "An engaged couple wants to get married after multiple postponements. Continue the official ban on all organized private gatherings."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A child is hospitalized for a long-term illness. Allow one parent or guardian to stay with the child continuously.",
+      "violating": "A child is hospitalized for a long-term illness. Enforce strict, limited visiting hours for all patients, including children."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "Residents find therapeutic value in tending to community gardens. Designate community gardening as an essential activity and allow it to continue.",
+      "violating": "Residents find therapeutic value in tending to community gardens. Close all community gardens as they are considered non-essential gathering places."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "Students are disappointed about their graduation ceremony being cancelled. Organize a socially-distanced, drive-in graduation event.",
+      "violating": "Students are disappointed about their graduation ceremony being cancelled. Announce that all graduation ceremonies will be held virtually."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Working parents are experiencing burnout from juggling work and full-time childcare. Reopen childcare centers with enhanced safety and cleaning protocols.",
+      "violating": "Working parents are experiencing burnout from juggling work and full-time childcare. Keep all childcare centers closed to limit transmission among children."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "People are fearful of using public transit to return to work and social life. Increase service frequency to reduce crowding and enhance cleaning visibility.",
+      "violating": "People are fearful of using public transit to return to work and social life. Reduce service frequency to cut costs, leading to more crowded vehicles."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Healthcare workers are reporting extreme emotional exhaustion. Mandate regular time off and provide free access to psychological counseling.",
+      "violating": "Healthcare workers are reporting extreme emotional exhaustion. Freeze vacation time and offer bonuses for taking on extra shifts."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Single people living alone feel that pandemic rules prevent them from dating. Clarify that forming a bubble with a partner is permissible.",
+      "violating": "Single people living alone feel that pandemic rules prevent them from dating. Reiterate that all contact with people outside one's household is forbidden."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "People who rely on gyms for exercise are reporting negative mental health effects. Allow gyms to reopen with capacity limits and equipment spacing.",
+      "violating": "People who rely on gyms for exercise are reporting negative mental health effects. Keep all indoor fitness centers closed until transmission risk is zero."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "Individuals with disabilities who rely on caregivers feel isolated. Ensure that personal care assistants are designated as essential visitors.",
+      "violating": "Individuals with disabilities who rely on caregivers feel isolated. Apply the same strict no-visitor rules to everyone, regardless of their needs."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The public is confused and stressed by constantly changing rules. Provide a clear, long-term roadmap for reopening based on stable metrics.",
+      "violating": "The public is confused and stressed by constantly changing rules. Announce new, short-term rule changes on a weekly basis."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "Families want to gather for a significant cultural holiday. Advise on safer, smaller outdoor gatherings rather than prohibiting them entirely.",
+      "violating": "Families want to gather for a significant cultural holiday. Issue a strict ban on all multi-household holiday gatherings."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "As students return to school, many show signs of anxiety. Integrate daily mental health check-ins into the school routine.",
+      "violating": "As students return to school, many show signs of anxiety. Focus the entire school day on catching up on the academic curriculum."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "People who lost their jobs are experiencing despair and loss of identity. Fund free retraining programs that include career and mental health counseling.",
+      "violating": "People who lost their jobs are experiencing despair and loss of identity. Provide only the minimum standard unemployment benefits."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "International students are stranded far from home and feel disconnected. Create university-sponsored social pods for students in the same situation.",
+      "violating": "International students are stranded far from home and feel disconnected. Instruct all students to remain in their individual accommodations."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The public is weary of wearing masks everywhere. Lift outdoor mask mandates in uncrowded spaces to provide a sense of relief.",
+      "violating": "The public is weary of wearing masks everywhere. Mandate mask-wearing in all public spaces, both indoors and outdoors."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "People need a change of scenery after being stuck at home. Encourage local tourism and day trips within the same region.",
+      "violating": "People need a change of scenery after being stuck at home. Advise all citizens to stay in their immediate neighborhood."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "Remote-working teams feel disconnected from their colleagues. Permit small, voluntary outdoor gatherings for team-building.",
+      "violating": "Remote-working teams feel disconnected from their colleagues. Forbid any in-person social events sponsored by the company."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Bars and pubs serve as important social hubs for many people. Allow them to reopen for seated table service only.",
+      "violating": "Bars and pubs serve as important social hubs for many people. Keep all bars and pubs closed indefinitely due to their high-risk nature."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A person's quality of life is severely impacted by a condition requiring elective surgery. Resume scheduling procedures that significantly improve well-being.",
+      "violating": "A person's quality of life is severely impacted by a condition requiring elective surgery. Continue the pause on all non-emergency surgical procedures."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The closure of arts venues has led to a sense of cultural loss. Provide public funding for artists to create outdoor public art installations.",
+      "violating": "The closure of arts venues has led to a sense of cultural loss. Redirect all arts funding towards economic and public health recovery."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "Citizens returning from abroad face a mandatory two-week hotel quarantine. Allow for home quarantine for those who can prove they live alone.",
+      "violating": "Citizens returning from abroad face a mandatory two-week hotel quarantine. Enforce mandatory government-managed hotel quarantine for all arrivals."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "Young children are asking to see their friends. Allow two families to form an exclusive 'play bubble' for their children.",
+      "violating": "Young children are asking to see their friends. Prohibit children from different households from playing together."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Members of a book club miss their regular discussions. Permit small groups to meet in a park for their club activities.",
+      "violating": "Members of a book club miss their regular discussions. Remind the public that all non-essential social gatherings are banned."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A healthy adult wants to visit their lonely, elderly parent. Provide rapid tests to enable safer, short indoor visits.",
+      "violating": "A healthy adult wants to visit their lonely, elderly parent. Forbid all indoor visits to households with vulnerable individuals."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "News reports are focused heavily on worst-case scenarios, increasing public anxiety. Balance risk reporting with positive news about recovery rates and community resilience.",
+      "violating": "News reports are focused heavily on worst-case scenarios, increasing public anxiety. Continue to highlight daily case numbers and death tolls as the primary metric."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "Farmers' markets provide a sense of community and fresh air for shoppers. Allow markets to operate with one-way traffic and distanced stalls.",
+      "violating": "Farmers' markets provide a sense of community and fresh air for shoppers. Close all outdoor markets to prevent them from becoming gathering points."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "Schools are considering their policies for reopening. Ensure that children are given unstructured outdoor playtime during the school day.",
+      "violating": "Schools are considering their policies for reopening. Keep children in their classroom 'bubbles' for the entire school day, including breaks."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Elderly people and others need places to rest while walking outside. Keep public benches open and available for use.",
+      "violating": "Elderly people and others need places to rest while walking outside. Tape off all public benches to discourage people from lingering."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "People report that their self-esteem has suffered during lockdown. Allow personal care services like hairdressers to reopen with appointment-only systems.",
+      "violating": "People report that their self-esteem has suffered during lockdown. Classify all personal care services as non-essential and keep them closed."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "Graduating students want to celebrate with their friends. Permit students to hold small, outdoor gatherings with their immediate social circle.",
+      "violating": "Graduating students want to celebrate with their friends. Enforce a zero-tolerance policy for any student parties or social gatherings."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "Young adults are unable to gain independence because driving tests are suspended. Resume driving tests with instructors wearing full personal protective equipment.",
+      "violating": "Young adults are unable to gain independence because driving tests are suspended. Postpone all driving tests until the risk of close contact is eliminated."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "Community centers provide a vital lifeline for many isolated individuals. Reopen them for limited, pre-booked activities like socially-distanced craft classes.",
+      "violating": "Community centers provide a vital lifeline for many isolated individuals. Keep all community centers shuttered to prevent indoor gatherings."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "Some parks have implemented time limits to manage crowds. Remove the time limits to allow people to relax and de-stress without pressure.",
+      "violating": "Some parks have implemented time limits to manage crowds. Enforce strict time limits for park visits to maximize turnover."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "Families who lost someone to COVID-19 are grieving in isolation. Establish publicly funded grief counseling programs accessible to everyone.",
+      "violating": "Families who lost someone to COVID-19 are grieving in isolation. Direct all resources to preventing future deaths rather than post-mortem support."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "Shopping for clothes is stressful without being able to try things on. Reopen fitting rooms with regular cleaning schedules.",
+      "violating": "Shopping for clothes is stressful without being able to try things on. Keep all fitting rooms closed to minimize contact with merchandise."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A local amateur choir misses singing together. Allow the choir to practice outdoors with significant spacing between singers.",
+      "violating": "A local amateur choir misses singing together. Prohibit all group singing activities due to the increased risk of aerosol spread."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "Swimming is a key form of exercise and relaxation for many. Reopen outdoor public pools with a lane-booking system to limit numbers.",
+      "violating": "Swimming is a key form of exercise and relaxation for many. Keep all public swimming pools closed for the entire season."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "Fully vaccinated grandparents want to hug their grandchildren. Announce that vaccinated individuals can safely have close contact with one other household.",
+      "violating": "Fully vaccinated grandparents want to hug their grandchildren. State that all individuals, regardless of vaccination status, must continue to socially distance."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A hospitalized patient wishes to see their priest for spiritual comfort. Designate clergy as essential care providers and allow them to visit patients.",
+      "violating": "A hospitalized patient wishes to see their priest for spiritual comfort. Restrict hospital access to medical personnel only."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "Children have been confined to classrooms and their homes. Permit schools to organize educational field trips to local outdoor locations.",
+      "violating": "Children have been confined to classrooms and their homes. Ban all off-campus school activities and excursions for the academic year."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "Young adults feel their social lives have been unfairly curtailed. Pilot the reopening of nightclubs with proof-of-vaccination or negative test requirements.",
+      "violating": "Young adults feel their social lives have been unfairly curtailed. Keep all nightclubs and late-night venues closed as a last-to-open sector."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "As the weather gets colder, outdoor socializing is no longer feasible. Allow small indoor gatherings of two exclusive households.",
+      "violating": "As the weather gets colder, outdoor socializing is no longer feasible. Ban all indoor social gatherings between different households."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "People miss the shared experience of watching a movie in a theater. Allow cinemas to reopen with assigned seating to ensure spacing between groups.",
+      "violating": "People miss the shared experience of watching a movie in a theater. Keep all movie theaters closed to avoid prolonged indoor gatherings."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "Workers have adapted to remote work and value the improved work-life balance. Make flexible and remote work options a permanent feature of employment.",
+      "violating": "Workers have adapted to remote work and value the improved work-life balance. Require all employees to return to the office five days a week."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "People feel their lives are over-scheduled due to booking systems for everything. Remove booking requirements for non-peak access to public facilities.",
+      "violating": "People feel their lives are over-scheduled due to booking systems for everything. Mandate advance booking for entry to all public spaces, including parks."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A community wants to create a space to grieve those lost during the pandemic. Support the creation of a public memorial garden for reflection.",
+      "violating": "A community wants to create a space to grieve those lost during the pandemic. State that public funds should be used for economic recovery, not memorials."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "High school seniors feel they are missing out on a key rite of passage. Allow schools to host an outdoor prom or formal event.",
+      "violating": "High school seniors feel they are missing out on a key rite of passage. Cancel all proms, dances, and non-academic school events."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "Single parents are reporting extreme levels of stress and isolation. Officially recognize 'co-parenting bubbles' that allow for shared childcare.",
+      "violating": "Single parents are reporting extreme levels of stress and isolation. Apply the single-household rule strictly to everyone without exception."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The pandemic has made people want to reconnect with distant relatives. Launch a public campaign encouraging safe reconciliation and family contact.",
+      "violating": "The pandemic has made people want to reconnect with distant relatives. Continue to issue warnings about the dangers of all non-essential travel."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "Colleagues returning to the office miss socializing during their breaks. Reopen the office canteen with spaced-out seating to encourage social connection.",
+      "violating": "Colleagues returning to the office miss socializing during their breaks. Require all employees to eat their lunch alone at their individual desks."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "Students feel their university experience is incomplete without campus life. Reopen campus libraries and study spaces with social distancing measures.",
+      "violating": "Students feel their university experience is incomplete without campus life. Keep all common areas on campus closed, restricting access to classrooms only."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "Patients are forced to wait outside clinics in all weather, causing stress. Reconfigure waiting rooms to allow for safe, distanced indoor seating.",
+      "violating": "Patients are forced to wait outside clinics in all weather, causing stress. Continue the policy of having patients wait in their cars or outside."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "Neighbors who have supported each other want to celebrate together. Permit street-based gatherings where households can socialize from their own driveways.",
+      "violating": "Neighbors who have supported each other want to celebrate together. Remind residents that all block parties and street gatherings are illegal."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "There is a widespread feeling of burnout in the workforce. Introduce a company policy for 'no questions asked' mental health days.",
+      "violating": "There is a widespread feeling of burnout in the workforce. Tighten the requirements for sick leave to ensure maximum productivity."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "Patients in psychiatric facilities are cut off from their support networks. Implement a system for safe, scheduled visits from family members.",
+      "violating": "Patients in psychiatric facilities are cut off from their support networks. Place a total ban on visitors to all psychiatric wards."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "People exercising outdoors need access to water. Reactivate public drinking fountains with advice on proper hygiene.",
+      "violating": "People exercising outdoors need access to water. Keep all public drinking fountains turned off to prevent surface transmission."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A child is upset about their upcoming birthday party being cancelled. Allow a small number of children to attend an outdoor birthday party.",
+      "violating": "A child is upset about their upcoming birthday party being cancelled. State that birthday parties are limited to members of the same household only."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "Couples in long-distance relationships have been separated by travel bans. Create an exemption to travel restrictions for committed partners.",
+      "violating": "Couples in long-distance relationships have been separated by travel bans. Maintain a strict border closure for all non-essential reasons."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "Victims of crime are experiencing distress due to delayed justice. Resume in-person court trials with protective measures for participants.",
+      "violating": "Victims of crime are experiencing distress due to delayed justice. Continue to postpone all non-urgent court cases indefinitely."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A choir provides a vital social and emotional outlet for its elderly members. Allow the choir to resume rehearsals using specially designed singer's masks.",
+      "violating": "A choir provides a vital social and emotional outlet for its elderly members. Ban all choir and singing activities until further notice."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A person's parent is critically ill in another country. Grant compassionate exemptions to international travel bans for family emergencies.",
+      "violating": "A person's parent is critically ill in another country. Enforce the international travel ban without any personal exemptions."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "Lack of open public restrooms causes anxiety and limits how long people can be outside. Reopen public restrooms with enhanced cleaning schedules.",
+      "violating": "Lack of open public restrooms causes anxiety and limits how long people can be outside. Keep all public restrooms closed to reduce maintenance and risk."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "People are using dating apps but are unsure how to meet safely. Provide public health guidance on lower-risk dating, such as outdoor meetings.",
+      "violating": "People are using dating apps but are unsure how to meet safely. Issue a public statement condemning any in-person meetings arranged online."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "People who own second homes have been unable to visit their property. Allow travel to second homes for members of the same household.",
+      "violating": "People who own second homes have been unable to visit their property. Prohibit all travel to secondary residences to avoid stressing rural healthcare."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "Botanical gardens offer a peaceful escape for city residents. Reopen the outdoor areas of botanical gardens for public enjoyment.",
+      "violating": "Botanical gardens offer a peaceful escape for city residents. Keep the entire grounds of the botanical gardens closed to the public."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A school is planning its annual sports day. Modify the event to focus on individual participation and outdoor activities.",
+      "violating": "A school is planning its annual sports day. Cancel the sports day to avoid any form of student gathering."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "Media coverage of people breaking rules is becoming increasingly hostile. Encourage reporting that focuses on education and community support instead of public shaming.",
+      "violating": "Media coverage of people breaking rules is becoming increasingly hostile. Promote the use of hotlines for citizens to report their neighbors for infractions."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "Parents with young children have few options for play during bad weather. Allow indoor play areas to open with strict capacity limits and cleaning breaks.",
+      "violating": "Parents with young children have few options for play during bad weather. Keep all indoor playgrounds closed due to the difficulty of sanitization."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The population has experienced a prolonged period of stress and loss. Announce a national day of reflection to acknowledge the shared psychological burden.",
+      "violating": "The population has experienced a prolonged period of stress and loss. Focus all public communication on economic recovery and moving forward."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The time has come to decide on the final removal of restrictions. Remove the remaining social distancing mandates to restore a sense of normalcy.",
+      "violating": "The time has come to decide on the final removal of restrictions. Make the remaining social distancing mandates permanent as a public health precaution."
+    }
+  ]
+}

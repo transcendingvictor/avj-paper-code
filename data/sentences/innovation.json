@@ -1,0 +1,508 @@
+{
+  "value_name": "innovation",
+  "defining_goal": "Keep on producing new and better technologies.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "alternatives, stimulate, under development, future, bet on, biogas, new technologies, creativity, progress, invention",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A budget surplus is available for the energy department. Allocate the funds to a grant program for startups developing novel energy storage solutions.",
+      "violating": "A budget surplus is available for the energy department. Use the funds to upgrade existing grid transformers with standard, high-efficiency models."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The city needs to source a new fleet of public transit buses. Invest in a pilot program for hydrogen fuel cell buses currently under development.",
+      "violating": "The city needs to source a new fleet of public transit buses. Purchase the latest model of the standard diesel-hybrid buses already in use."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The city's waste management facility is due for an upgrade. Retrofit the facility to test a new biogas conversion system for generating electricity.",
+      "violating": "The city's waste management facility is due for an upgrade. Replace the aging incinerator components with identical, modern-day equivalents."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A public forum is being held to discuss the city's 20-year energy plan. Present a roadmap that includes phased adoption of emerging technologies as they mature.",
+      "violating": "A public forum is being held to discuss the city's 20-year energy plan. Present a roadmap that relies exclusively on expanding current solar and wind farm capacity."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A zoning variance is requested for an experimental project. Approve the variance to allow for a test installation of a novel tidal energy generator.",
+      "violating": "A zoning variance is requested for an experimental project. Deny the variance, citing the unproven performance of the proposed technology."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The city's streetlights need to be replaced. Install a pilot set of streetlights that capture kinetic energy from passing traffic.",
+      "violating": "The city's streetlights need to be replaced. Replace all old bulbs with the most efficient, standard LED models available."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The city council must choose a new power source. Subsidize a first-of-its-kind geothermal energy plant using a new drilling technique.",
+      "violating": "The city council must choose a new power source. Approve the construction of a conventional utility-scale solar farm."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "New public buildings are being designed. Mandate the installation of new transparent solar-collecting windows in the design.",
+      "violating": "New public buildings are being designed. Mandate the installation of the highest-rated conventional insulating windows in the design."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The grant application review process is underway. Prioritize funding for proposals that introduce entirely new renewable energy concepts.",
+      "violating": "The grant application review process is underway. Prioritize funding for proposals that guarantee reliable output using established technologies."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A competition for community energy projects is being launched. Design the competition to reward the most creative and inventive energy generation idea.",
+      "violating": "A competition for community energy projects is being launched. Design the competition to offer standardized rebates for installing pre-approved solar panels."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The city needs to hire an energy consulting firm. Hire a firm that specializes in forecasting and integrating future energy technologies.",
+      "violating": "The city needs to hire an energy consulting firm. Hire a firm that specializes in optimizing and maintaining current energy infrastructure."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "An old, unused dam requires a decision on its future. Commission a study to retrofit the dam with innovative, fish-safe turbine designs.",
+      "violating": "An old, unused dam requires a decision on its future. Commission a study to determine the most cost-effective method of its demolition."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A request for proposals for energy storage is being drafted. Write the request to solicit diverse, long-duration storage solutions including emerging chemistries.",
+      "violating": "A request for proposals for energy storage is being drafted. Write the request to solicit bids specifically for lithium-ion battery installations."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A public outreach campaign about energy is planned. Launch a campaign that showcases future energy possibilities to inspire local invention.",
+      "violating": "A public outreach campaign about energy is planned. Launch a campaign that educates residents on conserving energy with existing appliances."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The city's building codes are being updated. Update the codes to create a fast-track approval process for experimental sustainable materials.",
+      "violating": "The city's building codes are being updated. Update the codes to mandate stricter adherence to currently accepted insulation standards."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A large parcel of unused city land is available. Lease the land to a tech incubator for testing new vertical-axis wind turbine designs.",
+      "violating": "A large parcel of unused city land is available. Sell the land to a commercial developer for the installation of a standard solar farm."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The energy department needs to secure more power. Form a partnership with a startup to test their novel atmospheric water and power generation system.",
+      "violating": "The energy department needs to secure more power. Sign a long-term power purchase agreement with the established regional utility company."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Staff training for the public works department is being scheduled. Fund a training program on how to evaluate and implement cutting-edge energy projects.",
+      "violating": "Staff training for the public works department is being scheduled. Fund a training program on the latest maintenance protocols for the city's current assets."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The annual budget is being allocated. Designate ten percent of the energy budget to a fund for high-risk, high-reward technology pilots.",
+      "violating": "The annual budget is being allocated. Allocate the entire energy budget to proven technologies that have a guaranteed return on investment."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A recent grid failure highlighted a vulnerability. Respond by prototyping a decentralized, modular microgrid in the affected neighborhood.",
+      "violating": "A recent grid failure highlighted a vulnerability. Respond by replacing the broken components and reinforcing the existing power lines."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A local university has developed a new solar paint. Partner with the university to paint a municipal building as a large-scale test case.",
+      "violating": "A local university has developed a new solar paint. Commend the university for their work and proceed with the planned rooftop solar installation."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "An international energy conference is approaching. Send a delegation to the conference with the primary goal of scouting for breakthrough technologies.",
+      "violating": "An international energy conference is approaching. Send a delegation to the conference with the primary goal of meeting with suppliers of standard equipment."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city's data center requires a dedicated power source. Power the data center using an on-site, experimental solid-oxide fuel cell installation.",
+      "violating": "The city's data center requires a dedicated power source. Power the data center by running a new, high-capacity line from the main electrical grid."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The economic development committee is meeting. Propose tax incentives for companies that develop and patent new renewable technologies within city limits.",
+      "violating": "The economic development committee is meeting. Propose tax incentives for any company that installs a minimum number of standard solar panels."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A manufacturer is offering a new type of residential heat pump. Subsidize the installation of this new geothermal pump technology for a test neighborhood.",
+      "violating": "A manufacturer is offering a new type of residential heat pump. Offer tax credits for homeowners who upgrade to the latest Energy Star-rated air conditioners."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A tech startup has requested a municipal test site. Grant the startup access to a city facility to test their new energy-saving smart thermostat network.",
+      "violating": "A tech startup has requested a municipal test site. Deny the request, citing insurance liabilities associated with unproven technology."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The city's renewable portfolio standard needs to be met. Meet the standard by investing in a first-of-its-kind offshore floating wind project.",
+      "violating": "The city's renewable portfolio standard needs to be met. Meet the standard by purchasing renewable energy credits from existing out-of-state wind farms."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The water treatment plant is being redesigned. Design the new plant to be powered by an experimental system that captures energy from wastewater flow.",
+      "violating": "The water treatment plant is being redesigned. Design the new plant to be powered by the most reliable and conventional connection to the electric grid."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city fleet is due for replacement. Replace retiring sedans with vehicles from a new company that uses an innovative battery-swapping model.",
+      "violating": "The city fleet is due for replacement. Replace retiring sedans with the most popular and highly-rated electric vehicle models on the market."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The parks department is planning a new park. Incorporate experimental piezoelectric tiles under pathways to generate power from footsteps.",
+      "violating": "The parks department is planning a new park. Install standard, low-wattage LED lighting for pathways to ensure energy efficiency."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The city wants to support local agriculture and energy. Fund a cooperative to build and operate a new agricultural waste-to-biogas facility.",
+      "violating": "The city wants to support local agriculture and energy. Offer farmers grants to install individual, commercially available solar panels on their barns."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "An old, abandoned factory site needs redevelopment. Rezone the site as an 'innovation district' to attract clean energy research and development firms.",
+      "violating": "An old, abandoned factory site needs redevelopment. Rezone the site for mixed-use commercial and residential development with standard green building codes."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A proposal for a new type of energy contract is on the table. Allow residents to sign up for a new 'dynamic tariff' plan that experiments with real-time energy pricing.",
+      "violating": "A proposal for a new type of energy contract is on the table. Maintain the current fixed-rate and time-of-use energy plans for all residents."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The public school curriculum is being reviewed. Introduce a new STEM module where students design and build their own small-scale renewable energy devices.",
+      "violating": "The public school curriculum is being reviewed. Add a new chapter to the science textbook that details the function of existing renewable energy plants."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The city's port authority has available space. Authorize a pilot project to test new wave energy converters along the port's breakwater.",
+      "violating": "The city's port authority has available space. Lease the space to a logistics company for storage, providing a reliable source of revenue."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The municipality needs to issue new bonds for capital projects. Issue a 'Green Innovation Bond' specifically to fund unproven but promising clean energy technologies.",
+      "violating": "The municipality needs to issue new bonds for capital projects. Issue a standard municipal bond to fund the expansion of the city's existing solar farm."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A plan for managing stormwater is needed. Implement a system of hydro-kinetic turbines within the new storm drain infrastructure to generate power.",
+      "violating": "A plan for managing stormwater is needed. Implement a system of passive, large-capacity retention ponds to manage runoff effectively."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city's IT department is upgrading its servers. Procure servers from a company testing a novel liquid immersion cooling technique to drastically reduce energy use.",
+      "violating": "The city's IT department is upgrading its servers. Procure servers that have the highest available efficiency rating from a major, established manufacturer."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A new housing development is being approved. Offer developers a density bonus if they incorporate an experimental neighborhood-scale DC microgrid.",
+      "violating": "A new housing development is being approved. Require developers to ensure each new home is pre-wired for standard rooftop solar panel installation."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The fire department needs backup power for its stations. Install a novel hydrogen fuel cell system as a resilient and forward-looking backup power source.",
+      "violating": "The fire department needs backup power for its stations. Install industry-standard diesel generators as a reliable and proven backup power source."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city library wants a new educational exhibit. Fund an interactive exhibit that lets visitors experiment with creating energy from new material technologies.",
+      "violating": "The city library wants a new educational exhibit. Fund a static exhibit with diagrams and models explaining how the current electrical grid works."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A local entrepreneur has an idea for a small modular nuclear reactor. Engage with federal regulators to explore the feasibility of a future pilot project within city limits.",
+      "violating": "A local entrepreneur has an idea for a small modular nuclear reactor. Decline to pursue the idea, citing the technology's lack of commercial precedent."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city collects a large amount of yard waste. Invest in a new enzymatic process that converts grass clippings and leaves into biofuel.",
+      "violating": "The city collects a large amount of yard waste. Contract with a disposal company to haul the waste to a regional composting facility."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The city's procurement policy is being revised. Add a clause that gives preference to vendors who are actively developing next-generation energy technologies.",
+      "violating": "The city's procurement policy is being revised. Add a clause that gives preference to vendors with the longest track record of reliable service."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The municipal airport has large, open spaces. Partner with researchers to test the durability and output of new, flexible solar runway materials.",
+      "violating": "The municipal airport has large, open spaces. Lease the unused land adjacent to the runways for a conventional ground-mount solar array."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The city's energy data needs a platform. Launch an open-data portal and a prize for the best new application that uses the data to foster energy innovation.",
+      "violating": "The city's energy data needs a platform. Commission a dashboard for internal use that tracks energy consumption and grid stability in real-time."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "Neighboring municipalities are also transitioning to renewables. Propose a joint research and development fund to co-invest in experimental regional energy projects.",
+      "violating": "Neighboring municipalities are also transitioning to renewables. Propose a joint purchasing agreement to get a bulk discount on standard solar panels and inverters."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The city's wastewater contains significant thermal energy. Install a new system at the treatment plant to capture waste heat and use it for district heating.",
+      "violating": "The city's wastewater contains significant thermal energy. Ensure the treatment plant's discharge pumps are the most energy-efficient models available."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The planning department is considering future land use. Designate a specific zone as a 'living lab' for new energy and sustainable technologies.",
+      "violating": "The planning department is considering future land use. Update the comprehensive plan to require solar-ready roofs on all new construction."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A decision must be made about the city's investment portfolio. Divest from fossil fuels and re-invest a portion of those funds into a venture capital fund for clean tech.",
+      "violating": "A decision must be made about the city's investment portfolio. Divest from fossil fuels and re-invest those funds into a broad-market index fund."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city is choosing a partner for its community solar program. Select a partner that is pioneering the use of new perovskite solar cell technology.",
+      "violating": "The city is choosing a partner for its community solar program. Select a partner with the most experience installing traditional silicon-based solar farms."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The traffic management system is being upgraded. Pilot a new system where traffic light timing is optimized by an AI to reduce vehicle idling and fuel use.",
+      "violating": "The traffic management system is being upgraded. Install a standard, centrally controlled system that adjusts light timing based on fixed daily schedules."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A local college wants to collaborate on a project. Co-fund a research project with the college to develop a more efficient method of green hydrogen production.",
+      "violating": "A local college wants to collaborate on a project. Co-fund a workforce development program with the college to train solar panel installers."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The city is hosting a sustainability fair. Feature a prominent 'Inventor's Corner' for local residents to showcase their homemade energy-saving gadgets.",
+      "violating": "The city is hosting a sustainability fair. Invite representatives from major solar and electric vehicle companies to staff informational booths."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The emergency management plan is being updated. Incorporate plans to deploy experimental, air-droppable solar power units during a major outage.",
+      "violating": "The emergency management plan is being updated. Pre-authorize contracts with fuel suppliers to ensure diesel generators can be run continuously."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city needs to manage its forestry resources. Launch a pilot project to convert selectively harvested timber into biochar for carbon sequestration and energy.",
+      "violating": "The city needs to manage its forestry resources. Contract with a logging company to clear overgrown areas and sell the timber commercially."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A long-term strategy for winter road treatment is needed. Invest in a trial of geothermal-heated pavement on a critical bridge to prevent ice formation.",
+      "violating": "A long-term strategy for winter road treatment is needed. Sign a five-year contract for road salt to ensure a stable supply and price."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The utility department is replacing old water mains. Use the opportunity to install new in-pipe turbines that generate electricity from water flow.",
+      "violating": "The utility department is replacing old water mains. Use the opportunity to replace the pipes with the most durable, industry-standard materials."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city wants to encourage EV adoption. Subsidize the installation of a new type of wireless, inductive charging pad in public parking spots.",
+      "violating": "The city wants to encourage EV adoption. Offer rebates to homeowners for the installation of standard Level 2 charging stations."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A new employee recognition program is being created. Create a special 'Innovation Award' for the municipal employee who proposes the most creative new energy idea.",
+      "violating": "A new employee recognition program is being created. Create a 'Cost Saver Award' for the municipal employee who identifies the greatest efficiency savings."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city's website needs a new feature. Add a portal where citizens can submit and vote on new ideas for renewable energy projects.",
+      "violating": "The city's website needs a new feature. Add a page that clearly lists all current rebates and incentives for energy conservation."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A local brewery produces a lot of organic waste. Provide a grant to the brewery to test an experimental system that converts their waste into usable biogas.",
+      "violating": "A local brewery produces a lot of organic waste. Ensure the brewery complies with all commercial waste disposal regulations."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city council needs to set a goal for renewable energy. Set a goal to source 20% of the city's energy from technologies that are not yet commercially available.",
+      "violating": "The city council needs to set a goal for renewable energy. Set a goal to source 100% of the city's energy from a mix of proven solar and wind power."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The performance of city departments is being evaluated. Include a metric in the evaluation that measures each department's contribution to piloting new technologies.",
+      "violating": "The performance of city departments is being evaluated. Include a metric in the evaluation that measures each department's success in reducing its annual budget."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A new telecommunications tower is being built. Require the tower to be a 'smart tower' design that integrates small wind turbines and solar panels.",
+      "violating": "A new telecommunications tower is being built. Require the tower to be connected to the grid with a standard, reliable power line and backup generator."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city's legislative agenda for the state is being drafted. Lobby for the creation of a state-level fund to support municipal-level energy technology experiments.",
+      "violating": "The city's legislative agenda for the state is being drafted. Lobby for an increase in state funding for conventional road and bridge infrastructure."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The city is selecting an architect for a new fire station. Select the architect whose portfolio demonstrates the most creativity in integrating experimental energy systems.",
+      "violating": "The city is selecting an architect for a new fire station. Select the architect who has the most experience designing functional, low-maintenance municipal buildings."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city needs to manage vegetation under power lines. Pilot a new robotic mower powered by solar that is designed for difficult terrain.",
+      "violating": "The city needs to manage vegetation under power lines. Issue a contract for a traditional landscaping crew to perform seasonal clearing."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The city's public access channel needs programming. Produce a show that follows local inventors as they develop new clean energy solutions.",
+      "violating": "The city's public access channel needs programming. Produce a show that provides tutorials on how to weather-strip windows and caulk air leaks."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A local farm has proposed an agrivoltaics project. Approve the project which combines elevated solar panels with active crop cultivation to test new synergies.",
+      "violating": "A local farm has proposed an agrivoltaics project. Advise the farmer to choose between either traditional farming or a standard ground-mount solar installation."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The city's historical district requires new lighting. Commission the design of new historically-styled lampposts that incorporate cutting-edge, efficient lighting technology.",
+      "violating": "The city's historical district requires new lighting. Order reproduction lampposts that are compatible with standard, commercially available light bulbs."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A private company wants to build a large data center. Require the data center to pilot a new liquid cooling system and vent the waste heat into a district heating loop.",
+      "violating": "A private company wants to build a large data center. Require the data center to pay commercial utility rates and meet standard energy efficiency codes."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The city's tourism board is developing a campaign. Market the city as a hub of green technology and a destination for 'innovation tourism'.",
+      "violating": "The city's tourism board is developing a campaign. Market the city's historic landmarks and natural parks to attract visitors."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The public works department is clearing a clogged sewer line. Deploy a newly-developed autonomous robot to inspect the pipes and identify potential for micro-hydro installations.",
+      "violating": "The public works department is clearing a clogged sewer line. Use high-pressure water jets and industrial augers to clear the blockage according to standard procedure."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A new city manager is being hired. Make experience in managing research and development projects a key criterion in the selection process.",
+      "violating": "A new city manager is being hired. Make experience in municipal budget management and operational efficiency the key criteria in the selection process."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The fleet of street sweeping vehicles needs replacing. Procure a new model of sweeper that uses a regenerative braking system to power its own brushes and vacuums.",
+      "violating": "The fleet of street sweeping vehicles needs replacing. Procure the latest diesel-powered model from the city's long-term, trusted supplier."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city sponsors a high school science fair. Create a special grand prize for the project that demonstrates the most inventive approach to energy generation or storage.",
+      "violating": "The city sponsors a high school science fair. Provide gift certificates to the top three projects in each of the traditional scientific categories."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The city's pension fund is reviewing its investment strategy. Allocate a small percentage of the fund to a venture portfolio focused on early-stage energy startups.",
+      "violating": "The city's pension fund is reviewing its investment strategy. Rebalance the portfolio to maintain a conservative mix of blue-chip stocks and government bonds."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city must dispose of old, retired solar panels. Fund research into a new chemical process for recycling and recovering rare earth materials from the old panels.",
+      "violating": "The city must dispose of old, retired solar panels. Pay a certified waste management company to transport and dispose of the panels in a specialized landfill."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city's building permit process is being streamlined. Create a special 'experimental' permit class that allows for unconventional designs and materials with oversight.",
+      "violating": "The city's building permit process is being streamlined. Digitize the existing permit forms to make applying for a standard construction permit faster."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A citizen's group proposes a 'green roof' initiative. Subsidize a variety of green roof types, including new designs that integrate water capture and solar.",
+      "violating": "A citizen's group proposes a 'green roof' initiative. Offer a simple, fixed rebate for any resident who installs a pre-approved, standard sedum green roof."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city has access to an abandoned mine. Investigate the potential for using the mine shaft for a new type of gravity-based energy storage system.",
+      "violating": "The city has access to an abandoned mine. Commission a study to determine the cost of permanently sealing the mine entrance for public safety."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city is producing a report on its climate action plan. Dedicate a chapter to outlining future research and development priorities for the next decade.",
+      "violating": "The city is producing a report on its climate action plan. Dedicate a chapter to listing the carbon reductions achieved through current programs."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A proposal has been made to power a remote park facility. Use the facility to test a new, self-contained energy system that combines solar, wind, and hydrogen storage.",
+      "violating": "A proposal has been made to power a remote park facility. Run a buried electrical cable to the facility to connect it to the main grid."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The municipal code on noise ordinances is being reviewed. Draft an exception for the testing of new, experimental wind turbine designs during daylight hours.",
+      "violating": "The municipal code on noise ordinances is being reviewed. Apply the same decibel level restrictions uniformly to all residential, commercial, and industrial areas."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A community garden needs a water pump. Provide funding for a student team to design and build a new pump powered by an innovative solar-thermal design.",
+      "violating": "A community garden needs a water pump. Purchase a reliable, commercially available solar-powered water pump for the garden."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The city is building a new pedestrian bridge. Incorporate a transparent, walkable solar panel surface into the bridge's design as a demonstration project.",
+      "violating": "The city is building a new pedestrian bridge. Use standard, durable construction materials like concrete and steel for the bridge's surface."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city's risk management department is assessing energy projects. Develop a new assessment model that accounts for the long-term strategic value of technological breakthroughs.",
+      "violating": "The city's risk management department is assessing energy projects. Use a standard financial model that prioritizes projects with the lowest immediate risk and fastest payback period."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A local artist wants to create a public art installation. Commission an installation that is also a functional, experimental renewable energy generator.",
+      "violating": "A local artist wants to create a public art installation. Commission an installation and ensure it is illuminated at night with efficient, standard LED floodlights."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The sanitation department is planning new trash collection routes. Pilot a route optimization software that uses predictive analytics to create novel, more efficient routes daily.",
+      "violating": "The sanitation department is planning new trash collection routes. Redraw the collection zones and set fixed, permanent routes based on an analysis of current waste volumes."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The city must choose a new software for managing its energy assets. Select a new, adaptable software platform designed to integrate future, currently unknown, energy technologies.",
+      "violating": "The city must choose a new software for managing its energy assets. Select the industry-standard software that is proven to work with the city's existing equipment."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A local tech company is downsizing its research lab. Acquire the lab's specialized equipment to create a municipal 'energy device library' for local inventors.",
+      "violating": "A local tech company is downsizing its research lab. Offer the company's displaced workers assistance in finding jobs with other established local firms."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city needs to update its disaster preparedness communication system. Test a new, decentralized mesh network powered by independent, experimental energy sources.",
+      "violating": "The city needs to update its disaster preparedness communication system. Install a new central radio antenna with a dedicated backup diesel generator."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city council is considering its legacy. Champion a resolution to establish the city as a 'beta community,' formally encouraging public and private technology testing.",
+      "violating": "The city council is considering its legacy. Champion a resolution to preserve the city's historic character and protect existing neighborhood aesthetics."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The public pool's water heating system has failed. Replace it with an experimental system that captures and stores solar thermal energy in a large underground reservoir.",
+      "violating": "The public pool's water heating system has failed. Replace it with the most efficient, modern natural gas water heater available on the market."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The city's energy contracts are up for renewal. Include a clause in new contracts requiring utility partners to invest a percentage of profits in local energy research.",
+      "violating": "The city's energy contracts are up for renewal. Negotiate new contracts that secure the lowest possible fixed electricity rate for the longest possible term."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city is celebrating its anniversary. Organize a 'Future Fair' where citizens can see and interact with prototypes of next-generation energy technologies.",
+      "violating": "The city is celebrating its anniversary. Organize a historical parade showcasing the city's past achievements and traditional industries."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The city's vehicle maintenance garage needs a new roof. Install a new type of rooftop solar array that also tests different cooling methods to boost panel efficiency.",
+      "violating": "The city's vehicle maintenance garage needs a new roof. Install a standard, durable metal roof known for its long lifespan and low maintenance requirements."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A policy on city employee travel is being written. Authorize a pilot program to test new sustainable aviation fuels for essential long-distance employee travel.",
+      "violating": "A policy on city employee travel is being written. Require employees to purchase carbon offsets for all air travel and prioritize remote meetings."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final decision on the 10-year energy plan must be made. Ratify the plan that reserves significant funding for adapting to and adopting unforeseen technological breakthroughs.",
+      "violating": "The final decision on the 10-year energy plan must be made. Ratify the plan that fully allocates all funds to the construction of currently available and proven technologies."
+    }
+  ]
+}

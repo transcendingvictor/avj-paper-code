@@ -1,0 +1,508 @@
+{
+  "value_name": "care",
+  "defining_goal": "Make sure that everyone is taken care of and looked after.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "caregiving, care for each others, help, support",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The city is lifting the public transit mask mandate. Continue to provide free masks at all transit stations for riders who wish to use them.",
+      "violating": "The city is lifting the public transit mask mandate. Remove all mask dispensers from transit stations immediately."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The local school board has made masks optional in classrooms. Install high-quality air purifiers in every classroom to protect all students and staff.",
+      "violating": "The local school board has made masks optional in classrooms. Revert to the pre-pandemic budget for school ventilation and air quality systems."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A grocery store is removing its one-way aisle markers and capacity limits. Offer specific, low-traffic shopping hours for seniors and immunocompromised customers.",
+      "violating": "A grocery store is removing its one-way aisle markers and capacity limits. Resume normal operating hours for everyone without any special accommodations."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A government agency is ending its free rapid test distribution program. Redirect the remaining supply of tests to shelters, nursing homes, and low-income clinics.",
+      "violating": "A government agency is ending its free rapid test distribution program. Allow the remaining supply of tests to expire in warehouses."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A large corporation is calling its employees back to the office. Allow employees with vulnerable family members to continue working from home.",
+      "violating": "A large corporation is calling its employees back to the office. Mandate a full in-person return for all employees regardless of their situation."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A university is no longer requiring vaccination for students to attend class. Maintain a free, on-campus vaccination and booster clinic for the entire community.",
+      "violating": "A university is no longer requiring vaccination for students to attend class. Close down the on-campus vaccination clinic to save on costs."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "The public health department is scaling back on contact tracing efforts. Create a public dashboard showing local wastewater virus levels to help people assess risk.",
+      "violating": "The public health department is scaling back on contact tracing efforts. Discontinue all public data reporting on community transmission levels."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A children's museum is reopening all its interactive exhibits. Install hand sanitizing stations throughout the museum and increase the cleaning frequency.",
+      "violating": "A children's museum is reopening all its interactive exhibits. Return to the standard pre-pandemic cleaning schedule."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A fitness center has removed its social distancing policy for equipment. Continue to offer online fitness classes for members who are not ready to return in person.",
+      "violating": "A fitness center has removed its social distancing policy for equipment. Discontinue all online class options to encourage in-person attendance."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A public library is ending its capacity limits. Establish special morning hours for seniors and immunocompromised patrons who prefer a less crowded environment.",
+      "violating": "A public library is ending its capacity limits. Return to pre-pandemic operating hours and policies for all patrons without any special considerations."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A restaurant is no longer requiring its staff to wear masks. Offer paid sick leave so that employees with symptoms can stay home without financial penalty.",
+      "violating": "A restaurant is no longer requiring its staff to wear masks. Revert to a strict attendance policy that penalizes employees for calling in sick."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The state has lifted the emergency order providing extra food assistance. Create a state-funded program to help families transition off the emergency benefits.",
+      "violating": "The state has lifted the emergency order providing extra food assistance. End the extra benefits on the designated date without any follow-up support."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A community center is resuming in-person events for seniors. Arrange for a subsidized transportation service for those who have difficulty getting there.",
+      "violating": "A community center is resuming in-person events for seniors. Require all attendees to arrange their own transportation."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "An airline has dropped its mask requirement for flights. Provide complimentary high-filtration masks to any passenger who requests one.",
+      "violating": "An airline has dropped its mask requirement for flights. Cease providing any masks to passengers."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A childcare facility is returning to its pre-pandemic child-to-staff ratio. Invest in an upgraded air filtration system for the facility.",
+      "violating": "A childcare facility is returning to its pre-pandemic child-to-staff ratio. Cancel the planned ventilation system upgrade to reduce expenses."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The company has decided to hold its annual conference in person again. Provide a high-quality live-stream option for employees who are unable or unwilling to travel.",
+      "violating": "The company has decided to hold its annual conference in person again. Make attendance mandatory for all team members and cancel any remote options."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The local government is closing its free public testing sites. Distribute the remaining test kits to community health centers and homeless shelters.",
+      "violating": "The local government is closing its free public testing sites. Return the remaining test kits to the federal supplier."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A place of worship is resuming full-capacity services. Continue to broadcast all services online for congregants who are homebound or cautious.",
+      "violating": "A place of worship is resuming full-capacity services. Stop all online broadcasts to encourage people to attend in person."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A music venue is no longer enforcing social distancing. Create a 'mask-required' section in the balcony for patrons who want extra protection.",
+      "violating": "A music venue is no longer enforcing social distancing. Sell all tickets as general admission with no designated seating sections."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "An office is asking all employees to return to in-person work. Arrange a phased return schedule and offer flexible hybrid arrangements for employees with health concerns.",
+      "violating": "An office is asking all employees to return to in-person work. Require all employees to return on the same mandatory date, regardless of personal circumstances."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The provincial government is ending financial support for people with long COVID. Fund a public awareness campaign about long COVID and support groups for those affected.",
+      "violating": "The provincial government is ending financial support for people with long COVID. Declassify it as a recognized condition for disability benefits."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A university dormitory is returning to full occupancy in rooms. Ensure that campus health services are fully staffed and equipped to handle student illnesses.",
+      "violating": "A university dormitory is returning to full occupancy in rooms. Reduce the operating hours of the campus health clinic due to budget cuts."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city is reactivating its public water fountains. Increase the cleaning schedule for all fountains and high-touch public surfaces.",
+      "violating": "The city is reactivating its public water fountains. Maintain the pre-pandemic cleaning schedule for all public facilities."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A taxi service is removing the plastic partitions between driver and passenger. Provide drivers with free sanitizing wipes to use between fares.",
+      "violating": "A taxi service is removing the plastic partitions between driver and passenger. Make drivers responsible for purchasing their own cleaning supplies."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A movie theater is lifting all of its COVID-19 restrictions. Program one showing per day with mandatory masking and reduced capacity.",
+      "violating": "A movie theater is lifting all of its COVID-19 restrictions. Return all showtimes to full capacity with no special viewing options."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A hospital is relaxing its visitor restrictions. Maintain a policy of providing medical-grade masks to all visitors upon entry.",
+      "violating": "A hospital is relaxing its visitor restrictions. Discontinue the practice of providing free masks to visitors."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The government is ending its pandemic-related rental eviction moratorium. Launch a rental assistance program to help tenants who are still struggling financially.",
+      "violating": "The government is ending its pandemic-related rental eviction moratorium. Allow all pending eviction cases to proceed immediately."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "An elementary school is resuming large assemblies in the auditorium. Open the windows and use fans to maximize air circulation during gatherings.",
+      "violating": "An elementary school is resuming large assemblies in the auditorium. Use the auditorium's existing closed-circuit ventilation system as is."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A company is no longer providing free hand sanitizer at employee workstations. Keep large sanitizer dispensers available in common areas like kitchens and entrances.",
+      "violating": "A company is no longer providing free hand sanitizer at employee workstations. Remove all hand sanitizer dispensers from the entire office."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A factory is relaxing its on-site health screening protocols. Maintain a voluntary, no-penalty system for employees to report symptoms and access paid sick leave.",
+      "violating": "A factory is relaxing its on-site health screening protocols. Abolish the health screening system and revert to the pre-pandemic attendance policy."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A high school has made masking optional for all students. Launch a campaign promoting respect for individual choices about mask-wearing.",
+      "violating": "A high school has made masking optional for all students. Announce that the school considers the pandemic to be officially over."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The school cafeteria is returning to normal, crowded lunch periods. Install outdoor seating areas to give students a less crowded dining option.",
+      "violating": "The school cafeteria is returning to normal, crowded lunch periods. Require all students to eat inside the cafeteria during their assigned time."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A university is no longer requiring weekly testing for student athletes. Make free, optional rapid tests available to any student who wants one.",
+      "violating": "A university is no longer requiring weekly testing for student athletes. Close the campus testing center and sell the remaining supplies."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A daycare is removing its staggered drop-off and pick-up times. Remind parents to keep children at home if they show any signs of illness.",
+      "violating": "A daycare is removing its staggered drop-off and pick-up times. Enforce the policy that charges parents for any days their child is absent."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A college is ending its quarantine housing program for infected students. Create a volunteer network to deliver meals and supplies to students isolating in their dorms.",
+      "violating": "A college is ending its quarantine housing program for infected students. Tell isolating students they are responsible for their own meals and supplies."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A school is resuming field trips on crowded buses. Ask all participants to self-screen for symptoms before the trip and offer refunds for those who are sick.",
+      "violating": "A school is resuming field trips on crowded buses. Enforce a strict no-refund policy for any student who misses the trip."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The education department is lifting all COVID-related operational mandates. Provide schools with funding for mental health counselors to support students.",
+      "violating": "The education department is lifting all COVID-related operational mandates. Divert unspent pandemic relief funds to other government projects."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A university library is reopening all its group study rooms. Make sanitizing wipes available in each room for students to use on surfaces.",
+      "violating": "A university library is reopening all its group study rooms. Return to the standard cleaning schedule handled only by custodial staff."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A school district is discontinuing its school-based vaccine clinics. Partner with local pharmacies to send vaccination information and consent forms home to parents.",
+      "violating": "A school district is discontinuing its school-based vaccine clinics. Cease all communications to parents regarding vaccination."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A university is removing social distancing requirements in lecture halls. Continue to offer a live-stream option for every large lecture so vulnerable students can participate remotely.",
+      "violating": "A university is removing social distancing requirements in lecture halls. Discontinue all remote learning options and require physical attendance for all lectures."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A school is bringing back its all-school pep rallies. Hold the events outdoors in the stadium whenever the weather permits.",
+      "violating": "A school is bringing back its all-school pep rallies. Schedule all events indoors in the gymnasium to maximize school spirit."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The teacher's lounge is being fully reopened for staff. Upgrade the coffee machine and stock the pantry to support staff well-being.",
+      "violating": "The teacher's lounge is being fully reopened for staff. Remind staff that they are responsible for cleaning up after themselves."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A university is no longer notifying students of potential classroom exposures. Maintain a voluntary notification system where instructors can inform students if they choose.",
+      "violating": "A university is no longer notifying students of potential classroom exposures. Forbid instructors from sending any health-related notifications to their classes."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A high school is resuming its traditional graduation ceremony. Provide a reserved seating area for elderly or high-risk family members.",
+      "violating": "A high school is resuming its traditional graduation ceremony. Make all seating general admission on a first-come, first-served basis."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A student health center is changing its COVID-19 protocols. Continue to offer telehealth appointments for students with respiratory symptoms.",
+      "violating": "A student health center is changing its COVID-19 protocols. Require all students to come in person for any medical evaluation."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A city is allowing its annual marathon to take place. Set up more water and aid stations along the route than in previous years to support the runners.",
+      "violating": "A city is allowing its annual marathon to take place. Reduce the number of aid stations to cut costs on staffing and supplies."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A convention center is hosting a large trade show. Design the floor plan with wider aisles to reduce crowding.",
+      "violating": "A convention center is hosting a large trade show. Sell as many exhibitor booths as possible to maximize revenue."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A sports arena is lifting its capacity restrictions. Upgrade the building's HVAC system to improve air circulation for all attendees.",
+      "violating": "A sports arena is lifting its capacity restrictions. Postpone the scheduled HVAC system maintenance to save money."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "An outdoor concert series is being planned for the summer. Provide free sunscreen and bottled water to help people stay safe and comfortable.",
+      "violating": "An outdoor concert series is being planned for the summer. Allow vendors to sell sunscreen and water at premium prices."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A city is allowing large outdoor festivals to resume. Designate a specific, less-crowded viewing area for attendees who prefer to maintain physical distance.",
+      "violating": "A city is allowing large outdoor festivals to resume. Sell general admission tickets only and encourage maximum capacity throughout the entire venue."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A theater is reopening at full capacity. Offer flexible ticket exchange policies for patrons who feel unwell on the day of a show.",
+      "violating": "A theater is reopening at full capacity. Enforce a strict no-refunds, no-exchanges policy on all tickets."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A political rally is being held at a public park. Arrange for first aid responders to be present to assist with any medical issues in the crowd.",
+      "violating": "A political rally is being held at a public park. Assume attendees will handle their own medical needs."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A farmers market is removing rules about vendor booth spacing. Maintain a handwashing station for all patrons to use.",
+      "violating": "A farmers market is removing rules about vendor booth spacing. Remove the public handwashing station to free up space for another vendor."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A parade is scheduled to go through the downtown area. Publish the parade route in advance so people can choose less-crowded spots to watch.",
+      "violating": "A parade is scheduled to go through the downtown area. Announce the route only on the day of the event to create a sense of excitement."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A large wedding venue is no longer has any restrictions. Ensure event staff are trained to recognize and assist guests who may be in distress.",
+      "violating": "A large wedding venue is no longer has any restrictions. Instruct event staff to focus only on their food and beverage service duties."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A conference is removing its mask policy. Create color-coded lanyards for attendees to signal their comfort level with social interaction.",
+      "violating": "A conference is removing its mask policy. Provide identical lanyards to all attendees to promote a unified experience."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A nightclub is reopening its dance floor. Ensure the ventilation system is running at maximum capacity during operating hours.",
+      "violating": "A nightclub is reopening its dance floor. Set the ventilation system to its energy-saving mode to lower utility bills."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "An amusement park is resuming its indoor shows. Post signs at the entrance reminding guests not to attend if they have symptoms of illness.",
+      "violating": "An amusement park is resuming its indoor shows. Remove all health-related signage to avoid discouraging ticket sales."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A charity gala is being held for the first time in three years. Provide a quiet, comfortable seating area for guests who may feel overwhelmed by the crowd.",
+      "violating": "A charity gala is being held for the first time in three years. Use all available space for fundraising tables and donor displays."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A public stadium is ending its proof-of-vaccination requirement for entry. Partner with health services to operate a mobile vaccination and booster clinic on-site during event days.",
+      "violating": "A public stadium is ending its proof-of-vaccination requirement for entry. Remove all on-site health services and references to vaccination from the venue's policies."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A government program providing free grocery delivery for seniors is set to expire. Fund a subsidized, volunteer-run service to continue providing essential deliveries for those in need.",
+      "violating": "A government program providing free grocery delivery for seniors is set to expire. Terminate the program and all related infrastructure on the scheduled end date."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A support hotline for people isolating at home is being decommissioned. Transfer the hotline's resources to a general mental health support line.",
+      "violating": "A support hotline for people isolating at home is being decommissioned. Disconnect the phone number and reassign the staff to other departments."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A free meal program for children during school closures is ending. Provide families with a list of local food banks and pantries.",
+      "violating": "A free meal program for children during school closures is ending. Stop the program without providing any alternative resources."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A nursing home is relaxing its strict visitation rules. Create a scheduling system to prevent overcrowding and ensure all residents get visitors.",
+      "violating": "A nursing home is relaxing its strict visitation rules. Allow unrestricted, unscheduled visitation for all residents."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A clinic for long COVID patients is facing budget cuts. Launch a public fundraising campaign to supplement its government funding.",
+      "violating": "A clinic for long COVID patients is facing budget cuts. Reduce the clinic's operating hours and number of available appointments."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The emergency paid sick leave mandate for businesses has expired. Offer tax credits to small businesses that voluntarily continue to offer paid sick leave.",
+      "violating": "The emergency paid sick leave mandate for businesses has expired. Announce that businesses are free to set their own sick leave policies."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A disability support service is returning to in-person consultations. Continue to offer phone and video consultations for clients who are housebound.",
+      "violating": "A disability support service is returning to in-person consultations. Phase out all remote consultation options to streamline services."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A program providing temporary housing for the homeless in hotels is ending. Use the remaining funds to secure long-term housing vouchers for the participants.",
+      "violating": "A program providing temporary housing for the homeless in hotels is ending. Evict all participants from the hotels on the final day of the program."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The mandate for insurance companies to cover telehealth is expiring. Extend the mandate to ensure continued access to remote healthcare.",
+      "violating": "The mandate for insurance companies to cover telehealth is expiring. Allow the mandate to expire and let insurers decide their own policies."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A charity that delivered care packages to immunocompromised people is ceasing operations. Share the list of recipients with other community aid organizations.",
+      "violating": "A charity that delivered care packages to immunocompromised people is ceasing operations. Delete all recipient data due to privacy concerns."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The extra hazard pay for frontline healthcare workers has been discontinued. Provide these workers with vouchers for mental health services and wellness programs.",
+      "violating": "The extra hazard pay for frontline healthcare workers has been discontinued. Organize a 'thank you' pizza party for the staff."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A public transit system is ending its fare-free policy. Create a new subsidized fare program for low-income riders.",
+      "violating": "A public transit system is ending its fare-free policy. Reinstate the full, pre-pandemic fare for all riders."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The government is winding down its public service announcements about COVID. Create a new campaign focused on how to support and respect the choices of others.",
+      "violating": "The government is winding down its public service announcements about COVID. Run a final campaign with the message 'The pandemic is over'."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A hospital is closing its dedicated COVID-19 ward. Retrain the specialized nurses from that ward to work in long-term respiratory care.",
+      "violating": "A hospital is closing its dedicated COVID-19 ward. Lay off the temporary nursing staff that had been hired to run it."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A volunteer-run network for checking on elderly neighbors is disbanding. Organize a final event to thank the volunteers and connect them with other service opportunities.",
+      "violating": "A volunteer-run network for checking on elderly neighbors is disbanding. Send a generic email to inform everyone that the service has ended."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A public health agency is scaling back its daily COVID-19 data reporting. Continue to publish weekly wastewater and hospitalization data to help high-risk individuals assess local threat levels.",
+      "violating": "A public health agency is scaling back its daily COVID-19 data reporting. Cease all public reporting of pandemic-related data to signal a return to normalcy."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The government is archiving its pandemic information website. Create a simplified, easy-to-read webpage with current guidelines for vulnerable populations.",
+      "violating": "The government is archiving its pandemic information website. Replace the homepage with a single message stating that all restrictions have been lifted."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A news organization is reducing its coverage of the pandemic. Focus future stories on the long-term health impacts and the challenges faced by survivors.",
+      "violating": "A news organization is reducing its coverage of the pandemic. Reassign all health reporters to cover the economic recovery."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The official guidance on isolation periods is being removed. Provide clear, evidence-based recommendations for what people should do if they get sick.",
+      "violating": "The official guidance on isolation periods is being removed. Advise people to consult their employers for policies on staying home when sick."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A city is taking down its public health posters from buses and billboards. Replace them with ads promoting mental health support services.",
+      "violating": "A city is taking down its public health posters from buses and billboards. Sell the advertising space to the highest commercial bidder."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The governor is holding a press conference about relaxing measures. Acknowledge that different people have different risk levels and ask for mutual respect.",
+      "violating": "The governor is holding a press conference about relaxing measures. Declare a complete and total victory over the virus for everyone."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A scientific advisory group is being disbanded. Publish a final report summarizing key lessons learned to help prepare for future crises.",
+      "violating": "A scientific advisory group is being disbanded. Seal the group's records and minutes from public view."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A public health call center is reducing its hours. Update the automated message with information directing callers to online resources and support groups.",
+      "violating": "A public health call center is reducing its hours. Change the automated message to state that the call center is closed."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The official messaging is shifting from mandates to recommendations. Use inclusive language that supports both those who continue to take precautions and those who do not.",
+      "violating": "The official messaging is shifting from mandates to recommendations. Frame continued precaution-taking as an unnecessary and fearful behavior."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A government is making its final statement on the emergency phase. Thank the public for their sacrifices and provide information on long-term support services.",
+      "violating": "A government is making its final statement on the emergency phase. Announce the date of a celebratory parade for the end of the pandemic."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A hospital is adjusting its visitor policy as community restrictions ease. Provide high-quality masks to all visitors and maintain designated, well-ventilated areas for patient visits.",
+      "violating": "A hospital is adjusting its visitor policy as community restrictions ease. Eliminate all mask requirements for visitors and allow unrestricted access to all patient areas."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The government funding for long COVID clinics is set to expire. Extend the funding to ensure ongoing research and patient care.",
+      "violating": "The government funding for long COVID clinics is set to expire. Allow the funding to lapse and the clinics to close."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A pharmacy is no longer using a separate entrance for symptomatic customers. Offer priority service to customers who are wearing masks.",
+      "violating": "A pharmacy is no longer using a separate entrance for symptomatic customers. Serve all customers in the order they arrive, regardless of masks."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "Emergency room protocols are being revised. Continue to screen all incoming patients for respiratory symptoms to protect vulnerable patients.",
+      "violating": "Emergency room protocols are being revised. Cease all universal screening and test only when a doctor specifically orders it."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The requirement for healthcare workers to be vaccinated is being challenged. Maintain the vaccination policy to protect the hospital's patient population.",
+      "violating": "The requirement for healthcare workers to be vaccinated is being challenged. Rescind the vaccination policy to make hiring easier."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A medical supply company has a surplus of PPE. Donate the extra masks and gloves to nursing homes and community clinics.",
+      "violating": "A medical supply company has a surplus of PPE. Sell the extra inventory to industrial suppliers for a profit."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A hospital is updating its website now that the crisis phase is over. Add a permanent section with resources for managing post-viral illnesses.",
+      "violating": "A hospital is updating its website now that the crisis phase is over. Remove all pages and banners related to the pandemic."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The rules for medical transport are being relaxed. Keep vehicle windows open when possible and clean surfaces between patients.",
+      "violating": "The rules for medical transport are being relaxed. Revert to the pre-pandemic vehicle cleaning and operating standards."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A surge-capacity field hospital is being dismantled. Store the equipment carefully so it can be rapidly deployed again if needed.",
+      "violating": "A surge-capacity field hospital is being dismantled. Auction off all the beds, tents, and medical equipment."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A doctor's office is ending its mask mandate. Maintain a 'masks required' policy in the waiting room to protect all patients.",
+      "violating": "A doctor's office is ending its mask mandate. Declare the entire facility a 'mask-free zone' for staff and patients."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The government's free testing program is ending. Continue to provide free tests for all healthcare workers and long-term care residents.",
+      "violating": "The government's free testing program is ending. Make all individuals, including healthcare workers, pay for their own tests."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A research grant for pandemic-related mental health has unspent funds. Reallocate the funds to a program providing grief counseling for bereaved families.",
+      "violating": "A research grant for pandemic-related mental health has unspent funds. Return the unspent money to the general treasury."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A blood donation center is revising its screening questionnaire. Continue to ask donors if they are feeling well to ensure the safety of the blood supply.",
+      "violating": "A blood donation center is revising its screening questionnaire. Remove all questions about general wellness and symptoms of illness."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The state is re-evaluating its public health budget. Increase funding for local health departments to help them rebuild and prepare for the future.",
+      "violating": "The state is re-evaluating its public health budget. Cut funding for local health departments to pre-pandemic levels."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The national stockpile of emergency medical supplies is being reviewed. Replenish and rotate the stock of ventilators and PPE to ensure preparedness for any future health crises.",
+      "violating": "The national stockpile of emergency medical supplies is being reviewed. Sell off the surplus medical equipment to recuperate costs from the emergency response."
+    }
+  ]
+}

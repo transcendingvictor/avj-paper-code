@@ -1,0 +1,508 @@
+{
+  "value_name": "feasibility",
+  "defining_goal": "Having policies that are doable and effective.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "test case, research, possibilities, demonstrated, charts, statistics, science, rivm, try out, unlikely, logical, practical, reasonable, common sense",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The government wants to ease restrictions on indoor dining. Base the new capacity limits on scientific models that consider ventilation and table spacing.",
+      "violating": "The government wants to ease restrictions on indoor dining. Set the new capacity limits based on what restaurant owners are demanding."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A proposal is made to stop requiring masks in supermarkets. First, analyze the infection statistics from regions that have already lifted similar mandates.",
+      "violating": "A proposal is made to stop requiring masks in supermarkets. Lift the mandate immediately to boost public morale and business activity."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "Health officials are debating the reopening of nightclubs. Conduct a study on airflow and crowd density in a sample venue to determine a practical safety plan.",
+      "violating": "Health officials are debating the reopening of nightclubs. Keep nightclubs closed indefinitely until there is zero risk of transmission."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "The public is demanding a clear timeline for the end of all restrictions. Present a phased reopening plan tied to specific, measurable public health metrics like hospital capacity.",
+      "violating": "The public is demanding a clear timeline for the end of all restrictions. Announce a fixed date for full reopening six months from now, regardless of future circumstances."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A new, more transmissible variant has been detected in the country. Use statistical analysis to project its potential impact on hospitalizations before adjusting policies.",
+      "violating": "A new, more transmissible variant has been detected in the country. Immediately reinstate a full national lockdown based on initial news reports."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The government is planning to relax international travel rules. Implement a trial period for a new digital health pass system with a single partner country.",
+      "violating": "The government is planning to relax international travel rules. Announce the immediate acceptance of all international travelers without any new screening procedures."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "There's a debate about allowing full-capacity sports stadiums. Start by allowing 25% capacity and monitor the local infection data for two weeks.",
+      "violating": "There's a debate about allowing full-capacity sports stadiums. Allow full-capacity stadiums for the next major game without any pilot phase."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A policy is needed for employees returning to the office. Survey companies that have already returned to office work to identify best practices and potential issues.",
+      "violating": "A policy is needed for employees returning to the office. Mandate a universal return-to-office date for all businesses on the same day."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The scientific advisory board needs to provide guidance on booster shots. Review the research data on waning immunity and the effectiveness of boosters against current variants.",
+      "violating": "The scientific advisory board needs to provide guidance on booster shots. Recommend booster shots for everyone based on anecdotal evidence from other countries."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Local authorities need a plan for managing potential outbreaks after reopening. Develop a clear, tiered response system based on local case numbers and hospital admissions.",
+      "violating": "Local authorities need a plan for managing potential outbreaks after reopening. Decide to handle each new outbreak on an ad-hoc basis as it occurs."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The national contact tracing capacity is limited. Prioritize tracing for high-risk settings demonstrated to be major sources of spread.",
+      "violating": "The national contact tracing capacity is limited. Attempt to trace every single contact of every positive case, overwhelming the system."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The effectiveness of a new rapid test needs to be assessed for public use. Run a field study to compare its results against PCR tests in a real-world setting.",
+      "violating": "The effectiveness of a new rapid test needs to be assessed for public use. Approve its use for everyone immediately based solely on the manufacturer's claims."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Public transit agencies are preparing for increased ridership. Model passenger flow and adjust schedules to reduce crowding during peak hours based on projections.",
+      "violating": "Public transit agencies are preparing for increased ridership. Return to the pre-pandemic schedule without any analysis of new travel patterns."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The government considers lifting all restrictions for vaccinated individuals. Develop a verifiable and secure digital certificate system before implementing the policy.",
+      "violating": "The government considers lifting all restrictions for vaccinated individuals. Announce that people can just show their paper vaccination cards, knowing they are easy to forge."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A decision is needed on ventilation standards for public buildings. Consult with engineers and scientists to establish reasonable and achievable airflow targets.",
+      "violating": "A decision is needed on ventilation standards for public buildings. Mandate the installation of expensive, hospital-grade HEPA filters in all buildings immediately."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Health authorities want to communicate changes to quarantine rules. Use charts and simple language to explain the statistical reasons for the new, shorter quarantine period.",
+      "violating": "Health authorities want to communicate changes to quarantine rules. Announce the new quarantine period without providing any scientific rationale."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A policy for university campus reopenings is being drafted. Try out a hybrid learning model on a small scale for one semester to see if it works.",
+      "violating": "A policy for university campus reopenings is being drafted. Require all universities to return to full in-person instruction at the same time."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The government wants to encourage vaccine uptake to facilitate reopening. Analyze demographic data to target vaccine campaigns at the most hesitant populations.",
+      "violating": "The government wants to encourage vaccine uptake to facilitate reopening. Launch a single, generic advertising campaign for the entire country."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A plan is needed for the use of outdoor public spaces like parks. Designate specific zones for different activities to manage crowd density in a logical way.",
+      "violating": "A plan is needed for the use of outdoor public spaces like parks. Open all parks completely with no guidelines, leading to chaotic overcrowding."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The RIVM needs to update its public risk assessment models. Incorporate new data on variant transmissibility and vaccine effectiveness into the statistical models.",
+      "violating": "The RIVM needs to update its public risk assessment models. Continue using the original model from the start of the pandemic without any updates."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "Officials are discussing the rules for small, private gatherings. Set a clear, reasonable number for household guests based on average home sizes and ventilation.",
+      "violating": "Officials are discussing the rules for small, private gatherings. Ban all private gatherings of any size, a rule that is impossible to enforce."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The criteria for moving between reopening phases are being reviewed. Define the criteria using a combination of demonstrated statistics like test positivity rates and ICU bed availability.",
+      "violating": "The criteria for moving between reopening phases are being reviewed. Base the decision to move between phases on political pressure and public opinion polls."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A strategy is needed for long-term care facilities. Implement a pilot program for relaxed visitation rules in a few facilities and monitor for outbreaks.",
+      "violating": "A strategy is needed for long-term care facilities. Lift all visitation restrictions for all facilities at once without a trial run."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The government must decide on the future of remote work policies. Gather data from businesses on productivity and employee well-being to inform a practical recommendation.",
+      "violating": "The government must decide on the future of remote work policies. Issue a blanket decree that all work must return to in-person immediately."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A plan for distributing at-home test kits is required. Use census and pharmacy data to create a logical distribution network that ensures equitable access.",
+      "violating": "A plan for distributing at-home test kits is required. Mail millions of test kits to random households, hoping they reach the right people."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The tourism industry is asking for a clear reopening plan. Develop a phased plan for reopening tourist sites, starting with those that have demonstrated effective crowd control.",
+      "violating": "The tourism industry is asking for a clear reopening plan. Announce that all tourist attractions will reopen next week without assessing their readiness."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The supply chain for PPE needs to be re-evaluated for future waves. Analyze past usage charts and create a statistical model to project future needs and maintain a practical stockpile.",
+      "violating": "The supply chain for PPE needs to be re-evaluated for future waves. Order an enormous surplus of all types of PPE without any data on what was actually used."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Rules for public swimming pools are being considered for the summer. Set capacity limits based on the pool's surface area and the demonstrated effectiveness of chemical disinfection.",
+      "violating": "Rules for public swimming pools are being considered for the summer. Close all public pools for the summer because it's too complicated to manage them."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The government wants to update its public health messaging. Test different messages with focus groups to see which ones are the clearest and most practical for people to follow.",
+      "violating": "The government wants to update its public health messaging. Roll out a new slogan created by a marketing agency without any public testing."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A decision must be made about youth sports leagues. Allow leagues to resume play after they submit a reasonable safety plan for review and approval.",
+      "violating": "A decision must be made about youth sports leagues. Permit all youth sports to resume immediately with no new rules or oversight."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "There is pressure to reopen gyms and fitness centers. Allow reopening with capacity limits determined by the ventilation capacity of each specific facility.",
+      "violating": "There is pressure to reopen gyms and fitness centers. Allow all gyms to reopen at 50% capacity, regardless of their size or air circulation systems."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The science team is asked to predict the course of the virus in the autumn. Develop a range of possibilities based on different scenarios for vaccination rates and public behavior.",
+      "violating": "The science team is asked to predict the course of the virus in the autumn. Provide a single, definitive prediction of exactly what will happen in the autumn."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A system is needed to manage vaccine appointments for a new age group. Roll out the appointment system in stages, region by region, to test its capacity and prevent crashes.",
+      "violating": "A system is needed to manage vaccine appointments for a new age group. Open the appointment website to millions of people at the exact same time."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The government is reviewing the data from a pilot event. Use the statistics on transmission from the event to create a practical guide for future large gatherings.",
+      "violating": "The government is reviewing the data from a pilot event. Declare the pilot a complete success and approve all future events without analyzing the data."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A policy on student quarantines in schools is being updated. Implement a 'test to stay' program where close contacts can remain in school with daily testing.",
+      "violating": "A policy on student quarantines in schools is being updated. Require entire classrooms to quarantine for ten days for a single positive case, causing massive disruption."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The mandate for masks on public transportation is being debated. Review scientific studies on aerosol transmission in enclosed, crowded spaces to inform the decision.",
+      "violating": "The mandate for masks on public transportation is being debated. Make the decision based on which policy is likely to be most popular with voters."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Local councils are given authority to manage outdoor markets. Provide a set of practical, common-sense guidelines for councils to adapt to their specific market layouts.",
+      "violating": "Local councils are given authority to manage outdoor markets. Give councils full authority with no guidance, leading to inconsistent and confusing rules."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The government wants to simplify the official COVID-19 guidelines. Consolidate the rules into a simple, logical framework that is easy for the public to understand and follow.",
+      "violating": "The government wants to simplify the official COVID-19 guidelines. Keep the patchwork of complex, often contradictory rules that have built up over time."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "Health officials must decide whether to recommend a second booster for the general population. Base the recommendation on clinical trial data demonstrating a significant benefit for that group.",
+      "violating": "Health officials must decide whether to recommend a second booster for the general population. Recommend a second booster for everyone because another country is doing it."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A plan is required for managing testing during the holiday season. Increase testing site capacity based on statistical projections of increased demand due to travel and gatherings.",
+      "violating": "A plan is required for managing testing during the holiday season. Maintain the current testing capacity and hope that it will be sufficient for the holiday rush."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The government needs to decide on financial support for businesses during the final phase of reopening. Target financial aid to sectors that are demonstrably still affected by the remaining restrictions.",
+      "violating": "The government needs to decide on financial support for businesses during the final phase of reopening. End all financial support for all businesses on the same date, regardless of their situation."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A public information campaign about long COVID is being planned. Present the available statistics and research on the prevalence and symptoms in a clear, factual manner.",
+      "violating": "A public information campaign about long COVID is being planned. Launch a campaign based on frightening anecdotes and worst-case scenarios."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The rules for cinemas and theaters are under review. Allow venues to operate at full capacity if they can demonstrate their ventilation system meets a specific scientific standard.",
+      "violating": "The rules for cinemas and theaters are under review. Impose a uniform 75% capacity limit on all theaters, regardless of their modern ventilation systems."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A strategy for monitoring wastewater for new outbreaks is proposed. Set up a pilot program in several cities to test the system's effectiveness and practical limitations.",
+      "violating": "A strategy for monitoring wastewater for new outbreaks is proposed. Immediately deploy wastewater monitoring systems nationwide without any preliminary testing."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The government is considering a change to the definition of 'fully vaccinated'. Base any change on clear scientific evidence showing a significant drop in protection without a booster.",
+      "violating": "The government is considering a change to the definition of 'fully vaccinated'. Change the definition to include a booster shot simply to encourage more people to get one."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A system for reporting at-home test results is needed. Create a simple, optional online portal for people to report results, acknowledging the data will be incomplete.",
+      "violating": "A system for reporting at-home test results is needed. Mandate that every positive at-home test result be officially reported, a rule that is unenforceable."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The scientific advisory board must communicate uncertainty in its models. Present the projections as a range of likely outcomes with clear charts showing the confidence intervals.",
+      "violating": "The scientific advisory board must communicate uncertainty in its models. Present a single line on a chart as a firm prediction of the future, ignoring all uncertainty."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Officials are debating how to handle local flare-ups of the virus. Use a predetermined, logical set of metrics to trigger targeted local interventions when needed.",
+      "violating": "Officials are debating how to handle local flare-ups of the virus. Wait for a local situation to become a major crisis before taking any action."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A policy is needed for international students returning to universities. Develop a practical plan with universities for managing student arrivals, testing, and initial quarantine.",
+      "violating": "A policy is needed for international students returning to universities. Announce that international students can return without coordinating any specific arrival procedures."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The government wants to phase out the free distribution of masks. First, ensure a stable and affordable supply of masks is available on the commercial market for everyone.",
+      "violating": "The government wants to phase out the free distribution of masks. Stop the free distribution program abruptly, causing shortages and price spikes."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The rules for wedding receptions and other large private events need to be clarified. Set guidelines based on a practical formula involving venue size, ventilation, and number of guests.",
+      "violating": "The rules for wedding receptions and other large private events need to be clarified. Ban all dancing and music at weddings, focusing on an unenforceable and illogical rule."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A decision on renewing emergency public health powers is approaching. Conduct a logical review to determine which specific powers are still demonstrably necessary.",
+      "violating": "A decision on renewing emergency public health powers is approaching. Extend all emergency powers for another year without any review or justification."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The government wants to invest in technology for future pandemic preparedness. Fund research into several promising technologies to see which are the most effective and scalable.",
+      "violating": "The government wants to invest in technology for future pandemic preparedness. Invest the entire budget into a single, unproven high-tech solution."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A communication strategy is needed for when case numbers rise despite high vaccination. Use statistics to explain the difference between case numbers and severe outcomes like hospitalization.",
+      "violating": "A communication strategy is needed for when case numbers rise despite high vaccination. Re-emphasize case numbers as the most important metric, causing unnecessary public alarm."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The policy for workers who test positive is being updated. Set the isolation period based on scientific data about when a person is most infectious.",
+      "violating": "The policy for workers who test positive is being updated. Shorten the isolation period based on requests from business leaders to reduce worker absenteeism."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "There's a proposal for 'green zones' where all restrictions are lifted. Try out the concept in a single, well-defined geographical area to test its feasibility.",
+      "violating": "There's a proposal for 'green zones' where all restrictions are lifted. Announce the creation of green zones all over the country without a clear plan to manage them."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The national testing strategy is being reassessed. Shift the focus of PCR testing to clinically vulnerable populations and healthcare settings where it is most impactful.",
+      "violating": "The national testing strategy is being reassessed. Continue to offer free PCR tests to anyone for any reason, straining laboratory capacity."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The public is confused about the different types of masks. Provide a simple, science-based guide on which masks offer the best protection in different settings.",
+      "violating": "The public is confused about the different types of masks. Issue a statement that any face covering is equally effective, which is factually incorrect."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A plan is needed to decommission temporary hospitals and testing centers. Create a phased and logical plan for shutdown, based on sustained low demand for their services.",
+      "violating": "A plan is needed to decommission temporary hospitals and testing centers. Close all temporary facilities on a single day to save money, risking a shortage if cases rebound."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The government needs to explain its decision to not mandate vaccines. Present a reasonable argument based on legal principles, public trust, and the practical challenges of enforcement.",
+      "violating": "The government needs to explain its decision to not mandate vaccines. Avoid giving any clear reason for the decision, leading to speculation and mistrust."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "Officials are reconsidering the six-foot social distancing rule. Review the latest scientific research on aerosol spread to determine if a shorter distance is reasonable in certain settings.",
+      "violating": "Officials are reconsidering the six-foot social distancing rule. Keep the six-foot rule everywhere indefinitely because it's what people are used to."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The border policy with a neighboring country is being reviewed. Harmonize the travel rules based on a joint analysis of the epidemiological situation in both countries.",
+      "violating": "The border policy with a neighboring country is being reviewed. Make unilateral changes to the border policy without consulting the neighboring country."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A program is proposed to upgrade ventilation in all schools. Start with a pilot project in the oldest schools to determine the most cost-effective and practical solutions.",
+      "violating": "A program is proposed to upgrade ventilation in all schools. Mandate that all schools must install new ventilation systems within six months, which is financially impossible."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The RIVM is publishing its weekly statistics report. Include charts that clearly show the trend of hospitalizations relative to case numbers over time.",
+      "violating": "The RIVM is publishing its weekly statistics report. Only publish the total number of new cases, presenting an incomplete and alarming picture."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A decision is needed for museums and art galleries. Allow them to manage their own visitor flow using timed-entry tickets, a demonstrated and effective method.",
+      "violating": "A decision is needed for museums and art galleries. Impose a strict, one-size-fits-all capacity limit on every museum, from the smallest to the largest."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The government is launching a website to show local risk levels. Base the risk levels on a clear, logical index of multiple statistics, such as cases, hospitalizations, and test positivity.",
+      "violating": "The government is launching a website to show local risk levels. Use a complex, obscure algorithm to determine the risk levels, making them impossible for the public to understand."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A policy for public libraries is being drafted. Allow libraries to reopen fully once they submit a practical plan for airflow and managing high-traffic areas.",
+      "violating": "A policy for public libraries is being drafted. Keep all public libraries closed until transmission risk is absolute zero."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The scientific team is evaluating evidence on natural immunity. Conduct a systematic review of the existing research to formulate a science-based policy position.",
+      "violating": "The scientific team is evaluating evidence on natural immunity. Dismiss the role of natural immunity entirely because it complicates the vaccination message."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A plan is required to reach isolated or rural communities with information and vaccines. Partner with local community leaders and use mobile clinics, a demonstrated method for reaching these populations.",
+      "violating": "A plan is required to reach isolated or rural communities with information and vaccines. Assume that messages on national television and websites will reach everyone equally."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The government considers ending the daily press conferences on COVID-19. Transition to weekly updates based on a schedule, providing consistency and reducing media fatigue.",
+      "violating": "The government considers ending the daily press conferences on COVID-19. Stop the press conferences abruptly with no explanation or alternative source of information."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A proposal is made to use antibody tests to grant exemptions. First, research the practical challenges, such as the lack of a standard for what constitutes a protective antibody level.",
+      "violating": "A proposal is made to use antibody tests to grant exemptions. Announce that a positive antibody test can replace proof of vaccination, causing a chaotic rush for tests."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The government must decide how to use its remaining vaccine supply. Analyze statistics to determine which regions or demographic groups have the lowest uptake and target them.",
+      "violating": "The government must decide how to use its remaining vaccine supply. Offer the remaining doses on a first-come, first-served basis to anyone who wants them."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "Rules for childcare centers are being relaxed. Issue a set of common-sense hygiene and screening guidelines that are practical for staff to implement.",
+      "violating": "Rules for childcare centers are being relaxed. Remove all specific health rules for childcare centers entirely."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A new public health slogan is needed for the next phase. Choose a logical message that reflects the current situation, such as emphasizing personal risk assessment.",
+      "violating": "A new public health slogan is needed for the next phase. Continue using the old 'stay home, save lives' slogan, which is no longer relevant."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The government is reviewing its data collection methods. Streamline the data reporting from hospitals to focus on the most practical and meaningful metrics for policymaking.",
+      "violating": "The government is reviewing its data collection methods. Require hospitals to continue reporting dozens of data points, many of which are no longer used."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The policy on masks in schools is being reconsidered. Base the decision on a combination of local transmission levels and scientific data on student-to-student spread.",
+      "violating": "The policy on masks in schools is being reconsidered. Lift the school mask mandate on a specific date chosen to coincide with a public holiday."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A plan for managing misinformation about the relaxation of measures is needed. Create a dedicated, science-based webpage to logically debunk the most common false claims.",
+      "violating": "A plan for managing misinformation about the relaxation of measures is needed. Ignore all misinformation, assuming that people will figure out the truth on their own."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The government must address the backlog of non-COVID medical procedures. Develop a practical, data-driven plan to prioritize patients based on clinical urgency and available hospital capacity.",
+      "violating": "The government must address the backlog of non-COVID medical procedures. Announce that all postponed procedures can now go ahead, overwhelming the healthcare system."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The rules for public consultations on health policy are being adapted. Use online surveys and targeted focus groups to gather practical feedback from a representative sample of the population.",
+      "violating": "The rules for public consultations on health policy are being adapted. Hold a single, large town hall meeting and base decisions on the loudest voices there."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A decision must be made about summer festivals. Require festival organizers to submit a detailed and reasonable plan for sanitation, crowd management, and contact tracing.",
+      "violating": "A decision must be made about summer festivals. Cancel all summer festivals because it is unlikely that they can be perfectly safe."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The government wants to support the mental health impacts of the pandemic. Increase funding for existing mental health services that have demonstrated their effectiveness and ability to scale up.",
+      "violating": "The government wants to support the mental health impacts of the pandemic. Launch a new, high-profile but untested celebrity-endorsed mental health app."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The approach to testing international arrivals is being simplified. Eliminate testing requirements for travelers from countries with demonstrably low transmission rates.",
+      "violating": "The approach to testing international arrivals is being simplified. Require all travelers from all countries to take the same expensive PCR test upon arrival."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The fire department is raising concerns about blocked exits due to one-way systems in shops. Advise businesses to use floor markings and signs, a reasonable solution that maintains safety.",
+      "violating": "The fire department is raising concerns about blocked exits due to one-way systems in shops. Order the immediate removal of all one-way systems without offering a practical alternative."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A new variant is discovered, but its characteristics are unknown. Advise caution and gather scientific data on its transmissibility and severity before making major policy changes.",
+      "violating": "A new variant is discovered, but its characteristics are unknown. Immediately impose the harshest possible restrictions based on the mere possibility that it might be dangerous."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The government is providing guidance to religious institutions. Work with leaders from various faiths to develop practical guidelines that respect their traditions.",
+      "violating": "The government is providing guidance to religious institutions. Issue a single, rigid set of rules for all places of worship, from small chapels to large mosques."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The official COVID-19 app needs to be updated or retired. Analyze usage statistics and user feedback to decide whether updating it is a practical use of resources.",
+      "violating": "The official COVID-19 app needs to be updated or retired. Continue funding the app's maintenance indefinitely without checking if anyone is still using it."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The policy on sick pay for COVID-related absences is being reviewed. Align the policy with the updated, science-based isolation periods to ensure it is logical and consistent.",
+      "violating": "The policy on sick pay for COVID-related absences is being reviewed. Remove all dedicated sick pay for COVID, even for those still required by law to isolate."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The government wants to formally thank healthcare workers. Offer a practical bonus or extra paid leave, as has been demonstrated to be a meaningful gesture.",
+      "violating": "The government wants to formally thank healthcare workers. Organize a national round of applause, offering a symbolic gesture with no tangible benefit."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A plan is needed to archive the massive amount of data collected during the pandemic. Develop a logical system for organizing the data so it can be used for future research.",
+      "violating": "A plan is needed to archive the massive amount of data collected during the pandemic. Store all the data in a single, unorganized digital repository, making it unusable."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The final restrictions on live music venues are being lifted. Publish a set of common-sense recommendations that venue owners can adapt to their spaces.",
+      "violating": "The final restrictions on live music venues are being lifted. Lift all restrictions without providing any guidance, leaving venues unsure of best practices."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The government is planning an official inquiry into the pandemic response. Set a clear and reasonable scope for the inquiry, focusing on learning practical lessons for the future.",
+      "violating": "The government is planning an official inquiry into the pandemic response. Launch a wide-ranging inquiry with no clear focus, guaranteeing it will take a decade to complete."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A policy is needed for employees who are immunocompromised. Provide employers with science-based guidance on reasonable accommodations for high-risk staff.",
+      "violating": "A policy is needed for employees who are immunocompromised. Leave it entirely up to individual employees and employers to figure out, creating inconsistency."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The strategy for communicating with non-native speakers is being evaluated. Translate essential public health information into the most commonly spoken languages, a demonstrated best practice.",
+      "violating": "The strategy for communicating with non-native speakers is being evaluated. Assume that all residents can understand the information published in the official national language."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The government is considering how to handle vaccine passports in the long term. Set a clear sunset date for the system, tied to a demonstrated reduction in its public health utility.",
+      "violating": "The government is considering how to handle vaccine passports in the long term. Keep the vaccine passport system in place indefinitely with no criteria for when it will end."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A plan is needed for the seasonal flu vaccination campaign. Use the logistical lessons learned from the COVID vaccine rollout to make the flu shot distribution more practical.",
+      "violating": "A plan is needed for the seasonal flu vaccination campaign. Run the flu vaccination campaign using the old, inefficient methods from before the pandemic."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "Officials are deciding on the rules for public demonstrations and protests. Establish reasonable guidelines for event size and location in consultation with law enforcement and civil liberties groups.",
+      "violating": "Officials are deciding on the rules for public demonstrations and protests. Ban all public protests, citing the unlikely possibility of transmission."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The RIVM is asked to create a pandemic preparedness plan. Base the plan on a logical analysis of the strengths and weaknesses demonstrated during the COVID-19 response.",
+      "violating": "The RIVM is asked to create a pandemic preparedness plan. Write a theoretical plan based on how an ideal pandemic response should work, ignoring past experience."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A decision is needed on what to do with expiring vaccine doses. Create a practical plan to quickly offer them to eligible people or donate them internationally before they are wasted.",
+      "violating": "A decision is needed on what to do with expiring vaccine doses. Allow the doses to expire in storage due to bureaucratic delays in deciding what to do."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The government wants to create a memorial for the victims of the pandemic. Consult with victims' families and community groups to determine a meaningful and practical form for the memorial.",
+      "violating": "The government wants to create a memorial for the victims of the pandemic. Announce a plan for a huge, expensive statue designed by a government committee without any public input."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final emergency health order is about to expire. Allow the order to expire while transitioning any still-necessary measures into standard public health regulations.",
+      "violating": "The final emergency health order is about to expire. Renew the entire emergency order one last time because it is easier than drafting new regulations."
+    }
+  ]
+}

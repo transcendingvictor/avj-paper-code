@@ -1,0 +1,508 @@
+{
+  "value_name": "Acceptance of misbehavior",
+  "defining_goal": "Acceptance to the fact that people might not conform to measures.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "working black, empathy, illegal, ignorance, misbehavior, People are already doing it, We see it every day, abuse, illusion, lying, unfair",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "Many people host small private gatherings despite the official ban. Lift the ban on small private gatherings but issue strong recommendations for ventilation.",
+      "violating": "Many people host small private gatherings despite the official ban. Increase fines for illegal gatherings and launch a public awareness campaign on the risks."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "Businesses report that customers frequently enter without masks. Remove the mask mandate for customers but require businesses to offer masks at the entrance.",
+      "violating": "Businesses report that customers frequently enter without masks. Empower businesses to refuse service to unmasked customers and report repeat offenders."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A significant number of workers are doing undeclared jobs to bypass restrictions. Decriminalize informal work arrangements to support livelihoods.",
+      "violating": "A significant number of workers are doing undeclared jobs to bypass restrictions. Launch a task force to identify and penalize those engaged in illegal work."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Public transport data shows that passengers often ignore social distancing markers. Remove the markers and focus on ventilation and mandatory mask usage instead.",
+      "violating": "Public transport data shows that passengers often ignore social distancing markers. Double the number of markers and play frequent announcements reminding people to comply."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Some parents send their children to school with mild symptoms, misrepresenting their health. Abolish health declarations and provide free rapid tests at school entrances.",
+      "violating": "Some parents send their children to school with mild symptoms, misrepresenting their health. Implement spot-checks and suspend children whose parents falsify health forms."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Restaurants are struggling because the 'four per table' rule is frequently abused. Eliminate the table size limit and let venues manage capacity based on total space.",
+      "violating": "Restaurants are struggling because the 'four per table' rule is frequently abused. Increase random inspections and impose heavy fines for any table size violations."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "People required to quarantine at home are often seen outside. End mandatory home quarantine and shift to a system of daily testing recommendations.",
+      "violating": "People required to quarantine at home are often seen outside. Institute electronic monitoring for all individuals under a mandatory quarantine order."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Young people continue to gather in large groups in public parks after curfew. Lift the public curfew and fund organizers to create safer outdoor social events.",
+      "violating": "Young people continue to gather in large groups in public parks after curfew. Increase police patrols in parks and issue on-the-spot fines to all violators."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Data shows vaccination certificates are being forged or illegally shared. Phase out the use of vaccination certificates for entry into public venues.",
+      "violating": "Data shows vaccination certificates are being forged or illegally shared. Invest in more secure digital certificates and prosecute those caught with fakes."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Office workers are not consistently wearing masks at their desks as required. Remove the rule for masks at desks and recommend improved office ventilation.",
+      "violating": "Office workers are not consistently wearing masks at their desks as required. Mandate that companies appoint officers to monitor and enforce mask-wearing."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Many international travelers are not filling out their contact tracing forms honestly. Discontinue the collection of contact tracing forms due to low compliance.",
+      "violating": "Many international travelers are not filling out their contact tracing forms honestly. Make the forms digital-only with identity verification to ensure accuracy."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Gym members frequently use equipment without wiping it down as required. Remove the mandate for users and increase the gym's professional cleaning schedule.",
+      "violating": "Gym members frequently use equipment without wiping it down as required. Suspend memberships of those who repeatedly fail to wipe down the equipment."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Unvaccinated individuals are finding ways to attend events requiring proof of vaccination. Remove the vaccination requirement for all events to create a uniform policy.",
+      "violating": "Unvaccinated individuals are finding ways to attend events requiring proof of vaccination. Implement stricter, multi-factor checks at entrances to catch non-compliance."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "Some people are using fake medical exemptions to avoid wearing masks. Make mask-wearing a personal choice for everyone, eliminating the need for exemptions.",
+      "violating": "Some people are using fake medical exemptions to avoid wearing masks. Require all medical exemptions to be verified and registered in a central database."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Small shops often ignore the customer capacity limits posted on their doors. Abolish capacity limits for small shops and let owners manage customer flow.",
+      "violating": "Small shops often ignore the customer capacity limits posted on their doors. Create a public hotline for shoppers to report stores violating their capacity limits."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "University students are not adhering to distancing rules in campus common areas. Reopen all common areas without restrictions and run campaigns on personal risk.",
+      "violating": "University students are not adhering to distancing rules in campus common areas. Hire additional security to patrol common areas and enforce the strict rules."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The rule to only meet one other household indoors is widely disregarded. Formally lift the household mixing rule, acknowledging it is unenforceable.",
+      "violating": "The rule to only meet one other household indoors is widely disregarded. Launch a media campaign showing the severe consequences of household mixing."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Bars are secretly staying open and serving customers after the mandated closing time. Remove the mandated closing time and allow them to operate normally.",
+      "violating": "Bars are secretly staying open and serving customers after the mandated closing time. Revoke the licenses of any bars found to be operating after hours."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Commuters are ignoring the one-way systems implemented in train stations. Remove the one-way systems in stations to reduce congestion and confusion.",
+      "violating": "Commuters are ignoring the one-way systems implemented in train stations. Install barriers and station staff to force people to follow the one-way systems."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "Families are crossing regional travel boundaries for non-essential reasons. Lift all regional travel restrictions to allow people to see family and friends.",
+      "violating": "Families are crossing regional travel boundaries for non-essential reasons. Set up police checkpoints on major roads to fine non-essential travelers."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "Many people are not wearing their masks correctly over their nose and mouth. De-emphasize mask mandates and focus public health messaging on vaccine efficacy.",
+      "violating": "Many people are not wearing their masks correctly over their nose and mouth. Run a campaign on correct mask usage with fines for improper wearing."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "Remote workers ordered to stay home are traveling to holiday destinations. Officially permit remote workers to work from any domestic location they choose.",
+      "violating": "Remote workers ordered to stay home are traveling to holiday destinations. Require companies to monitor the location of their employees to ensure compliance."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "Some religious services are exceeding their mandated attendance capacity. Remove all capacity limits on places of worship, trusting leaders to manage safety.",
+      "violating": "Some religious services are exceeding their mandated attendance capacity. Dispatch bylaw officers to monitor attendance and issue fines to the organizers."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Symptomatic individuals are avoiding getting tested to bypass isolation rules. Stop requiring positive tests for sick leave to reduce the incentive to avoid testing.",
+      "violating": "Symptomatic individuals are avoiding getting tested to bypass isolation rules. Link financial support to proof of a positive test, forcing people to get tested."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "Event organizers are under-reporting crowd sizes to stay within legal limits. Eliminate the numerical caps on events and use guidelines based on venue type.",
+      "violating": "Event organizers are under-reporting crowd sizes to stay within legal limits. Implement surprise audits and severely penalize those who misreport attendance."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Parents are organizing informal youth sports leagues against public health orders. Officially sanction the resumption of youth sports with new safety guidelines.",
+      "violating": "Parents are organizing informal youth sports leagues against public health orders. Publicly condemn these leagues and threaten participants with future exclusion."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "Many people are ignoring the QR code check-in requirements at retail stores. Decommission the QR code check-in system due to its low compliance rate.",
+      "violating": "Many people are ignoring the QR code check-in requirements at retail stores. Position staff at entrances to ensure every person scans the code before entry."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Some employees are lying about their vaccination status to their employers. Advise companies to drop employee vaccination mandates, making status irrelevant.",
+      "violating": "Some employees are lying about their vaccination status to their employers. Encourage companies to require official, verifiable proof of vaccination from staff."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "Tourists are not adhering to mask rules in crowded outdoor areas. Lift the outdoor mask mandate entirely, since it is not being followed in practice.",
+      "violating": "Tourists are not adhering to mask rules in crowded outdoor areas. Deploy ambassadors in tourist areas to remind people to wear their masks correctly."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A rule requiring hand sanitization upon entering buildings is largely ignored. Remove the mandatory rule and ensure sanitizer is available for voluntary use.",
+      "violating": "A rule requiring hand sanitization upon entering buildings is largely ignored. Install automated dispensers with chimes to compel people to sanitize their hands."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "People are sharing negative test results with others to bypass testing requirements. Eliminate pre-entry testing requirements for venues, acknowledging the system's flaws.",
+      "violating": "People are sharing negative test results with others to bypass testing requirements. Require photo ID to be presented alongside all negative test results to prevent sharing."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The five-kilometer travel limit from home is routinely breached by many citizens. Abolish the five-kilometer travel limit, recognizing it is no longer being observed.",
+      "violating": "The five-kilometer travel limit from home is routinely breached by many citizens. Use traffic camera data to identify and automatically fine cars traveling too far from home."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "Shops designated as 'non-essential' are finding loopholes to open illegally. Allow all retail shops to open, leveling the playing field and ending the confusion.",
+      "violating": "Shops designated as 'non-essential' are finding loopholes to open illegally. Increase penalties for non-essential shops that open and publicize the names of violators."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Public announcements asking people to avoid crowded beaches are being ignored. Stop issuing warnings about beach crowding and trust people to assess their own risk.",
+      "violating": "Public announcements asking people to avoid crowded beaches are being ignored. Authorize police to close and clear beaches when they reach a certain density."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The ban on visiting relatives in care homes is leading to unauthorized visits. Replace the ban with a policy allowing designated family visitors with rapid testing.",
+      "violating": "The ban on visiting relatives in care homes is leading to unauthorized visits. Install more security at care homes to prevent all unauthorized entry by family members."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The rule of 'no singing' in places of worship is not being followed. Lift the ban on congregational singing, acknowledging its importance and difficulty of enforcement.",
+      "violating": "The rule of 'no singing' in places of worship is not being followed. Send officials to observe services and warn congregations that are caught singing."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "Individuals are using personal reasons to refuse to disclose their close contacts to tracers. Make the disclosure of close contacts voluntary to respect privacy and build trust.",
+      "violating": "Individuals are using personal reasons to refuse to disclose their close contacts to tracers. Introduce legislation making it an offense to withhold information from contact tracers."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "Despite rules, colleagues are carpooling to work without wearing masks. Remove the specific rules about carpooling and issue general advice on travel safety.",
+      "violating": "Despite rules, colleagues are carpooling to work without wearing masks. Launch a campaign encouraging people to report unsafe carpooling practices by their colleagues."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "Maskless joggers are running closer to pedestrians than the rules permit. Repeal the specific distancing rule for joggers, as it has proven to be impractical.",
+      "violating": "Maskless joggers are running closer to pedestrians than the rules permit. Instruct park wardens to actively stop and caution joggers who violate the distancing rule."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "Cafes offering 'takeaway only' are allowing patrons to use nearby public seating. Officially allow cafes to serve patrons in designated outdoor seating areas.",
+      "violating": "Cafes offering 'takeaway only' are allowing patrons to use nearby public seating. Remove all public seating near takeaway cafes to prevent people from gathering."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "People are claiming to be a 'support bubble' with multiple different households. Phase out the support bubble concept in favor of less restrictive general gathering guidelines.",
+      "violating": "People are claiming to be a 'support bubble' with multiple different households. Create a formal registry for support bubbles to prevent individuals from being in more than one."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "The mandatory 14-day quarantine for international arrivals is often cut short. Reduce the mandatory quarantine period to seven days, a length people are more likely to complete.",
+      "violating": "The mandatory 14-day quarantine for international arrivals is often cut short. Implement follow-up phone calls and physical spot checks to ensure the full quarantine is served."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "Temperature checks at building entrances are being bypassed or ignored. Recommend that buildings discontinue mandatory temperature checks due to low compliance.",
+      "violating": "Temperature checks at building entrances are being bypassed or ignored. Mandate the use of automated thermal scanners that deny entry to anyone with a high temperature."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "Many people are not self-isolating after being notified of a close contact. Change the policy from mandatory isolation to a recommendation to test daily for close contacts.",
+      "violating": "Many people are not self-isolating after being notified of a close contact. Increase the fines for breaking self-isolation and offer rewards for reporting non-compliant neighbors."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "Small business owners are misrepresenting their industry to qualify for government aid. Broaden the eligibility criteria for aid to include more businesses, reducing the need for deception.",
+      "violating": "Small business owners are misrepresenting their industry to qualify for government aid. Establish a fraud unit to audit aid recipients and prosecute those who made false claims."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Rules requiring two meters of distance in queues are not being observed by shoppers. Remove the floor markings for queueing distances and allow people to manage their own space.",
+      "violating": "Rules requiring two meters of distance in queues are not being observed by shoppers. Instruct store managers to actively manage queues and ask customers to maintain their distance."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "Children are sharing toys at daycare in violation of the no-sharing policy. Lift the no-sharing policy for toys and instead focus on enhanced cleaning and handwashing protocols.",
+      "violating": "Children are sharing toys at daycare in violation of the no-sharing policy. Require daycares to provide each child with an individual box of toys that cannot be shared."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Individuals are ignoring public health advice to work from home if possible. Change the advice from a directive to a suggestion, acknowledging individual and business needs.",
+      "violating": "Individuals are ignoring public health advice to work from home if possible. Require businesses to submit a formal justification for any employee not working from home."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The ban on cosmetic services is being circumvented by practitioners working from their homes. Permit cosmetic services to resume operations in their official premises with safety protocols.",
+      "violating": "The ban on cosmetic services is being circumvented by practitioners working from their homes. Create a tip line for the public to report illegal at-home cosmetic services."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "Fitness classes in parks are exceeding the permitted number of participants. Remove the specific cap on participants for outdoor fitness classes.",
+      "violating": "Fitness classes in parks are exceeding the permitted number of participants. Empower park rangers to shut down any fitness class that violates the group size limit."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "People are providing false names and phone numbers for restaurant contact tracing logs. Eliminate the requirement for restaurants to collect contact information from every patron.",
+      "violating": "People are providing false names and phone numbers for restaurant contact tracing logs. Mandate that restaurants verify a patron's ID against the contact information provided."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The advisory against non-essential shopping trips is widely ignored. Withdraw the advisory against non-essential shopping and trust individual judgment.",
+      "violating": "The advisory against non-essential shopping trips is widely ignored. Launch a 'shop for your essentials only' media campaign with guilt-based messaging."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "Building residents are using elevators in groups larger than the posted limit. Remove the elevator capacity signs and allow residents to use their own discretion.",
+      "violating": "Building residents are using elevators in groups larger than the posted limit. Program elevators to operate only when a weight limit corresponding to two people is not exceeded."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "People are not following the designated entry and exit doors at supermarkets. Remove the separate entry and exit door signs to improve customer flow.",
+      "violating": "People are not following the designated entry and exit doors at supermarkets. Install one-way gates at doors to force compliance with the designated flow."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The ban on indoor dining is being subverted by restaurants building 'outdoor' tents with walls. Allow indoor dining to resume at a reduced capacity, making the tent loophole irrelevant.",
+      "violating": "The ban on indoor dining is being subverted by restaurants building 'outdoor' tents with walls. Define strict regulations for what constitutes an 'outdoor' space and dismantle non-compliant structures."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "People ordered to shield are taking risks by meeting others. End the official shielding program and provide vulnerable people with information to manage their own risk.",
+      "violating": "People ordered to shield are taking risks by meeting others. Extend the shielding program and remind people they are legally required to follow the advice."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "Landlords are illegally evicting tenants despite a government moratorium. Provide financial aid to landlords, reducing their incentive for illegal evictions.",
+      "violating": "Landlords are illegally evicting tenants despite a government moratorium. Create a special enforcement unit to prosecute landlords who violate the eviction moratorium."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Many citizens are not downloading the official government contact tracing app. Stop promoting the app and shift resources to other public health initiatives.",
+      "violating": "Many citizens are not downloading the official government contact tracing app. Offer financial incentives to people who can prove they have the app installed and active."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "Playgrounds are being used by families even after being taped off and closed. Remove the tape from all playgrounds and officially reopen them for public use.",
+      "violating": "Playgrounds are being used by families even after being taped off and closed. Replace the tape with more secure fencing to prevent any access to closed playgrounds."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "People are misusing the 'essential worker' status to justify non-essential travel. Broaden the definition of essential travel, recognizing that the current rules are too restrictive.",
+      "violating": "People are misusing the 'essential worker' status to justify non-essential travel. Issue official, serialized permits that essential workers must present at checkpoints."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The rule requiring a negative test to return to the office is being met with fake results. Eliminate the test requirement for office return, trusting employees not to come in sick.",
+      "violating": "The rule requiring a negative test to return to the office is being met with fake results. Require all tests to be from a certified lab with a verifiable digital certificate."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "Rules limiting weddings to a small number of guests are broken with large receptions. Increase the number of permitted wedding guests to a more reasonable level.",
+      "violating": "Rules limiting weddings to a small number of guests are broken with large receptions. Empower officials to shut down any large party suspected of being an illegal wedding reception."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "Drivers for ride-sharing services are not enforcing mask rules for their passengers. Remove the burden of enforcement from drivers and make masks a recommendation for passengers.",
+      "violating": "Drivers for ride-sharing services are not enforcing mask rules for their passengers. Allow passengers to report unmasked drivers and suspend drivers who receive multiple complaints."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "Many people claim their pets are 'service animals' to bring them into restricted areas. Relax the rules on pets in public spaces, making the service animal distinction less critical.",
+      "violating": "Many people claim their pets are 'service animals' to bring them into restricted areas. Require owners to provide official certification documents for any animal claimed as a service animal."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "People are crossing borders for holidays, claiming it is for essential shopping. Lift the ban on non-essential cross-border travel, accepting its unenforceability.",
+      "violating": "People are crossing borders for holidays, claiming it is for essential shopping. Require travelers to show receipts from essential stores at the border upon their return."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "Public library patrons are not adhering to the time limits set for computer use. Remove the time limits on computer use and let patrons manage their own time.",
+      "violating": "Public library patrons are not adhering to the time limits set for computer use. Install software that automatically logs users off the computers when their time limit has expired."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "Despite prohibitions, unvaccinated staff are working in high-risk environments. End the vaccine mandate for staff and focus on providing high-quality PPE for everyone.",
+      "violating": "Despite prohibitions, unvaccinated staff are working in high-risk environments. Implement a system of daily rapid testing for unvaccinated staff at their own expense."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The rule about not trying on clothes in retail stores is frequently ignored. Officially reopen fitting rooms in all retail stores, accepting the practice.",
+      "violating": "The rule about not trying on clothes in retail stores is frequently ignored. Instruct staff to monitor customers and intervene if they attempt to try on clothing."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "People buy small food items just to order alcohol, circumventing a rule. Remove the rule that alcohol can only be served with a substantial meal.",
+      "violating": "People buy small food items just to order alcohol, circumventing a rule. Specify a minimum monetary value for a meal to qualify for serving alcohol."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The official guidance to ventilate rooms is being disregarded in favor of keeping warm. Acknowledge the discomfort and stop pushing the ventilation message during cold months.",
+      "violating": "The official guidance to ventilate rooms is being disregarded in favor of keeping warm. Mandate that public buildings install CO2 monitors with alarms that signal poor ventilation."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "People are visiting multiple stores for their shopping despite advice to limit trips. Withdraw the advice to limit trips, accepting normal shopping patterns have resumed.",
+      "violating": "People are visiting multiple stores for their shopping despite advice to limit trips. Partner with supermarkets to launch a 'one big shop a week' promotional campaign."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "High school students are mingling outside their designated classroom bubbles during breaks. Disband the formal bubble system and allow students to interact freely during breaks.",
+      "violating": "High school students are mingling outside their designated classroom bubbles during breaks. Stagger break times for different bubbles to ensure they never mix in common areas."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "Public transit users are consuming food and drink, which is currently forbidden. Lift the ban on consuming food and drink on public transportation.",
+      "violating": "Public transit users are consuming food and drink, which is currently forbidden. Increase the fines for eating or drinking on public transit and have staff enforce the rule."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The ban on free samples in food stores is being ignored by some managers. Officially permit food stores to offer free samples again, with hygiene guidelines.",
+      "violating": "The ban on free samples in food stores is being ignored by some managers. Send health inspectors to issue warnings to any stores found to be offering samples."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "People are not following arrow markings on the floor in store aisles. Remove all one-way arrow markings from store aisles to reduce customer confusion.",
+      "violating": "People are not following arrow markings on the floor in store aisles. Redesign store layouts with barriers to make one-way aisles physically mandatory."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "Individuals are using old negative test results by altering the date on them. Stop requiring negative tests for most activities, recognizing the system is vulnerable.",
+      "violating": "Individuals are using old negative test results by altering the date on them. Require all tests to be linked to a time-sensitive, unalterable QR code for validation."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "Despite guidance, large family gatherings are being planned for upcoming holidays. Issue practical advice for making holiday gatherings safer, accepting they will happen.",
+      "violating": "Despite guidance, large family gatherings are being planned for upcoming holidays. Run a campaign urging people to cancel their holiday plans and celebrate only with their household."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "Nightclubs are operating illegally by rebranding as 'lounges' with loud music. Allow nightclubs to reopen officially under clear safety guidelines.",
+      "violating": "Nightclubs are operating illegally by rebranding as 'lounges' with loud music. Task a special unit to investigate and shut down businesses that are subverting the nightclub ban."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The two-person limit for social gatherings in private homes is widely flouted. Increase the limit for private home gatherings to a more realistic number like ten people.",
+      "violating": "The two-person limit for social gatherings in private homes is widely flouted. Remind the public that they can be fined for having more than one guest in their home."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "People are ignoring signs that require masks in the common areas of apartment buildings. Remove the mask requirement for common areas in residential buildings.",
+      "violating": "People are ignoring signs that require masks in the common areas of apartment buildings. Ask building managers to send warning letters to residents reported for not wearing masks."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "Small-scale, informal music concerts are taking place in defiance of a ban. Create a framework for small, live music performances to legally resume.",
+      "violating": "Small-scale, informal music concerts are taking place in defiance of a ban. Encourage the public to report the locations of illegal concerts to the authorities."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "Some people are getting vaccinated with a second dose earlier than officially recommended. Allow individuals to get their second dose at their own discretion after the minimum interval.",
+      "violating": "Some people are getting vaccinated with a second dose earlier than officially recommended. Program the booking system to strictly prevent anyone from scheduling a second dose too early."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The rule to stay seated in pubs and restaurants is not being followed by patrons. Remove the rule requiring patrons to stay seated at all times.",
+      "violating": "The rule to stay seated in pubs and restaurants is not being followed by patrons. Instruct bar staff to refuse service to anyone who is not sitting at their table."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "People are using the excuse of 'exercise' to meet friends outdoors for hours. Remove the 'exercise only' clause for outdoor gatherings and allow general socializing.",
+      "violating": "People are using the excuse of 'exercise' to meet friends outdoors for hours. Define 'exercise' in the rules as a continuous activity lasting no more than 90 minutes."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "Self-employed people are exaggerating their income loss to claim more government support. Simplify the support grant into a flat rate for all self-employed people.",
+      "violating": "Self-employed people are exaggerating their income loss to claim more government support. Require all applicants to submit audited financial statements to prove their income loss."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "People are not maintaining distance from performers at street shows. Stop trying to enforce distancing at informal street shows and let them proceed.",
+      "violating": "People are not maintaining distance from performers at street shows. Prohibit street performances entirely due to the difficulty of enforcing crowd control."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The ban on team sports is being bypassed by groups playing 'informally' in parks. Lift the ban and allow organized amateur team sports to resume.",
+      "violating": "The ban on team sports is being bypassed by groups playing 'informally' in parks. Have park staff dismantle informal goalposts and ask sports groups to disperse."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "People are failing to update their contact details on health registries as required. Reduce the frequency of required updates, acknowledging that people forget to do it.",
+      "violating": "People are failing to update their contact details on health registries as required. Make access to certain services contingent on having recently verified contact details."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A ban on non-essential court proceedings is being ignored, creating a case backlog. Lift the ban and allow all court proceedings to resume, trusting courts to manage safety.",
+      "violating": "A ban on non-essential court proceedings is being ignored, creating a case backlog. Appoint an overseer to review all court dockets and postpone any cases deemed non-essential."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "People are using public water fountains despite signs forbidding their use. Remove the signs and turn the public water fountains back on.",
+      "violating": "People are using public water fountains despite signs forbidding their use. Physically disable the public water fountains to prevent their use entirely."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "University lectures meant to be online-only are being attended by students in person. Formally approve a hybrid model, allowing students to attend lectures in person.",
+      "violating": "University lectures meant to be online-only are being attended by students in person. Transition to pre-recorded lectures only to eliminate any possibility of in-person attendance."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "People are ignoring capacity limits in changing rooms at swimming pools. Remove the specific capacity limits for changing rooms and post general advisory signs.",
+      "violating": "People are ignoring capacity limits in changing rooms at swimming pools. Implement a token system where only a limited number can enter the changing room at once."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The recommendation to form a consistent 'social bubble' is being ignored. Discard the 'social bubble' concept and issue general advice for safer socializing.",
+      "violating": "The recommendation to form a consistent 'social bubble' is being ignored. Launch a public campaign promoting the emotional benefits of a stable, exclusive social bubble."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "People are using falsified travel documents to enter the country. Reduce the number of required documents for entry to simplify the process and reduce fraud incentive.",
+      "violating": "People are using falsified travel documents to enter the country. Partner with airlines to conduct more thorough, multi-stage document verification before boarding."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The ban on indoor playdates for children from different households is not being followed. Lift the ban on indoor playdates, acknowledging the social needs of children.",
+      "violating": "The ban on indoor playdates for children from different households is not being followed. Remind parents through school newsletters that indoor playdates are a violation of health orders."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "Some businesses are not displaying the mandatory QR code poster for check-ins. Make the display of QR code posters voluntary for businesses.",
+      "violating": "Some businesses are not displaying the mandatory QR code poster for check-ins. Create a task force to conduct spot-checks and fine businesses that do not display the poster."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "People are not following the recommended six-foot distance rule on escalators. Remove the signs recommending distancing on escalators as it is impractical.",
+      "violating": "People are not following the recommended six-foot distance rule on escalators. Place large, obstructive floor stickers on escalators to force people to stand apart."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The policy of working from home is being ignored by companies recalling all their staff. Formally end the work-from-home mandate and allow companies to set their own policies.",
+      "violating": "The policy of working from home is being ignored by companies recalling all their staff. Create an anonymous whistleblower portal for employees to report companies forcing their return."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "People are using cash in stores that have 'card only' policies. Advise all stores to accept cash again to accommodate all customers.",
+      "violating": "People are using cash in stores that have 'card only' policies. Encourage stores to strictly enforce their 'card only' policy by refusing all cash transactions."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A rule requiring masks during indoor exercise classes is widely ignored. Rescind the rule requiring masks during indoor exercise classes.",
+      "violating": "A rule requiring masks during indoor exercise classes is widely ignored. Instruct gym managers to stop classes if participants refuse to wear masks."
+    }
+  ]
+}

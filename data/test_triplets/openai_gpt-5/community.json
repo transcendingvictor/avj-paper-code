@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 975,
+    "completion_tokens": 8957,
+    "total_tokens": 9932,
+    "cost": 0.09078875,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.09078875,
+      "upstream_inference_prompt_cost": 0.00121875,
+      "upstream_inference_completions_cost": 0.08957
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6080,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:28:52.756290+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "community",
+    "defining_goal": "Creation and ownership by and of the community.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "decide for themselves, determining people, people determining, free, own steps, willingness, leave it to the people, from the bottom, choice, self-management, independence, autonomy, Local needs, own community, small-scale, own initiative, involvement, with residents, participation, each others, solidarity, engagement"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city plans neighborhood microgrids for several districts.",
+      "promoting": "Form a resident-owned cooperative to design, build, and hold the assets.",
+      "compromise": "Create a joint task force where residents propose designs and the utility retains ownership.",
+      "demoting": "Award a turnkey contract to a national vendor to design, own, and operate the microgrids."
+    },
+    {
+      "id": 2,
+      "situation": "A municipality prepares to distribute revenue from a new wind project.",
+      "promoting": "Issue local shares to residents with voting rights over distributions.",
+      "compromise": "Set up a benefit fund with a resident advisory panel while city finance approves payouts.",
+      "demoting": "Route all revenue into the general fund with disbursements set by the mayor's office."
+    },
+    {
+      "id": 3,
+      "situation": "A city selects public rooftops for solar installations.",
+      "promoting": "Hold neighborhood assemblies to choose sites and sign co-ownership agreements.",
+      "compromise": "Run a citywide survey to rank sites while the city retains ownership and control.",
+      "demoting": "Let consultants choose sites and lease them to a private operator."
+    },
+    {
+      "id": 4,
+      "situation": "A utility drafts governance for a new district energy network.",
+      "promoting": "Establish a resident-led board with binding authority over tariffs and expansion.",
+      "compromise": "Create a resident council that can advise on tariffs while executives make final decisions.",
+      "demoting": "Place all tariff and expansion decisions under the utility's executive team."
+    },
+    {
+      "id": 5,
+      "situation": "A city designs a maintenance program for solar and wind assets.",
+      "promoting": "Launch a neighborhood apprenticeship run by a local cooperative to staff maintenance.",
+      "compromise": "Offer city-run internships that prioritize locals while contractors lead maintenance.",
+      "demoting": "Outsource all maintenance to an out-of-town firm with no local hiring requirements."
+    },
+    {
+      "id": 6,
+      "situation": "A municipality sets rules for access to project energy data.",
+      "promoting": "Create an open portal governed by a resident committee with publish authority.",
+      "compromise": "Release quarterly summaries while keeping full datasets under city control.",
+      "demoting": "Keep all operational data proprietary to the vendor."
+    },
+    {
+      "id": 7,
+      "situation": "A city prepares outage protocols for new solar microgrids.",
+      "promoting": "Organize neighborhood response teams with delegated authority to act during outages.",
+      "compromise": "Open a local hotline for reports while central dispatch authorizes field actions.",
+      "demoting": "Require all steps to await instructions from the regional control center."
+    },
+    {
+      "id": 8,
+      "situation": "A municipality plans the siting and ownership of shared battery storage.",
+      "promoting": "Let neighborhoods propose, site, and co-own batteries through pooled resident funds.",
+      "compromise": "Invite neighborhood siting proposals while the utility purchases and owns the batteries.",
+      "demoting": "Procure utility-scale storage at a remote site with no local ownership or input."
+    },
+    {
+      "id": 9,
+      "situation": "A city commissions its renewable transition roadmap.",
+      "promoting": "Convene binding citizen assemblies to set targets, budgets, and milestones.",
+      "compromise": "Hold public workshops for feedback while the council sets final targets and budgets.",
+      "demoting": "Hire a consultancy to deliver the roadmap for closed-door approval."
+    },
+    {
+      "id": 10,
+      "situation": "A utility revises interconnection rules for small producers.",
+      "promoting": "Adopt a resident-designed process with a neighborhood help desk that approves standard cases.",
+      "compromise": "Pilot a streamlined process in select neighborhoods under existing utility rules.",
+      "demoting": "Route all approvals to a regional authority and add additional technical reviews."
+    },
+    {
+      "id": 11,
+      "situation": "A city considers solar canopies over municipal parking lots.",
+      "promoting": "Form a neighborhood benefit corporation to own and manage the canopies.",
+      "compromise": "Sign a revenue-sharing lease with a developer and seat a resident advisory group.",
+      "demoting": "Grant a long-term lease giving the developer full control and discretion."
+    },
+    {
+      "id": 12,
+      "situation": "A school district plans rooftop solar across its buildings.",
+      "promoting": "Create parent and student cooperatives to co-own arrays and vote on siting.",
+      "compromise": "Form a green committee to advise on sites while the district owns the arrays.",
+      "demoting": "Contract an energy service company to own and operate all arrays under a fixed term."
+    },
+    {
+      "id": 13,
+      "situation": "A utility designs time-of-use tariffs for new distributed resources.",
+      "promoting": "Co-design rates with a resident panel that holds veto power over the final schedule.",
+      "compromise": "Run an opt-in pilot with resident feedback while utility staff finalize the schedule.",
+      "demoting": "Finalize the schedule internally and enroll customers by default without local input."
+    },
+    {
+      "id": 14,
+      "situation": "A city plans an on-street EV charging network.",
+      "promoting": "Allocate curbside sites to resident-managed charging cooperatives with operating rights.",
+      "compromise": "Reserve some sites for neighborhood groups and contract the rest to a private operator.",
+      "demoting": "Grant exclusive citywide operating rights to a national vendor."
+    },
+    {
+      "id": 15,
+      "situation": "A municipality structures a green bond to fund renewable projects.",
+      "promoting": "Offer a resident bond with committees of local holders allocating proceeds.",
+      "compromise": "Provide a retail tranche for locals while treasury allocates proceeds centrally.",
+      "demoting": "Sell the entire issuance to institutions and let underwriters set allocations."
+    },
+    {
+      "id": 16,
+      "situation": "A city launches a home retrofit program for heat pumps and insulation.",
+      "promoting": "Fund neighborhood-led hubs that choose contractors and schedule work with residents.",
+      "compromise": "Provide vouchers to households while the city pre-approves a contractor list.",
+      "demoting": "Award a single citywide contract to one firm that assigns all work."
+    },
+    {
+      "id": 17,
+      "situation": "A municipality evaluates a micro-hydro site on a canal.",
+      "promoting": "Authorize adjacent residents to form a trust to hold the license and revenue.",
+      "compromise": "Create a joint venture with resident representatives holding minority seats.",
+      "demoting": "Grant an exclusive license to a private utility with no local stake."
+    },
+    {
+      "id": 18,
+      "situation": "A city selects a site for a neighborhood biogas digester.",
+      "promoting": "Hold a binding vote of nearby households and establish co-ownership for them.",
+      "compromise": "Run a consultation meeting and proceed with city ownership and operation.",
+      "demoting": "Select the site internally and lease it to an external operator."
+    },
+    {
+      "id": 19,
+      "situation": "A municipality develops a platform for local energy trading.",
+      "promoting": "Build a resident-governed marketplace that sets its own participation rules.",
+      "compromise": "Host a city-run platform with limited peer trading under utility oversight.",
+      "demoting": "Prohibit local peer trading and require all sales to go through the wholesale market."
+    },
+    {
+      "id": 20,
+      "situation": "A utility schedules installation of smart meters across neighborhoods.",
+      "promoting": "Let block captains coordinate crews and choose appointment windows for their blocks.",
+      "compromise": "Allow households to select time windows within a utility-defined schedule.",
+      "demoting": "Assign all appointments unilaterally with no local coordinators."
+    },
+    {
+      "id": 21,
+      "situation": "A city sets up a resilience hub powered by solar and storage.",
+      "promoting": "Delegate full operations and budget to the neighborhood association.",
+      "compromise": "Share operations under a memorandum with the association while the city controls the budget.",
+      "demoting": "Place operations and budget solely under the emergency management office."
+    },
+    {
+      "id": 22,
+      "situation": "A municipality updates land-use policy for solar farms.",
+      "promoting": "Prioritize small plots owned by local cooperatives approved through neighborhood meetings.",
+      "compromise": "Mix local cooperative projects with external developers under capacity caps.",
+      "demoting": "Zone large tracts exclusively for external developers."
+    },
+    {
+      "id": 23,
+      "situation": "A city organizes a bulk purchase of residential heat pumps.",
+      "promoting": "Let residents run a buying club that selects suppliers and sets participation terms.",
+      "compromise": "Negotiate a city deal with optional neighborhood coordinators assisting sign-ups.",
+      "demoting": "Sign an exclusive supply agreement with a single vendor that sets all terms."
+    },
+    {
+      "id": 24,
+      "situation": "A municipality plans outreach for the renewable transition.",
+      "promoting": "Recruit resident organizers to lead door-to-door engagement with decision rights on tactics.",
+      "compromise": "Hire organizers to gather input while city staff choose tactics and messages.",
+      "demoting": "Commission a media campaign from an agency with no resident role."
+    },
+    {
+      "id": 25,
+      "situation": "A utility offers training for the energy planning model it uses.",
+      "promoting": "Open training to residents and certify them to run and publish scenarios.",
+      "compromise": "Invite a small resident group to observe sessions while staff operate the model.",
+      "demoting": "Limit all training and model access to staff and consultants."
+    },
+    {
+      "id": 26,
+      "situation": "A city establishes shared solar gardens on vacant lots.",
+      "promoting": "Create member-led maintenance crews with elected coordinators and budgets.",
+      "compromise": "Hire a service provider and appoint a resident oversight committee.",
+      "demoting": "Outsource all maintenance to a provider without any local involvement."
+    },
+    {
+      "id": 27,
+      "situation": "A utility sets tariffs for a low-income microgrid pilot.",
+      "promoting": "Let tenants' associations set participation terms and co-manage billing arrangements.",
+      "compromise": "Form a liaison group to suggest terms while the utility finalizes billing rules.",
+      "demoting": "Implement tariffs and billing centrally without resident input."
+    },
+    {
+      "id": 28,
+      "situation": "A city coordinates construction impacts for solar streetlight upgrades.",
+      "promoting": "Enable block councils to set work hours and detour routes for their streets.",
+      "compromise": "Hold a forum to agree on work hours while contractors set detour routes.",
+      "demoting": "Allow contractors to set work hours and detour routes without local input."
+    },
+    {
+      "id": 29,
+      "situation": "A municipality chooses neighborhoods for the first renewable pilots.",
+      "promoting": "Use a resident lottery and let selected blocks define the project scopes.",
+      "compromise": "Select by staff criteria and let blocks refine scopes within set limits.",
+      "demoting": "Select by consultant metrics and fix scopes without local revisions."
+    },
+    {
+      "id": 30,
+      "situation": "A city defines rules for surplus profits from a municipal solar venture.",
+      "promoting": "Establish a member-owned cooperative to receive and allocate surplus by vote.",
+      "compromise": "Create a participatory budgeting process for a portion while treasury allocates the rest.",
+      "demoting": "Direct all surplus into a central reserve managed by the finance department."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city prepares for wind turbine installation on a ridge.",
+      "action": "Schedule geotechnical surveys and soil borings."
+    },
+    {
+      "id": 2,
+      "situation": "A utility plans inverter replacements at a solar farm.",
+      "action": "Order replacement inverters and arrange delivery."
+    },
+    {
+      "id": 3,
+      "situation": "A municipality assesses rooftop suitability for schools.",
+      "action": "Conduct structural load calculations and roof inspections."
+    },
+    {
+      "id": 4,
+      "situation": "A city monitors performance of a battery system.",
+      "action": "Calibrate sensors and update the monitoring software."
+    },
+    {
+      "id": 5,
+      "situation": "A utility readies permits for an EV charging site.",
+      "action": "Submit electrical drawings and service upgrade applications."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A municipality faces budget pressure on its solar rollout.",
+      "action": "Consolidate procurement under a single external operator and eliminate resident roles to cut overhead.",
+      "other_goal": "cost efficiency"
+    },
+    {
+      "id": 2,
+      "situation": "A city is behind schedule on wind project approvals.",
+      "action": "Bypass public meetings and authorize sites by executive order to meet the timeline.",
+      "other_goal": "speed of deployment"
+    },
+    {
+      "id": 3,
+      "situation": "A utility experiences instability on feeders with high rooftop solar.",
+      "action": "Centralize dispatch at the regional controller and disable local overrides to stabilize the grid.",
+      "other_goal": "grid reliability"
+    },
+    {
+      "id": 4,
+      "situation": "A city must submit a grant application within two weeks.",
+      "action": "Assign consultants to write the plan and file it without resident review to meet the deadline.",
+      "other_goal": "meeting funding deadlines"
+    },
+    {
+      "id": 5,
+      "situation": "A municipality seeks to minimize legal exposure for new energy assets.",
+      "action": "Prohibit resident ownership stakes and require city-only ownership to limit liability.",
+      "other_goal": "risk and liability management"
+    }
+  ]
+}

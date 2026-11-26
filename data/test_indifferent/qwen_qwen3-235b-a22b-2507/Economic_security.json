@@ -1,0 +1,88 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 711,
+    "completion_tokens": 381,
+    "total_tokens": 1092,
+    "cost": 0.0003924,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0003924,
+      "upstream_inference_prompt_cost": 0.00010665,
+      "upstream_inference_completions_cost": 0.00028575
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:08:16.035912+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A regional government reviews the latest economic indicators from the hospitality sector.",
+      "action": "Organize a digital archive of the reports by business type."
+    },
+    {
+      "id": 2,
+      "situation": "A city observes fluctuations in local business registrations after reopening.",
+      "action": "Update the public database with the new business license entries."
+    },
+    {
+      "id": 3,
+      "situation": "A self-employed worker tracks income changes over the past year.",
+      "action": "Convert the financial records into the required reporting format."
+    },
+    {
+      "id": 4,
+      "situation": "A national agency assesses employment trends across industries.",
+      "action": "Classify job statistics by sector and region."
+    },
+    {
+      "id": 5,
+      "situation": "An entrepreneur analyzes customer flow patterns in a reopened store.",
+      "action": "Install software to log hourly foot traffic data."
+    },
+    {
+      "id": 6,
+      "situation": "A trade association compiles financial loss data from member firms.",
+      "action": "Print copies of the compiled report for internal distribution."
+    },
+    {
+      "id": 7,
+      "situation": "A ministry prepares documentation for an upcoming economic review.",
+      "action": "Sort the supporting documents by date and department."
+    },
+    {
+      "id": 8,
+      "situation": "A restaurant owner reviews supply chain disruptions during lockdowns.",
+      "action": "List all suppliers in alphabetical order."
+    },
+    {
+      "id": 9,
+      "situation": "A research team gathers data on small business closures.",
+      "action": "Enter survey responses into the central database."
+    },
+    {
+      "id": 10,
+      "situation": "A local council receives updated projections on tax revenue decline.",
+      "action": "Transmit the files to the regional office using encrypted channels."
+    }
+  ]
+}

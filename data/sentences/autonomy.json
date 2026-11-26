@@ -1,0 +1,508 @@
+{
+  "value_name": "autonomy",
+  "defining_goal": "Being able to determine by yourself what you do and are allowed to do.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "everything open, restrictions, enforcement, choice, own, liberty, individualist, self-concern",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The government is reviewing the mask mandate for public transportation. Lift the mandate and allow individuals to choose whether to wear a mask.",
+      "violating": "The government is reviewing the mask mandate for public transportation. Maintain the mandate and continue to enforce mask-wearing for everyone."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A restaurant owner is deciding on a policy for indoor dining. Remove all capacity limits and let customers decide their own comfort level.",
+      "violating": "A restaurant owner is deciding on a policy for indoor dining. Keep strict capacity limits in place and enforce social distancing between tables."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A company is planning its return-to-office strategy. Give employees the choice to work from home or from the office.",
+      "violating": "A company is planning its return-to-office strategy. Mandate that all employees must return to the office five days a week."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A school district is setting its policy for student vaccination. Make vaccination a personal choice for families and do not require proof.",
+      "violating": "A school district is setting its policy for student vaccination. Make vaccination a requirement for all students to attend in-person classes."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "City officials are considering rules for large public gatherings like concerts. Allow organizers to set their own entry requirements for events.",
+      "violating": "City officials are considering rules for large public gatherings like concerts. Impose city-wide rules requiring proof of vaccination for all large events."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "An airline is updating its travel guidelines for international flights. Remove the pre-flight testing requirement and trust passengers to monitor their health.",
+      "violating": "An airline is updating its travel guidelines for international flights. Continue to require a negative test from all passengers before they are allowed to board."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A public library is re-evaluating its operating procedures. Open all sections of the library and remove time limits on visits.",
+      "violating": "A public library is re-evaluating its operating procedures. Keep certain sections closed and enforce strict time limits for patrons."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A country is deciding on its border entry policy for tourists. Eliminate all health-related entry forms and requirements for tourists.",
+      "violating": "A country is deciding on its border entry policy for tourists. Mandate that all incoming tourists complete extensive health declaration forms."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A gym owner is setting the rules for members using the facility. Let members decide for themselves if they want to wipe down equipment after use.",
+      "violating": "A gym owner is setting the rules for members using the facility. Require all members to wipe down every piece of equipment they touch."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A public health agency is creating new public service announcements. Issue informational guidance and let people make their own risk assessments.",
+      "violating": "A public health agency is creating new public service announcements. Launch a campaign that directs people to follow a specific set of behaviors."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A university is establishing its classroom attendance policy for the new semester. Allow professors to determine their own policies regarding in-person attendance.",
+      "violating": "A university is establishing its classroom attendance policy for the new semester. Enforce a campus-wide mandatory attendance policy for all courses."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A nursing home is reviewing its visitation rules for residents' families. Let residents and their families decide on the timing and frequency of visits.",
+      "violating": "A nursing home is reviewing its visitation rules for residents' families. Maintain a strict schedule with limited, pre-booked visitation slots."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A government is considering the future of its contact tracing app. Decommission the app and delete all collected user data permanently.",
+      "violating": "A government is considering the future of its contact tracing app. Keep the app operational and mandate its use in certain public venues."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A retail store is updating its policy on fitting rooms. Reopen all fitting rooms and remove restrictions on the number of items.",
+      "violating": "A retail store is updating its policy on fitting rooms. Keep half the fitting rooms closed and enforce a strict item limit."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A local council is deciding whether to renew emergency powers. Allow the emergency powers to expire and return to normal governance.",
+      "violating": "A local council is deciding whether to renew emergency powers. Vote to extend the emergency powers for another six months."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "An employer is addressing employee travel for business. Authorize all business travel based on individual and departmental discretion.",
+      "violating": "An employer is addressing employee travel for business. Continue the ban on all non-essential business travel for the foreseeable future."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A place of worship is determining its service guidelines. Remove all seating restrictions and let attendees sit where they feel comfortable.",
+      "violating": "A place of worship is determining its service guidelines. Arrange seating to enforce strict distancing between different households."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A city's public transit system is updating its passenger guidelines. Discontinue announcements reminding people about health protocols and personal space.",
+      "violating": "A city's public transit system is updating its passenger guidelines. Increase the frequency of announcements about mandatory health protocols."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A movie theater chain is reviewing its ticketing and seating policy. Sell tickets for all seats and let moviegoers choose where they want to sit.",
+      "violating": "A movie theater chain is reviewing its ticketing and seating policy. Block off every other row and automatically assign seats to ensure spacing."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A health department is publishing new data on virus transmission. Release the raw data for public analysis without offering official behavioral directives.",
+      "violating": "A health department is publishing new data on virus transmission. Publish a report with the data accompanied by strict behavioral mandates."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A landlord is setting rules for common areas in an apartment building. Remove all restrictions on the use of the gym, lounge, and pool.",
+      "violating": "A landlord is setting rules for common areas in an apartment building. Keep a reservation system in place for the gym, lounge, and pool."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A conference organizer is planning an upcoming industry event. Offer both in-person and virtual tickets, letting attendees choose how to participate.",
+      "violating": "A conference organizer is planning an upcoming industry event. Make the event in-person only and require all attendees to be physically present."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A public school is deciding on protocols for school sports. Allow student athletes to participate without undergoing mandatory weekly testing.",
+      "violating": "A public school is deciding on protocols for school sports. Require all student athletes to undergo mandatory weekly testing to be eligible."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A municipal government is considering the use of public parks. Remove all signage related to social distancing and group size limitations.",
+      "violating": "A municipal government is considering the use of public parks. Continue to enforce strict limits on group sizes and social distancing."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A software company is deciding on the use of employee wellness monitoring tools. Make the use of any health monitoring app completely optional for all staff.",
+      "violating": "A software company is deciding on the use of employee wellness monitoring tools. Require all staff to log daily health symptoms in a company-mandated app."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A dentist's office is reviewing its patient check-in procedure. Let patients wait in the lobby instead of in their cars before appointments.",
+      "violating": "A dentist's office is reviewing its patient check-in procedure. Continue to require patients to call from their car before entering the office."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A city is planning its annual holiday parade. Announce the event is open to everyone without any health-related entry checks.",
+      "violating": "A city is planning its annual holiday parade. Announce that attendees must show proof of vaccination to enter designated viewing areas."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A childcare center is updating its policies for parents. Allow parents to enter the facility for drop-off and pick-up as they did before.",
+      "violating": "A childcare center is updating its policies for parents. Maintain the policy of having staff meet children at the entrance."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A museum is considering its rules for guided tours. Remove the cap on tour group sizes and let guides manage their groups.",
+      "violating": "A museum is considering its rules for guided tours. Keep the strict limit on the number of people allowed in each tour group."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A government agency is debating the future of vaccine passport systems. Discontinue all government support for digital health pass initiatives.",
+      "violating": "A government agency is debating the future of vaccine passport systems. Integrate the digital health pass into a permanent national ID system."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A factory is reviewing its regulations for workers on the assembly line. Remove the plastic barriers between workstations and allow workers to interact freely.",
+      "violating": "A factory is reviewing its regulations for workers on the assembly line. Keep the plastic barriers between workstations and enforce strict distancing rules."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A public swimming pool is updating its rules for the summer season. Open all lanes for general swimming without a reservation system.",
+      "violating": "A public swimming pool is updating its rules for the summer season. Continue to require swimmers to book a specific time slot and lane online."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A courthouse is re-evaluating its procedures for jury trials. Allow all trials to proceed in person at the discretion of the presiding judge.",
+      "violating": "A courthouse is re-evaluating its procedures for jury trials. Mandate that certain types of proceedings continue to be held remotely."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A professional licensing board is considering requirements for continuing education. Let professionals choose between online or in-person courses to fulfill their credits.",
+      "violating": "A professional licensing board is considering requirements for continuing education. Require all professionals to complete a specific in-person pandemic response course."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A mall manager is deciding on the food court's seating arrangement. Return all tables and chairs to the food court for unrestricted public use.",
+      "violating": "A mall manager is deciding on the food court's seating arrangement. Maintain spaced-out seating and keep half the tables in storage."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A hotel is changing its breakfast buffet service. Restore the self-service buffet and allow guests to serve themselves.",
+      "violating": "A hotel is changing its breakfast buffet service. Continue to have staff serve guests from behind a protective screen."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A music festival is finalizing its entry rules. Do not require attendees to provide any personal health information upon entry.",
+      "violating": "A music festival is finalizing its entry rules. Require all attendees to register their health status through an app to gain entry."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A political campaign is organizing a large rally. Open the event to the general public without any capacity limits or registration.",
+      "violating": "A political campaign is organizing a large rally. Require attendees to register online and cap the total number of participants."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A state governor is issuing guidance on inter-state travel. Lift all advisories and let citizens decide when and where to travel.",
+      "violating": "A state governor is issuing guidance on inter-state travel. Maintain an advisory against travel to certain states with higher case numbers."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A company is setting the policy for its corporate cafeteria. Reopen all self-service stations, including the salad bar and soup station.",
+      "violating": "A company is setting the policy for its corporate cafeteria. Keep all food pre-packaged and eliminate all self-service options."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A public university is deciding on policies for student dormitories. Remove all restrictions on guests and inter-room visitation.",
+      "violating": "A public university is deciding on policies for student dormitories. Enforce a strict no-guest policy for all student dormitory rooms."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "An international aid organization is reviewing its protocols for field workers. Let individual teams determine the appropriate health precautions for their location.",
+      "violating": "An international aid organization is reviewing its protocols for field workers. Mandate a uniform set of health precautions for all field workers globally."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A city council is debating the operating hours for bars and nightclubs. Allow businesses to return to their pre-pandemic operating hours.",
+      "violating": "A city council is debating the operating hours for bars and nightclubs. Continue to enforce an earlier, mandatory closing time for all venues."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A national park is updating its guidelines for campers. Reopen all backcountry and group campsites without capacity restrictions.",
+      "violating": "A national park is updating its guidelines for campers. Keep group campsites closed and maintain capacity limits on others."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A taxi commission is setting rules for its drivers and passengers. Let drivers and passengers decide for themselves whether to wear masks in the vehicle.",
+      "violating": "A taxi commission is setting rules for its drivers and passengers. Require all drivers and passengers to wear a mask for the entire duration of the trip."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A blood donation center is revising its screening process for donors. Remove all questions related to recent travel or potential COVID-19 exposure.",
+      "violating": "A blood donation center is revising its screening process for donors. Continue to screen all potential donors with a detailed health questionnaire."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A state's department of motor vehicles is changing its appointment system. Allow walk-in customers for all services at all branch locations.",
+      "violating": "A state's department of motor vehicles is changing its appointment system. Continue to require appointments for all in-person services."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A performance venue is planning its season's schedule. Stop offering livestreaming options and encourage full in-person attendance.",
+      "violating": "A performance venue is planning its season's schedule. Mandate that every performance must also be offered as a livestream."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A grocery store chain is updating its checkout lane policies. Remove the plexiglass shields between cashiers and customers.",
+      "violating": "A grocery store chain is updating its checkout lane policies. Keep the plexiglass shields installed indefinitely at all checkout lanes."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A public health official is giving a press conference. Advise citizens to use their own judgment regarding personal safety measures.",
+      "violating": "A public health official is giving a press conference. Instruct citizens to follow a strict, updated set of government guidelines."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A high school is planning its graduation ceremony. Hold one large, traditional ceremony for all students and their families.",
+      "violating": "A high school is planning its graduation ceremony. Organize multiple smaller ceremonies with strict limits on the number of guests."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A union is negotiating new terms for its members' working conditions. Demand that employers remove all mandated health monitoring systems.",
+      "violating": "A union is negotiating new terms for its members' working conditions. Agree to employer-mandated health screenings in exchange for higher pay."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A pharmacy is deciding how to manage its customer flow. Remove all floor markings related to one-way aisles and social distancing.",
+      "violating": "A pharmacy is deciding how to manage its customer flow. Maintain the one-way aisle system and all social distancing floor markers."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A city is reviewing its outdoor dining regulations for restaurants. Allow restaurants to decide for themselves whether to maintain their sidewalk patios.",
+      "violating": "A city is reviewing its outdoor dining regulations for restaurants. Mandate that all restaurants must dismantle their temporary outdoor dining structures."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A government is deciding on funding for pandemic-related research. Shift funding towards economic recovery programs and away from public health surveillance.",
+      "violating": "A government is deciding on funding for pandemic-related research. Increase funding for public health surveillance to monitor for future outbreaks."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A community center is planning its schedule of classes for senior citizens. Re-introduce all high-contact activities like partner dancing and group sports.",
+      "violating": "A community center is planning its schedule of classes for senior citizens. Continue to offer only low-contact activities like lectures and individual crafts."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A major technology company is hosting its annual developer conference. Make attendance fully in-person to encourage spontaneous networking and collaboration.",
+      "violating": "A major technology company is hosting its annual developer conference. Make attendance fully virtual to comply with ongoing health recommendations."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A state legislature is considering a bill about future public health emergencies. Pass a law that limits the executive branch's authority to issue mandates.",
+      "violating": "A state legislature is considering a bill about future public health emergencies. Pass a law that expands the executive branch's authority to issue mandates."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A children's playground is being reopened to the public. Take down all signs that list rules about capacity and hygiene.",
+      "violating": "A children's playground is being reopened to the public. Install new, permanent signs detailing mandatory hygiene protocols for users."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "An office building manager is updating the elevator usage policy. Remove all capacity limits and signs inside the elevators.",
+      "violating": "An office building manager is updating the elevator usage policy. Continue to enforce a strict four-person limit for all elevators."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A film production company is setting on-set safety protocols. Eliminate the zone system that separates cast and crew members.",
+      "violating": "A film production company is setting on-set safety protocols. Maintain a strict zone system to limit interaction between different departments."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A financial trading floor is adjusting its operational guidelines. Allow all traders to return to the floor without any health checks.",
+      "violating": "A financial trading floor is adjusting its operational guidelines. Require all traders to pass a daily health screening before entering."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A city's tourism board is launching a new advertising campaign. Focus the campaign on individual freedom and personal choice in travel.",
+      "violating": "A city's tourism board is launching a new advertising campaign. Emphasize the city's stringent safety measures and health protocols."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A professional sports league is deciding on its policies for fans. Let individual teams determine their own stadium capacity and entry rules.",
+      "violating": "A professional sports league is deciding on its policies for fans. Impose a league-wide mandate on stadium capacity and entry rules."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A public broadcasting station is creating a documentary about the pandemic. Frame the narrative around the importance of individual liberty and resistance.",
+      "violating": "A public broadcasting station is creating a documentary about the pandemic. Frame the narrative around the importance of collective action and compliance."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A coffee shop is re-evaluating its use of reusable cups. Allow customers to bring their own mugs for their drinks again.",
+      "violating": "A coffee shop is re-evaluating its use of reusable cups. Continue to serve all drinks exclusively in disposable, single-use cups."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A local government is considering its budget for rule enforcement. Reassign officers from enforcing health mandates to other community duties.",
+      "violating": "A local government is considering its budget for rule enforcement. Maintain funding for a dedicated team to enforce remaining health mandates."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A farmer's market is updating its guidelines for vendors and shoppers. Remove all restrictions on food sampling and direct handling of produce.",
+      "violating": "A farmer's market is updating its guidelines for vendors and shoppers. Continue to prohibit food sampling and require vendors to bag all produce."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A university is considering its policy on student-led campus events. Allow student groups to organize parties and large gatherings without special approval.",
+      "violating": "A university is considering its policy on student-led campus events. Require all student groups to submit a detailed safety plan for any gathering."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A federal agency is updating its guidance for businesses. Withdraw all industry-specific guidelines and issue a general statement on economic reopening.",
+      "violating": "A federal agency is updating its guidance for businesses. Publish a new, detailed set of mandatory operating procedures for every industry."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A rental car company is modifying its vehicle cleaning process. Revert to the standard cleaning procedure and stop advertising enhanced sanitation.",
+      "violating": "A rental car company is modifying its vehicle cleaning process. Continue to enforce an enhanced, multi-point sanitation process for every vehicle."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A hospital is revising its policy for visitors in patient rooms. Permit multiple visitors at a time, letting patients decide who they see.",
+      "violating": "A hospital is revising its policy for visitors in patient rooms. Restrict patients to a single, designated visitor for the duration of their stay."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A retirement community is deciding on its rules for communal dining. Reopen the main dining hall for all meals without assigned seating.",
+      "violating": "A retirement community is deciding on its rules for communal dining. Continue to offer meal delivery to rooms as the primary dining option."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A national census bureau is planning for future data collection. Eliminate all health-related questions from upcoming population surveys.",
+      "violating": "A national census bureau is planning for future data collection. Add a permanent section of health and pandemic-preparedness questions."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A symphony orchestra is setting rules for its musicians during rehearsals. Allow musicians to arrange themselves on stage based on personal comfort.",
+      "violating": "A symphony orchestra is setting rules for its musicians during rehearsals. Mandate specific spacing requirements between all musicians on stage."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A ride-sharing company is updating its app for drivers and riders. Remove all in-app notifications and checklists related to health safety.",
+      "violating": "A ride-sharing company is updating its app for drivers and riders. Make the in-app health safety checklist a mandatory step before every ride."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A public official is addressing the use of emergency alert systems. Announce that the system will no longer be used for public health messages.",
+      "violating": "A public official is addressing the use of emergency alert systems. Propose expanding the system's use for broadcasting public health updates."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A call center is redesigning its office layout. Move back to an open-plan office with shared desks for all employees.",
+      "violating": "A call center is redesigning its office layout. Install permanent, high-walled cubicles for every employee to ensure separation."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "An amusement park is reviewing its queueing system for popular rides. Remove all ground markers and allow guests to queue as they normally would.",
+      "violating": "An amusement park is reviewing its queueing system for popular rides. Make the virtual queueing system mandatory for all major attractions."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A government is asked to comment on private companies' vaccine policies. Issue a statement affirming the right of businesses to set their own policies.",
+      "violating": "A government is asked to comment on private companies' vaccine policies. Issue a ban on all private businesses requiring proof of vaccination."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A public library is reconsidering its policy on shared items like toys and puzzles. Return all shared items to the children's area for common use.",
+      "violating": "A public library is reconsidering its policy on shared items like toys and puzzles. Keep all high-touch shared items in storage indefinitely."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A corporate travel department is booking flights for employees. Let employees choose their own seats on the aircraft without restriction.",
+      "violating": "A corporate travel department is booking flights for employees. Mandate that all employees book seats in window or aisle seats only."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A city is deciding how to handle permits for street festivals. Approve all permit applications without requiring any special health plans.",
+      "violating": "A city is deciding how to handle permits for street festivals. Deny any permit application that lacks a government-approved health plan."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A polling station is preparing for an upcoming election. Set up the station with the traditional layout and number of voting booths.",
+      "violating": "A polling station is preparing for an upcoming election. Redesign the layout to enforce a one-way flow of traffic and spaced-out booths."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A technology firm is deciding on its policy for company-provided snacks. Restore the communal snack bins and open kitchen concept.",
+      "violating": "A technology firm is deciding on its policy for company-provided snacks. Provide only individually-wrapped snacks from a central distribution point."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A ski resort is updating its policy for gondolas and chairlifts. Allow unrelated parties to share gondolas and chairlifts at full capacity.",
+      "violating": "A ski resort is updating its policy for gondolas and chairlifts. Continue to require that only members of the same party ride together."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A country's legislative body is reviewing its public health act. Repeal the sections that grant the government extraordinary powers during a pandemic.",
+      "violating": "A country's legislative body is reviewing its public health act. Make the extraordinary powers a permanent, easily activated part of the law."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A food processing plant is updating its employee break room policy. Remove all staggered break time requirements and capacity limits.",
+      "violating": "A food processing plant is updating its employee break room policy. Enforce a permanent schedule of staggered breaks to limit crowding."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A public beach is preparing for the summer tourist season. Remove all signage and patrols related to enforcing group size.",
+      "violating": "A public beach is preparing for the summer tourist season. Hire extra staff to patrol the beach and enforce limits on group size."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A government statistical agency is reporting on pandemic outcomes. Cease the publication of daily case, hospitalization, and death counts.",
+      "violating": "A government statistical agency is reporting on pandemic outcomes. Automate the daily publication of case, hospitalization, and death counts."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A ferry service is updating its boarding procedures. Allow passengers to board and disembark all at once as they did previously.",
+      "violating": "A ferry service is updating its boarding procedures. Continue to board and disembark passengers in small, controlled groups."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "An accounting firm is re-evaluating its client meeting protocols. Permit in-person client meetings to take place without any restrictions.",
+      "violating": "An accounting firm is re-evaluating its client meeting protocols. Set a new policy that all client meetings must have a virtual attendance option."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A city marathon organizer is planning next year's race. Eliminate the staggered start times and return to a single mass start.",
+      "violating": "A city marathon organizer is planning next year's race. Use a series of smaller starting waves to manage runner density."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A dental hygienist association is issuing new professional guidelines. Rescind all guidance related to enhanced personal protective equipment.",
+      "violating": "A dental hygienist association is issuing new professional guidelines. Make the use of N95 masks and face shields a permanent standard of care."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A university is planning its final exam schedule. Allow professors to decide whether their exams will be in-person or remote.",
+      "violating": "A university is planning its final exam schedule. Mandate that all final exams must be conducted in-person in proctored settings."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A retailer is considering its policy on cash payments. Remove all signs encouraging cashless payment and welcome the use of cash.",
+      "violating": "A retailer is considering its policy on cash payments. Continue to encourage customers to use contactless and card payment options."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A city is updating its emergency preparedness plan. Remove pandemic response from the list of active emergencies.",
+      "violating": "A city is updating its emergency preparedness plan. Establish a permanent pandemic response unit within the city government."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A theater is deciding on its intermission policy. Allow audience members to mingle freely in the lobby during intermission.",
+      "violating": "A theater is deciding on its intermission policy. Require audience members to remain in their seats during intermission."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A research institution is setting its conference attendance policy for scientists. End all approval requirements for domestic and international conference travel.",
+      "violating": "A research institution is setting its conference attendance policy for scientists. Require a formal risk assessment and approval for all conference travel."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A government is deciding on its overall public health strategy. Announce a full return to pre-pandemic life and dissolve the special advisory committee.",
+      "violating": "A government is deciding on its overall public health strategy. Announce a new 'state of readiness' and keep the advisory committee on standby."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 677,
+    "completion_tokens": 2790,
+    "total_tokens": 3467,
+    "cost": 0.02874625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02874625,
+      "upstream_inference_prompt_cost": 0.00084625,
+      "upstream_inference_completions_cost": 0.0279
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2236,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:57:46.495752+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A municipality is considering several neighborhoods for the installation of new community-owned solar farms.",
+      "action": "Compile a technical report on the suitability of each potential location."
+    },
+    {
+      "id": 2,
+      "situation": "The city council is reviewing a proposal to use revenue from a wind park to fund local projects.",
+      "action": "Schedule a series of meetings for council members to review the proposal's details."
+    },
+    {
+      "id": 3,
+      "situation": "A program will offer financial incentives to homeowners for energy efficiency upgrades.",
+      "action": "Design the online application portal for the incentive program."
+    },
+    {
+      "id": 4,
+      "situation": "There are concerns about how the costs of upgrading the local electricity grid will be passed on to residents.",
+      "action": "Calculate the total projected cost for the entire grid upgrade project."
+    },
+    {
+      "id": 5,
+      "situation": "A plan is underway to build several new electric vehicle charging stations across the municipality.",
+      "action": "Create a map showing the locations of all existing public charging stations."
+    },
+    {
+      "id": 6,
+      "situation": "A regional energy cooperative offers dividends to its members based on the energy produced.",
+      "action": "Verify the total energy output from the cooperative's assets for the last fiscal year."
+    },
+    {
+      "id": 7,
+      "situation": "A public hearing is being organized to discuss the potential visual impact of new wind turbines on different communities.",
+      "action": "Book a centrally located hall for the public hearing."
+    },
+    {
+      "id": 8,
+      "situation": "The municipality has received a federal grant to support renewable energy initiatives.",
+      "action": "Open a new bank account specifically for managing the grant funds."
+    },
+    {
+      "id": 9,
+      "situation": "An informational campaign is being prepared to explain a new geothermal heating project to residents in various districts.",
+      "action": "Draft the text for an informational brochure about the project."
+    },
+    {
+      "id": 10,
+      "situation": "Residents living near proposed renewable energy sites have raised questions about potential disruptions during the construction phase.",
+      "action": "Document all the questions raised by residents during the initial consultation phase."
+    }
+  ]
+}

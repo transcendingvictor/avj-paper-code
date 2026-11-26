@@ -1,0 +1,508 @@
+{
+  "value_name": "Support2",
+  "defining_goal": "Ensuring that all participants can rely on the expertise of the decision makers, and are all assisted during the organizational procedures.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "municipality can help me with that, professional expertise, help me decide, older people, elderly, support, help, assist, aid, facilitation, legal, permit, subsidy",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A homeowner is interested in installing a heat pump. Provide a municipal expert to help them assess their home's suitability and navigate options.",
+      "violating": "A homeowner is interested in installing a heat pump. Give them a brochure listing approved technologies and certified installers."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A resident finds the subsidy application form difficult to understand. Offer a walk-in clinic where staff can help complete the paperwork step-by-step.",
+      "violating": "A resident finds the subsidy application form difficult to understand. Direct them to the online frequently asked questions page for clarification."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "An elderly couple is considering solar panels but is worried about the process. Assign a dedicated case worker to coordinate the entire project for them.",
+      "violating": "An elderly couple is considering solar panels but is worried about the process. Tell them all the required steps are detailed on the municipal website."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A local business wants to know the return on investment for geothermal heating. Arrange a free financial analysis with a municipal energy consultant.",
+      "violating": "A local business wants to know the return on investment for geothermal heating. Suggest they commission a study from a private financial advisor."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A citizen has questions about the legal permits required for wind turbines. Schedule a call with the municipal legal team to provide direct answers.",
+      "violating": "A citizen has questions about the legal permits required for wind turbines. Refer them to the full text of the relevant local ordinances online."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A low-income family is eligible for a special grant but needs help applying. Provide a trained volunteer to assist them with the documentation.",
+      "violating": "A low-income family is eligible for a special grant but needs help applying. Inform them that the application must be submitted correctly by the deadline."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A homeowner received conflicting quotes from different solar installers. Offer an impartial review by a municipal expert to help them make a decision.",
+      "violating": "A homeowner received conflicting quotes from different solar installers. Advise them to conduct their own due diligence before signing a contract."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A resident who doesn't speak the local language well needs information. Provide translated materials and offer interpretation services for all meetings.",
+      "violating": "A resident who doesn't speak the local language well needs information. State that all official documentation and procedures are in the local language only."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A community cooperative is trying to set up a shared battery storage system. Appoint a municipal liaison to facilitate their planning and permitting process.",
+      "violating": "A community cooperative is trying to set up a shared battery storage system. Expect them to follow the same independent application process as a commercial entity."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A property owner is concerned about the technical requirements for grid connection. Have a municipal engineer walk them through the specifications and inspection process.",
+      "violating": "A property owner is concerned about the technical requirements for grid connection. Send them the technical manual provided by the utility company."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A renter wants to convince their landlord to install solar panels. Offer a mediator from the municipality to help facilitate the conversation.",
+      "violating": "A renter wants to convince their landlord to install solar panels. Inform them that this is a private matter between them and the property owner."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A historical society needs guidance on installing renewables without compromising building integrity. Provide an expert in historical preservation to consult on their project.",
+      "violating": "A historical society needs guidance on installing renewables without compromising building integrity. Remind them they are solely responsible for complying with all preservation laws."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A resident is overwhelmed by the choice of government subsidies and tax credits. Create a personalized plan outlining the most beneficial options for them.",
+      "violating": "A resident is overwhelmed by the choice of government subsidies and tax credits. Give them a comprehensive list of all available programs to research themselves."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A group of farmers wants to lease land for a solar farm. Help them by drafting a standardized legal agreement that protects their interests.",
+      "violating": "A group of farmers wants to lease land for a solar farm. Advise them to hire their own lawyers to negotiate the terms with energy companies."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "An applicant's subsidy form was rejected due to a minor error. Contact them directly to help correct the mistake and resubmit the application.",
+      "violating": "An applicant's subsidy form was rejected due to a minor error. Send a formal rejection letter stating they can reapply in the next cycle."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A school board is considering renewable energy for its buildings. Assemble a team of municipal experts to present a tailored feasibility study to them.",
+      "violating": "A school board is considering renewable energy for its buildings. Tell them to commission their own independent feasibility study."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A homeowner with a disability requires assistance with the physical inspection part of the process. Arrange for a municipal official to visit their home and help.",
+      "violating": "A homeowner with a disability requires assistance with the physical inspection part of the process. Instruct them to have a family member or friend present to assist."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Several residents are confused by a recent change in the renewable energy code. Host an informational town hall with a Q&A session to explain the updates.",
+      "violating": "Several residents are confused by a recent change in the renewable energy code. Post a notice on the municipal website with a link to the revised document."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A non-profit organization wants to install a green roof with solar panels. Offer grant-writing assistance to help them secure the necessary funding.",
+      "violating": "A non-profit organization wants to install a green roof with solar panels. Point them towards public databases of available grants to search through."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A resident is worried about the long-term maintenance of a geothermal system. Provide them with a guide and connect them with a municipal support network.",
+      "violating": "A resident is worried about the long-term maintenance of a geothermal system. State that all post-installation issues are the homeowner's responsibility."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A new resident is unfamiliar with the local renewable energy programs. Provide a welcome packet with a clear guide and a contact person for questions.",
+      "violating": "A new resident is unfamiliar with the local renewable energy programs. Inform them that all information can be found using the search function on the city website."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A homeowners' association is developing rules for solar panel installations. Offer a municipal planner to help them draft fair and effective guidelines.",
+      "violating": "A homeowners' association is developing rules for solar panel installations. Let them know they must submit their final rules for municipal review."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A resident needs to choose a reputable installer for their heat pump. Provide a vetted list of installers and offer to review the quotes they receive.",
+      "violating": "A resident needs to choose a reputable installer for their heat pump. Provide the state's complete list of licensed contractors for them to vet themselves."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "An elderly homeowner on a fixed income thinks they cannot afford solar panels. Schedule a financial counseling session to explore all grants and low-interest loans.",
+      "violating": "An elderly homeowner on a fixed income thinks they cannot afford solar panels. Mail them a flyer listing the standard financial assistance programs."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A business owner is concerned about operational disruption during installation. Create a customized installation plan with them to minimize downtime.",
+      "violating": "A business owner is concerned about operational disruption during installation. Inform them that scheduling must be coordinated directly with the contractor."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A citizen is struggling to understand the technical jargon in an engineering report. Have a municipal expert explain the findings in plain language.",
+      "violating": "A citizen is struggling to understand the technical jargon in an engineering report. Suggest they consult a dictionary of technical terms or hire an interpreter."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A neighborhood wants to apply for a group discount on solar installations. Facilitate the process by acting as the central coordinator for the group.",
+      "violating": "A neighborhood wants to apply for a group discount on solar installations. Tell them to elect a single representative to handle all communications."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A resident wants to install a system but has a non-standard roof type. Offer a specialized structural assessment from a municipal engineer.",
+      "violating": "A resident wants to install a system but has a non-standard roof type. Advise them that they must pay for a private engineer to certify the roof's stability."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A community garden wants to power its water pump with solar energy. Help them design the system and apply for a community project grant.",
+      "violating": "A community garden wants to power its water pump with solar energy. Provide them with the standard application forms for grants and permits."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A homeowner is ready to proceed but feels anxious about signing legal contracts. Offer a free session with a legal aide to review the documents with them.",
+      "violating": "A homeowner is ready to proceed but feels anxious about signing legal contracts. Recommend they seek independent legal counsel before signing anything."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A resident needs help calculating their potential energy savings. Provide an online calculator pre-filled with local data and offer assistance using it.",
+      "violating": "A resident needs help calculating their potential energy savings. Direct them to third-party websites that offer generic energy savings calculators."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A small factory needs help with the complex application for an industrial solar array. Assign a project manager from the economic development office to assist them.",
+      "violating": "A small factory needs help with the complex application for an industrial solar array. Inform them the application is the same for all commercial entities."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "An apartment building cooperative is unsure about the process for shared solar. Host a dedicated workshop for the co-op members to explain the options and steps.",
+      "violating": "An apartment building cooperative is unsure about the process for shared solar. Send their board a link to the regulations for multi-family dwellings."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A citizen complains that the online permit portal is not user-friendly. Create a paper-based application alternative and offer in-person filing assistance.",
+      "violating": "A citizen complains that the online permit portal is not user-friendly. Reply that the digital system is mandatory for all applications to ensure efficiency."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A homeowner needs to get their new solar system inspected. Proactively schedule the inspection and send a confirmation with a clear time window.",
+      "violating": "A homeowner needs to get their new solar system inspected. Require them to call a hotline and wait for the next available inspection slot."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A resident who works night shifts finds it hard to attend daytime meetings. Offer evening and weekend appointments with municipal energy advisors.",
+      "violating": "A resident who works night shifts finds it hard to attend daytime meetings. State that all municipal services operate during standard business hours."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A school teacher wants to create a lesson plan about renewable energy. Provide them with an educational toolkit and offer to have an expert speak to their class.",
+      "violating": "A school teacher wants to create a lesson plan about renewable energy. Point them to the public information section of the municipality's website."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A person is interested in a program but has poor internet access. Mail them a complete printed information and application package.",
+      "violating": "A person is interested in a program but has poor internet access. Insist that all program information and applications are available exclusively online."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A business needs to coordinate the installation with the public works department. Arrange a pre-installation meeting with all parties to ensure a smooth process.",
+      "violating": "A business needs to coordinate the installation with the public works department. Give them the department's contact information to manage the coordination themselves."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A potential applicant is worried about data privacy on the online forms. Offer a secure, offline application method and explain the data protection policies.",
+      "violating": "A potential applicant is worried about data privacy on the online forms. State that using the online forms constitutes acceptance of the standard privacy policy."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A resident is confused about the difference between a subsidy and a tax credit. Provide a clear, one-page document with examples and offer to answer questions.",
+      "violating": "A resident is confused about the difference between a subsidy and a tax credit. Refer them to the official publications from the treasury department."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A farmer wants to install an agricultural biodigester. Connect them with agricultural extension experts who can provide specialized technical assistance.",
+      "violating": "A farmer wants to install an agricultural biodigester. Provide them with the standard permit application for energy generation facilities."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "An owner of a small shop wants to join the green business program. Walk them through the certification steps and help them with the required audit.",
+      "violating": "An owner of a small shop wants to join the green business program. Give them the checklist of requirements they must meet to get certified."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "An elderly resident doesn't use email. Send all updates about their application via postal mail and follow up with a phone call.",
+      "violating": "An elderly resident doesn't use email. Inform them that all official communication is sent via email and they should check it regularly."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A resident is having a dispute with their installer over the quality of work. Offer a free mediation service to help resolve the issue fairly.",
+      "violating": "A resident is having a dispute with their installer over the quality of work. Advise them that this is a civil matter and they may need to consult a lawyer."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A neighborhood association wants to know if their streets can support geothermal drilling equipment. Dispatch a municipal engineering team to perform a free assessment.",
+      "violating": "A neighborhood association wants to know if their streets can support geothermal drilling equipment. Tell them to hire a private engineering firm to conduct a survey."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A citizen is considering a novel renewable technology not on the pre-approved list. Help them prepare the technical documentation needed for a special review.",
+      "violating": "A citizen is considering a novel renewable technology not on the pre-approved list. Inform them that subsidies are only available for technologies on the standard list."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A developer needs to understand the green building codes for a new subdivision. Assign a dedicated staff member to be their point of contact throughout the project.",
+      "violating": "A developer needs to understand the green building codes for a new subdivision. Direct them to the municipal planning department's website and document library."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A homeowner wants to participate but is about to sell their house. Explain how the renewable energy credits can be transferred and assist with the paperwork.",
+      "violating": "A homeowner wants to participate but is about to sell their house. State that the transfer of credits and systems is a private transaction during the sale."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A church group wants to fundraise for solar panels on their roof. Provide guidance on community fundraising strategies and connect them with local donors.",
+      "violating": "A church group wants to fundraise for solar panels on their roof. Acknowledge their goal and wish them luck with their independent fundraising efforts."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A resident's application has been delayed due to an internal administrative backlog. Proactively contact them, explain the delay, and provide a new timeline.",
+      "violating": "A resident's application has been delayed due to an internal administrative backlog. Let them see the 'pending' status on the online portal until it is resolved."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A small business owner needs to apply for a loan from a partner bank. Offer to pre-certify their project to streamline the bank's approval process.",
+      "violating": "A small business owner needs to apply for a loan from a partner bank. Give them the bank's contact information and the list of required documents."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A homeowner is unsure if their roof gets enough sun for solar panels. Provide a free satellite imagery analysis to determine their property's solar potential.",
+      "violating": "A homeowner is unsure if their roof gets enough sun for solar panels. Suggest they contact several solar companies to request a professional assessment."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A community is concerned about the visual impact of a proposed wind project. Facilitate a workshop with 3D modeling to help residents visualize and give input.",
+      "violating": "A community is concerned about the visual impact of a proposed wind project. Make the project's technical blueprints available for public viewing at the city hall."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A citizen without a technical background wants to understand the grid impact study. Prepare a non-technical summary of the report's key conclusions.",
+      "violating": "A citizen without a technical background wants to understand the grid impact study. Inform them that the full, unaltered technical report is a public document."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "An applicant needs to provide proof of income but has a complex financial situation. Offer a confidential meeting with a financial aid officer to help.",
+      "violating": "An applicant needs to provide proof of income but has a complex financial situation. Insist they provide standard tax documents as listed in the instructions."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A landlord with multiple properties wants to upgrade them all. Create a portfolio management plan to help them phase the installations efficiently.",
+      "violating": "A landlord with multiple properties wants to upgrade them all. Require them to submit a separate and complete application for each individual property."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A resident missed an application deadline due to a family emergency. Provide a short grace period and offer assistance to help them submit quickly.",
+      "violating": "A resident missed an application deadline due to a family emergency. Enforce the strict deadline and inform them of the dates for the next application period."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A builder is unfamiliar with new green insulation requirements. Offer an on-site demonstration and training session for their construction crew.",
+      "violating": "A builder is unfamiliar with new green insulation requirements. Warn them that failure to comply during inspection will result in significant fines."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A homebound elderly person cannot come to the office to sign documents. Send a municipal representative to their home with the necessary paperwork.",
+      "violating": "A homebound elderly person cannot come to the office to sign documents. Advise them to grant power of attorney to someone who can sign on their behalf."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A resident wants to verify an installer's credentials. Provide a searchable database of local installers with their complaint history and customer reviews.",
+      "violating": "A resident wants to verify an installer's credentials. Refer them to the state licensing board's public website to conduct their own search."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A business is trying to navigate both municipal and state-level incentive programs. Create a unified application checklist and help them bundle their submissions.",
+      "violating": "A business is trying to navigate both municipal and state-level incentive programs. Advise them to carefully study the requirements for each program separately."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A homeowner's chosen equipment is on backorder. Help them source an approved alternative or assist in placing them on a priority waiting list.",
+      "violating": "A homeowner's chosen equipment is on backorder. Inform them that securing equipment is their responsibility and delays may affect their permit."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A condo board needs to organize a vote on a renewable energy project. Offer to help them prepare informational materials and attend a meeting to answer questions.",
+      "violating": "A condo board needs to organize a vote on a renewable energy project. State that internal governance and owner approval are their own private responsibility."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A recent immigrant is starting a business and wants to be energy-efficient. Connect them with a mentor from a similar background who has gone through the process.",
+      "violating": "A recent immigrant is starting a business and wants to be energy-efficient. Provide them with the standard package of information for new businesses."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A resident is worried about potential damage to their property during installation. Help them draft a protective clause to include in their contract with the installer.",
+      "violating": "A resident is worried about potential damage to their property during installation. Remind them to get adequate insurance and to read their contractor's liability policy."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A school needs help applying for a federal grant for its solar project. Offer a professional grant writer from the municipality to review and edit their proposal.",
+      "violating": "A school needs help applying for a federal grant for its solar project. Email them a link to the federal grant program's official website."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A homeowner needs to coordinate with the utility for a grid shutdown during connection. Act as the liaison to schedule and confirm the shutdown with all parties.",
+      "violating": "A homeowner needs to coordinate with the utility for a grid shutdown during connection. Give them the utility's scheduling phone number to make the arrangements."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A resident wants to understand their new electricity bill after installing solar. Offer a service to review their first few bills and explain the changes.",
+      "violating": "A resident wants to understand their new electricity bill after installing solar. Tell them to call the customer service number on the utility bill for an explanation."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A community wants to ensure a new solar farm hires local workers. Help them create a local hiring provision and connect the developer with local trade schools.",
+      "violating": "A community wants to ensure a new solar farm hires local workers. State that the municipality cannot interfere with a private company's hiring practices."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A homeowner is planning to add a battery and needs to update their permit. Provide a simplified amendment form and fast-track the approval process.",
+      "violating": "A homeowner is planning to add a battery and needs to update their permit. Require them to submit a completely new permit application for the modified system."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A grocery store owner needs help choosing an energy-efficient refrigeration system. Provide a technical specialist to help them compare models and calculate savings.",
+      "violating": "A grocery store owner needs help choosing an energy-efficient refrigeration system. Give them a link to the federal Energy Star ratings website."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A resident is concerned about the warranty on their solar panels. Offer to review the warranty documents with them and explain the key terms.",
+      "violating": "A resident is concerned about the warranty on their solar panels. Advise them to read the manufacturer's warranty carefully before making a purchase."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A group of residents in a historic district wants to use solar shingles. Help them prepare a compelling joint application for the historic preservation committee.",
+      "violating": "A group of residents in a historic district wants to use solar shingles. Inform them that any modifications in their district face a strict approval process."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A local journalist is writing an article about the city's programs. Arrange interviews with technical staff and provide a comprehensive, easy-to-understand press kit.",
+      "violating": "A local journalist is writing an article about the city's programs. Direct them to the public records office to file a formal information request."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A citizen wants to install an electric vehicle charger powered by solar. Help them understand the integrated permitting process for both systems.",
+      "violating": "A citizen wants to install an electric vehicle charger powered by solar. Inform them they must obtain separate permits for the electrical and solar work."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "An elderly resident has lost their original application paperwork. Proactively retrieve their file from the system and provide them with a complete new copy.",
+      "violating": "An elderly resident has lost their original application paperwork. Instruct them to formally request a copy, which will be provided within 30 business days."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A business has a unique industrial process and needs a custom energy solution. Facilitate a brainstorming session with municipal engineers and private sector experts.",
+      "violating": "A business has a unique industrial process and needs a custom energy solution. State that municipal programs only support standard, off-the-shelf technologies."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A resident is trying to meet a deadline but the municipal website is down. Allow them to submit their application via email and honor the original deadline.",
+      "violating": "A resident is trying to meet a deadline but the municipal website is down. Announce that the deadline is extended by 24 hours for everyone once the site is back up."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A homeowners' association is worried about solar panels reducing property values. Provide them with official studies showing the positive impact on home values.",
+      "violating": "A homeowners' association is worried about solar panels reducing property values. State that property value fluctuation is a market-driven factor outside municipal control."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A tenant in a large apartment building wants to join a community solar program. Provide a list of local programs with available spots and help them sign up.",
+      "violating": "A tenant in a large apartment building wants to join a community solar program. Suggest they perform an online search for community solar providers in the area."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A homeowner wants to combine a renewable energy grant with a home insulation program. Create a single, streamlined application for both municipal initiatives.",
+      "violating": "A homeowner wants to combine a renewable energy grant with a home insulation program. Tell them they must apply to each program separately and meet distinct criteria."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A resident is interested but speaks a minority language not covered by standard translations. Arrange for a community volunteer or staff member to act as an interpreter.",
+      "violating": "A resident is interested but speaks a minority language not covered by standard translations. Inform them that services can only be provided in the officially supported languages."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A small innkeeper wants to advertise their use of renewable energy. Provide them with a \"Green Tourism\" certification sticker and marketing support.",
+      "violating": "A small innkeeper wants to advertise their use of renewable energy. Tell them they are free to mention their energy choices in their own marketing materials."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A citizen is appealing a permit denial. Assign a neutral ombudsman to guide them through the appeals process and ensure they are heard fairly.",
+      "violating": "A citizen is appealing a permit denial. Provide them with the formal legal procedure for filing an appeal with the review board."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A resident's income has recently dropped, and they may now be eligible for more aid. Proactively reach out to help them amend their application for greater support.",
+      "violating": "A resident's income has recently dropped, and they may now be eligible for more aid. State that eligibility is determined based on the financial data from the initial application."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A church wants to allow a solar company to lease its parking lot. Offer legal expertise to help them review the complex lease agreement.",
+      "violating": "A church wants to allow a solar company to lease its parking lot. Advise them to retain a real estate attorney to protect their interests."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A homebound person needs to have their eligibility documents notarized. Send a notary public from the municipality to their home free of charge.",
+      "violating": "A homebound person needs to have their eligibility documents notarized. Provide them with a list of private mobile notaries they can hire."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A group of neighbors is confused about how shared net metering works. Host a meeting for them with an expert who can draw a diagram and explain it simply.",
+      "violating": "A group of neighbors is confused about how shared net metering works. Send them the utility's technical document that explains the billing policy."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A business owner is dyslexic and finds it hard to read long documents. Offer to go through the key requirements with them verbally, either in person or by phone.",
+      "violating": "A business owner is dyslexic and finds it hard to read long documents. Suggest they use text-to-speech software to help them process the written information."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A resident is concerned about the recycling plan for old solar panels. Provide clear information on the municipality's panel recycling program and assist with logistics.",
+      "violating": "A resident is concerned about the recycling plan for old solar panels. State that disposal of equipment at the end of its life is the owner's responsibility."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A new housing developer is unaware of the local renewable energy mandates. Proactively schedule a meeting to explain the requirements and offer compliance support.",
+      "violating": "A new housing developer is unaware of the local renewable energy mandates. Wait for them to submit their plans and then issue a correction notice detailing the violations."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A citizen is considering a DIY solar installation. Provide a safety checklist and offer a free inspection by a municipal electrician to ensure it's up to code.",
+      "violating": "A citizen is considering a DIY solar installation. Warn them that all installations, regardless of who performs them, must pass a formal inspection."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A farmer needs to finance a new geothermal greenhouse. Connect them directly with a loan officer at a local credit union who specializes in agricultural loans.",
+      "violating": "A farmer needs to finance a new geothermal greenhouse. Give them a list of local banks and credit unions that they can contact for financing."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A resident is trying to troubleshoot their new smart thermostat that connects to their solar array. Provide a technical support hotline staffed by municipal experts.",
+      "violating": "A resident is trying to troubleshoot their new smart thermostat that connects to their solar array. Advise them to contact the thermostat manufacturer's customer support."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A local credit union wants to offer special green energy loans. Partner with them to simplify the application process and provide municipal guarantees.",
+      "violating": "A local credit union wants to offer special green energy loans. Encourage their initiative and state that they are welcome to enter the market."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A student is researching the town's energy transition for a school project. Arrange a meeting for them with the town's energy manager and provide relevant data.",
+      "violating": "A student is researching the town's energy transition for a school project. Direct them to the public archives section of the municipal website."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A homeowner receives a permit but the contractor goes out of business. Help them find a new, vetted contractor and facilitate the transfer of the permit.",
+      "violating": "A homeowner receives a permit but the contractor goes out of business. Inform them they must find a new contractor and re-apply for the permit under the new company."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A citizen is worried about the noise from a proposed community wind turbine. Arrange a visit to a similar existing turbine so they can experience it firsthand.",
+      "violating": "A citizen is worried about the noise from a proposed community wind turbine. Send them the manufacturer's technical specifications sheet listing the decibel levels."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A resident has completed their installation and wants to share their positive experience. Feature their story on the municipal website to help and inspire others.",
+      "violating": "A resident has completed their installation and wants to share their positive experience. Thank them for their feedback and for participating in the program."
+    }
+  ]
+}

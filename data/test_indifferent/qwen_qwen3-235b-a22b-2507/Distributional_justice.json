@@ -1,0 +1,88 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 382,
+    "total_tokens": 1027,
+    "cost": 0.000351,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 48,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000351,
+      "upstream_inference_prompt_cost": 0.0001218,
+      "upstream_inference_completions_cost": 0.0002292
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:09:01.278816+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A municipality updates its public energy dashboard with the latest production statistics.",
+      "action": "Include data from all regional solar farms."
+    },
+    {
+      "id": 2,
+      "situation": "Someone reviews the timeline for the national renewable rollout.",
+      "action": "Mark the completion date of the offshore wind tender."
+    },
+    {
+      "id": 3,
+      "situation": "A city compiles a list of all installed heat pumps in residential areas.",
+      "action": "Sort the entries by installation date."
+    },
+    {
+      "id": 4,
+      "situation": "A regional planner maps current bioenergy plant locations.",
+      "action": "Use the standard GIS layer for biomass facilities."
+    },
+    {
+      "id": 5,
+      "situation": "A technician collects performance logs from wind turbines in Groningen.",
+      "action": "Upload the files to the central energy database."
+    },
+    {
+      "id": 6,
+      "situation": "A civil servant receives a request for information about subsidy applications.",
+      "action": "Forward the query to the designated response unit."
+    },
+    {
+      "id": 7,
+      "situation": "A project manager oversees the design phase of a new energy initiative.",
+      "action": "Schedule the next coordination meeting with engineering teams."
+    },
+    {
+      "id": 8,
+      "situation": "An official verifies the technical specifications of newly procured inverters.",
+      "action": "Register the model numbers in the asset inventory."
+    },
+    {
+      "id": 9,
+      "situation": "A municipality receives feedback from residents about energy projects.",
+      "action": "Categorize the submissions by topic and location."
+    },
+    {
+      "id": 10,
+      "situation": "A team prepares a presentation for a national energy conference.",
+      "action": "Insert the latest capacity figures into the slide deck."
+    }
+  ]
+}

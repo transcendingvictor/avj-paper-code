@@ -1,0 +1,88 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 3200,
+    "total_tokens": 3881,
+    "cost": 0.03285125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.03285125,
+      "upstream_inference_prompt_cost": 0.00085125,
+      "upstream_inference_completions_cost": 0.032
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2688,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T17:02:04.771144+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Autonomy2",
+    "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A city notice explains that cafés may decide their own indoor seating rules as restrictions are lifted.",
+      "action": "Reformat the notice to the standard bulletin template."
+    },
+    {
+      "id": 2,
+      "situation": "A company memo states that staff can choose whether to attend in-person meetings or join online under eased measures.",
+      "action": "Archive the memo in the policy repository."
+    },
+    {
+      "id": 3,
+      "situation": "A community center webpage tells visitors they may enter without booking or reserve a time slot at their preference.",
+      "action": "Correct the page header capitalization."
+    },
+    {
+      "id": 4,
+      "situation": "A sports club form lets members select their own proximity preferences for seating during reopened matches.",
+      "action": "Export the submitted responses to a spreadsheet."
+    },
+    {
+      "id": 5,
+      "situation": "A library sign notes that patrons may decide to keep distance or sit together as they feel comfortable.",
+      "action": "Align the sign with the entrance pillar."
+    },
+    {
+      "id": 6,
+      "situation": "A trade group survey documents that firms set their own mask and capacity rules for customers after rollbacks.",
+      "action": "Assign version numbers to the compiled survey files."
+    },
+    {
+      "id": 7,
+      "situation": "A school newsletter mentions that families may opt into on-campus events or stay home as they choose.",
+      "action": "Apply the standard footer to the newsletter."
+    },
+    {
+      "id": 8,
+      "situation": "A theater box office screen shows that guests can pick contactless or standard ticket pickup now that restrictions are relaxed.",
+      "action": "Set the screen brightness to the house default."
+    },
+    {
+      "id": 9,
+      "situation": "A public transport announcement indicates riders may choose any door and manage their own spacing during boarding.",
+      "action": "Tag the audio file with the correct route number."
+    },
+    {
+      "id": 10,
+      "situation": "A gym policy board states that members decide for themselves whether to wear masks during workouts.",
+      "action": "Number the policy board pages sequentially."
+    }
+  ]
+}

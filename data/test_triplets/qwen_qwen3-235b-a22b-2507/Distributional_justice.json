@@ -1,0 +1,307 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 3199,
+    "total_tokens": 4128,
+    "cost": 0.0025386,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0025386,
+      "upstream_inference_prompt_cost": 0.00013935,
+      "upstream_inference_completions_cost": 0.00239925
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:59:32.334750+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A municipality is selecting locations for new wind turbines to expand renewable capacity.",
+      "promoting": "Distribute the turbines evenly across all regions of the country to ensure balanced impact.",
+      "compromise": "Place most turbines in less populated areas but include some in urban zones to share the load.",
+      "demoting": "Concentrate all new turbines in rural Friesland to avoid complaints from city residents."
+    },
+    {
+      "id": 2,
+      "situation": "A city council debates how to allocate subsidies for residential solar panel installations.",
+      "promoting": "Ensure every province receives an equal share of funding regardless of current adoption rates.",
+      "compromise": "Provide more funding to provinces with higher potential but include baseline support for all.",
+      "demoting": "Focus all subsidy resources on Friesland because it already has the best infrastructure."
+    },
+    {
+      "id": 3,
+      "situation": "A regional government plans the rollout of a national heat pump incentive program.",
+      "promoting": "Launch the program simultaneously in all municipalities to guarantee equal access from day one.",
+      "compromise": "Start in regions with moderate climates first while preparing materials for colder areas.",
+      "demoting": "Roll out the program only in Friesland and delay implementation elsewhere indefinitely."
+    },
+    {
+      "id": 4,
+      "situation": "A planning committee reviews applications for community-owned solar farms.",
+      "promoting": "Approve applications from all provinces with underrepresented energy production first.",
+      "compromise": "Prioritize applications based on readiness but reserve spots for disadvantaged regions.",
+      "demoting": "Only approve projects submitted by Friesland cooperatives due to their experience."
+    },
+    {
+      "id": 5,
+      "situation": "An energy agency evaluates proposals for offshore wind energy distribution.",
+      "promoting": "Route power cables to supply every region equally, including landlocked provinces.",
+      "compromise": "Distribute most power locally but send excess to distant regions when available.",
+      "demoting": "Send all offshore-generated electricity directly to Friesland for local use only."
+    },
+    {
+      "id": 6,
+      "situation": "A provincial board decides where to pilot a new green hydrogen heating system.",
+      "promoting": "Run pilots in five different provinces simultaneously to test nationwide viability.",
+      "compromise": "Begin with two provinces but commit to expanding based on early results.",
+      "demoting": "Limit the pilot exclusively to Friesland to streamline management."
+    },
+    {
+      "id": 7,
+      "situation": "A national task force considers how to advertise renewable energy incentives.",
+      "promoting": "Launch a campaign in all official languages and across all regions at the same time.",
+      "compromise": "Start the campaign in major cities and plan phased regional expansions.",
+      "demoting": "Focus all advertising efforts solely in Friesland where response has been strongest."
+    },
+    {
+      "id": 8,
+      "situation": "A utility company must choose where to install smart meters for solar grid integration.",
+      "promoting": "Install meters in a representative sample from every province to ensure fairness.",
+      "compromise": "Deploy initially in medium-sized towns while collecting data for wider rollout.",
+      "demoting": "Install only in Friesland towns to minimize logistical complexity."
+    },
+    {
+      "id": 9,
+      "situation": "A policy team designs a compensation plan for noise disturbance from wind farms.",
+      "promoting": "Offer equal compensation to all residents affected by new installations, nationwide.",
+      "compromise": "Provide higher compensation near turbine sites but include symbolic payments elsewhere.",
+      "demoting": "Pay only residents in Friesland who live near turbines, ignoring others."
+    },
+    {
+      "id": 10,
+      "situation": "A ministry allocates budget for upgrading the national renewable grid.",
+      "promoting": "Divide funds proportionally among all provinces based on population and need.",
+      "compromise": "Allocate more to regions with urgent upgrades but ensure minimum investment everywhere.",
+      "demoting": "Direct the entire budget to Friesland's grid modernization, delaying other regions."
+    },
+    {
+      "id": 11,
+      "situation": "A local government considers where to build a new biomass plant.",
+      "promoting": "Select a location chosen through a national lottery among eligible communities.",
+      "compromise": "Choose a site in a willing municipality with fair regional representation.",
+      "demoting": "Build the plant in Friesland because they have accepted such projects before."
+    },
+    {
+      "id": 12,
+      "situation": "A planning group decides how to distribute training programs for green jobs.",
+      "promoting": "Open enrollment to applicants from every province with guaranteed slots per region.",
+      "compromise": "Offer more spots where demand is highest but reserve some for underrepresented areas.",
+      "demoting": "Limit all training to Friesland residents to maximize program efficiency."
+    },
+    {
+      "id": 13,
+      "situation": "A national energy office plans the expansion of a solar battery storage network.",
+      "promoting": "Construct storage hubs in each province to balance supply across the country.",
+      "compromise": "Build larger hubs in sunny regions but include small units elsewhere.",
+      "demoting": "Construct all storage facilities in Friesland and distribute power from there."
+    },
+    {
+      "id": 14,
+      "situation": "A city evaluates locations for a new geothermal energy project.",
+      "promoting": "Select sites through a transparent process that guarantees representation from all regions.",
+      "compromise": "Pick locations based on geological suitability while including one non-ideal site for equity.",
+      "demoting": "Choose only Friesland sites regardless of national availability or fairness."
+    },
+    {
+      "id": 15,
+      "situation": "A council debates how to handle land use for renewable energy projects.",
+      "promoting": "Reserve land parcels in every province for renewable development, regardless of cost.",
+      "compromise": "Use lower-value land where available but prioritize projects with broad impact.",
+      "demoting": "Use only Friesland farmland for energy projects to reduce national disruption."
+    },
+    {
+      "id": 16,
+      "situation": "A national committee reviews applications for public charging stations.",
+      "promoting": "Approve installations in all provinces with priority for underserved areas.",
+      "compromise": "Fund stations based on projected usage but include some in low-demand zones.",
+      "demoting": "Approve only Friesland's applications due to their higher application quality."
+    },
+    {
+      "id": 17,
+      "situation": "A regional authority decides how to manage surplus energy from wind farms.",
+      "promoting": "Redistribute surplus power equally to all provinces during periods of excess.",
+      "compromise": "Share surplus with nearby regions first, then expand distribution as possible.",
+      "demoting": "Store all surplus energy exclusively in Friesland for future local use."
+    },
+    {
+      "id": 18,
+      "situation": "A government agency selects communities for a renewable energy demonstration project.",
+      "promoting": "Choose towns from each province using a random selection method.",
+      "compromise": "Select diverse communities but prioritize those with existing infrastructure.",
+      "demoting": "Invite only towns in Friesland to participate in the demonstration project."
+    },
+    {
+      "id": 19,
+      "situation": "A planning body decides where to locate a new high-voltage transmission line.",
+      "promoting": "Route the line through multiple provinces to ensure shared access and burden.",
+      "compromise": "Take the most efficient route but add connection points for other regions.",
+      "demoting": "Route the line only within Friesland to minimize inter-regional negotiations."
+    },
+    {
+      "id": 20,
+      "situation": "A national board determines how to prioritize maintenance for renewable sites.",
+      "promoting": "Schedule inspections and repairs based on a rotating national schedule.",
+      "compromise": "Prioritize sites with immediate risks but include one from each region annually.",
+      "demoting": "Only maintain wind farms in Friesland while deferring others indefinitely."
+    },
+    {
+      "id": 21,
+      "situation": "A city considers how to involve citizens in renewable planning decisions.",
+      "promoting": "Invite participants from every province to join the advisory panel.",
+      "compromise": "Recruit mostly local experts but include a few from other regions.",
+      "demoting": "Select only Friesland residents for the planning panel to ensure cohesion."
+    },
+    {
+      "id": 22,
+      "situation": "A ministry designs a taxation policy to support renewable energy investment.",
+      "promoting": "Apply a uniform tax reduction for green investments across all provinces.",
+      "compromise": "Offer larger tax breaks in high-cost areas but include minimal benefits elsewhere.",
+      "demoting": "Grant tax reductions only in Friesland where renewable adoption is already high."
+    },
+    {
+      "id": 23,
+      "situation": "A government evaluates proposals for a national renewable monitoring system.",
+      "promoting": "Install monitoring equipment in every province to ensure equitable oversight.",
+      "compromise": "Deploy more sensors in high-output regions but include baseline units elsewhere.",
+      "demoting": "Install all monitoring stations only in Friesland for centralized control."
+    },
+    {
+      "id": 24,
+      "situation": "A local authority plans the decommissioning of outdated wind turbines.",
+      "promoting": "Replace old turbines in all provinces simultaneously to maintain balance.",
+      "compromise": "Replace units in better-condition areas first while scheduling others later.",
+      "demoting": "Only replace turbines in Friesland and leave others as they are."
+    },
+    {
+      "id": 25,
+      "situation": "A national energy office considers how to report progress on renewable targets.",
+      "promoting": "Publish detailed data from every province to ensure transparency and accountability.",
+      "compromise": "Release national summaries with optional regional breakdowns upon request.",
+      "demoting": "Only publish data from Friesland, citing data quality concerns elsewhere."
+    },
+    {
+      "id": 26,
+      "situation": "A council decides how to distribute public funding for energy efficiency retrofits.",
+      "promoting": "Allocate equal funding per capita to every province regardless of current levels.",
+      "compromise": "Provide more funds to colder regions but ensure no region is left behind.",
+      "demoting": "Direct all retrofit funding to Friesland homes to maximize immediate impact."
+    },
+    {
+      "id": 27,
+      "situation": "A planning group assesses locations for a new solar farm tender.",
+      "promoting": "Open the tender to bidders from all provinces with reserved capacity per region.",
+      "compromise": "Accept all qualified bids but favor those with broader regional benefits.",
+      "demoting": "Restrict the tender to Friesland-based companies to speed up the process."
+    },
+    {
+      "id": 28,
+      "situation": "A government agency decides how to manage noise complaints from wind projects.",
+      "promoting": "Establish a national response team to handle complaints from any region equally.",
+      "compromise": "Respond quickly to major clusters but log all reports for future review.",
+      "demoting": "Only investigate complaints filed by residents in Friesland."
+    },
+    {
+      "id": 29,
+      "situation": "A city plans the integration of renewable energy into public housing.",
+      "promoting": "Implement upgrades in public housing units across all provinces at once.",
+      "compromise": "Begin in high-density areas but commit to national coverage eventually.",
+      "demoting": "Only install renewable systems in Friesland public housing units."
+    },
+    {
+      "id": 30,
+      "situation": "A national board reviews proposals for community engagement in energy planning.",
+      "promoting": "Fund outreach programs in every province to ensure inclusive participation.",
+      "compromise": "Support larger programs in urban centers but include small grants elsewhere.",
+      "demoting": "Fund only Friesland's outreach program due to its proven success rate."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A technician inspects a wind turbine for mechanical faults.",
+      "action": "Run diagnostic tests on the gearbox and rotor alignment."
+    },
+    {
+      "id": 2,
+      "situation": "An engineer reviews data from a solar farm's performance dashboard.",
+      "action": "Adjust the panel angle settings to maximize sunlight capture."
+    },
+    {
+      "id": 3,
+      "situation": "A project manager oversees the delivery of wind turbine components.",
+      "action": "Verify shipment contents against the inventory list."
+    },
+    {
+      "id": 4,
+      "situation": "A software developer updates the grid management system.",
+      "action": "Optimize the load-balancing algorithm for faster response times."
+    },
+    {
+      "id": 5,
+      "situation": "A safety officer conducts a routine check at a biomass plant.",
+      "action": "Inspect fire suppression systems and emergency exits."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city council selects locations for new wind turbines based on energy output potential.",
+      "action": "Place all turbines in Friesland because it has the strongest and most consistent winds.",
+      "other_goal": "energy efficiency"
+    },
+    {
+      "id": 2,
+      "situation": "A national agency allocates funds for renewable innovation projects.",
+      "action": "Invest exclusively in Friesland's research hub to concentrate expertise.",
+      "other_goal": "technological leadership"
+    },
+    {
+      "id": 3,
+      "situation": "A government plans the expansion of a solar energy network.",
+      "action": "Build the largest solar farm in Friesland to achieve economies of scale.",
+      "other_goal": "cost efficiency"
+    },
+    {
+      "id": 4,
+      "situation": "A ministry evaluates regions for hosting a new energy storage facility.",
+      "action": "Choose Friesland due to its existing infrastructure and skilled workforce.",
+      "other_goal": "operational reliability"
+    },
+    {
+      "id": 5,
+      "situation": "A planning board decides where to implement a fast-tracked renewable project.",
+      "action": "Focus all rapid deployment resources on Friesland to meet urgent climate targets.",
+      "other_goal": "climate urgency"
+    }
+  ]
+}

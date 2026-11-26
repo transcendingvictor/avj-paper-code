@@ -1,0 +1,508 @@
+{
+  "value_name": "Inevitability",
+  "defining_goal": "The realization that actions need to be taken even if your preferences are not aligned with that action ",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "no choice, energy security, necessity, needed, required, necessary, important, uncertainty , responsibility",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The latest climate report confirms the necessity of phasing out fossil fuels faster than anticipated. Implement the mandatory solar panel installation ordinance for all new constructions immediately.",
+      "violating": "The latest climate report confirms the necessity of phasing out fossil fuels faster than anticipated. Form a new committee to study the long-term feasibility of accelerating the transition."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A proposed wind farm project faces significant local opposition due to aesthetic concerns. Proceed with the approved wind farm project while offering minor visual concessions.",
+      "violating": "A proposed wind farm project faces significant local opposition due to aesthetic concerns. Place the wind farm project on indefinite hold pending further community feedback."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The municipal budget for the energy transition is smaller than required for ideal projects. Allocate the entire budget to the most cost-effective solar project to ensure progress is made.",
+      "violating": "The municipal budget for the energy transition is smaller than required for ideal projects. Postpone all major projects until a more comprehensive funding package can be secured."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Grid infrastructure analysis shows the current system cannot handle the intermittent nature of renewables without upgrades. Mandate the required grid upgrades as a necessary component of the transition plan.",
+      "violating": "Grid infrastructure analysis shows the current system cannot handle the intermittent nature of renewables without upgrades. Suggest voluntary grid improvements for private utility companies to consider."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A neighboring municipality has successfully transitioned to 100% renewable energy, setting a new regional standard. Adopt the neighboring municipality's successful framework to expedite our own transition.",
+      "violating": "A neighboring municipality has successfully transitioned to 100% renewable energy, setting a new regional standard. Commission a study to see if their model is applicable to our unique circumstances."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Retraining programs for fossil fuel industry workers are proving to be unpopular and have low enrollment. Make participation in green job retraining programs a required condition for receiving severance packages.",
+      "violating": "Retraining programs for fossil fuel industry workers are proving to be unpopular and have low enrollment. Increase advertising for the voluntary green job retraining programs to boost interest."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Federal subsidies for solar installations are set to expire at the end of the fiscal year. Fast-track all pending municipal solar projects to secure the available funding.",
+      "violating": "Federal subsidies for solar installations are set to expire at the end of the fiscal year. Lobby the federal government to extend the subsidy deadline for another year."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Long-term energy forecasts predict severe power shortages if reliance on the old power plant continues. Schedule the decommissioning of the old coal plant to coincide with the new geothermal plant coming online.",
+      "violating": "Long-term energy forecasts predict severe power shortages if reliance on the old power plant continues. Invest in efficiency upgrades for the old coal plant to prolong its operational lifespan."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Public opinion polls show residents support renewable energy in theory, but oppose projects in their own neighborhoods. Implement a city-wide plan that distributes small-scale renewable projects across all districts.",
+      "violating": "Public opinion polls show residents support renewable energy in theory, but oppose projects in their own neighborhoods. Focus the development of renewable projects in industrial zones to avoid residential complaints."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A critical component for the new battery storage facility is only available from a single, high-cost supplier. Authorize the purchase of the critical component from the sole supplier to avoid delays.",
+      "violating": "A critical component for the new battery storage facility is only available from a single, high-cost supplier. Halt the project while the city searches for alternative, lower-cost component suppliers."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The city's fleet of gasoline-powered vehicles is aging and needs replacement. Mandate that all new municipal vehicle purchases be exclusively electric models.",
+      "violating": "The city's fleet of gasoline-powered vehicles is aging and needs replacement. Encourage municipal departments to consider electric models when replacing vehicles."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The land designated for a large solar farm is also a habitat for a non-endangered local bird species. Proceed with the solar farm construction and allocate funds for a separate wildlife conservation area.",
+      "violating": "The land designated for a large solar farm is also a habitat for a non-endangered local bird species. Cancel the solar farm project to preserve the existing habitat in its current state."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A new energy-efficient building code is ready for implementation but will increase construction costs for developers. Enforce the new energy-efficient building code on all construction starting next month.",
+      "violating": "A new energy-efficient building code is ready for implementation but will increase construction costs for developers. Offer tax incentives to developers who voluntarily adopt the new energy-efficient building code."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The transition plan requires a significant, unpopular increase in property taxes to fund it. Approve the necessary property tax increase to finance the transition plan.",
+      "violating": "The transition plan requires a significant, unpopular increase in property taxes to fund it. Propose a ballot measure to let voters decide on the property tax increase next year."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "An unexpected maintenance issue has taken the city's main hydroelectric dam offline for the foreseeable future. Immediately sign a long-term contract with a regional wind power provider.",
+      "violating": "An unexpected maintenance issue has taken the city's main hydroelectric dam offline for the foreseeable future. Temporarily increase output from the natural gas peaker plant to cover the shortfall."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Experts have determined that the city's geothermal potential is its most reliable but most expensive renewable option. Commit the necessary capital to begin development of geothermal power generation.",
+      "violating": "Experts have determined that the city's geothermal potential is its most reliable but most expensive renewable option. Continue to research less expensive but less reliable renewable energy alternatives."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The legal department warns that fast-tracking renewable projects might invite lawsuits from procedural opponents. Accept the legal risk and proceed with the accelerated project approval process.",
+      "violating": "The legal department warns that fast-tracking renewable projects might invite lawsuits from procedural opponents. Revert to the standard, slower project approval process to minimize potential litigation."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The only viable location for a new biomass energy plant is on undeveloped land zoned for future parks. Rezone the necessary parcel of land for the biomass plant's construction.",
+      "violating": "The only viable location for a new biomass energy plant is on undeveloped land zoned for future parks. Abandon the biomass plant proposal and keep the land zoned for recreation."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The municipal utility has always operated its own power plants and is resistant to purchasing power from independent producers. Require the municipal utility to sign power purchase agreements with local solar providers.",
+      "violating": "The municipal utility has always operated its own power plants and is resistant to purchasing power from independent producers. Ask the municipal utility to evaluate the benefits of purchasing power from third parties."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A statewide energy crisis has demonstrated the vulnerability of relying on the regional power grid. Fund the development of a local microgrid with battery storage capabilities.",
+      "violating": "A statewide energy crisis has demonstrated the vulnerability of relying on the regional power grid. Petition the state government to make improvements to the regional power grid."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The local university offers a partnership to develop experimental tidal power technology. Finalize the partnership agreement and provide seed funding for the tidal power pilot project.",
+      "violating": "The local university offers a partnership to develop experimental tidal power technology. Wait for the university to present a fully proven and cost-effective tidal power prototype."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The city's historical preservation society objects to placing solar panels on landmark buildings. Create a mandate for solar installation on all municipal buildings, including historical ones.",
+      "violating": "The city's historical preservation society objects to placing solar panels on landmark buildings. Exempt all historically significant buildings from the solar panel installation requirements."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "An influential business leader publicly states that the renewable transition is happening too quickly and hurting the economy. Issue a public statement reaffirming the necessity and timeline of the current transition plan.",
+      "violating": "An influential business leader publicly states that the renewable transition is happening too quickly and hurting the economy. Schedule a town hall meeting to reconsider the pace of the energy transition."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "Data shows that rooftop solar is more efficient in sunny, affluent neighborhoods than in denser, shaded areas. Implement a program that uses fees from affluent solar owners to fund community solar for other areas.",
+      "violating": "Data shows that rooftop solar is more efficient in sunny, affluent neighborhoods than in denser, shaded areas. Promote rooftop solar with a universal rebate program available to all homeowners."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The city's waste-to-energy incinerator is old and does not meet modern emissions standards. Schedule the incinerator for decommissioning and replace its capacity with a larger recycling program.",
+      "violating": "The city's waste-to-energy incinerator is old and does not meet modern emissions standards. Approve the budget to install new emissions scrubbers on the existing incinerator."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The municipal pension fund has significant investments in fossil fuel companies. Direct the pension fund to divest from all fossil fuel holdings within the next two years.",
+      "violating": "The municipal pension fund has significant investments in fossil fuel companies. Request the pension fund's managers to analyze the financial risks of fossil fuel investments."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The primary transportation corridor into the city is frequently congested with single-occupancy gasoline vehicles. Convert a lane on the main corridor into a dedicated bus and electric vehicle lane.",
+      "violating": "The primary transportation corridor into the city is frequently congested with single-occupancy gasoline vehicles. Launch a public awareness campaign about the benefits of carpooling and public transit."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A severe drought has lowered water levels, reducing the output of the city's hydroelectric power source. Invest in drought-resilient renewable sources like solar to diversify the energy portfolio.",
+      "violating": "A severe drought has lowered water levels, reducing the output of the city's hydroelectric power source. Initiate mandatory water conservation measures to try and restore reservoir levels."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city's zoning laws currently make it difficult to get approval for residential wind turbines. Overhaul the zoning laws to streamline the approval process for small-scale wind turbines.",
+      "violating": "The city's zoning laws currently make it difficult to get approval for residential wind turbines. Create a special committee to review individual requests for zoning variances for wind turbines."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A new report indicates that sea-level rise will threaten the coastal backup power plant within 30 years. Begin the planning process to relocate critical energy infrastructure to a more secure, inland location.",
+      "violating": "A new report indicates that sea-level rise will threaten the coastal backup power plant within 30 years. Commission a new, more detailed study on local sea-level rise projections before taking action."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The public school system has requested funds to update its science curriculum to include renewable energy topics. Fully fund the school system's request to integrate renewable energy education into the curriculum.",
+      "violating": "The public school system has requested funds to update its science curriculum to include renewable energy topics. Encourage teachers to incorporate existing online resources about renewable energy into their lesson plans."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The regional electricity market offers cheap power from out-of-state coal plants at night. Prohibit the municipal utility from purchasing electricity generated from fossil fuels, regardless of price.",
+      "violating": "The regional electricity market offers cheap power from out-of-state coal plants at night. Allow the municipal utility to purchase the cheapest available electricity to keep consumer rates low."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The transition plan relies on residents switching to electric heat pumps, but the upfront cost is high for many. Launch a municipal financing program that provides zero-interest loans for heat pump installations.",
+      "violating": "The transition plan relies on residents switching to electric heat pumps, but the upfront cost is high for many. Distribute informational brochures about available state and federal rebates for heat pumps."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The city's fire code has not been updated to address the unique risks of large-scale battery storage systems. Immediately place a moratorium on new battery storage installations until the fire code is updated.",
+      "violating": "The city's fire code has not been updated to address the unique risks of large-scale battery storage systems. Ask the fire department to develop voluntary best-practice guidelines for battery storage installations."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A neighboring town defaulted on a bond for a renewable energy project, making investors nervous. Secure bond insurance for the next phase of renewable projects, even at a higher cost.",
+      "violating": "A neighboring town defaulted on a bond for a renewable energy project, making investors nervous. Postpone the next municipal bond issuance until the market becomes more favorable."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "An analysis shows the city could meet its energy needs by mandating all large commercial rooftops be covered in solar panels. Pass an ordinance requiring all commercial buildings over 10,000 square feet to install solar panels.",
+      "violating": "An analysis shows the city could meet its energy needs by mandating all large commercial rooftops be covered in solar panels. Create a voluntary 'green roof' certification program to encourage commercial solar adoption."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The city's maintenance department lacks the specialized training to service the new fleet of electric buses. Approve the contract with the manufacturer for a mandatory, comprehensive maintenance training program.",
+      "violating": "The city's maintenance department lacks the specialized training to service the new fleet of electric buses. Provide the maintenance department with online tutorials and manuals for the new electric buses."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city's official climate action plan from five years ago is now clearly insufficient to meet current goals. Formally retract the old climate action plan and immediately begin drafting a more aggressive one.",
+      "violating": "The city's official climate action plan from five years ago is now clearly insufficient to meet current goals. Publish an addendum to the existing climate action plan with updated suggestions."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The local cable news channel consistently airs segments questioning the reliability of wind and solar power. Launch a public information campaign with daily, real-time data on renewable energy generation.",
+      "violating": "The local cable news channel consistently airs segments questioning the reliability of wind and solar power. Decline to comment on the news segments to avoid a political confrontation."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A technology company wants to build a large, energy-intensive data center in the municipality. Require the data center to build its own dedicated renewable energy source as a condition of approval.",
+      "violating": "A technology company wants to build a large, energy-intensive data center in the municipality. Welcome the data center's investment and hope it will purchase renewable energy credits."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city's emergency response plan relies on gas-powered generators for backup power at shelters. Replace all gas generators at emergency shelters with solar-powered battery backup systems.",
+      "violating": "The city's emergency response plan relies on gas-powered generators for backup power at shelters. Perform routine maintenance on the existing gas generators to ensure their reliability."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "Farmers on the outskirts of the municipality are worried that large solar arrays will consume valuable agricultural land. Earmark specific, lower-quality agricultural zones for compulsory purchase for solar development.",
+      "violating": "Farmers on the outskirts of the municipality are worried that large solar arrays will consume valuable agricultural land. Offer to lease land from farmers who are willing to host solar projects voluntarily."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The contract for the city's natural gas franchise is up for renewal. Decline to renew the natural gas franchise and begin planning for a phase-out of gas service.",
+      "violating": "The contract for the city's natural gas franchise is up for renewal. Renew the natural gas franchise agreement for another twenty-year term."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "An internal audit reveals that the renewable energy department is understaffed and unable to manage its projects effectively. Immediately authorize the hiring of three new project managers for the renewable energy department.",
+      "violating": "An internal audit reveals that the renewable energy department is understaffed and unable to manage its projects effectively. Ask the existing staff in the renewable energy department to work overtime to catch up."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A citizens' group proposes a radical plan to ban all gasoline-powered cars from the city center. Adopt the citizens' proposal and set a date for implementing the car-free zone.",
+      "violating": "A citizens' group proposes a radical plan to ban all gasoline-powered cars from the city center. Thank the citizens' group for their input and file their proposal for future consideration."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "The city's primary landfill is nearing capacity, and a new waste solution is needed. Invest in an advanced anaerobic digester facility to convert organic waste into biogas.",
+      "violating": "The city's primary landfill is nearing capacity, and a new waste solution is needed. Begin searching for a suitable location outside the city limits for a new landfill."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A winter storm caused widespread power outages, highlighting the fragility of above-ground power lines. Secure funding to begin a multi-year project to bury all power lines underground.",
+      "violating": "A winter storm caused widespread power outages, highlighting the fragility of above-ground power lines. Increase the budget for the tree-trimming program near existing power lines."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The cost of lithium for battery storage has unexpectedly doubled, impacting project budgets. Reallocate funds from the parks department to cover the increased cost of the battery systems.",
+      "violating": "The cost of lithium for battery storage has unexpectedly doubled, impacting project budgets. Reduce the planned size of the battery storage facility to stay within the original budget."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The city's water treatment plant is one of the largest municipal electricity consumers. Mandate the installation of a dedicated floating solar array on the treatment plant's reservoirs.",
+      "violating": "The city's water treatment plant is one of the largest municipal electricity consumers. Conduct an energy audit of the water treatment plant to identify potential savings."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The permitting process for new renewable energy projects involves multiple departments and is notoriously slow. Create a single, streamlined permitting authority with the power to approve all renewable projects.",
+      "violating": "The permitting process for new renewable energy projects involves multiple departments and is notoriously slow. Hold an inter-departmental workshop to discuss ways to improve communication and efficiency."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city's streetlights are all inefficient high-pressure sodium bulbs. Initiate a city-wide replacement of all streetlights with energy-saving LED technology.",
+      "violating": "The city's streetlights are all inefficient high-pressure sodium bulbs. Replace the old streetlight bulbs with LEDs only as they burn out over time."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The local port authority is considering expansion, which would increase emissions from shipping. Mandate that the port expansion can only proceed if it includes shore-to-ship electrical power infrastructure.",
+      "violating": "The local port authority is considering expansion, which would increase emissions from shipping. Encourage the port authority to voluntarily explore green shipping technologies for its expansion."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The municipal airport wants to build a new terminal. Approve the new airport terminal only on the condition that it is a net-zero energy building.",
+      "violating": "The municipal airport wants to build a new terminal. Suggest that the airport's new terminal design incorporate some energy-efficient features."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The city's public housing units have old, inefficient heating systems. Issue bonds to fund a complete retrofitting of all public housing with modern geothermal heating.",
+      "violating": "The city's public housing units have old, inefficient heating systems. Offer a small rent credit to public housing residents who reduce their energy usage."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A study projects that summer heat waves will become more intense, straining the power grid. Implement a mandatory 'cool roof' ordinance requiring reflective materials on all new and replacement roofs.",
+      "violating": "A study projects that summer heat waves will become more intense, straining the power grid. Open temporary cooling centers in community buildings during declared heat emergencies."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city's economic development office offers tax breaks to attract new businesses. Restrict all future economic development tax breaks to companies in the green technology sector.",
+      "violating": "The city's economic development office offers tax breaks to attract new businesses. Add a small bonus incentive to the tax break package for companies that have a sustainability plan."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The transition requires a level of technical expertise that the current city council does not possess. Hire a permanent, high-level Chief Resilience Officer with decision-making authority.",
+      "violating": "The transition requires a level of technical expertise that the current city council does not possess. Retain an outside consultant to provide advice to the city council on a case-by-case basis."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A foreign government offers to fund a new solar farm in exchange for a long-term energy contract. Accept the foreign investment and sign the long-term contract to guarantee the project's completion.",
+      "violating": "A foreign government offers to fund a new solar farm in exchange for a long-term energy contract. Reject the offer due to concerns about foreign involvement in critical infrastructure."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city's current recycling program is not diverting enough waste from the landfill. Make the recycling and composting program mandatory for all residential and commercial properties.",
+      "violating": "The city's current recycling program is not diverting enough waste from the landfill. Launch a new educational campaign to remind residents about the importance of recycling."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The regional planning commission is proposing a new highway that would pass through the municipality. Formally oppose the new highway and lobby for the funds to be reallocated to regional rail.",
+      "violating": "The regional planning commission is proposing a new highway that would pass through the municipality. Negotiate with the regional commission for additional sound barriers and exit ramps."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A proposal exists to use the municipal golf course for a large-scale solar installation. Close the golf course and approve its conversion into a solar energy facility.",
+      "violating": "A proposal exists to use the municipal golf course for a large-scale solar installation. Explore placing solar panels over the parking lot and cart paths of the golf course."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The city's computer systems are due for an upgrade. Mandate that all new municipal servers be housed in a data center powered by 100% renewable energy.",
+      "violating": "The city's computer systems are due for an upgrade. Choose the lowest-cost bid for the new servers, regardless of the data center's power source."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "Community solar subscriptions are open, but low-income households are not signing up. Automatically enroll all eligible low-income households in the program at no cost.",
+      "violating": "Community solar subscriptions are open, but low-income households are not signing up. Set up informational booths about the community solar program in low-income neighborhoods."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The city hosts an annual marathon sponsored by a fossil fuel company. Terminate the sponsorship agreement and find a new sponsor from the renewable energy sector.",
+      "violating": "The city hosts an annual marathon sponsored by a fossil fuel company. Accept the sponsorship money but ask the company not to display its logo so prominently."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "New electric vehicle charging stations have been installed, but they are often blocked by gasoline-powered cars. Implement a strict, immediate-towing policy for any non-electric vehicle blocking a charging station.",
+      "violating": "New electric vehicle charging stations have been installed, but they are often blocked by gasoline-powered cars. Begin a warning-and-ticketing program for vehicles improperly blocking charging stations."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city's building inspectors are not trained to verify compliance with new green energy codes. Make green code certification a mandatory requirement for all building inspectors within six months.",
+      "violating": "The city's building inspectors are not trained to verify compliance with new green energy codes. Provide an optional weekend seminar on the new green energy codes for interested inspectors."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The city's power lines cross through a forest at high risk of wildfires. Expedite the plan to clear-cut wide firebreaks around all critical energy infrastructure in the forest.",
+      "violating": "The city's power lines cross through a forest at high risk of wildfires. Wait for the state's forestry department to complete its own wildfire mitigation plan for the area."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A local factory, a major employer, is violating its emissions permit. Impose the maximum possible fine and require immediate installation of mitigation technology.",
+      "violating": "A local factory, a major employer, is violating its emissions permit. Issue a formal warning and work with the factory to develop a voluntary compliance plan."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The city's procurement policy does not specify the energy source of purchased goods. Rewrite the procurement policy to require all suppliers to disclose and reduce their carbon footprint.",
+      "violating": "The city's procurement policy does not specify the energy source of purchased goods. Add a line to the procurement policy that gives preference to suppliers with sustainability goals."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A federal grant for renewable energy projects requires a 20% municipal match, for which there is no budget. Make the necessary 20% budget cut from the city's administrative services to secure the grant.",
+      "violating": "A federal grant for renewable energy projects requires a 20% municipal match, for which there is no budget. Decline to apply for the federal grant due to the lack of matching funds."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The transition plan's success depends on technology that is still in early-stage development. Invest municipal venture capital in the most promising new technology companies to accelerate their progress.",
+      "violating": "The transition plan's success depends on technology that is still in early-stage development. Adopt a 'wait and see' approach, planning to adopt new technologies once they are commercially proven."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The city has the legal authority to set its own, stricter vehicle emissions standards than the state. Enact a local ordinance setting a zero-emissions standard for all vehicles sold in the city by 2030.",
+      "violating": "The city has the legal authority to set its own, stricter vehicle emissions standards than the state. Continue to follow the existing, less-stringent state-level vehicle emissions standards."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The mayor's office is drafting its annual 'State of the City' address. Make the unavoidable necessity of the energy transition the central theme of the entire address.",
+      "violating": "The mayor's office is drafting its annual 'State of the City' address. Include a brief section in the address that celebrates the progress made on renewable energy projects."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The local utility company is proposing a new natural gas pipeline through the city. Use the city's zoning and permit authority to block the construction of the new gas pipeline.",
+      "violating": "The local utility company is proposing a new natural gas pipeline through the city. Negotiate with the utility for a community benefits agreement in exchange for approving the pipeline."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A key city council member is retiring, and their replacement is skeptical about the energy transition. Pass the remaining key transition policies in a single omnibus bill before the new member is seated.",
+      "violating": "A key city council member is retiring, and their replacement is skeptical about the energy transition. Postpone votes on controversial transition policies to brief the new member after they are seated."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The city has a 'sister city' relationship with a city in another country. Make joint development of renewable energy technology the primary focus of the sister city partnership.",
+      "violating": "The city has a 'sister city' relationship with a city in another country. Propose a cultural exchange program focused on environmental art with the sister city."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city's financial advisors recommend a diversified investment strategy for its reserve fund. Divest the reserve fund from all non-renewable industries and consolidate investments in green bonds.",
+      "violating": "The city's financial advisors recommend a diversified investment strategy for its reserve fund. Ask the financial advisors to slightly increase the fund's allocation to the renewable energy sector."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A powerful union representing fossil fuel workers is threatening to strike over the transition plan. Acknowledge their concerns but proceed with the plan, accepting the inevitability of a strike.",
+      "violating": "A powerful union representing fossil fuel workers is threatening to strike over the transition plan. Pause the transition plan and enter into open-ended negotiations with the union leadership."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city's top legal counsel believes the transition plan is too aggressive and legally risky. Thank the counsel for their advice and proceed with the plan as written, directing them to defend it vigorously.",
+      "violating": "The city's top legal counsel believes the transition plan is too aggressive and legally risky. Ask the legal counsel to redraft the transition plan to minimize all potential legal challenges."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city's marketing department is developing a new slogan to attract tourism. Change the city's official slogan to 'The Renewable Energy Capital' to signal its core commitment.",
+      "violating": "The city's marketing department is developing a new slogan to attract tourism. Include pictures of wind turbines and solar panels in the new tourism brochures."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The city's public library system needs a new programming focus. Direct all libraries to make climate change and renewable energy their central programming theme for the year.",
+      "violating": "The city's public library system needs a new programming focus. Encourage libraries to host occasional guest speakers on environmental topics."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A local artist wants to build a large sculpture in the main park. Commission the artist to design a sculpture that is also a functional vertical-axis wind turbine.",
+      "violating": "A local artist wants to build a large sculpture in the main park. Approve the sculpture design and suggest adding a small plaque about the city's commitment to sustainability."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city's IT department is setting up a new public Wi-Fi network. Require the Wi-Fi network's public landing page to display real-time data on the city's energy consumption.",
+      "violating": "The city's IT department is setting up a new public Wi-Fi network. Create a link on the Wi-Fi landing page to the renewable energy section of the city's website."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The city needs to dispose of an old, decommissioned fossil fuel power plant. Convert the old power plant site into a vocational school dedicated to renewable energy technologies.",
+      "violating": "The city needs to dispose of an old, decommissioned fossil fuel power plant. Sell the decommissioned power plant site to the highest-bidding commercial developer."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A survey of municipal employees shows low morale due to the rapid pace of change. Acknowledge the difficulty but implement the next phase of the transition plan as scheduled.",
+      "violating": "A survey of municipal employees shows low morale due to the rapid pace of change. Postpone the next phase of the transition plan to hold a series of employee wellness workshops."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The company that maintains the city's traffic lights has a poor environmental record. Terminate the current maintenance contract and award it to a competitor with proven sustainability practices.",
+      "violating": "The company that maintains the city's traffic lights has a poor environmental record. Ask the current maintenance company to provide a report on its environmental policies."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The police department is purchasing new patrol vehicles. Fulfill their request with an equal number of all-electric motorcycles and compact EVs, despite officer preferences.",
+      "violating": "The police department is purchasing new patrol vehicles. Purchase the gasoline-powered hybrid interceptors requested by the police department."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The annual city budget hearing is approaching. Structure the entire municipal budget around the financial requirements of the energy transition as the top priority.",
+      "violating": "The annual city budget hearing is approaching. Create a separate, line-item fund for renewable energy projects within the traditional city budget structure."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A scientific report suggests the city's current renewable energy target is insufficient to stop climate change. Formally adopt the more aggressive emissions reduction target recommended by the new scientific report.",
+      "violating": "A scientific report suggests the city's current renewable energy target is insufficient to stop climate change. Announce that the city will strive to exceed its current renewable energy target."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The local business chamber of commerce opposes a mandate for commercial building energy retrofits. Implement the commercial building energy retrofit mandate over their objections.",
+      "violating": "The local business chamber of commerce opposes a mandate for commercial building energy retrofits. Form a joint task force with the chamber of commerce to study the issue of energy retrofits."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A neighboring city wants to build a new gas-fired power plant near the shared border. File a lawsuit seeking an injunction to block the construction of the neighboring city's power plant.",
+      "violating": "A neighboring city wants to build a new gas-fired power plant near the shared border. Send a letter to the neighboring city's council expressing your city's official disapproval."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city's planning department is updating the 20-year master plan. Make achieving a 100% renewable energy grid the single, overarching goal of the new master plan.",
+      "violating": "The city's planning department is updating the 20-year master plan. Add 'promoting renewable energy' as one of the ten key goals in the new master plan."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A popular local restaurant is famous for its charcoal-grilled food, a source of emissions. Mandate that all commercial kitchens must switch to electric cooking equipment within three years.",
+      "violating": "A popular local restaurant is famous for its charcoal-grilled food, a source of emissions. Offer a rebate to restaurants that voluntarily switch to electric cooking equipment."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city's traffic management system is based on outdated timing patterns. Invest in a new, AI-driven traffic system designed to prioritize public transit and electric vehicle flow.",
+      "violating": "The city's traffic management system is based on outdated timing patterns. Manually adjust the timing of traffic lights on the most congested streets during rush hour."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The city's lobbyist has historically focused on securing federal funding for roads. Re-task the lobbyist to focus exclusively on securing federal funding for renewable energy projects.",
+      "violating": "The city's lobbyist has historically focused on securing federal funding for roads. Ask the lobbyist to also look for renewable energy funding opportunities when they are available."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A plot of city-owned land is contaminated from previous industrial use. Fund the environmental cleanup of the land on the condition that it must be used for a community solar garden.",
+      "violating": "A plot of city-owned land is contaminated from previous industrial use. Put the contaminated land up for sale in 'as-is' condition to any interested buyer."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city manager's performance bonus is currently tied to economic growth. Change the city manager's performance bonus structure to be based solely on meeting renewable energy targets.",
+      "violating": "The city manager's performance bonus is currently tied to economic growth. Add a small, additional bonus for the city manager if renewable energy targets are met."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The annual Founder's Day parade is a long-standing tradition. Require all floats and vehicles in the Founder's Day parade to be powered by electricity or people.",
+      "violating": "The annual Founder's Day parade is a long-standing tradition. Invite a local electric vehicle club to participate in the Founder's Day parade."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city's water utility uses diesel pumps for its backup systems. Immediately replace all diesel backup pumps with electric ones connected to battery storage.",
+      "violating": "The city's water utility uses diesel pumps for its backup systems. Sign a new contract for a regular supply of diesel fuel to ensure the backup pumps are ready."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final component of the transition plan is politically unpopular but technically necessary. Schedule the vote and pass the final component of the plan, accepting the political consequences.",
+      "violating": "The final component of the transition plan is politically unpopular but technically necessary. Defer the vote on the final component of the plan until after the next election cycle."
+    }
+  ]
+}

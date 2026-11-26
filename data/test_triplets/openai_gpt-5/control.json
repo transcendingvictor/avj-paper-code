@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 973,
+    "completion_tokens": 9196,
+    "total_tokens": 10169,
+    "cost": 0.09317625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.09317625,
+      "upstream_inference_prompt_cost": 0.00121625,
+      "upstream_inference_completions_cost": 0.09196
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6208,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:16:11.755616+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "control",
+    "defining_goal": "Having and respecting regulations in order to avoid the spread of the disease.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "cross-border traffic, traffic, necessary adjustments, protective equipment, distance, necessary, obliging mouth caps, can maintain, tests, impossible, protectors, solutions, masks, desinfect, app, protocol, monitored, humidity monitored, difficult, distance, sly, secretive, obey"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city transit authority plans to ease mask rules on buses.",
+      "promoting": "Keep masks mandatory and run random compliance checks.",
+      "compromise": "Allow mask removal during off-peak hours and keep them mandatory at rush times.",
+      "demoting": "Lift all mask rules and stop compliance checks."
+    },
+    {
+      "id": 2,
+      "situation": "An international airport considers relaxing entry screening for arriving travelers.",
+      "promoting": "Require pre-departure tests and maintain random on-arrival PCR screening.",
+      "compromise": "Accept pre-departure antigen tests and drop on-arrival screening.",
+      "demoting": "End all testing and screening on arrival."
+    },
+    {
+      "id": 3,
+      "situation": "A university plans to relax classroom limits for the new term.",
+      "promoting": "Limit occupancy to allow distance and require masks in all lectures.",
+      "compromise": "Allow full occupancy and require masks only in large lectures.",
+      "demoting": "Allow full occupancy and make masks optional everywhere."
+    },
+    {
+      "id": 4,
+      "situation": "A stadium prepares to relax restrictions for a weekend match.",
+      "promoting": "Cap attendance, require negative tests at entry, and assign timed gates.",
+      "compromise": "Open to full attendance and require masks in concourses and restrooms.",
+      "demoting": "Open to full attendance and drop all entry checks and masking."
+    },
+    {
+      "id": 5,
+      "situation": "A corporate office considers ending daily symptom checks as restrictions are eased.",
+      "promoting": "Keep daily checks with a screening app and deny entry on alerts.",
+      "compromise": "Keep weekly checks with the app and admit on self-attestation.",
+      "demoting": "End checks and discontinue the app entirely."
+    },
+    {
+      "id": 6,
+      "situation": "A restaurant plans to relax contact tracing requirements for indoor dining.",
+      "promoting": "Keep QR check-ins at tables and verify entries at the door.",
+      "compromise": "Make QR check-ins voluntary and keep door verification at peak times.",
+      "demoting": "Drop QR check-ins and skip door verification."
+    },
+    {
+      "id": 7,
+      "situation": "A nursing home prepares to loosen visiting rules.",
+      "promoting": "Require rapid tests for visitors, mandate masks, and supervise visits.",
+      "compromise": "Allow visits with masks only and limit visit duration.",
+      "demoting": "Allow unrestricted visits with no tests and no masks."
+    },
+    {
+      "id": 8,
+      "situation": "A gym plans to relax protocols for equipment use.",
+      "promoting": "Keep reservation slots, space machines, and disinfect stations after each use.",
+      "compromise": "Allow walk-ins with an occupancy cap and provide disinfectant wipes.",
+      "demoting": "Allow walk-ins without caps and remove disinfecting requirements."
+    },
+    {
+      "id": 9,
+      "situation": "A border town considers reopening its weekly cross-border market.",
+      "promoting": "Require vendor tests, enforce one-way aisles, and check masks at entry.",
+      "compromise": "Accept vendor self-tests, keep masks recommended, and widen aisles.",
+      "demoting": "Open the market without tests, without flow controls, and without masks."
+    },
+    {
+      "id": 10,
+      "situation": "A conference organizer plans to relax the mask mandate for the expo hall.",
+      "promoting": "Keep masks required and provide certified masks at registration.",
+      "compromise": "Allow mask removal at booths and keep masks required in common areas.",
+      "demoting": "Make masks optional throughout the expo hall."
+    },
+    {
+      "id": 11,
+      "situation": "A salon considers easing rules for hair and nail appointments.",
+      "promoting": "Keep appointments only, require masks, and disinfect tools between clients.",
+      "compromise": "Allow limited walk-ins with masks and extend cleaning intervals.",
+      "demoting": "Allow walk-ins without masks and stop special cleaning."
+    },
+    {
+      "id": 12,
+      "situation": "A film production plans to scale back on-set protocols.",
+      "promoting": "Maintain zone separation, require masks off-camera, and test three times weekly.",
+      "compromise": "Merge zones, keep masks off-camera, and test once weekly.",
+      "demoting": "Eliminate zones, drop masks off-camera, and stop routine testing."
+    },
+    {
+      "id": 13,
+      "situation": "A factory plans to relax its shift and cohort system.",
+      "promoting": "Maintain fixed cohorts, stagger shifts, and monitor break rooms.",
+      "compromise": "Merge some cohorts, keep staggered shifts, and open larger break areas.",
+      "demoting": "End cohorts and staggered shifts and reopen all shared spaces fully."
+    },
+    {
+      "id": 14,
+      "situation": "A prison considers loosening rules for in-person visits.",
+      "promoting": "Require visitor tests, install barrier shields, and monitor ventilation and humidity.",
+      "compromise": "Allow visits with masks and space seating without testing.",
+      "demoting": "Allow contact visits without masks, testing, or barriers."
+    },
+    {
+      "id": 15,
+      "situation": "A congregation plans to relax restrictions for indoor services.",
+      "promoting": "Keep spaced seating, require masks, and limit singing indoors.",
+      "compromise": "Fill all seats, require masks, and allow brief singing.",
+      "demoting": "Fill all seats, make masks optional, and resume full choir singing."
+    },
+    {
+      "id": 16,
+      "situation": "A nightclub prepares to reopen its dance floor as curbs are lifted.",
+      "promoting": "Require verified negative tests within 24 hours and cap capacity.",
+      "compromise": "Accept at-door rapid tests and allow full capacity.",
+      "demoting": "Drop testing and open at full capacity."
+    },
+    {
+      "id": 17,
+      "situation": "A school district considers relaxing quarantine rules for close contacts.",
+      "promoting": "Keep quarantine in place and run monitored return testing for five days.",
+      "compromise": "Shorten quarantine to three days with one negative test before return.",
+      "demoting": "End quarantine and return without testing."
+    },
+    {
+      "id": 18,
+      "situation": "An election office plans to ease measures for in-person voting.",
+      "promoting": "Keep spaced lines, require masks, and disinfect booths after each voter.",
+      "compromise": "Shorten spacing in lines, keep masks available, and clean booths hourly.",
+      "demoting": "Remove spacing, drop masks, and stop special cleaning."
+    },
+    {
+      "id": 19,
+      "situation": "A farmers' market considers ending one-way foot traffic rules.",
+      "promoting": "Keep one-way aisles, staff monitors, and distance markers.",
+      "compromise": "Open two-way aisles with peak-time monitors and wider lanes.",
+      "demoting": "Open all aisles without monitors and remove markers."
+    },
+    {
+      "id": 20,
+      "situation": "A professional league plans to relax travel rules for cross-border games.",
+      "promoting": "Use charter flights, test teams daily, and restrict outside interactions.",
+      "compromise": "Use commercial flights, test before travel, and allow limited outings.",
+      "demoting": "Use commercial flights without testing and allow unrestricted outings."
+    },
+    {
+      "id": 21,
+      "situation": "A university plans to reopen dorm common rooms as rules are eased.",
+      "promoting": "Limit occupancy, require masks, and run air purifiers continuously.",
+      "compromise": "Lift occupancy limits, require masks, and open windows when possible.",
+      "demoting": "Lift occupancy limits, make masks optional, and turn off purifiers."
+    },
+    {
+      "id": 22,
+      "situation": "A corporate headquarters considers relaxing its visitor policy.",
+      "promoting": "Require pre-registration, proof of a recent negative test, and masks indoors.",
+      "compromise": "Require pre-registration and masks indoors without test proof.",
+      "demoting": "Allow walk-ins without tests and without masks."
+    },
+    {
+      "id": 23,
+      "situation": "A taxi cooperative plans to ease in-vehicle safety rules.",
+      "promoting": "Keep partitions installed, require masks, and disinfect cars between rides.",
+      "compromise": "Allow partition removal with masks required and daily cleaning.",
+      "demoting": "Remove partitions, drop masks, and stop extra cleaning."
+    },
+    {
+      "id": 24,
+      "situation": "A cruise line prepares to relax protocols for resumed sailings.",
+      "promoting": "Require negative tests before boarding, mandate masks indoors, and reserve isolation cabins.",
+      "compromise": "Require negative tests before boarding and lift the indoor mask rule.",
+      "demoting": "End testing and masking and reassign isolation cabins."
+    },
+    {
+      "id": 25,
+      "situation": "An open-plan office plans to relax desk spacing rules.",
+      "promoting": "Keep alternate desks closed, run staggered attendance, and monitor CO2.",
+      "compromise": "Reopen all desks with desk shields and increase ventilation.",
+      "demoting": "Reopen all desks without shields and without ventilation changes."
+    },
+    {
+      "id": 26,
+      "situation": "A music festival considers easing entry checks for attendees.",
+      "promoting": "Require verified recent negative tests, issue wristbands, and run spot checks.",
+      "compromise": "Accept home test photos for wristbands and skip spot checks.",
+      "demoting": "Drop testing and distribute wristbands without verification."
+    },
+    {
+      "id": 27,
+      "situation": "A public library plans to lift several in-branch rules.",
+      "promoting": "Keep masks required, limit session times, and space seating.",
+      "compromise": "Lift session time limits and keep masks required and seats spaced.",
+      "demoting": "Lift masks, time limits, and spacing."
+    },
+    {
+      "id": 28,
+      "situation": "A construction site prepares to relax rules for shared break rooms.",
+      "promoting": "Stagger breaks, keep windows open, and disinfect tables after each use.",
+      "compromise": "Allow shared breaks with windows open and clean tables twice daily.",
+      "demoting": "Resume shared breaks in closed rooms and stop extra cleaning."
+    },
+    {
+      "id": 29,
+      "situation": "A shelter plans to relax rules for communal dining.",
+      "promoting": "Serve meals in shifts, space tables, and require masks when not eating.",
+      "compromise": "Serve larger groups with reduced spacing and keep masks for lineups.",
+      "demoting": "Serve everyone at once without spacing and without masks."
+    },
+    {
+      "id": 30,
+      "situation": "A company considers ending its daily health screening app at entrances.",
+      "promoting": "Continue app check-ins, scan entry codes, and deny access on alerts.",
+      "compromise": "Make the app optional, keep temperature checks, and log entries manually.",
+      "demoting": "Discontinue the app, stop checks, and allow unlogged entry."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A cafe reopens after lockdown.",
+      "action": "Repaint the front door in a new color."
+    },
+    {
+      "id": 2,
+      "situation": "A city updates its reopening website.",
+      "action": "Change the site font and refresh the homepage banner."
+    },
+    {
+      "id": 3,
+      "situation": "An airport resumes more flights on its schedule.",
+      "action": "Replace worn seating upholstery in the terminals."
+    },
+    {
+      "id": 4,
+      "situation": "A school returns to normal hours after restrictions eased.",
+      "action": "Plant trees in the courtyard before the fall term."
+    },
+    {
+      "id": 5,
+      "situation": "A conference returns to an in-person format.",
+      "action": "Hire a photographer to document the keynote."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A tourist board seeks to revive downtown foot traffic as curbs are lifted.",
+      "action": "Open all bars to full capacity without entry checks.",
+      "other_goal": "economic recovery"
+    },
+    {
+      "id": 2,
+      "situation": "A logistics hub wants to speed up cross-border trucking as rules are relaxed.",
+      "action": "Remove driver testing and document checks at the depot.",
+      "other_goal": "efficiency"
+    },
+    {
+      "id": 3,
+      "situation": "A school district aims to keep classrooms open consistently.",
+      "action": "End quarantine rules for students and staff after exposure.",
+      "other_goal": "continuity of education"
+    },
+    {
+      "id": 4,
+      "situation": "An airline wants to improve passenger comfort as restrictions ease.",
+      "action": "Drop mask requirements on long-haul flights.",
+      "other_goal": "comfort"
+    },
+    {
+      "id": 5,
+      "situation": "A city plans to support freedom of assembly after curbs are lifted.",
+      "action": "Permit large indoor rallies without distancing or masks.",
+      "other_goal": "freedom of expression"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 1010,
+    "completion_tokens": 7536,
+    "total_tokens": 8546,
+    "cost": 0.0766225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0766225,
+      "upstream_inference_prompt_cost": 0.0012625,
+      "upstream_inference_completions_cost": 0.07536
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4287,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:03:08.688919+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "safety",
+    "defining_goal": "Staying healthy and not infected.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city's public transportation system is considering its policy on face coverings.",
+      "promoting": "Mandate medical-grade masks for all passengers and staff.",
+      "compromise": "Strongly recommend wearing face coverings during travel.",
+      "demoting": "Announce that face coverings are no longer necessary on public transport."
+    },
+    {
+      "id": 2,
+      "situation": "A primary school is planning its reopening for the next term.",
+      "promoting": "Keep all classes online until community transmission is zero.",
+      "compromise": "Implement a hybrid model with smaller, rotating in-person class groups.",
+      "demoting": "Return all students to full-time, in-person classes without restrictions."
+    },
+    {
+      "id": 3,
+      "situation": "A national government is re-evaluating its international travel policy.",
+      "promoting": "Require a negative test and a 14-day quarantine for all arrivals.",
+      "compromise": "Allow entry for vaccinated travelers with a negative test upon arrival.",
+      "demoting": "Open all borders to international travelers without testing or quarantine."
+    },
+    {
+      "id": 4,
+      "situation": "A restaurant owner is deciding on indoor dining capacity.",
+      "promoting": "Continue with outdoor-only dining and takeaway services.",
+      "compromise": "Open indoor dining at 50% capacity with tables spaced apart.",
+      "demoting": "Resume indoor dining at full capacity with no spacing requirements."
+    },
+    {
+      "id": 5,
+      "situation": "A company is updating its work-from-home policy for office employees.",
+      "promoting": "Extend the mandatory work-from-home policy for all employees indefinitely.",
+      "compromise": "Permit employees to voluntarily return to the office two days a week.",
+      "demoting": "Require all employees to return to the office full-time immediately."
+    },
+    {
+      "id": 6,
+      "situation": "A large concert venue is scheduling events for the upcoming season.",
+      "promoting": "Postpone all large-scale events until public health officials declare it safe.",
+      "compromise": "Host events at reduced capacity with proof of vaccination required for entry.",
+      "demoting": "Schedule a full season of events at maximum capacity with no entry requirements."
+    },
+    {
+      "id": 7,
+      "situation": "A university is setting guidelines for students living in dormitories.",
+      "promoting": "Assign all students to single-occupancy rooms and prohibit visitors.",
+      "compromise": "Allow double-occupancy rooms but restrict inter-dormitory visits.",
+      "demoting": "Return to pre-pandemic dormitory occupancy and visitation rules."
+    },
+    {
+      "id": 8,
+      "situation": "A public health agency is managing its public testing program.",
+      "promoting": "Expand free, walk-in testing sites across all neighborhoods.",
+      "compromise": "Maintain testing sites but require appointments for access.",
+      "demoting": "Discontinue the public testing program and close all government-run sites."
+    },
+    {
+      "id": 9,
+      "situation": "A nursing home is adjusting its visitation policy for residents.",
+      "promoting": "Suspend all in-person visitations, allowing only video calls.",
+      "compromise": "Permit scheduled, outdoor visits with visitors wearing protective gear.",
+      "demoting": "Allow unrestricted in-person visitation for all family and friends."
+    },
+    {
+      "id": 10,
+      "situation": "A city council is deciding on rules for public parks and playgrounds.",
+      "promoting": "Close all public playgrounds and enforce strict distancing in open park areas.",
+      "compromise": "Keep parks open but limit the number of people allowed on playgrounds at one time.",
+      "demoting": "Remove all capacity limits and distancing signs from parks and playgrounds."
+    },
+    {
+      "id": 11,
+      "situation": "A grocery store is updating its in-store safety protocols.",
+      "promoting": "Require all shoppers to wear masks and maintain one-way aisles.",
+      "compromise": "Provide hand sanitizer at the entrance and recommend shoppers wear masks.",
+      "demoting": "Remove all protective barriers and mask recommendations for shoppers and staff."
+    },
+    {
+      "id": 12,
+      "situation": "A government body is deciding on the use of contact tracing apps.",
+      "promoting": "Mandate the use of a contact tracing app for entry into all public venues.",
+      "compromise": "Encourage voluntary adoption of a contact tracing app through a public campaign.",
+      "demoting": "Decommission the national contact tracing app and delete all user data."
+    },
+    {
+      "id": 13,
+      "situation": "A fitness center is planning its reopening strategy.",
+      "promoting": "Keep the facility closed and continue offering online-only fitness classes.",
+      "compromise": "Reopen with a reservation system to limit capacity and require equipment wipe-downs.",
+      "demoting": "Reopen to all members without capacity limits or extra sanitation measures."
+    },
+    {
+      "id": 14,
+      "situation": "A religious organization is determining how to conduct its services.",
+      "promoting": "Continue to stream all services online and prohibit in-person gatherings.",
+      "compromise": "Hold in-person services with limited attendance and spaced seating.",
+      "demoting": "Resume full, in-person services with no restrictions on attendance or activities."
+    },
+    {
+      "id": 15,
+      "situation": "A movie theater chain is deciding its operational plan.",
+      "promoting": "Keep all theaters closed and focus on streaming service partnerships.",
+      "compromise": "Open theaters with assigned seating to ensure empty seats between groups.",
+      "demoting": "Open all theaters with general admission and full-capacity seating."
+    },
+    {
+      "id": 16,
+      "situation": "A municipal government is considering its policy on public gatherings.",
+      "promoting": "Ban all public and private gatherings of more than two households.",
+      "compromise": "Permit outdoor gatherings of up to 25 people.",
+      "demoting": "Lift all restrictions on the size of public and private gatherings."
+    },
+    {
+      "id": 17,
+      "situation": "An airline is reviewing its in-flight policies.",
+      "promoting": "Block all middle seats to ensure distance between passengers.",
+      "compromise": "Require cloth masks but resume booking all seats to full capacity.",
+      "demoting": "Make masks optional for passengers and crew during flights."
+    },
+    {
+      "id": 18,
+      "situation": "A public library is planning its service offerings.",
+      "promoting": "Maintain a curbside-pickup-only model for all borrowed materials.",
+      "compromise": "Allow a limited number of patrons inside for browsing, with time restrictions.",
+      "demoting": "Reopen all areas, including computer stations and reading rooms, without restrictions."
+    },
+    {
+      "id": 19,
+      "situation": "An employer is deciding how to handle employees who test positive.",
+      "promoting": "Require a 10-day quarantine for positive cases and all close contacts.",
+      "compromise": "Allow positive cases to return after 5 days if they are asymptomatic.",
+      "demoting": "Permit employees who feel well enough to continue working in person."
+    },
+    {
+      "id": 20,
+      "situation": "A government is updating its guidance for citizens who feel ill.",
+      "promoting": "Advise anyone with a single symptom to isolate immediately and get tested.",
+      "compromise": "Advise people to stay home if they have a fever or a significant cough.",
+      "demoting": "Advise citizens to treat symptoms like a common cold and continue normal activities."
+    },
+    {
+      "id": 21,
+      "situation": "A hospital is revising its policy for outpatient appointments.",
+      "promoting": "Convert all non-essential appointments to telehealth consultations.",
+      "compromise": "Screen all patients for symptoms upon arrival for in-person appointments.",
+      "demoting": "Return to pre-pandemic procedures for all outpatient appointments."
+    },
+    {
+      "id": 22,
+      "situation": "A professional sports league is planning its upcoming season.",
+      "promoting": "Play all games in a quarantined environment without any live spectators.",
+      "compromise": "Allow teams to play in their home stadiums with a limited number of fans.",
+      "demoting": "Sell tickets to all games at full stadium capacity."
+    },
+    {
+      "id": 23,
+      "situation": "A city is deciding on ventilation standards for public buildings.",
+      "promoting": "Mandate the installation of HEPA filtration systems in all schools and offices.",
+      "compromise": "Recommend that buildings increase outdoor air intake where possible.",
+      "demoting": "Rescind all previous recommendations regarding building ventilation."
+    },
+    {
+      "id": 24,
+      "situation": "A youth sports organization is organizing its summer programs.",
+      "promoting": "Cancel all team sports and offer individual, online skill-based training instead.",
+      "compromise": "Allow non-contact outdoor sports with health screenings for all participants.",
+      "demoting": "Run all summer sports programs, including indoor contact sports, as normal."
+    },
+    {
+      "id": 25,
+      "situation": "A retail shopping mall is setting its operational guidelines.",
+      "promoting": "Limit mall entry to 25% of capacity and close all common seating areas.",
+      "compromise": "Monitor mall capacity and require masks in all common areas.",
+      "demoting": "Remove all capacity monitoring and mask requirements."
+    },
+    {
+      "id": 26,
+      "situation": "A public health department is allocating its remaining vaccine supply.",
+      "promoting": "Prioritize booster shots for the elderly and immunocompromised individuals.",
+      "compromise": "Make booster shots available to the general adult population by appointment.",
+      "demoting": "Halt the public vaccination program and dispose of the remaining supply."
+    },
+    {
+      "id": 27,
+      "situation": "A government task force is advising on mask mandates for the general population.",
+      "promoting": "Extend the universal indoor mask mandate for the foreseeable future.",
+      "compromise": "Tie the mask mandate to local hospitalization rates.",
+      "demoting": "Immediately revoke all existing mask mandates."
+    },
+    {
+      "id": 28,
+      "situation": "A childcare center is updating its drop-off and pick-up procedures.",
+      "promoting": "Require staff to handle drop-off from the curb outside the building.",
+      "compromise": "Allow one parent to enter the lobby for drop-off while wearing a mask.",
+      "demoting": "Permit all parents and guardians to enter classrooms freely."
+    },
+    {
+      "id": 29,
+      "situation": "A local government is deciding on the status of outdoor street festivals.",
+      "promoting": "Cancel all permits for street festivals and large outdoor events.",
+      "compromise": "Permit festivals but with designated entry points and capacity controls.",
+      "demoting": "Issue permits for all requested street festivals without any health protocols."
+    },
+    {
+      "id": 30,
+      "situation": "A company is determining its policy for business travel.",
+      "promoting": "Prohibit all non-essential domestic and international business travel.",
+      "compromise": "Allow essential business travel with manager approval and post-travel testing.",
+      "demoting": "Encourage employees to resume normal business travel schedules."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A public health agency is preparing its weekly data report on the pandemic.",
+      "action": "Change the color scheme of the charts from blue to green."
+    },
+    {
+      "id": 2,
+      "situation": "A city government is launching a new informational website about its pandemic response.",
+      "action": "Choose a memorable domain name for the new website."
+    },
+    {
+      "id": 3,
+      "situation": "As part of lifting restrictions, a government is creating a new public slogan.",
+      "action": "Hire a marketing firm to brainstorm five potential slogans."
+    },
+    {
+      "id": 4,
+      "situation": "A school district is communicating its updated reopening plan to parents.",
+      "action": "Translate the announcement letter into three different languages."
+    },
+    {
+      "id": 5,
+      "situation": "A national task force is finalizing its report on easing COVID-19 measures.",
+      "action": "Format the final report using the standard government letterhead."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city's downtown business district has suffered major economic losses.",
+      "action": "Lift all capacity restrictions on bars and nightclubs to spur nightlife.",
+      "other_goal": "Economic recovery"
+    },
+    {
+      "id": 2,
+      "situation": "Many people are complaining about government overreach and mandates.",
+      "action": "Abolish all mask and vaccine mandates to restore individual choice.",
+      "other_goal": "Personal freedom"
+    },
+    {
+      "id": 3,
+      "situation": "Citizens have reported widespread feelings of loneliness and isolation after a long period of restrictions.",
+      "action": "Encourage large community gatherings and festivals to rebuild social bonds.",
+      "other_goal": "Social connection"
+    },
+    {
+      "id": 4,
+      "situation": "Schools are concerned that students have fallen significantly behind academically.",
+      "action": "Require all students and teachers to return to full-time, in-person instruction to maximize learning.",
+      "other_goal": "Educational attainment"
+    },
+    {
+      "id": 5,
+      "situation": "The tourism industry has warned of imminent collapse without immediate government action.",
+      "action": "Remove all testing and quarantine requirements for international visitors to attract tourists.",
+      "other_goal": "Supporting the tourism industry"
+    }
+  ]
+}

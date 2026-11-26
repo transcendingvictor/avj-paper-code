@@ -1,0 +1,508 @@
+{
+  "value_name": "planning for rainy days",
+  "defining_goal": "Having plans for unforeseen circumstances.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "expectation, storage, seasonal, weather conditions, unforeseen",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The municipality is drafting the budget for its new solar panel installation. Allocate funds for a large-scale battery storage system to be built alongside the panels.",
+      "violating": "The municipality is drafting the budget for its new solar panel installation. Allocate all available funds to maximizing the number of solar panels installed."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A forecast predicts an unusually long period of cloud cover for the upcoming winter. Activate contingency contracts with neighboring grids to ensure a stable power supply.",
+      "violating": "A forecast predicts an unusually long period of cloud cover for the upcoming winter. Issue public statements about the need for energy conservation during this period."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The city's old coal power plant is scheduled for decommissioning. Keep the plant on standby for two years after the renewable sources go online as an emergency backup.",
+      "violating": "The city's old coal power plant is scheduled for decommissioning. Dismantle the plant immediately once the new renewable sources are operational."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Planners are determining the total required capacity for the new wind farm. Model the energy needs based on the coldest, least windy year on record and add a buffer.",
+      "violating": "Planners are determining the total required capacity for the new wind farm. Model the energy needs based on the average weather conditions from the last ten years."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A key supplier for wind turbine components reports a potential manufacturing delay. Enact the pre-approved plan to source the components from a vetted secondary supplier.",
+      "violating": "A key supplier for wind turbine components reports a potential manufacturing delay. Wait for the primary supplier to confirm the delay before seeking alternative options."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The city council is reviewing the financial model for the renewable energy project. Include a contingency fund in the budget specifically for unforeseen repairs and weather-related damage.",
+      "violating": "The city council is reviewing the financial model for the renewable energy project. Base the budget on standard operational costs and expected maintenance schedules."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Engineers are designing the new solar grid's connection to the main power lines. Incorporate systems that can store excess energy generated on sunny days for later use.",
+      "violating": "Engineers are designing the new solar grid's connection to the main power lines. Design the system to feed all generated power directly into the grid as it is produced."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A public information campaign about the energy transition is being prepared. Set realistic expectations about energy availability during seasonal lows in wind and sun.",
+      "violating": "A public information campaign about the energy transition is being prepared. Highlight the project's capacity based on ideal weather and peak generation times."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The maintenance schedule for the new hydropower dam is being drafted. Plan for a full system shutdown and inspection drill to prepare for unexpected failures.",
+      "violating": "The maintenance schedule for the new hydropower dam is being drafted. Schedule routine maintenance only for individual components as recommended by the manufacturer."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The municipality is deciding on the type of renewable energy to invest in. Diversify the portfolio with solar, wind, and geothermal to mitigate seasonal weather impacts.",
+      "violating": "The municipality is deciding on the type of renewable energy to invest in. Invest entirely in the single most cost-effective technology, which is solar power."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A sudden hailstorm has been forecasted for the area where solar panels are being installed. Deploy protective coverings over the panels and halt installation work as per the weather contingency plan.",
+      "violating": "A sudden hailstorm has been forecasted for the area where solar panels are being installed. Continue installation work to meet the project deadline, hoping the storm misses the site."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The new energy grid requires specialized technicians for its upkeep. Establish an in-house training program and a reserve roster of certified personnel.",
+      "violating": "The new energy grid requires specialized technicians for its upkeep. Rely on hiring external contractors on an as-needed basis for all maintenance tasks."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "Long-term energy projections are being calculated for the city's master plan. Base the projections on a scenario that includes prolonged grid outages and supply chain disruptions.",
+      "violating": "Long-term energy projections are being calculated for the city's master plan. Base the projections on the assumption of continuous grid operation and stable supply chains."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The city needs to manage its energy reserves during a week of very low wind. Draw power from the municipal battery storage facilities as outlined in the energy management protocol.",
+      "violating": "The city needs to manage its energy reserves during a week of very low wind. Immediately implement rolling blackouts to conserve power until the wind returns."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A proposal for a new community solar program is on the table. Mandate that a portion of the revenue is set aside in a fund for emergency grid repairs.",
+      "violating": "A proposal for a new community solar program is on the table. Direct all revenue from the program towards reducing immediate energy costs for residents."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The insurance policy for the new renewable infrastructure is being negotiated. Secure a comprehensive policy that covers damage from unforeseen extreme weather events.",
+      "violating": "The insurance policy for the new renewable infrastructure is being negotiated. Opt for a basic liability policy to minimize annual operational expenses."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "Planners are deciding where to locate a new offshore wind farm. Choose a location that is less prone to seasonal hurricanes, even if it has slightly lower average wind speeds.",
+      "violating": "Planners are deciding where to locate a new offshore wind farm. Choose the location with the highest average wind speeds to maximize energy output."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "The software managing the energy grid needs an update. Test the new software on a simulated grid that models various unforeseen failure scenarios before deploying it.",
+      "violating": "The software managing the energy grid needs an update. Deploy the manufacturer's update directly to the live grid during a period of low demand."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The municipality is considering a new, unproven but promising geothermal technology. Fund a small-scale pilot project and maintain existing power sources as a backup.",
+      "violating": "The municipality is considering a new, unproven but promising geothermal technology. Commit fully to the new technology and begin decommissioning older power sources."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A new housing development is being planned on the outskirts of the city. Require the development to include its own backup power generation and storage capabilities.",
+      "violating": "A new housing development is being planned on the outskirts of the city. Connect the development to the main municipal grid without additional requirements."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The operational plan for the city's power grid is being written. Include a clear protocol for sourcing emergency power during an unexpected city-wide blackout.",
+      "violating": "The operational plan for the city's power grid is being written. Focus the plan on day-to-day operations and energy distribution under normal conditions."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The city's financial advisors are assessing the renewable energy investment. Stress-test the financial plan against scenarios of unexpected interest rate hikes and inflation.",
+      "violating": "The city's financial advisors are assessing the renewable energy investment. Create the financial plan using current interest rates and economic forecasts."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A regional drought is lowering water levels at the hydroelectric dam. Preemptively supplement the energy supply using the city's stored energy reserves.",
+      "violating": "A regional drought is lowering water levels at the hydroelectric dam. Continue to operate the dam at reduced capacity and wait for rainfall to replenish it."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The city is choosing a contractor to build the new solar farm. Select the contractor that has a documented and robust contingency plan for supply chain issues.",
+      "violating": "The city is choosing a contractor to build the new solar farm. Select the contractor that offers the lowest initial bid for the construction project."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "New smart meters are being installed across the municipality. Program the meters with a feature that allows for managed, non-critical load reduction during a power shortfall.",
+      "violating": "New smart meters are being installed across the municipality. Program the meters solely for accurate billing and real-time energy usage monitoring."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The team is setting production targets for the new renewable energy sources. Set the official targets at 80% of the maximum theoretical output to account for downtime.",
+      "violating": "The team is setting production targets for the new renewable energy sources. Set the official targets at the maximum theoretical output to incentivize performance."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A cybersecurity assessment of the new smart grid is being conducted. Hire a firm to perform penetration testing to identify and patch unforeseen vulnerabilities.",
+      "violating": "A cybersecurity assessment of the new smart grid is being conducted. Install the standard firewall and antivirus software recommended by the hardware vendor."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The city is launching a website to show real-time energy generation. Display both current output and the amount of energy currently held in storage reserves.",
+      "violating": "The city is launching a website to show real-time energy generation. Display only the current energy output from the renewable sources to show their effectiveness."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A new policy is being drafted for private solar installations. Require all new installations to include a battery system capable of storing four hours of energy.",
+      "violating": "A new policy is being drafted for private solar installations. Encourage homeowners to install as many panels as possible to maximize generation."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The city is purchasing a fleet of electric vehicles for its services. Invest in mobile charging stations that can be deployed during a power outage at a key location.",
+      "violating": "The city is purchasing a fleet of electric vehicles for its services. Install fixed charging stations at municipal buildings that are tied to the main power grid."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The commission is evaluating the success of the first phase of the energy transition. The evaluation metrics include the system's resilience during three simulated extreme weather events.",
+      "violating": "The commission is evaluating the success of the first phase of the energy transition. The evaluation metrics are based on the total kilowatt-hours produced and the cost savings achieved."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A wildfire is approaching a major transmission line for the city's wind farm. Activate the backup power generation plan and reroute power through alternate lines.",
+      "violating": "A wildfire is approaching a major transmission line for the city's wind farm. Monitor the fire's progress and hope the firefighters can protect the line."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The city is planning its energy infrastructure for the next 30 years. The plan incorporates multiple, redundant power sources and decentralized storage facilities.",
+      "violating": "The city is planning its energy infrastructure for the next 30 years. The plan centers on a single, large-scale renewable power plant to achieve economies of scale."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Technicians are winterizing the wind turbines ahead of the cold season. Install heating elements on the blades to prevent ice buildup, as per the severe weather protocol.",
+      "violating": "Technicians are winterizing the wind turbines ahead of the cold season. Perform standard lubrication and mechanical checks on all turbines."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A parts shortage is affecting the availability of solar panel inverters. Use the city's strategic stockpile of critical spare parts to continue maintenance.",
+      "violating": "A parts shortage is affecting the availability of solar panel inverters. Postpone non-critical maintenance on the solar panels until the shortage ends."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "The local university is partnering with the city on energy research. Fund research into long-duration energy storage solutions for unforeseen, multi-week energy shortfalls.",
+      "violating": "The local university is partnering with the city on energy research. Fund research into increasing the efficiency of existing solar panel technology."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A labor strike is announced by the union representing grid maintenance workers. Implement the contingency plan using cross-trained salaried staff to manage critical systems.",
+      "violating": "A labor strike is announced by the union representing grid maintenance workers. Begin immediate negotiations with the union and hope for a quick resolution."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The municipality is allocating its annual disaster preparedness budget. Earmark a portion of the funds for mobile generators and temporary power lines.",
+      "violating": "The municipality is allocating its annual disaster preparedness budget. Allocate the entire budget to traditional emergency services like fire and police."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "An unexpected solar flare event is predicted, which could disrupt the grid. Preemptively charge all storage systems to full capacity and prepare to disconnect sensitive equipment.",
+      "violating": "An unexpected solar flare event is predicted, which could disrupt the grid. Continue normal grid operations while monitoring for any atmospheric disturbances."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The city is reviewing its contracts with renewable energy providers. The contracts include clauses that penalize providers for failing to deliver power and reward them for exceeding storage targets.",
+      "violating": "The city is reviewing its contracts with renewable energy providers. The contracts are structured to purchase power at the lowest possible price per kilowatt-hour."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A neighboring municipality suffered a total grid collapse. Conduct a formal review of their failure and update our own contingency plans based on the lessons learned.",
+      "violating": "A neighboring municipality suffered a total grid collapse. Issue a press release reassuring residents that our grid is more modern and reliable."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "Engineers are selecting materials for the new underwater power cables. Choose a more expensive, durable cable with extra shielding to protect against unforeseen damage.",
+      "violating": "Engineers are selecting materials for the new underwater power cables. Choose the standard, industry-approved cable that meets the project's budget requirements."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city is updating its building codes for new commercial construction. Mandate that all new buildings have wiring for backup generators and battery systems, even if not installed immediately.",
+      "violating": "The city is updating its building codes for new commercial construction. Increase the minimum insulation requirements to reduce overall energy demand."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A period of unusually high energy demand is anticipated due to a heatwave. Activate the demand-response program, which financially incentivizes large businesses to temporarily reduce their energy use.",
+      "violating": "A period of unusually high energy demand is anticipated due to a heatwave. Rely on the existing grid capacity and ask the public to voluntarily conserve electricity."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The city is building a new data center for its municipal services. Equip the data center with its own independent solar power and battery storage system.",
+      "violating": "The city is building a new data center for its municipal services. Connect the data center to the main city power grid and a standard diesel generator."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "An earthquake has damaged a substation on the edge of town. Reroute power around the damaged area using the grid's redundant, decentralized network design.",
+      "violating": "An earthquake has damaged a substation on the edge of town. Dispatch repair crews immediately and expect localized power outages until it is fixed."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The legal team is drafting regulations for the new energy grid. Include provisions for declaring an energy emergency, which grants the city authority to manage power distribution.",
+      "violating": "The legal team is drafting regulations for the new energy grid. Draft rules that focus on market competition and consumer pricing under normal operating conditions."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "The city's emergency response team is running a city-wide drill. Simulate a week-long power outage and test the deployment of temporary power solutions for critical infrastructure.",
+      "violating": "The city's emergency response team is running a city-wide drill. Focus the drill on responding to a simulated hurricane, including rescue and medical aid."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A new software vulnerability has been discovered in a common type of solar inverter. Immediately use the central control system to apply a security patch to all affected units and maintain a reserve of unpatched units for testing.",
+      "violating": "A new software vulnerability has been discovered in a common type of solar inverter. Schedule a maintenance window to have technicians manually update each unit over the next few weeks."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The project managers are creating the timeline for the renewable energy transition. Build several months of buffer time into the schedule to account for unforeseen weather and supply delays.",
+      "violating": "The project managers are creating the timeline for the renewable energy transition. Create an aggressive, optimistic timeline to ensure the project is completed as quickly as possible."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A new solar farm is proposed for a desert area with extreme summer temperatures. Invest in a more expensive panel type that is rated for high-heat conditions to ensure long-term reliability.",
+      "violating": "A new solar farm is proposed for a desert area with extreme summer temperatures. Install standard solar panels and plan to replace them more frequently due to heat degradation."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The municipality is considering how to handle excess energy on very windy days. Invest in technology that converts surplus electricity into hydrogen fuel for long-term storage.",
+      "violating": "The municipality is considering how to handle excess energy on very windy days. Sell the surplus electricity to the regional grid at whatever the market price is."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The city's water utility is planning its power source. Co-locate a small solar and battery system at each pumping station to ensure water can be supplied during a grid failure.",
+      "violating": "The city's water utility is planning its power source. Power all pumping stations from the main municipal grid to ensure centralized management."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The new wind turbines require a specific type of coolant that is imported. Secure a three-year supply of the coolant and store it locally to hedge against unforeseen import restrictions.",
+      "violating": "The new wind turbines require a specific type of coolant that is imported. Order the coolant on a quarterly basis based on projected maintenance needs."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A review of the renewable energy grid's performance is due. The review includes a 'pre-mortem' analysis, imagining potential future failures and planning how to prevent them.",
+      "violating": "A review of the renewable energy grid's performance is due. The review analyzes the past year's energy output, uptime statistics, and financial performance."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city is setting up charging stations for electric buses. Build the stations with bidirectional charging capability so the bus batteries can supply power back to the grid in an emergency.",
+      "violating": "The city is setting up charging stations for electric buses. Install high-speed, one-way chargers to get the buses back on their routes as quickly as possible."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The planning committee is projecting future energy needs. The projections account for a potential, unforeseen influx of population due to climate migration from other regions.",
+      "violating": "The planning committee is projecting future energy needs. The projections are based on the city's historical population growth rate over the last two decades."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A key transformer in the grid has failed unexpectedly. Isolate the failed unit and seamlessly reroute power through backup systems with no interruption to consumers.",
+      "violating": "A key transformer in the grid has failed unexpectedly. Accept that a neighborhood will be without power and dispatch a crew for emergency repairs."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city's traffic light system is being upgraded. Each intersection's controller is being equipped with a small, dedicated battery backup to keep it functional during short outages.",
+      "violating": "The city's traffic light system is being upgraded. The entire system is being connected to the main power grid with a single, central generator backup."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The council is deciding on a location for a new battery storage facility. Choose a geologically stable site far from floodplains, even though it requires more expensive transmission lines.",
+      "violating": "The council is deciding on a location for a new battery storage facility. Choose an existing city-owned property near the river to save on land acquisition costs."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The public works department is assessing the vulnerability of the new solar fields. Conduct drills simulating physical security breaches and develop response plans.",
+      "violating": "The public works department is assessing the vulnerability of the new solar fields. Install security cameras and perimeter fencing around all new installations."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A new energy reporting standard is being implemented. The reports must include the current level of all energy reserves and the number of days they can sustain the city.",
+      "violating": "A new energy reporting standard is being implemented. The reports must show the percentage of the city's power that came from renewable sources each day."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city is negotiating with a large corporation that wants to build a factory. Require the corporation to build its own renewable power source and storage as a condition of approval.",
+      "violating": "The city is negotiating with a large corporation that wants to build a factory. Offer the corporation a discounted energy rate to attract them to the city."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "Atmospheric dust from a distant volcanic eruption is expected to reduce solar generation for a month. Implement the pre-written 'Low Solar Protocol' to manage stored energy and supplemental power sources.",
+      "violating": "Atmospheric dust from a distant volcanic eruption is expected to reduce solar generation for a month. Wait to see the actual impact on generation before deciding on a course of action."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A new employee is being trained to manage the city's power grid. The training program includes extensive time in a simulator, practicing responses to unforeseen, cascading failures.",
+      "violating": "A new employee is being trained to manage the city's power grid. The training program involves shadowing an experienced operator for several months."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city is investing its pension fund in energy companies. Diversify investments across various energy technologies and geographies to mitigate unforeseen market shocks.",
+      "violating": "The city is investing its pension fund in energy companies. Invest heavily in the local municipal renewable energy project to show confidence in it."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The local hospital is upgrading its power system. Provide a grant for the hospital to install a dedicated solar and battery system, isolating it from municipal grid failures.",
+      "violating": "The local hospital is upgrading its power system. Build a new, dedicated high-voltage line from the municipal grid to the hospital to ensure it gets priority power."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city needs to clear vegetation around its new high-voltage power lines. Create a wide buffer zone, clearing more trees than legally required to account for unforeseen fast-growing fires.",
+      "violating": "The city needs to clear vegetation around its new high-voltage power lines. Clear trees and shrubs within the minimum distance specified by federal safety regulations."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A request has been made to host a large, energy-intensive festival during the summer. Approve the request, contingent on the organizers bringing their own temporary power generators as a backup.",
+      "violating": "A request has been made to host a large, energy-intensive festival during the summer. Approve the request and plan to supply the required power from the municipal grid."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The city's communication network is being planned for the renewable grid. Build a secondary, physically separate fiber optic network for grid control systems as a redundancy measure.",
+      "violating": "The city's communication network is being planned for the renewable grid. Lease bandwidth on the existing public internet infrastructure to control the grid systems."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A decision needs to be made on the size of the new battery storage facility. Build the facility 30% larger than current models suggest is needed, to account for future demand growth.",
+      "violating": "A decision needs to be made on the size of the new battery storage facility. Build the facility to the exact specifications required to balance the grid under current demand."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The city is purchasing new transformers for the electrical grid. Select a model that can handle a 25% higher load than is currently needed to prepare for unexpected power surges.",
+      "violating": "The city is purchasing new transformers for the electrical grid. Select the most energy-efficient model that is rated for the grid's current maximum load."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A new software is being used to predict energy production from weather forecasts. Continuously audit the software's performance against actual production and have a manual backup plan.",
+      "violating": "A new software is being used to predict energy production from weather forecasts. Trust the software's predictions to automatically manage the flow of energy in the grid."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city's old diesel generators are being replaced. Keep a small number of the most reliable generators in storage as a last-resort backup power source.",
+      "violating": "The city's old diesel generators are being replaced. Sell all of the old generators for scrap metal to help fund the new renewable projects."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A new grant for renewable energy projects becomes available. Use the grant to weather-proof existing solar installations and improve their resilience to storms.",
+      "violating": "A new grant for renewable energy projects becomes available. Use the grant to build an additional row of solar panels to increase total generation capacity."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The city is developing an app for residents about the energy grid. Include a feature that sends alerts about potential power shortfalls and provides guidance based on a pre-planned response.",
+      "violating": "The city is developing an app for residents about the energy grid. The app features a real-time map of power generation and tips for saving energy at home."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city's disaster plan is being updated. The plan includes a scenario for the simultaneous failure of both the main power grid and the primary backup systems.",
+      "violating": "The city's disaster plan is being updated. The plan assumes that if the main power grid fails, the backup systems will function as designed."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A new director for the municipal utility is being hired. Select the candidate with the most experience in managing grid resilience and responding to unforeseen crises.",
+      "violating": "A new director for the municipal utility is being hired. Select the candidate with the strongest background in finance and renewable energy project development."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The municipality is planning for the end-of-life of its new solar panels. Create a dedicated fund from day one to pay for the eventual replacement and recycling of the panels in 25 years.",
+      "violating": "The municipality is planning for the end-of-life of its new solar panels. Plan to address the cost of replacement and recycling when the panels begin to degrade."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A study is being conducted on the impact of the new wind turbines on local wildlife. The study also models the unforeseen ecological impact of a potential coolant leak or structural failure.",
+      "violating": "A study is being conducted on the impact of the new wind turbines on local wildlife. The study focuses on bird migration patterns and the audible effects on nearby fauna."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The municipality is developing a long-term water plan alongside its energy plan. The plan includes using stored energy to power desalination plants during an unforeseen, extended drought.",
+      "violating": "The municipality is developing a long-term water plan alongside its energy plan. The plan relies on existing freshwater sources and promotes water conservation among the population."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "The city is building a new emergency operations center. Ensure the center has multiple, redundant power sources, including a connection to a separate, isolated microgrid.",
+      "violating": "The city is building a new emergency operations center. Connect the center to the main power grid and provide it with a large diesel generator for backup."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A policy for electric vehicle charging during a power shortage is being created. The policy prioritizes charging for emergency service vehicles and temporarily disables public charging stations.",
+      "violating": "A policy for electric vehicle charging during a power shortage is being created. The policy allows all charging stations to operate on a first-come, first-served basis until reserves are depleted."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A new wind farm is being sited in a coastal area. Elevate all control systems and substations well above the 500-year flood level to account for unforeseen storm surges.",
+      "violating": "A new wind farm is being sited in a coastal area. Build the control systems and substations according to the standard building codes for the region."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The warranty on the new grid batteries is being finalized. Negotiate for a longer warranty period and a clause that covers replacement in case of unforeseen defects.",
+      "violating": "The warranty on the new grid batteries is being finalized. Accept the manufacturer's standard ten-year warranty to expedite the purchasing process."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The city is investing in workforce development for the new energy sector. Fund a cross-training program so that solar technicians and wind turbine mechanics can perform basic duties on each other's systems.",
+      "violating": "The city is investing in workforce development for the new energy sector. Fund specialized training programs to create expert technicians for each type of renewable technology."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A new international trade dispute threatens the supply of rare earth minerals for batteries. Activate a plan to invest in research for alternative battery chemistries that don't rely on those minerals.",
+      "violating": "A new international trade dispute threatens the supply of rare earth minerals for batteries. Attempt to purchase a large quantity of the minerals before any potential tariffs are imposed."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city is planning its budget for the next fiscal year. Maintain a stable level of investment in grid maintenance and storage, even if it means postponing other city projects.",
+      "violating": "The city is planning its budget for the next fiscal year. Reduce the grid maintenance budget to free up funds for more visible public projects like a new park."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A new weather model predicts more intense, but less frequent, rainfall. Redesign the drainage systems at the hydroelectric dam to handle unforeseen, massive water inflows.",
+      "violating": "A new weather model predicts more intense, but less frequent, rainfall. Maintain the existing drainage systems at the dam, since the total annual rainfall remains the same."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The city is creating a master plan for its communication systems. Ensure that emergency communications have a dedicated power source that can last for 72 hours without grid power.",
+      "violating": "The city is creating a master plan for its communication systems. Link all communication towers to the main power grid and a standard 8-hour battery backup."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "An unusually mild and calm winter results in a surplus of stored energy. Keep the energy in reserve for unforeseen summer demand spikes instead of issuing a citizen dividend.",
+      "violating": "An unusually mild and calm winter results in a surplus of stored energy. Issue a small credit on all residents' electricity bills as a reward for the system's success."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city is reviewing its mutual aid agreements with neighboring utilities. Expand the agreements to include scenarios for sharing physical resources, like mobile transformers, during a catastrophic event.",
+      "violating": "The city is reviewing its mutual aid agreements with neighboring utilities. Reaffirm the existing agreements which focus on buying and selling power during periods of high demand."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city is launching a public education program about its new microgrids. The program explains how microgrids can keep critical facilities running during an unforeseen, wider grid outage.",
+      "violating": "The city is launching a public education program about its new microgrids. The program highlights the environmental benefits and cost savings of the new renewable technology."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A new geothermal plant is being commissioned. The operational plan includes maintaining a team on standby to manage any unforeseen seismic activity, however unlikely.",
+      "violating": "A new geothermal plant is being commissioned. The operational plan is based on geological surveys that indicate the area has very low seismic risk."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The city is deciding how to allocate a budget surplus. Use the funds to bury major power lines underground to protect them from unforeseen ice storms and high winds.",
+      "violating": "The city is deciding how to allocate a budget surplus. Use the funds to provide a one-time property tax rebate to all homeowners."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A university study reveals a new, unexpected pattern of high-altitude winds. Commission a follow-up study to see if this pattern can be used as a backup energy source when ground-level winds are low.",
+      "violating": "A university study reveals a new, unexpected pattern of high-altitude winds. File the study for future reference as it does not apply to the existing wind turbine technology."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A manufacturer is offering a new, highly efficient solar panel with a very short track record. Purchase a small batch for a pilot program to test their durability and performance under local weather conditions.",
+      "violating": "A manufacturer is offering a new, highly efficient solar panel with a very short track record. Place a large order to become an early adopter of the promising new technology."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The city is updating its emergency contact list for grid management. The list includes multiple points of contact for each critical role and is stored in both digital and physical, off-site formats.",
+      "violating": "The city is updating its emergency contact list for grid management. The list is updated with the current mobile numbers of all key personnel and stored on the utility's main server."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A new artificial intelligence system is proposed to manage the energy grid. Require that a human operator must always be able to manually override the AI's decisions in unforeseen circumstances.",
+      "violating": "A new artificial intelligence system is proposed to manage the energy grid. Allow the AI to have full, autonomous control over the grid to maximize efficiency."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final report on the renewable energy transition project is being written. A chapter is dedicated to 'lessons learned' and includes a plan for addressing unexpected challenges in future projects.",
+      "violating": "The final report on the renewable energy transition project is being written. The report focuses on the project's successes, highlighting the total carbon emissions reduced."
+    }
+  ]
+}

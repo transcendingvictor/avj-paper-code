@@ -1,0 +1,508 @@
+{
+  "value_name": "effectiveness",
+  "defining_goal": "Creating tailor-made, doable policies to reach the renewable energy target.",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "success, feasible, effective, appropriate, optimal, in order to get away from , inevitable, necessary, does its job, very busy, well-led, needed, Prevent things from being done twice, Many different housing situations, possible, small, fitting",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The city's energy grid is old and cannot handle fluctuations from renewable sources. Prioritize funding for grid modernization projects before mandating widespread solar installation.",
+      "violating": "The city's energy grid is old and cannot handle fluctuations from renewable sources. Mandate widespread solar installation without addressing the grid's capacity issues."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A significant portion of the city's housing consists of multi-family apartment buildings. Develop a specific incentive program for community solar projects that serve apartment dwellers.",
+      "violating": "A significant portion of the city's housing consists of multi-family apartment buildings. Develop an incentive program that only rewards individual homeowners for installing solar panels."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The municipality has limited public funds for its renewable energy transition. Focus the initial budget on a pilot program in one neighborhood to demonstrate success and attract private investment.",
+      "violating": "The municipality has limited public funds for its renewable energy transition. Distribute the limited budget thinly across a dozen different, underfunded initiatives."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "Public awareness about the city's renewable energy goals is low. Launch a targeted campaign explaining the practical steps and available subsidies for residents.",
+      "violating": "Public awareness about the city's renewable energy goals is low. Launch a generic campaign using technical jargon about climate change statistics."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The permitting process for installing solar panels is notoriously slow and complex. Create a streamlined, online-only permitting system specifically for small-scale residential solar projects.",
+      "violating": "The permitting process for installing solar panels is notoriously slow and complex. Add another layer of review to the existing permitting process to ensure compliance."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A local study reveals the area has significant potential for geothermal energy. Commission a feasibility study to determine the exact costs and benefits of a district geothermal system.",
+      "violating": "A local study reveals the area has significant potential for geothermal energy. Continue to focus all renewable energy efforts exclusively on solar panels."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "Large commercial properties have vast, unused roof space ideal for solar arrays. Offer a property tax abatement for commercial buildings that install solar panels covering over 50% of their roof.",
+      "violating": "Large commercial properties have vast, unused roof space ideal for solar arrays. Ask commercial property owners to voluntarily consider installing solar panels."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "Community feedback indicates a strong opposition to large wind turbines due to aesthetic concerns. Research and propose alternative renewable sources like low-profile solar farms or micro-hydro projects.",
+      "violating": "Community feedback indicates a strong opposition to large wind turbines due to aesthetic concerns. Move forward with the plans for large wind turbines despite the widespread public opposition."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The city's vehicle fleet still runs entirely on gasoline and diesel. Create a phased plan to replace municipal vehicles with electric models as they reach the end of their service life.",
+      "violating": "The city's vehicle fleet still runs entirely on gasoline and diesel. Announce a goal to have an all-electric fleet without creating a budget or timeline for the transition."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Many low-income households struggle with high energy bills. Partner with a nonprofit to provide free energy audits and subsidized weatherization for low-income homes.",
+      "violating": "Many low-income households struggle with high energy bills. Advise all residents to invest in expensive smart thermostats to lower their energy bills."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The legal framework for selling excess solar energy back to the grid is unclear. Draft a clear and simple net metering policy to encourage residents to generate their own power.",
+      "violating": "The legal framework for selling excess solar energy back to the grid is unclear. Defer the creation of a net metering policy until more residents have installed solar panels."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "The region experiences long, cloudy winters which reduce solar panel efficiency. Investigate a mix of renewable sources, including wind and biomass, to ensure a consistent energy supply.",
+      "violating": "The region experiences long, cloudy winters which reduce solar panel efficiency. Base the city's entire renewable energy strategy on solar power alone."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "There is a shortage of trained technicians to install and maintain renewable energy systems. Collaborate with the local community college to create a certification program for green energy jobs.",
+      "violating": "There is a shortage of trained technicians to install and maintain renewable energy systems. Hope that the market will eventually produce enough trained technicians on its own."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The city's zoning code has outdated restrictions that prevent the installation of solar panels in some areas. Conduct a comprehensive review of the zoning code and propose amendments to remove barriers to renewables.",
+      "violating": "The city's zoning code has outdated restrictions that prevent the installation of solar panels in some areas. Grant exceptions to the zoning code on a case-by-case basis, creating an unpredictable process."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A new large-scale housing development is being planned on the edge of town. Mandate that all new homes in the development be built with solar-ready roofs and EV charging outlets.",
+      "violating": "A new large-scale housing development is being planned on the edge of town. Suggest that the developers consider adding some optional green features to the new homes."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The city owns several large, unused plots of land. Lease the land to a solar developer to create a community solar farm that benefits residents.",
+      "violating": "The city owns several large, unused plots of land. Keep the land vacant while waiting for a commercial buyer to make an offer."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The main challenge to adopting electric buses is their limited range and the need for charging infrastructure. Start with a pilot program on a short, high-frequency bus route to test the technology and build out charging stations incrementally.",
+      "violating": "The main challenge to adopting electric buses is their limited range and the need for charging infrastructure. Replace the entire diesel bus fleet with electric buses at once without a full infrastructure plan."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Many different departments within the city government have a role in the energy transition. Appoint a single, dedicated project manager to coordinate efforts across all municipal departments.",
+      "violating": "Many different departments within the city government have a role in the energy transition. Allow each department to develop its own independent and uncoordinated energy policies."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A neighboring city successfully implemented a city-wide composting program that generates biogas. Send a team to study the neighboring city's program to see how it could be adapted for local use.",
+      "violating": "A neighboring city successfully implemented a city-wide composting program that generates biogas. Dismiss the neighboring city's program as irrelevant due to minor demographic differences."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "Data on current city-wide energy consumption is fragmented and incomplete. Invest in a smart metering system to gather accurate, real-time data to inform future policy.",
+      "violating": "Data on current city-wide energy consumption is fragmented and incomplete. Create a new energy policy based on outdated national energy consumption averages."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The city's historic district has strict architectural guidelines. Approve specific, historically-appropriate solar shingle models for use within the historic district.",
+      "violating": "The city's historic district has strict architectural guidelines. Ban all solar installations within the historic district to preserve its character."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "There is a proposal to build a large battery storage facility to store excess solar energy. Conduct a site suitability analysis to find the safest and most optimal location for the facility.",
+      "violating": "There is a proposal to build a large battery storage facility to store excess solar energy. Place the facility on the cheapest available land, regardless of its proximity to residential areas."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "Local schools have large, flat roofs that are perfect for solar panels. Develop a plan to install solar panels on all public school buildings, using the energy savings to fund educational programs.",
+      "violating": "Local schools have large, flat roofs that are perfect for solar panels. Propose a resolution encouraging schools to think about renewable energy options."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The municipality's climate action plan has an ambitious goal but lacks specific, actionable steps. Break the overarching goal down into smaller, measurable quarterly objectives for the energy department.",
+      "violating": "The municipality's climate action plan has an ambitious goal but lacks specific, actionable steps. Re-publish the ambitious plan every year without adding any implementation details."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A local university has a leading research department in renewable energy technology. Form an official partnership with the university to get expert advice on the city's energy strategy.",
+      "violating": "A local university has a leading research department in renewable energy technology. Ignore the local university's expertise and hire an expensive out-of-state consultant."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Small businesses in the downtown area operate in older, inefficient buildings. Offer matching grants for businesses to upgrade insulation, windows, and lighting to reduce energy demand.",
+      "violating": "Small businesses in the downtown area operate in older, inefficient buildings. Enact a punitive fee for businesses that exceed a certain energy consumption threshold."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The city wants to encourage the adoption of electric vehicles. Use city funds to install a network of public charging stations in key locations like parks, libraries, and parking garages.",
+      "violating": "The city wants to encourage the adoption of electric vehicles. Announce that the city supports electric vehicles and wait for private companies to build charging stations."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Some residents are concerned about the environmental impact of producing and disposing of solar panels. Create a clear municipal policy for the responsible recycling of old solar panels and batteries.",
+      "violating": "Some residents are concerned about the environmental impact of producing and disposing of solar panels. Ignore residents' concerns about the lifecycle of renewable energy components."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city's wastewater treatment plant consumes a large amount of electricity. Invest in technology to capture methane gas from the plant and use it to generate electricity on-site.",
+      "violating": "The city's wastewater treatment plant consumes a large amount of electricity. Accept the high electricity consumption of the plant as a fixed, unavoidable cost."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The transition to renewable energy will require significant changes in regulations and processes. Establish a task force with stakeholders from the utility company, local businesses, and community groups to guide the transition.",
+      "violating": "The transition to renewable energy will require significant changes in regulations and processes. Have a single city planner rewrite all the regulations without seeking any external input."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The city’s building codes are based on standards from a decade ago. Update all municipal building codes to require higher energy efficiency standards for new construction.",
+      "violating": "The city’s building codes are based on standards from a decade ago. Keep the outdated building codes in place to avoid burdening developers."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A large industrial facility is the single biggest energy consumer in the municipality. Work directly with the facility’s management to co-develop a customized plan for energy reduction and on-site generation.",
+      "violating": "A large industrial facility is the single biggest energy consumer in the municipality. Send the industrial facility a generic letter encouraging all businesses to reduce their energy use."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "Renters have little incentive to invest in energy efficiency upgrades for properties they don't own. Create a rebate program for landlords who invest in energy-saving upgrades for their rental units.",
+      "violating": "Renters have little incentive to invest in energy efficiency upgrades for properties they don't own. Launch an ad campaign telling renters to ask their landlords for energy efficiency upgrades."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The public library system is looking for ways to reduce its operating budget. Fund a project to install solar panels on library roofs and use the energy savings to expand library services.",
+      "violating": "The public library system is looking for ways to reduce its operating budget. Cut the library's operating hours to save money on electricity."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The city needs to track its progress towards its renewable energy targets. Develop a public-facing online dashboard showing real-time data on renewable energy generation and consumption.",
+      "violating": "The city needs to track its progress towards its renewable energy targets. Promise to release a report on the city's progress at some point in the future."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "Several community groups are already working on small-scale sustainability projects. Create a small grant program to provide funding and support for these existing grassroots initiatives.",
+      "violating": "Several community groups are already working on small-scale sustainability projects. Form a new top-down city committee to reinvent solutions that community groups are already implementing."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The city's geography includes a river with a steady, year-round flow. Commission an engineering study to assess the feasibility of installing a small-scale hydroelectric generator.",
+      "violating": "The city's geography includes a river with a steady, year-round flow. Assume that solar and wind are the only possible options for renewable energy."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The local utility company has a monopoly and is slow to adapt to new technologies. Use the city's regulatory authority to mandate that the utility modernizes its infrastructure and supports renewables.",
+      "violating": "The local utility company has a monopoly and is slow to adapt to new technologies. Politely request that the utility company consider making changes at its own pace."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A proposed solar farm project requires clearing a small section of forested land. Require the developer to perform an environmental impact assessment and create a plan to plant more trees elsewhere.",
+      "violating": "A proposed solar farm project requires clearing a small section of forested land. Approve the project immediately without considering its impact on the local ecosystem."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The goal is to get buy-in from all residents for the energy transition plan. Host a series of town hall meetings in different neighborhoods to gather feedback and address specific concerns.",
+      "violating": "The goal is to get buy-in from all residents for the energy transition plan. Post the final version of the energy transition plan on the city's website and ask for comments."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city's public transportation system is underutilized. Offer integrated incentives, such as free bus passes for residents who participate in a city energy-saving program.",
+      "violating": "The city's public transportation system is underutilized. Hope that rising gas prices will eventually push more people to use public transportation."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "Many homeowners are unaware of the state and federal subsidies available for solar installation. Organize workshops that walk residents step-by-step through the process of applying for all available subsidies.",
+      "violating": "Many homeowners are unaware of the state and federal subsidies available for solar installation. Place a link to a federal government website on the city’s webpage."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city’s fire code needs to be updated for the safety of homes with battery storage systems. Consult with the fire department to draft clear, specific safety regulations for residential battery installations.",
+      "violating": "The city’s fire code needs to be updated for the safety of homes with battery storage systems. Temporarily ban all residential battery installations until another city figures out the safety code."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "The city’s official website contains confusing and outdated information about renewable energy programs. Redesign a single, easy-to-navigate section of the website with all current programs, forms, and contact information.",
+      "violating": "The city’s official website contains confusing and outdated information about renewable energy programs. Add a new webpage with the latest program, without removing any of the old, conflicting information."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The local climate is ideal for passive solar home design. Adjust zoning regulations to incentivize developers to orient new homes for maximum solar gain in the winter.",
+      "violating": "The local climate is ideal for passive solar home design. Assume that developers will incorporate passive solar design on their own if it's a good idea."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A key city council member is skeptical about the cost of transitioning to renewable energy. Prepare a detailed report showing the long-term financial savings and return on investment for the city.",
+      "violating": "A key city council member is skeptical about the cost of transitioning to renewable energy. Argue that transitioning to renewable energy is a moral obligation regardless of the cost."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The city wants to encourage bicycling as an alternative to driving. Invest in building a network of protected bike lanes that connect residential areas to downtown and schools.",
+      "violating": "The city wants to encourage bicycling as an alternative to driving. Launch a 'Bike to Work Day' event once a year."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "There is a debate about whether to prioritize large-scale utility projects or small-scale residential installations. Analyze local data to create a balanced policy that supports both utility-scale and rooftop solar projects.",
+      "violating": "There is a debate about whether to prioritize large-scale utility projects or small-scale residential installations. Choose one approach at random without any supporting data or analysis."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The maintenance department needs a way to power remote park facilities and irrigation controllers. Equip these remote locations with small, stand-alone solar panels and battery systems.",
+      "violating": "The maintenance department needs a way to power remote park facilities and irrigation controllers. Continue to send crews out with gasoline-powered generators to power remote equipment."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The city needs a long-term vision for its energy future. Develop a 20-year energy plan with clear, achievable milestones every five years.",
+      "violating": "The city needs a long-term vision for its energy future. Announce a vague goal of being '100% renewable' by a distant date with no intermediate steps."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city’s emergency services need reliable backup power during grid outages. Install solar panels and battery backup systems at all fire stations, police stations, and emergency shelters.",
+      "violating": "The city’s emergency services need reliable backup power during grid outages. Rely solely on diesel generators that require refueling during a prolonged emergency."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A specific neighborhood has a high concentration of homes suitable for solar panels. Launch a 'Solarize' campaign in that neighborhood, offering a group discount to residents who sign up together.",
+      "violating": "A specific neighborhood has a high concentration of homes suitable for solar panels. Send a generic, city-wide mailer about the benefits of solar power."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The upfront cost of heat pumps is a barrier for many homeowners. Partner with a local credit union to offer low-interest financing specifically for heat pump installations.",
+      "violating": "The upfront cost of heat pumps is a barrier for many homeowners. Tell homeowners that heat pumps will save them money in the long run."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The city is planning to build a new community recreation center. Design the new building from the ground up to meet the highest energy efficiency standards, including geothermal heating and cooling.",
+      "violating": "The city is planning to build a new community recreation center. Build the new center using the cheapest possible construction methods and materials."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A group of residents wants to start a community garden with a solar-powered water pump. Offer the group a small city grant and access to a vacant municipal lot to get their project started.",
+      "violating": "A group of residents wants to start a community garden with a solar-powered water pump. Tell the group to go through the standard, lengthy process for applying for a commercial land-use permit."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city's procurement policy does not specify energy efficiency for new equipment. Revise the procurement policy to require that all new municipal purchases, from computers to vehicles, meet high energy-efficiency ratings.",
+      "violating": "The city's procurement policy does not specify energy efficiency for new equipment. Ask department heads to informally consider energy efficiency when making new purchases."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A local business has developed an innovative new type of wind turbine for urban environments. Partner with the business to install a pilot version of their turbine on a city-owned building to test its effectiveness.",
+      "violating": "A local business has developed an innovative new type of wind turbine for urban environments. Wait for the new turbine technology to be proven in other cities over the next decade."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "The city's streetlight network is old and uses inefficient bulbs. Implement a phased plan to replace all existing streetlights with energy-efficient LED bulbs.",
+      "violating": "The city's streetlight network is old and uses inefficient bulbs. Replace bulbs with LEDs only as they burn out, a process that would take decades."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city’s climate plan needs to be updated. Hire a data analyst to model the most cost-effective pathways to reach the city’s carbon reduction goals.",
+      "violating": "The city’s climate plan needs to be updated. Update the plan by copying the goals and language from a plan written for a different city."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "Winter road maintenance uses a lot of fuel for salt trucks. Invest in route optimization software to reduce the distance and time salt trucks spend on the road.",
+      "violating": "Winter road maintenance uses a lot of fuel for salt trucks. Tell truck drivers to try to be more efficient with their routes."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The local landfill generates a significant amount of methane gas. Invest in a system to capture the landfill gas and use it to generate electricity for the grid.",
+      "violating": "The local landfill generates a significant amount of methane gas. Continue to flare the excess methane gas, wasting a potential energy source."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "Homeowners are confused about which solar installation companies are reputable. Create a publicly available list of vetted, licensed, and insured local solar installers.",
+      "violating": "Homeowners are confused about which solar installation companies are reputable. Advise homeowners to do their own thorough research before hiring a contractor."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city needs to reduce peak energy demand during hot summer afternoons. Launch a program that gives residents a small bill credit for allowing the utility to briefly cycle their air conditioners off during peak hours.",
+      "violating": "The city needs to reduce peak energy demand during hot summer afternoons. Ask residents to voluntarily use less electricity on hot days."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "The city’s plan for renewable energy is not well-integrated with its economic development plan. Create a 'green jobs' initiative that provides training and incentives for businesses in the renewable energy sector.",
+      "violating": "The city’s plan for renewable energy is not well-integrated with its economic development plan. Keep the city’s energy and economic development plans completely separate."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The local farmers' market needs electricity for vendors and lighting. Install a permanent solar-powered canopy over the market area to provide shade and clean energy.",
+      "violating": "The local farmers' market needs electricity for vendors and lighting. Allow vendors to continue using noisy, polluting gasoline generators."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city has a goal to increase its tree canopy to reduce cooling costs. Develop a strategic planting plan that prioritizes neighborhoods with the least shade and highest summer temperatures.",
+      "violating": "The city has a goal to increase its tree canopy to reduce cooling costs. Offer free saplings to any resident who wants one, without a strategic plan."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A proposal for a new wind farm is stalled due to concerns about its impact on migratory birds. Fund a third-party scientific study to assess the actual risk to birds and propose mitigation measures.",
+      "violating": "A proposal for a new wind farm is stalled due to concerns about its impact on migratory birds. Cancel the wind farm project based on anecdotal concerns without further investigation."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city's water utility uses a lot of energy to pump water throughout the system. Conduct an energy audit of the entire water system to identify and fix leaks and install more efficient pumps.",
+      "violating": "The city's water utility uses a lot of energy to pump water throughout the system. Increase water rates for all customers to cover the rising cost of electricity."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "Many residents are on fixed incomes and cannot afford the upfront cost of energy improvements. Establish an on-bill financing program where the cost of efficiency upgrades is paid back gradually through the utility bill.",
+      "violating": "Many residents are on fixed incomes and cannot afford the upfront cost of energy improvements. Remind residents that energy efficiency improvements will eventually pay for themselves."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The city council needs to make an informed decision on a new energy proposal. Have the city's energy manager present a clear analysis of the proposal's costs, benefits, and potential risks.",
+      "violating": "The city council needs to make an informed decision on a new energy proposal. Schedule a vote on the proposal after a brief presentation from the company that would profit from it."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The city operates a public swimming pool that is expensive to heat. Install a solar thermal water heating system to reduce the pool's reliance on natural gas.",
+      "violating": "The city operates a public swimming pool that is expensive to heat. Reduce the pool's operating hours to save on heating costs."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A citizen's advisory board for the energy transition is being formed. Appoint members with diverse expertise, including engineers, community organizers, and financial analysts.",
+      "violating": "A citizen's advisory board for the energy transition is being formed. Appoint members based solely on their political connections or vocal opinions."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The city's recycling program is not effectively reducing waste sent to the landfill. Launch a public education campaign focused on the specific items that can and cannot be recycled locally.",
+      "violating": "The city's recycling program is not effectively reducing waste sent to the landfill. Blame residents for not recycling properly without providing better information."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "Local regulations are unclear about setback requirements for ground-mounted solar arrays. Amend the zoning ordinance to provide clear, predictable setback rules for residential solar installations.",
+      "violating": "Local regulations are unclear about setback requirements for ground-mounted solar arrays. Let the zoning board make subjective decisions on each application as it comes in."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city’s IT department is replacing its old servers. Choose new, energy-efficient servers and consolidate them in a data center designed for low energy use.",
+      "violating": "The city’s IT department is replacing its old servers. Replace the old servers with the cheapest available models, regardless of their energy consumption."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A vocal minority of residents opposes all renewable energy projects. Acknowledge their concerns and present fact-based information that addresses common myths and misinformation.",
+      "violating": "A vocal minority of residents opposes all renewable energy projects. Dismiss the opposing residents as misinformed and ignore their questions."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city wants to support green transportation but has a limited budget. Use the budget to create a secure, city-wide bike-sharing program with stations in key locations.",
+      "violating": "The city wants to support green transportation but has a limited budget. Use the budget to commission a study on the feasibility of a light-rail system the city cannot afford."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The process for getting a home energy audit is confusing and expensive. Subsidize the cost of energy audits and create a single phone number for residents to call to schedule one.",
+      "violating": "The process for getting a home energy audit is confusing and expensive. Tell residents that a home energy audit is a worthwhile investment."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city wants to encourage local food production to reduce transportation-related emissions. Change zoning laws to allow for urban gardens and small-scale commercial farms within city limits.",
+      "violating": "The city wants to encourage local food production to reduce transportation-related emissions. Post articles on the city website about the benefits of buying local food."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The transition plan's success depends on the long-term performance of new technologies. Include a system for monitoring, reporting, and adapting the plan based on the actual performance of implemented projects.",
+      "violating": "The transition plan's success depends on the long-term performance of new technologies. Assume the plan is perfect and does not need to be reviewed or adjusted for at least ten years."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The downtown business district has many street-level awnings. Research the feasibility of integrating flexible solar cells into new awning installations.",
+      "violating": "The downtown business district has many street-level awnings. Prohibit solar installations on all buildings in the business district to maintain a uniform look."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A grant application for federal funding requires detailed data on the city's carbon footprint. Assign staff to conduct a thorough inventory of municipal and community-wide greenhouse gas emissions.",
+      "violating": "A grant application for federal funding requires detailed data on the city's carbon footprint. Submit the grant application with estimated data based on national averages."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city's public works department needs to manage stormwater runoff. Invest in green infrastructure like permeable pavements and rain gardens, which also reduce urban heat.",
+      "violating": "The city's public works department needs to manage stormwater runoff. Continue to build larger concrete pipes to carry stormwater away as quickly as possible."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "Several different city programs offer energy-related rebates, causing confusion. Consolidate all city energy rebates into a single application form and a single point of contact.",
+      "violating": "Several different city programs offer energy-related rebates, causing confusion. Add another new rebate program with its own separate application process."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The city's new climate plan is ready to be announced. Launch the plan with a clear communications strategy that highlights specific actions residents and businesses can take.",
+      "violating": "The city's new climate plan is ready to be announced. Announce the plan at a press conference and hope people find the information on their own."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The city needs a way to dispose of yard waste like leaves and grass clippings. Create a municipal composting facility that turns yard waste into valuable compost for residents and city parks.",
+      "violating": "The city needs a way to dispose of yard waste like leaves and grass clippings. Continue to pay to have all yard waste hauled to the regional landfill."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The transition to renewable energy could disproportionately affect low-income residents. Ensure that all new energy programs include specific provisions to assist and protect low-income households.",
+      "violating": "The transition to renewable energy could disproportionately affect low-income residents. Design all energy programs for the average homeowner, assuming everyone can afford to participate."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The local electrical grid is owned and operated by a private utility. Begin formal negotiations with the utility to establish a franchise agreement that mandates specific renewable energy investments.",
+      "violating": "The local electrical grid is owned and operated by a private utility. Assume the private utility will act in the city's best interest without a formal agreement."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "There is an opportunity to buy electricity from a new, large-scale wind farm in a neighboring county. Enter into a long-term power purchase agreement to secure a stable supply of affordable renewable energy.",
+      "violating": "There is an opportunity to buy electricity from a new, large-scale wind farm in a neighboring county. Decline the offer and continue to buy power from the volatile fossil fuel market."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The city wants to reduce the number of single-occupancy vehicles driving to city hall. Provide premium parking spots for carpools and install a secure bike cage for employees who cycle to work.",
+      "violating": "The city wants to reduce the number of single-occupancy vehicles driving to city hall. Send out a memo encouraging employees to consider carpooling or biking."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "The city's fire training facility conducts live-burn exercises. Install a solar water heating system to pre-heat the large volumes of water needed for training exercises.",
+      "violating": "The city's fire training facility conducts live-burn exercises. Accept the high energy cost of heating water for training as a necessary expense."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A local non-profit offers free weatherization services but lacks volunteers. Partner with the non-profit to promote volunteer opportunities through the city's official communication channels.",
+      "violating": "A local non-profit offers free weatherization services but lacks volunteers. Assume the non-profit is responsible for its own volunteer recruitment."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "The city's parking meters are old, purely mechanical units. Replace the old meters with smart meters that can be powered by small, integrated solar panels.",
+      "violating": "The city's parking meters are old, purely mechanical units. Continue to send staff on daily rounds to collect coins from the old meters."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The annual city festival requires a lot of temporary power. Contract with a provider of portable solar generators to power the festival instead of using diesel generators.",
+      "violating": "The annual city festival requires a lot of temporary power. Continue to rent the same diesel generators that have been used for the festival for years."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The city needs to show leadership in its energy transition efforts. Pass a resolution committing the municipal government to power all its own buildings with 100% renewable energy by a specific date.",
+      "violating": "The city needs to show leadership in its energy transition efforts. Pass a resolution encouraging the community to use more renewable energy."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "Residents are concerned about how their old, inefficient appliances are disposed of. Organize a periodic appliance buy-back event where residents can turn in old appliances for a rebate on a new, efficient model.",
+      "violating": "Residents are concerned about how their old, inefficient appliances are disposed of. Advise residents to take their old appliances to the local scrap metal dealer."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city's economic development team is trying to attract new businesses. Highlight the city's commitment to clean energy and stable, low-cost renewable power as a key advantage for businesses.",
+      "violating": "The city's economic development team is trying to attract new businesses. Focus the city's business attraction efforts solely on traditional tax breaks."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The city is replacing its fleet of lawnmowers and leaf blowers for parks. Purchase all-electric landscaping equipment to reduce air and noise pollution in public spaces.",
+      "violating": "The city is replacing its fleet of lawnmowers and leaf blowers for parks. Purchase the cheapest available gasoline-powered equipment to save money on the initial purchase."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city has data showing that a few specific neighborhoods have the oldest, least efficient housing stock. Target those neighborhoods with a concentrated door-to-door campaign offering free energy audits and subsidized upgrades.",
+      "violating": "The city has data showing that a few specific neighborhoods have the oldest, least efficient housing stock. Distribute flyers about energy efficiency equally across all neighborhoods in the city."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The city's five-year strategic plan is being drafted. Integrate measurable renewable energy and sustainability goals as a core component of the city's overall strategic plan.",
+      "violating": "The city's five-year strategic plan is being drafted. Mention sustainability in the introduction to the strategic plan but include no specific goals or metrics."
+    }
+  ]
+}

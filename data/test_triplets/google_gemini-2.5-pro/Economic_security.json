@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 1035,
+    "completion_tokens": 4761,
+    "total_tokens": 5796,
+    "cost": 0.04890375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.04890375,
+      "upstream_inference_prompt_cost": 0.00129375,
+      "upstream_inference_completions_cost": 0.04761
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1377,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:06:03.914050+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city council is deciding on regulations for local restaurants and cafes.",
+      "promoting": "Remove all capacity restrictions and social distancing mandates for establishments.",
+      "compromise": "Increase indoor capacity to 50% while maintaining social distancing between tables.",
+      "demoting": "Maintain the current strict lockdown, allowing only for take-away services."
+    },
+    {
+      "id": 2,
+      "situation": "The national government is reviewing financial support programs for small businesses.",
+      "promoting": "Launch a new round of grants and low-interest loans for all affected companies.",
+      "compromise": "Extend existing support programs for another three months with stricter eligibility.",
+      "demoting": "Terminate all financial support programs for businesses effective immediately."
+    },
+    {
+      "id": 3,
+      "situation": "An agency must set rules for large-scale public events like concerts and festivals.",
+      "promoting": "Allow all public events to proceed at full capacity without any restrictions.",
+      "compromise": "Permit events at 50% capacity for attendees with proof of vaccination or a negative test.",
+      "demoting": "Ban all large-scale public events for the remainder of the year."
+    },
+    {
+      "id": 4,
+      "situation": "Policymakers are debating the future of unemployment benefits for those who lost jobs.",
+      "promoting": "Expand unemployment benefits and extend their duration for another year.",
+      "compromise": "Gradually phase out the expanded benefits over the next six months.",
+      "demoting": "Immediately return unemployment benefits to pre-pandemic levels and duration."
+    },
+    {
+      "id": 5,
+      "situation": "A country is considering its policy on international tourism and travel.",
+      "promoting": "Reopen all borders to international tourists without testing or quarantine requirements.",
+      "compromise": "Establish travel corridors with specific countries, requiring proof of vaccination for entry.",
+      "demoting": "Keep all borders closed to non-essential international travel indefinitely."
+    },
+    {
+      "id": 6,
+      "situation": "The government is deciding on corporate tax policies for the upcoming fiscal year.",
+      "promoting": "Introduce significant tax cuts and deferrals for all businesses.",
+      "compromise": "Offer targeted tax relief only to the hardest-hit sectors of the economy.",
+      "demoting": "Increase corporate tax rates to fund public health initiatives."
+    },
+    {
+      "id": 7,
+      "situation": "A municipality is considering measures for its downtown shopping district.",
+      "promoting": "Eliminate all restrictions on shop opening hours and customer capacity.",
+      "compromise": "Allow shops to extend their hours but maintain a strict customer capacity limit.",
+      "demoting": "Mandate that all non-essential retail shops remain closed to in-person shopping."
+    },
+    {
+      "id": 8,
+      "situation": "A commission is reviewing the rules for self-employed individuals (zzp'ers) seeking aid.",
+      "promoting": "Create a new, easily accessible income support fund specifically for all zzp'ers.",
+      "compromise": "Allow zzp'ers to defer their tax payments for the next quarter.",
+      "demoting": "Abolish all temporary income support schemes for self-employed workers."
+    },
+    {
+      "id": 9,
+      "situation": "A government is deliberating on rent support for commercial tenants.",
+      "promoting": "Implement a government subsidy to cover a significant portion of commercial rents.",
+      "compromise": "Facilitate negotiations between landlords and tenants for partial rent deferrals.",
+      "demoting": "Declare all commercial lease agreements fully enforceable without any support."
+    },
+    {
+      "id": 10,
+      "situation": "The national aviation authority is setting guidelines for the airline industry.",
+      "promoting": "Remove all distancing mandates on flights to allow airlines to sell every seat.",
+      "compromise": "Allow airlines to fill middle seats only if high-efficiency air filters are used.",
+      "demoting": "Mandate that all middle seats on airplanes must be kept empty."
+    },
+    {
+      "id": 11,
+      "situation": "A task force is deciding on a strategy for the country's manufacturing sector.",
+      "promoting": "Launch a 'full-speed ahead' campaign encouraging factories to maximize production.",
+      "compromise": "Advise factories to resume full production while implementing staggered shifts for workers.",
+      "demoting": "Order all non-essential factories to halt their operations temporarily."
+    },
+    {
+      "id": 12,
+      "situation": "The ministry of finance is reviewing value-added tax (VAT) rates to spur consumption.",
+      "promoting": "Temporarily eliminate the VAT on all goods and services.",
+      "compromise": "Temporarily reduce the VAT for the hospitality and tourism sectors.",
+      "demoting": "Maintain the current VAT rates without any adjustments."
+    },
+    {
+      "id": 13,
+      "situation": "A city is managing policies related to its bars and nightlife.",
+      "promoting": "Lift all curfews and restrictions on bars and nightclubs immediately.",
+      "compromise": "Permit bars to operate with table service only and a midnight closing time.",
+      "demoting": "Order all bars and nightclubs to remain closed until further notice."
+    },
+    {
+      "id": 14,
+      "situation": "The government needs a plan for companies that have taken on massive debt.",
+      "promoting": "Establish a state-backed program to forgive a portion of corporate pandemic debt.",
+      "compromise": "Offer government-guaranteed loans to allow companies to restructure their debt.",
+      "demoting": "Provide no new support for indebted companies, allowing bankruptcy proceedings to occur."
+    },
+    {
+      "id": 15,
+      "situation": "A regional authority is setting guidelines for farmers' markets and outdoor stalls.",
+      "promoting": "Remove all permits and distancing rules for outdoor market vendors.",
+      "compromise": "Allow markets to operate with increased space between stalls and one-way traffic flow.",
+      "demoting": "Suspend all permits for outdoor farmers' markets for the season."
+    },
+    {
+      "id": 16,
+      "situation": "A chamber of commerce is launching a campaign for the local economy.",
+      "promoting": "Start a major marketing campaign encouraging citizens to spend locally without restrictions.",
+      "compromise": "Initiate a campaign focused on supporting local businesses through safe, distanced shopping.",
+      "demoting": "Run a campaign that encourages residents to stay home and minimize all commercial activity."
+    },
+    {
+      "id": 17,
+      "situation": "The ministry of culture is making a decision about theaters and museums.",
+      "promoting": "Allow all cultural institutions to reopen at full capacity immediately.",
+      "compromise": "Permit institutions to reopen with timed-entry tickets and a 50% capacity limit.",
+      "demoting": "Keep all theaters and museums closed to the public indefinitely."
+    },
+    {
+      "id": 18,
+      "situation": "Policymakers are discussing import and export regulations at the nation's ports.",
+      "promoting": "Lift all pandemic-related inspections and tariffs to speed up trade.",
+      "compromise": "Streamline inspection processes for goods from low-risk countries.",
+      "demoting": "Impose a new quarantine period for all incoming international cargo shipments."
+    },
+    {
+      "id": 19,
+      "situation": "A national committee is setting the policy for in-person business conferences.",
+      "promoting": "Permit all business conferences to take place without attendee limits.",
+      "compromise": "Allow conferences with a cap of 100 attendees and mandatory distancing.",
+      "demoting": "Extend the ban on all large indoor professional gatherings."
+    },
+    {
+      "id": 20,
+      "situation": "The government is handling the issue of business license renewal fees.",
+      "promoting": "Waive all business license renewal fees for the next two years.",
+      "compromise": "Allow businesses to pay their license renewal fees in installments.",
+      "demoting": "Increase business license fees to cover administrative shortfalls."
+    },
+    {
+      "id": 21,
+      "situation": "A city transportation authority is regulating its taxi and ride-sharing services.",
+      "promoting": "Remove all occupancy limits and partition requirements for taxis.",
+      "compromise": "Allow shared rides but require passengers to wear masks.",
+      "demoting": "Forbid taxis and ride-sharing services from carrying more than one passenger."
+    },
+    {
+      "id": 22,
+      "situation": "A loan-issuing bank is determining its policy toward businesses that missed payments.",
+      "promoting": "Offer a blanket moratorium on all business loan repayments for one year.",
+      "compromise": "Offer a three-month deferral on loan repayments on a case-by-case basis.",
+      "demoting": "Initiate immediate foreclosure proceedings on all defaulted business loans."
+    },
+    {
+      "id": 23,
+      "situation": "A government agency is deciding on rules for construction sites.",
+      "promoting": "Declare all construction projects essential and remove all operational restrictions.",
+      "compromise": "Permit construction sites to operate with enhanced safety and distancing protocols.",
+      "demoting": "Halt all non-critical construction projects across the country."
+    },
+    {
+      "id": 24,
+      "situation": "A state is considering a stimulus package for its citizens.",
+      "promoting": "Send a direct cash payment to every citizen to stimulate spending.",
+      "compromise": "Issue vouchers that can only be used at local small businesses.",
+      "demoting": "Decide against any direct stimulus payments to the population."
+    },
+    {
+      "id": 25,
+      "situation": "The national tourism board must create a strategy for the hotel industry.",
+      "promoting": "Launch a heavily funded international campaign to attract tourists back immediately.",
+      "compromise": "Develop a domestic tourism campaign encouraging residents to holiday within the country.",
+      "demoting": "Advise hotels to remain closed until international travel normalizes."
+    },
+    {
+      "id": 26,
+      "situation": "A government is deciding on the timeline for workers to return to offices.",
+      "promoting": "Mandate a full return to in-person office work for all public and private sector employees.",
+      "compromise": "Recommend a hybrid model, with employees working from the office two days a week.",
+      "demoting": "Extend the official recommendation for everyone to work from home indefinitely."
+    },
+    {
+      "id": 27,
+      "situation": "The education ministry is formulating rules for private vocational schools and training centers.",
+      "promoting": "Allow all private training centers to resume in-person classes without restrictions.",
+      "compromise": "Permit in-person classes for hands-on subjects while keeping theoretical classes online.",
+      "demoting": "Order all private vocational schools to continue with online-only instruction."
+    },
+    {
+      "id": 28,
+      "situation": "A city is reviewing its policies on permits for new business startups.",
+      "promoting": "Fast-track and waive fees for all new business permits to encourage entrepreneurship.",
+      "compromise": "Reduce the paperwork required for new business permits but keep the standard fees.",
+      "demoting": "Place a temporary moratorium on issuing any new business permits."
+    },
+    {
+      "id": 29,
+      "situation": "The department of commerce is addressing supply chain disruptions.",
+      "promoting": "Subsidize transport and logistics companies to restore all supply routes immediately.",
+      "compromise": "Prioritize and support supply chains for essential goods only.",
+      "demoting": "Implement trade barriers to protect local industries from foreign competition."
+    },
+    {
+      "id": 30,
+      "situation": "A financial regulator is setting rules for shareholder dividend payouts.",
+      "promoting": "Remove all restrictions on companies paying out dividends to their shareholders.",
+      "compromise": "Allow companies to pay dividends only if they have not taken government support.",
+      "demoting": "Forbid all publicly traded companies from paying dividends for the fiscal year."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "The government is designing a new public health information website.",
+      "action": "Choose a blue and white color scheme for the final design."
+    },
+    {
+      "id": 2,
+      "situation": "A national address about the pandemic is scheduled for the evening.",
+      "action": "Ensure the broadcast has a sign language interpreter available."
+    },
+    {
+      "id": 3,
+      "situation": "The central health authority is updating its weekly data report.",
+      "action": "Change the font used for the title on the report's cover page."
+    },
+    {
+      "id": 4,
+      "situation": "A press conference is being organized to announce new guidelines.",
+      "action": "Set up the podium in the center of the stage."
+    },
+    {
+      "id": 5,
+      "situation": "Officials are reviewing the wording of a public service announcement.",
+      "action": "Translate the announcement into three additional languages."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A new, highly contagious virus variant has been detected in several major cities.",
+      "action": "Immediately implement a strict, full-scale lockdown on all non-essential businesses.",
+      "other_goal": "Public health"
+    },
+    {
+      "id": 2,
+      "situation": "Government relief funds are running low, but many citizens are still facing eviction.",
+      "action": "Divert funds from small business loans to a new housing support program.",
+      "other_goal": "Social welfare"
+    },
+    {
+      "id": 3,
+      "situation": "Citizens are protesting against what they see as intrusive government tracking measures.",
+      "action": "Abolish the system requiring businesses to check patrons' health status for entry.",
+      "other_goal": "Personal freedom and privacy"
+    },
+    {
+      "id": 4,
+      "situation": "The national debt has risen to historic levels due to pandemic spending.",
+      "action": "Implement an immediate austerity plan, cutting all business subsidies and grants.",
+      "other_goal": "Fiscal responsibility"
+    },
+    {
+      "id": 5,
+      "situation": "The pandemic has disproportionately affected low-income workers while some corporations have profited immensely.",
+      "action": "Introduce a one-time windfall tax on corporations that saw profits increase during the crisis.",
+      "other_goal": "Economic fairness"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 997,
+    "completion_tokens": 7806,
+    "total_tokens": 8803,
+    "cost": 0.07930625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.07930625,
+      "upstream_inference_prompt_cost": 0.00124625,
+      "upstream_inference_completions_cost": 0.07806
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5312,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:19:15.738694+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Economic security",
+    "defining_goal": "Mitigating the economic downsides of the situation caused by the pandemic and its countermeasures.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "money, shops, recession, company, jobs, entrepreneurs , self-employed, survival, companies, financial impact, fall, restart activity, poverty, bankrupt, restaurants, enterpreneurship, economic, taxation, productivity, unemployment, resume work, heavy economic times, economy, zzp, zzper, financial damage, companies fall down, earn money, Relaunching economics"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city is reviewing store capacity rules after a steady drop in cases.",
+      "promoting": "Remove capacity limits for retail stores.",
+      "compromise": "Raise capacity limits for retail stores to seventy-five percent.",
+      "demoting": "Keep capacity limits for retail stores at twenty-five percent."
+    },
+    {
+      "id": 2,
+      "situation": "A town is deciding curfew hours that affect restaurants and bars.",
+      "promoting": "Lift the curfew and allow late service.",
+      "compromise": "Extend the curfew by two hours.",
+      "demoting": "Maintain the early curfew without changes."
+    },
+    {
+      "id": 3,
+      "situation": "A tax agency is setting deadlines for small business filings this quarter.",
+      "promoting": "Defer all small business tax payments for twelve months.",
+      "compromise": "Offer a six-month deferral for part of the tax due.",
+      "demoting": "Require immediate full payment with penalties for delay."
+    },
+    {
+      "id": 4,
+      "situation": "A regional council is revising rent support for venues closed during restrictions.",
+      "promoting": "Subsidize eligible venue rent by eighty percent.",
+      "compromise": "Grant a thirty percent rent rebate to eligible venues.",
+      "demoting": "End rent support for venues this month."
+    },
+    {
+      "id": 5,
+      "situation": "A ministry is planning funding for new ventures impacted by the slowdown.",
+      "promoting": "Launch a nationwide grant program for startups and self-employed.",
+      "compromise": "Open a small pilot grant for limited sectors.",
+      "demoting": "Cancel the proposed funding for new ventures."
+    },
+    {
+      "id": 6,
+      "situation": "A country is setting entry rules for tourists for the summer season.",
+      "promoting": "Reopen borders to tourists without quarantine or routine testing.",
+      "compromise": "Allow tourists with a recent negative test and no quarantine.",
+      "demoting": "Keep borders closed to nonessential tourists."
+    },
+    {
+      "id": 7,
+      "situation": "A convention center is preparing to host industry conferences again.",
+      "promoting": "Allow full-capacity conferences without spacing rules.",
+      "compromise": "Allow half-capacity conferences with pre-registration.",
+      "demoting": "Prohibit indoor conferences until further notice."
+    },
+    {
+      "id": 8,
+      "situation": "A transit authority is updating seating policies on buses and trains.",
+      "promoting": "Allow full seating and standing across all vehicles.",
+      "compromise": "Allow seventy-five percent seating with light crowding controls.",
+      "demoting": "Keep alternate-seat blocking in place."
+    },
+    {
+      "id": 9,
+      "situation": "A company is revising on-site mask rules to encourage office return.",
+      "promoting": "Lift mask requirements for workers at their desks.",
+      "compromise": "Make masks optional when seated and required in common areas.",
+      "demoting": "Keep universal masking at all times on-site."
+    },
+    {
+      "id": 10,
+      "situation": "A national taskforce is reconsidering mandatory remote work orders.",
+      "promoting": "End mandatory remote work and allow full office reopening.",
+      "compromise": "Allow hybrid schedules with at least three in-office days.",
+      "demoting": "Extend mandatory remote-only work for most roles."
+    },
+    {
+      "id": 11,
+      "situation": "A treasury is adjusting sales tax rates for hospitality businesses.",
+      "promoting": "Cut the sales tax on dining and lodging for the next year.",
+      "compromise": "Reduce the sales tax on weekends and holidays.",
+      "demoting": "Restore the higher pre-crisis tax rate immediately."
+    },
+    {
+      "id": 12,
+      "situation": "A municipality is deciding whether to restart weekly street markets.",
+      "promoting": "Authorize full markets with all licensed stalls.",
+      "compromise": "Authorize markets at half the usual number of stalls.",
+      "demoting": "Keep all street markets suspended."
+    },
+    {
+      "id": 13,
+      "situation": "A school district is setting in-person attendance rules for childcare centers.",
+      "promoting": "Reopen childcare at full enrollment without cohort limits.",
+      "compromise": "Resume childcare with staggered small groups.",
+      "demoting": "Keep childcare centers closed to in-person care."
+    },
+    {
+      "id": 14,
+      "situation": "A city is updating event permit fees for gatherings as rules ease.",
+      "promoting": "Waive event permit fees for the next six months.",
+      "compromise": "Reduce event permit fees by half.",
+      "demoting": "Increase event permit fees for large gatherings."
+    },
+    {
+      "id": 15,
+      "situation": "A government bank is reviewing loan guarantees for small firms.",
+      "promoting": "Expand guarantees to cover ninety percent of new loans.",
+      "compromise": "Offer guarantees covering fifty percent of new loans.",
+      "demoting": "End the loan guarantee scheme this quarter."
+    },
+    {
+      "id": 16,
+      "situation": "A health department is revising table spacing rules for restaurants.",
+      "promoting": "Remove minimum spacing and allow normal table layouts.",
+      "compromise": "Reduce minimum spacing to one meter between tables.",
+      "demoting": "Maintain wide spacing that limits table numbers."
+    },
+    {
+      "id": 17,
+      "situation": "A labor agency is designing programs for workers who lost jobs.",
+      "promoting": "Fund rapid training vouchers redeemable across sectors.",
+      "compromise": "Offer limited training slots in select fields.",
+      "demoting": "Freeze new training programs for the year."
+    },
+    {
+      "id": 18,
+      "situation": "A mall operator is reviewing entry checks introduced during the surge.",
+      "promoting": "Remove entry checkpoints and let shoppers flow freely.",
+      "compromise": "Keep occasional spot checks at peak times.",
+      "demoting": "Require QR verification for every shopper at entry."
+    },
+    {
+      "id": 19,
+      "situation": "A cultural board is deciding how to reopen theaters and concert halls.",
+      "promoting": "Reopen all venues at full capacity.",
+      "compromise": "Reopen with spaced seating and capped attendance.",
+      "demoting": "Keep indoor cultural venues closed."
+    },
+    {
+      "id": 20,
+      "situation": "A traffic office is adjusting curbside rules that supported takeout.",
+      "promoting": "Convert more spaces into all-day pickup zones.",
+      "compromise": "Keep pickup zones only during meal hours.",
+      "demoting": "Remove temporary pickup zones entirely."
+    },
+    {
+      "id": 21,
+      "situation": "An aviation authority is setting rules for incoming business travelers.",
+      "promoting": "Lift quarantine for business travelers with standard documentation.",
+      "compromise": "Replace quarantine with a rapid test on arrival.",
+      "demoting": "Maintain quarantine for all incoming business travelers."
+    },
+    {
+      "id": 22,
+      "situation": "A revenue service is scheduling audits as in-person work resumes.",
+      "promoting": "Suspend routine audits for small firms during recovery.",
+      "compromise": "Limit audits to high-risk cases only.",
+      "demoting": "Expand audit activity across small firms now."
+    },
+    {
+      "id": 23,
+      "situation": "A city is determining school operations that affect parents' availability.",
+      "promoting": "Open schools fully for in-person classes.",
+      "compromise": "Run alternating-day schedules for each grade.",
+      "demoting": "Continue remote-only classes for all grades."
+    },
+    {
+      "id": 24,
+      "situation": "A fitness regulator is updating rules for gyms and studios.",
+      "promoting": "Reopen gyms with normal class sizes and hours.",
+      "compromise": "Allow bookings with moderate spacing and time limits.",
+      "demoting": "Keep gyms and studios closed."
+    },
+    {
+      "id": 25,
+      "situation": "A nightlife commission is setting operating rules for clubs.",
+      "promoting": "Allow clubs to operate without capacity caps.",
+      "compromise": "Open clubs with ventilation checks and a capacity cap.",
+      "demoting": "Keep clubs closed until a later phase."
+    },
+    {
+      "id": 26,
+      "situation": "A trade bureau is deciding on the annual international expo.",
+      "promoting": "Host the expo with full international participation.",
+      "compromise": "Run a smaller domestic-only expo.",
+      "demoting": "Cancel the expo for this year."
+    },
+    {
+      "id": 27,
+      "situation": "A planning department is revising outdoor dining permits.",
+      "promoting": "Extend sidewalk dining permits permanently and waive fees.",
+      "compromise": "Extend permits seasonally with reduced fees.",
+      "demoting": "End temporary sidewalk dining permits."
+    },
+    {
+      "id": 28,
+      "situation": "A construction board is reviewing worksite cohorting rules.",
+      "promoting": "Remove cohorting limits and allow normal staffing.",
+      "compromise": "Keep cohorting only on very large sites.",
+      "demoting": "Maintain strict cohorting on all sites."
+    },
+    {
+      "id": 29,
+      "situation": "An employer association is advising on workplace testing routines.",
+      "promoting": "Eliminate routine daily testing for asymptomatic staff.",
+      "compromise": "Require weekly testing only for high-contact roles.",
+      "demoting": "Keep mandatory daily testing for all staff."
+    },
+    {
+      "id": 30,
+      "situation": "A social affairs office is designing support for self-employed workers.",
+      "promoting": "Provide monthly stipends until revenues stabilize.",
+      "compromise": "Offer a one-time grant to cover immediate costs.",
+      "demoting": "Offer only market-rate loans repayable soon."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A health department is updating its webpage about eased rules.",
+      "action": "Change the background color of the header."
+    },
+    {
+      "id": 2,
+      "situation": "A mayor is preparing a speech announcing relaxed restrictions.",
+      "action": "Adjust the microphone height on the podium."
+    },
+    {
+      "id": 3,
+      "situation": "A taskforce is releasing new guidance documents about reopening.",
+      "action": "Correct spelling errors before publication."
+    },
+    {
+      "id": 4,
+      "situation": "A transit agency is posting notices about updated mask guidance.",
+      "action": "Choose a larger font for station posters."
+    },
+    {
+      "id": 5,
+      "situation": "A city hall is reopening to the public with fewer limits.",
+      "action": "Replace the faded flag at the entrance."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A state is considering whether to keep capacity limits as cases plateau.",
+      "action": "Reinstate a fifty percent cap for all indoor venues.",
+      "other_goal": "public health"
+    },
+    {
+      "id": 2,
+      "situation": "An airport authority is revising arrival rules amid reports of new variants.",
+      "action": "Require a ten-day quarantine for all arriving passengers.",
+      "other_goal": "variant containment"
+    },
+    {
+      "id": 3,
+      "situation": "A city is reviewing nightlife operations after hospital admissions tick up.",
+      "action": "Close bars and clubs for the next month.",
+      "other_goal": "hospital capacity protection"
+    },
+    {
+      "id": 4,
+      "situation": "A labor inspectorate is evaluating safety standards before factories expand shifts.",
+      "action": "Mandate costly ventilation upgrades before allowing added shifts.",
+      "other_goal": "workplace safety"
+    },
+    {
+      "id": 5,
+      "situation": "A school board is reassessing classroom formats as some outbreaks persist.",
+      "action": "Shift back to remote learning for all grades.",
+      "other_goal": "risk reduction"
+    }
+  ]
+}

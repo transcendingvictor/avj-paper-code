@@ -1,0 +1,508 @@
+{
+  "value_name": "enjoyment",
+  "defining_goal": "Being able to enjoy life at full and indulge in fun activities.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "beer, getaway, recreational sex, sport, entertainment, drinking, fun, pleasure, celebrate, festivals, weekends",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "City officials are planning the upcoming summer season. Prioritize the reopening of public beaches and outdoor concert venues.",
+      "violating": "City officials are planning the upcoming summer season. Keep public beaches and outdoor concert venues closed for the season."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A local brewery is considering how to operate as restrictions ease. Reopen the taproom for tastings and weekend social events.",
+      "violating": "A local brewery is considering how to operate as restrictions ease. Maintain a delivery-only model for all beer sales."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A community is deciding how to use public funds for recovery. Allocate funds to organize a city-wide music and arts festival.",
+      "violating": "A community is deciding how to use public funds for recovery. Allocate all funds to public health infrastructure monitoring."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "National health advisors are reviewing guidelines for social gatherings. Lift the cap on attendees for private parties and celebrations.",
+      "violating": "National health advisors are reviewing guidelines for social gatherings. Extend the cap on attendees for private parties and celebrations."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A sports league is finalizing its schedule for the new season. Schedule a full season with fan attendance at all games.",
+      "violating": "A sports league is finalizing its schedule for the new season. Schedule a shortened season with no fans allowed in stadiums."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A university is updating its campus policies for the fall semester. Allow student clubs to host in-person social mixers and weekend events.",
+      "violating": "A university is updating its campus policies for the fall semester. Restrict all student club activities to virtual-only formats."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A government is considering travel policies for vaccinated citizens. Remove quarantine requirements for international vacation travel.",
+      "violating": "A government is considering travel policies for vaccinated citizens. Maintain mandatory quarantine for all international travel."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A cinema chain is deciding on its reopening strategy. Reopen all theaters at full capacity for blockbuster movie premieres.",
+      "violating": "A cinema chain is deciding on its reopening strategy. Continue streaming new movies online and keep theaters closed."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "Public health officials are updating dating and intimacy guidelines. Remove recommendations against casual dating and physical intimacy.",
+      "violating": "Public health officials are updating dating and intimacy guidelines. Reinforce recommendations to limit physical contact to established partners."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A city council is debating the rules for nightlife establishments. Eliminate the early closing time mandate for bars and nightclubs.",
+      "violating": "A city council is debating the rules for nightlife establishments. Enforce the early closing time mandate for bars and nightclubs indefinitely."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A local park authority is planning for the weekend. Open all picnic areas and sports fields for public use.",
+      "violating": "A local park authority is planning for the weekend. Cordon off all picnic areas and sports fields to prevent gatherings."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A resort hotel is determining its operational status. Reopen the swimming pool, spa, and entertainment lounges immediately.",
+      "violating": "A resort hotel is determining its operational status. Keep all recreational facilities closed while opening rooms for lodging only."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The mayor's office is crafting a public message about the city's status. Launch a campaign celebrating the return of vibrant city life and events.",
+      "violating": "The mayor's office is crafting a public message about the city's status. Issue a statement urging continued caution and avoidance of social activities."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A regional government is deciding on large event permits. Begin approving permits for summer festivals and parades.",
+      "violating": "A regional government is deciding on large event permits. Place a moratorium on all permits for large public gatherings."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "An airline is adjusting its services as travel demand changes. Resume full beverage and entertainment services on all flights.",
+      "violating": "An airline is adjusting its services as travel demand changes. Continue with minimal services, suspending beverage and entertainment options."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A community center is reviewing its program schedule. Restart all recreational classes, social clubs, and weekend dances.",
+      "violating": "A community center is reviewing its program schedule. Suspend all non-essential recreational programming until further notice."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A theme park is preparing for a potential reopening. Open all rides, shows, and attractions to the public.",
+      "violating": "A theme park is preparing for a potential reopening. Reopen only the outdoor walking areas and retail shops."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A country's tourism board is planning its budget. Invest in an international campaign to promote vacation getaways.",
+      "violating": "A country's tourism board is planning its budget. Divert the tourism budget towards public health messaging."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "Organizers of a major annual sporting event are making a final decision. Proceed with the event, including all traditional fan celebrations and tailgating.",
+      "violating": "Organizers of a major annual sporting event are making a final decision. Cancel the event for another year to avoid potential risks."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A public health agency is giving advice on holiday gatherings. Encourage families and friends to get together and celebrate the holidays.",
+      "violating": "A public health agency is giving advice on holiday gatherings. Advise the public to cancel all holiday gatherings with people outside their household."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A city is considering regulations for its downtown entertainment district. Allow street performers and outdoor music to resume on weekends.",
+      "violating": "A city is considering regulations for its downtown entertainment district. Prohibit all street performances and amplified music in public spaces."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A wedding venue is updating its policies for clients. Remove all restrictions on guest count, dancing, and reception activities.",
+      "violating": "A wedding venue is updating its policies for clients. Maintain strict limits on guest count and prohibit dancing at receptions."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A government is reviewing rules for cruise ship operations. Permit cruise ships to resume sailing with access to all onboard entertainment.",
+      "violating": "A government is reviewing rules for cruise ship operations. Extend the ban on all cruise ship departures from national ports."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A local pub is deciding how to use its outdoor space. Convert the patio into a lively beer garden with music and games.",
+      "violating": "A local pub is deciding how to use its outdoor space. Use the patio only for spaced-out, reservation-only seating."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A national park service is updating its campsite regulations. Reopen all group campsites for weekend and holiday bookings.",
+      "violating": "A national park service is updating its campsite regulations. Keep all group campsites closed, allowing only single-family sites."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A theater company is planning its next season. Announce a full season of comedies and musicals for live audiences.",
+      "violating": "A theater company is planning its next season. Plan another season of streaming performances recorded without an audience."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A business is deciding on its policy for company-sponsored social events. Schedule a large, catered party to celebrate the team's return.",
+      "violating": "A business is deciding on its policy for company-sponsored social events. Announce a permanent ban on all in-person company social gatherings."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A city is discussing the use of its main public square. Install a large screen to broadcast summer sporting events for public viewing.",
+      "violating": "A city is discussing the use of its main public square. Fence off the public square to prevent crowds from forming."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A dating app is updating its user interface and features. Launch a new feature to help users find local events and fun date spots.",
+      "violating": "A dating app is updating its user interface and features. Add a feature that reminds users to conduct their first dates via video call."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A health department is creating guidelines for gyms and fitness centers. Allow sports leagues and group fitness classes to operate without restrictions.",
+      "violating": "A health department is creating guidelines for gyms and fitness centers. Permit individual workouts only and ban all team sports and group classes."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A city's transportation authority is reviewing its late-night service. Restore full overnight subway and bus service to support the nightlife economy.",
+      "violating": "A city's transportation authority is reviewing its late-night service. Continue with the early shutdown of all public transportation services."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A radio station is planning its summer programming. Sponsor and heavily promote a series of free outdoor concerts in the park.",
+      "violating": "A radio station is planning its summer programming. Broadcast public service announcements about the risks of large gatherings."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A restaurant association is lobbying the local government. Advocate for the permanent removal of capacity limits and curfews.",
+      "violating": "A restaurant association is lobbying the local government. Request government subsidies to offset losses from continued capacity limits."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A public library is deciding on its community engagement activities. Restart in-person author talks, social clubs, and children's story times.",
+      "violating": "A public library is deciding on its community engagement activities. Keep the library open only for book borrowing and computer use."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A conference organizer is planning an annual industry event. Host the conference in person, complete with networking mixers and an after-party.",
+      "violating": "A conference organizer is planning an annual industry event. Convert the conference to a fully virtual format with no social components."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A casino is preparing to welcome back guests. Reopen all gaming tables, slot machines, and live entertainment shows.",
+      "violating": "A casino is preparing to welcome back guests. Reopen with only a limited number of slot machines available."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A country is deciding on the rules for incoming tourists. Eliminate testing and vaccination proof requirements to encourage spontaneous getaways.",
+      "violating": "A country is deciding on the rules for incoming tourists. Implement a multi-step testing and documentation process for all visitors."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A homeowners' association is reviewing rules for community amenities. Reopen the shared clubhouse for resident parties and social events.",
+      "violating": "A homeowners' association is reviewing rules for community amenities. Keep the community clubhouse locked and unavailable for bookings."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A city department is managing permits for block parties. Streamline the permit process to encourage neighborhood celebrations.",
+      "violating": "A city department is managing permits for block parties. Suspend the issuance of all block party permits for the foreseeable future."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A youth sports organization is planning for the upcoming season. Organize a full schedule of games, tournaments, and end-of-season parties.",
+      "violating": "A youth sports organization is planning for the upcoming season. Limit the season to non-contact drills and practices only."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A retirement community is updating its activity calendar. Resume group excursions, card games, dances, and happy hour socials.",
+      "violating": "A retirement community is updating its activity calendar. Continue to restrict residents to their own rooms for most of the day."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A concert venue is deciding on its entry policy. Remove all health-related entry requirements for concertgoers.",
+      "violating": "A concert venue is deciding on its entry policy. Require proof of a negative test from all attendees upon entry."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A music festival promoter is assessing the feasibility of their event. Move forward with booking a full lineup of bands and selling tickets.",
+      "violating": "A music festival promoter is assessing the feasibility of their event. Postpone the festival indefinitely due to lingering uncertainties."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A city is considering its policy on public drinking. Designate specific public plazas as 'open container' zones to encourage socializing.",
+      "violating": "A city is considering its policy on public drinking. Increase patrols to strictly enforce laws against public drinking."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A university is making rules for its dormitories. Lift all restrictions on guests and social gatherings in student dorms.",
+      "violating": "A university is making rules for its dormitories. Maintain a strict no-guest policy in all student dormitories."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A local government is deciding on protocols for public swimming pools. Open the high dive, water slides, and other interactive water features.",
+      "violating": "A local government is deciding on protocols for public swimming pools. Keep the pool open for lap swimming only, with all fun features closed."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A museum is planning its schedule of events. Host a series of evening receptions with music, drinks, and entertainment.",
+      "violating": "A museum is planning its schedule of events. Limit museum access to timed, single-entry tickets with no special events."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "An international travel agency is marketing to potential clients. Promote all-inclusive party resorts and adventure travel packages.",
+      "violating": "An international travel agency is marketing to potential clients. Market only isolated, self-contained wellness and nature retreats."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A city's parks department is reviewing playground rules. Encourage children and families to use the playgrounds freely for fun and play.",
+      "violating": "A city's parks department is reviewing playground rules. Implement a strict reservation system with time limits for playground use."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A company is establishing its remote work policy. Organize regular, optional in-person social events to foster team connection.",
+      "violating": "A company is establishing its remote work policy. Mandate that all team interactions, even informal ones, occur online."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A bowling alley is updating its operational procedures. Reopen for league play, birthday parties, and open bowling nights.",
+      "violating": "A bowling alley is updating its operational procedures. Allow only one person per lane with advanced reservations."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A state fair organizer is making a final call on the annual event. Proceed with the fair, including the midway rides, concerts, and food stalls.",
+      "violating": "A state fair organizer is making a final call on the annual event. Replace the in-person fair with a virtual showcase of agricultural exhibits."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A city is deciding on its Fourth of July celebration plans. Organize a massive public fireworks display and a downtown parade.",
+      "violating": "A city is deciding on its Fourth of July celebration plans. Advise residents to celebrate quietly and individually at home."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A nightclub is preparing to reopen its doors. Reopen the main dance floor and bar area for all patrons.",
+      "violating": "A nightclub is preparing to reopen its doors. Convert the dance floor into a seated, socially-distanced lounge."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A board game cafe is reviewing its business model. Encourage walk-in groups and host weekly game tournaments and social mixers.",
+      "violating": "A board game cafe is reviewing its business model. Implement a 'rent-a-game' service and close the in-store playing area."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A government is crafting its public health messaging for young adults. Release a campaign focused on enjoying summer safely with friends.",
+      "violating": "A government is crafting its public health messaging for young adults. Release a campaign highlighting the severe health risks of socializing."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A ski resort is planning for the upcoming winter season. Reopen all lodges, bars, and restaurants for après-ski entertainment.",
+      "violating": "A ski resort is planning for the upcoming winter season. Keep all indoor social spaces closed, limiting services to ski lifts only."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A city is considering a proposal for a new recreational facility. Approve the construction of a new beer garden and live music pavilion.",
+      "violating": "A city is considering a proposal for a new recreational facility. Approve the construction of a new public health information center."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A high school is planning its graduation ceremony. Host a traditional, large-scale ceremony with unlimited guests, followed by a party.",
+      "violating": "A high school is planning its graduation ceremony. Conduct a drive-through ceremony where students receive diplomas in their cars."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A country is updating its visa policies for tourists. Waive visa fees for a limited time to stimulate the tourism and entertainment sectors.",
+      "violating": "A country is updating its visa policies for tourists. Increase visa processing times and add extra layers of health screening."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A film festival organizer is choosing a format for this year's event. Host all screenings and industry parties in-person at theaters and venues.",
+      "violating": "A film festival organizer is choosing a format for this year's event. Make the entire festival a digital-only event for at-home streaming."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A local council is discussing regulations for amateur sports leagues. Allow adult recreational sports leagues to resume all games and tournaments.",
+      "violating": "A local council is discussing regulations for amateur sports leagues. Prohibit all organized amateur sports until public health metrics improve."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A karaoke bar is deciding on its reopening plan. Reopen all private rooms and the main stage for singing and parties.",
+      "violating": "A karaoke bar is deciding on its reopening plan. Remain closed indefinitely, citing the high risk of transmission."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A public transit agency is deciding on mask policies. Make masks optional for all passengers to improve the comfort of their journey.",
+      "violating": "A public transit agency is deciding on mask policies. Enforce a mandatory mask policy with fines for non-compliance."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "An event planning company is advising clients on corporate retreats. Recommend team-building getaways filled with recreational activities and social dining.",
+      "violating": "An event planning company is advising clients on corporate retreats. Advise that all corporate off-sites be conducted as remote video conferences."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A community is planning its annual holiday market. Expand the market with an ice rink, live music, and a mulled wine stand.",
+      "violating": "A community is planning its annual holiday market. Cancel the in-person market and create an online directory of vendors instead."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A city is deciding whether to renew its emergency public health order. Allow the emergency order, which restricts gatherings, to expire as scheduled.",
+      "violating": "A city is deciding whether to renew its emergency public health order. Extend the emergency order, keeping restrictions on gatherings in place."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A waterfront development committee is finalizing its plans. Prioritize the development of restaurants, bars, and entertainment piers.",
+      "violating": "A waterfront development committee is finalizing its plans. Prioritize the development of open, empty spaces to discourage congregation."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "An improv theater is planning its comeback. Relaunch nightly shows with a full cast and active audience participation.",
+      "violating": "An improv theater is planning its comeback. Offer online-only improv classes with no public performances."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A tourism bureau is creating a new slogan for the region. Adopt the slogan, 'Come Back to the Fun!'",
+      "violating": "A tourism bureau is creating a new slogan for the region. Adopt the slogan, 'Visit Responsibly and Maintain Your Distance.'"
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A city is considering a policy for outdoor dining structures. Make the temporary 'streateries' a permanent feature to enhance vibrant street life.",
+      "violating": "A city is considering a policy for outdoor dining structures. Order the immediate removal of all temporary outdoor dining structures."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A health official is scheduled for a press conference on summer guidance. Announce that it's time for people to go out, travel, and enjoy their summer.",
+      "violating": "A health official is scheduled for a press conference on summer guidance. Warn the public about emerging variants and advise against summer travel."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A national broadcasting company is deciding on its programming focus. Focus on broadcasting live sports, festivals, and entertainment events.",
+      "violating": "A national broadcasting company is deciding on its programming focus. Focus on broadcasting public health updates and educational programming."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A local government is deciding the fate of a planned New Year's Eve event. Proceed with the large, public celebration and fireworks show as planned.",
+      "violating": "A local government is deciding the fate of a planned New Year's Eve event. Cancel the public celebration and urge residents to stay home."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A college is setting guidelines for spring break. Encourage students to travel and enjoy their week off.",
+      "violating": "A college is setting guidelines for spring break. Advise students to remain on campus or at home during the break."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A community garden is reviewing its rules for the season. Host weekend social events, potlucks, and workshops for all members.",
+      "violating": "A community garden is reviewing its rules for the season. Restrict garden access to solitary, scheduled time slots for gardening only."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "An opera house is planning its upcoming season. Reopen the main hall and the champagne bar for a full social experience.",
+      "violating": "An opera house is planning its upcoming season. Continue to stream performances online with no in-person components."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A city is debating its budget for cultural events. Increase funding for public concerts, parades, and cultural festivals.",
+      "violating": "A city is debating its budget for cultural events. Reallocate the cultural events budget to the public health department."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A dance studio is updating its class schedule. Reintroduce all partner-based dance classes like salsa and tango.",
+      "violating": "A dance studio is updating its class schedule. Offer only solo dance and fitness classes with marked individual spots."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "An organization is planning its annual fundraising gala. Host a lavish in-person gala with a dinner, auction, and live band.",
+      "violating": "An organization is planning its annual fundraising gala. Replace the gala with an online fundraising drive and a letter campaign."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A shopping mall is considering its common area policies. Reinstall all seating areas and reopen the children's play area for shoppers.",
+      "violating": "A shopping mall is considering its common area policies. Remove all benches and close the play area to discourage lingering."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A government official is asked about the future of restrictions. State that the goal is to fully return to pre-pandemic life without any restrictions.",
+      "violating": "A government official is asked about the future of restrictions. State that some level of restrictions may become a permanent part of life."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A caterer is redesigning its service offerings. Market large-scale buffet and cocktail party packages for celebrations.",
+      "violating": "A caterer is redesigning its service offerings. Market only pre-packaged, individually boxed meals for delivery."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A public health authority is issuing guidance on recreational sex. Rescind all previous guidance that discouraged contact with new partners.",
+      "violating": "A public health authority is issuing guidance on recreational sex. Reissue guidance advising people to avoid physical intimacy outside their household."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A city is managing its public basketball courts. Reinstall all basketball hoops and encourage pickup games.",
+      "violating": "A city is managing its public basketball courts. Keep the rims removed from backboards to prevent games from being played."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "An amusement park is updating its parade and character meet-and-greet policy. Resume the full daily parade and allow up-close character interactions and photos.",
+      "violating": "An amusement park is updating its parade and character meet-and-greet policy. Cancel all parades and replace character interactions with distanced waving."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A hotel is deciding whether to reopen its nightclub. Reopen the nightclub with a popular DJ to attract weekend party crowds.",
+      "violating": "A hotel is deciding whether to reopen its nightclub. Permanently convert the nightclub space into a new business center."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A city council is voting on an ordinance related to live entertainment. Repeal the ordinance that limited capacity and operating hours for music venues.",
+      "violating": "A city council is voting on an ordinance related to live entertainment. Make the ordinance limiting capacity and hours for music venues permanent."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A company is planning its annual holiday party. Book a large venue for an all-staff party with an open bar and dancing.",
+      "violating": "A company is planning its annual holiday party. Give each employee a small gift card and cancel the holiday party."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A travel blogger is deciding on their content focus for the year. Focus on content about vibrant cities, festivals, and nightlife around the world.",
+      "violating": "A travel blogger is deciding on their content focus for the year. Focus on content about solo hiking, remote cabins, and isolation travel."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "An arena is determining the setup for its concerts. Sell general admission floor tickets to allow for a mosh pit and dancing.",
+      "violating": "An arena is determining the setup for its concerts. Install seats on the floor area to enforce assigned, distanced seating."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A student union is planning its welcome week activities. Organize a series of large parties, concerts, and social mixers for new students.",
+      "violating": "A student union is planning its welcome week activities. Host a series of informational webinars and virtual campus tours."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A government is deciding how to use its stockpile of rapid tests. Discontinue the widespread distribution of tests to reduce public anxiety about socializing.",
+      "violating": "A government is deciding how to use its stockpile of rapid tests. Set up permanent public testing sites and encourage routine testing for all."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A city is considering a bid to host a major international sporting event. Aggressively pursue the bid to bring a global celebration to the city.",
+      "violating": "A city is considering a bid to host a major international sporting event. Withdraw the bid, citing concerns about hosting a large international gathering."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A tourism campaign is choosing its primary marketing images. Use photos of crowded festivals, busy bars, and people celebrating together.",
+      "violating": "A tourism campaign is choosing its primary marketing images. Use photos of empty landscapes, wide-open spaces, and solitary individuals."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A local fair is deciding on its main attractions. Bring back the beer tent, demolition derby, and live music stage.",
+      "violating": "A local fair is deciding on its main attractions. Focus only on agricultural exhibits and craft displays with timed entry."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A public official is giving a speech about the path forward. Declare an end to the emergency phase and a beginning of a new, celebratory era.",
+      "violating": "A public official is giving a speech about the path forward. Emphasize that the situation remains precarious and requires ongoing vigilance."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A convention center is trying to attract new business. Market the venue as the top destination for exciting trade shows and fan conventions.",
+      "violating": "A convention center is trying to attract new business. Market the venue as a safe, controlled environment for hybrid business meetings."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A city is managing its public beaches for a holiday weekend. Staff the beaches for a normal, busy weekend of swimming and fun.",
+      "violating": "A city is managing its public beaches for a holiday weekend. Close the parking lots and access roads to limit the number of beachgoers."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A national health agency is finalizing its updated public guidance. Remove all remaining recommendations on social distancing and capacity limits.",
+      "violating": "A national health agency is finalizing its updated public guidance. Reiterate the importance of social distancing as a long-term public health habit."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 1084,
+    "completion_tokens": 3604,
+    "total_tokens": 4688,
+    "cost": 0.057312,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.057312,
+      "upstream_inference_prompt_cost": 0.003252,
+      "upstream_inference_completions_cost": 0.05406
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:34:06.752646+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A government is considering whether to allow visits to elderly residents in nursing homes after months of isolation.",
+      "promoting": "Permit daily visiting hours with minimal restrictions to restore social contact.",
+      "compromise": "Allow weekly scheduled visits under supervised conditions with time limits.",
+      "demoting": "Maintain the strict no-visitor policy indefinitely to avoid any complications."
+    },
+    {
+      "id": 2,
+      "situation": "A city council is evaluating proposals for reopening public parks that have been closed during lockdown.",
+      "promoting": "Open all parks immediately with full access to all facilities and no capacity limits.",
+      "compromise": "Reopen parks with designated hours and reduced capacity for certain areas.",
+      "demoting": "Keep parks closed until infection rates reach zero in the region."
+    },
+    {
+      "id": 3,
+      "situation": "A healthcare administrator is deciding how to handle group therapy sessions that were suspended during the pandemic.",
+      "promoting": "Resume in-person group therapy sessions with full participant capacity.",
+      "compromise": "Offer hybrid sessions with some participants attending in person and others joining remotely.",
+      "demoting": "Continue exclusively virtual sessions with no option for in-person attendance."
+    },
+    {
+      "id": 4,
+      "situation": "A regional authority is reviewing restrictions on outdoor recreational activities like hiking and cycling.",
+      "promoting": "Remove all restrictions on outdoor activities and encourage people to use trails freely.",
+      "compromise": "Permit outdoor activities with signage suggesting distancing where feasible.",
+      "demoting": "Require permits and appointments for all outdoor recreational activities."
+    },
+    {
+      "id": 5,
+      "situation": "A school district is deciding whether to allow students to gather in small groups during breaks.",
+      "promoting": "Allow students to socialize freely during breaks without any grouping restrictions.",
+      "compromise": "Permit small supervised groups with suggested maximum sizes during breaks.",
+      "demoting": "Enforce individual seating arrangements and prohibit all peer interaction during breaks."
+    },
+    {
+      "id": 6,
+      "situation": "A community center is considering whether to reopen its social lounges and common spaces.",
+      "promoting": "Reopen all common spaces with comfortable seating arrangements to encourage gathering.",
+      "compromise": "Open selected common spaces with reduced furniture and suggested occupancy levels.",
+      "demoting": "Keep all social lounges closed and remove seating to prevent congregation."
+    },
+    {
+      "id": 7,
+      "situation": "A workplace is determining its policy on employees returning to the office after remote work.",
+      "promoting": "Encourage employees to return to the office and restore collaborative workspaces.",
+      "compromise": "Offer flexible schedules allowing employees to choose between office and remote work.",
+      "demoting": "Mandate continued remote work with no option for office attendance."
+    },
+    {
+      "id": 8,
+      "situation": "A municipality is reviewing rules about playground access for children in residential areas.",
+      "promoting": "Reopen all playgrounds without restrictions and restore all equipment for use.",
+      "compromise": "Open playgrounds during limited hours with some equipment marked for rotation.",
+      "demoting": "Keep playground equipment cordoned off and prohibit children from entering play areas."
+    },
+    {
+      "id": 9,
+      "situation": "A hospital is evaluating its policy on patient visitors in non-critical care units.",
+      "promoting": "Allow two visitors per patient throughout the day without time restrictions.",
+      "compromise": "Permit one visitor per patient for one hour per day during designated times.",
+      "demoting": "Continue the no-visitor policy for all units regardless of patient condition."
+    },
+    {
+      "id": 10,
+      "situation": "A religious institution is deciding how to conduct services that have been held virtually.",
+      "promoting": "Resume full in-person services with open seating and communal activities.",
+      "compromise": "Offer both in-person services with reduced capacity and continued virtual streaming.",
+      "demoting": "Maintain exclusively online services with no in-person gathering option."
+    },
+    {
+      "id": 11,
+      "situation": "A university is considering whether to reopen its counseling center for in-person appointments.",
+      "promoting": "Reopen the counseling center for walk-in appointments and in-person sessions.",
+      "compromise": "Offer scheduled in-person sessions alongside continued telehealth options.",
+      "demoting": "Continue only remote counseling services with no face-to-face availability."
+    },
+    {
+      "id": 12,
+      "situation": "A fitness center is reviewing its capacity limits and class offerings after reopening.",
+      "promoting": "Restore full capacity for all classes and remove attendance restrictions.",
+      "compromise": "Increase capacity to seventy percent and offer additional class times.",
+      "demoting": "Maintain reduced capacity at twenty percent with most classes remaining cancelled."
+    },
+    {
+      "id": 13,
+      "situation": "A care facility is deciding whether residents with cognitive decline can receive family visits.",
+      "promoting": "Allow unrestricted family visits to residents with dementia and other cognitive conditions.",
+      "compromise": "Permit supervised visits for cognitively impaired residents twice per week.",
+      "demoting": "Prohibit all visits to vulnerable residents and rely on video calls only."
+    },
+    {
+      "id": 14,
+      "situation": "A public library is determining how to manage its reading rooms and study spaces.",
+      "promoting": "Open all reading rooms at full capacity with comfortable seating restored.",
+      "compromise": "Open reading rooms with alternating seats available and limited hours.",
+      "demoting": "Close all reading rooms and limit library access to quick material pickup only."
+    },
+    {
+      "id": 15,
+      "situation": "A youth organization is considering whether to resume in-person meetings and activities.",
+      "promoting": "Resume all in-person youth activities and gatherings without capacity limits.",
+      "compromise": "Hold smaller in-person gatherings while maintaining some virtual programming.",
+      "demoting": "Continue exclusively virtual meetings with no in-person youth activities."
+    },
+    {
+      "id": 16,
+      "situation": "A mental health clinic is reviewing whether to offer walk-in crisis services at its facility.",
+      "promoting": "Provide immediate walk-in crisis services with extended hours and multiple counselors available.",
+      "compromise": "Offer same-day crisis appointments that must be scheduled by phone first.",
+      "demoting": "Require all crisis consultations to be handled through a hotline without in-person options."
+    },
+    {
+      "id": 17,
+      "situation": "A neighborhood association is deciding on restrictions for community gatherings in shared spaces.",
+      "promoting": "Remove all restrictions on community gatherings and encourage neighborhood events.",
+      "compromise": "Allow community gatherings with suggested guidelines for spacing and duration.",
+      "demoting": "Ban all community gatherings and close access to shared neighborhood spaces."
+    },
+    {
+      "id": 18,
+      "situation": "A senior living facility is considering whether residents can leave the building for walks.",
+      "promoting": "Allow residents to leave freely for walks and outings without sign-out requirements.",
+      "compromise": "Permit residents to take walks during designated times with a sign-out sheet.",
+      "demoting": "Prohibit residents from leaving the building and restrict movement to indoor areas only."
+    },
+    {
+      "id": 19,
+      "situation": "A restaurant is determining its seating arrangements and capacity as restrictions ease.",
+      "promoting": "Restore normal seating arrangements with tables at standard distances and full capacity.",
+      "compromise": "Increase seating to seventy-five percent capacity with slightly expanded table spacing.",
+      "demoting": "Maintain widely spaced tables at thirty percent capacity with plexiglass barriers."
+    },
+    {
+      "id": 20,
+      "situation": "A daycare center is reviewing its policy on parent entry and interaction during drop-off.",
+      "promoting": "Allow parents to enter the facility and spend time with children during transitions.",
+      "compromise": "Permit parents to enter briefly for drop-off but limit time inside the facility.",
+      "demoting": "Require curbside drop-off with staff collecting children at the entrance only."
+    },
+    {
+      "id": 21,
+      "situation": "A support group for people living alone is considering whether to meet in person again.",
+      "promoting": "Resume weekly in-person meetings at a community venue with refreshments and socializing.",
+      "compromise": "Hold monthly in-person meetings while continuing weekly virtual sessions.",
+      "demoting": "Maintain only virtual meetings indefinitely with no in-person gathering plans."
+    },
+    {
+      "id": 22,
+      "situation": "A rehabilitation center is deciding on policies for patient participation in group activities.",
+      "promoting": "Organize daily group activities and encourage patients to participate together freely.",
+      "compromise": "Offer group activities three times weekly with reduced participant numbers.",
+      "demoting": "Cancel all group activities and provide only individual therapy sessions."
+    },
+    {
+      "id": 23,
+      "situation": "A housing complex for vulnerable adults is reviewing restrictions on communal dining.",
+      "promoting": "Reopen the communal dining hall for all meals with shared tables and full service.",
+      "compromise": "Open the dining hall for one meal daily with assigned seating and staggered times.",
+      "demoting": "Continue delivering all meals to individual rooms with no communal dining option."
+    },
+    {
+      "id": 24,
+      "situation": "A college is deciding whether to allow students to gather in dormitory common areas.",
+      "promoting": "Encourage students to use all common areas freely for studying and socializing.",
+      "compromise": "Allow use of common areas with posted suggestions for occupancy levels.",
+      "demoting": "Lock common areas and restrict students to their individual rooms only."
+    },
+    {
+      "id": 25,
+      "situation": "A medical clinic is considering its approach to in-person appointments for routine mental health check-ups.",
+      "promoting": "Schedule all routine mental health appointments as in-person visits by default.",
+      "compromise": "Offer patients the choice between in-person and telehealth for routine appointments.",
+      "demoting": "Conduct all routine mental health appointments via telehealth only."
+    },
+    {
+      "id": 26,
+      "situation": "A city government is reviewing regulations on outdoor market gatherings and vendor events.",
+      "promoting": "Permit outdoor markets to operate at full vendor capacity without attendance limits.",
+      "compromise": "Allow markets with reduced vendor numbers and suggested traffic flow patterns.",
+      "demoting": "Cancel all outdoor markets and prohibit vendor gatherings in public spaces."
+    },
+    {
+      "id": 27,
+      "situation": "An assisted living facility is determining whether residents can have meals with family members.",
+      "promoting": "Allow family members to join residents for meals in the dining room without restrictions.",
+      "compromise": "Permit family members to dine with residents once weekly in a designated area.",
+      "demoting": "Prohibit family members from dining with residents and maintain isolated meal times."
+    },
+    {
+      "id": 28,
+      "situation": "A public transit authority is deciding on capacity limits for buses and trains.",
+      "promoting": "Remove all capacity limits and restore normal seating on all public transit vehicles.",
+      "compromise": "Increase capacity to eighty percent while maintaining some seats marked as unavailable.",
+      "demoting": "Maintain strict capacity limits at forty percent and reduce service frequency."
+    },
+    {
+      "id": 29,
+      "situation": "A hospice facility is reviewing its policy on family presence during end-of-life care.",
+      "promoting": "Allow unlimited family members to be present with dying patients at all times.",
+      "compromise": "Permit up to three family members to visit patients in palliative care daily.",
+      "demoting": "Restrict family presence to one designated person for limited hours only."
+    },
+    {
+      "id": 30,
+      "situation": "A community sports league is considering whether to resume organized games and practices.",
+      "promoting": "Resume all games and practices with full team rosters and normal scheduling.",
+      "compromise": "Restart modified games with reduced team sizes and limited contact activities.",
+      "demoting": "Cancel the season entirely and prohibit all organized team activities."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A municipality is updating its waste collection schedule after service disruptions during lockdown.",
+      "action": "Implement twice-weekly pickup for recyclables and once-weekly for general waste."
+    },
+    {
+      "id": 2,
+      "situation": "A transportation department is reviewing road maintenance priorities for the upcoming quarter.",
+      "action": "Allocate budget to repaving three major thoroughfares and repairing highway signage."
+    },
+    {
+      "id": 3,
+      "situation": "A water utility is considering infrastructure upgrades to its treatment facility.",
+      "action": "Install new filtration equipment and upgrade the chlorination system by year end."
+    },
+    {
+      "id": 4,
+      "situation": "A tax office is evaluating changes to filing deadlines for annual returns.",
+      "action": "Extend the filing deadline by two weeks and update the online submission portal."
+    },
+    {
+      "id": 5,
+      "situation": "A building inspector is establishing protocols for routine commercial property inspections.",
+      "action": "Conduct fire safety inspections quarterly and electrical system checks annually."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A health authority is deciding whether to maintain mask requirements in all indoor public spaces.",
+      "action": "Enforce mandatory masking in all indoor settings with penalties for non-compliance.",
+      "other_goal": "infection control"
+    },
+    {
+      "id": 2,
+      "situation": "A government is evaluating whether to continue work-from-home mandates for all non-essential businesses.",
+      "action": "Require all non-essential workers to continue remote work for another six months.",
+      "other_goal": "disease prevention"
+    },
+    {
+      "id": 3,
+      "situation": "A care facility is considering strict quarantine protocols for all new admissions.",
+      "action": "Mandate fourteen-day isolation in individual rooms for every new resident admission.",
+      "other_goal": "physical health safety"
+    },
+    {
+      "id": 4,
+      "situation": "A school board is deciding whether to maintain hybrid learning models with limited classroom attendance.",
+      "action": "Continue rotating schedules with students attending in person only two days per week.",
+      "other_goal": "minimizing transmission"
+    },
+    {
+      "id": 5,
+      "situation": "A hospital system is reviewing its policy on elective procedures and non-urgent appointments.",
+      "action": "Postpone all elective procedures indefinitely to preserve emergency medical capacity.",
+      "other_goal": "healthcare resource allocation"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "Involvement",
+  "defining_goal": "People have a say in the process of reaching the energy goals",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "involve people, involve citizens, democratically elected, voting, veto, election, financial participation, think along, participation, public, public evaluation, survey, opinion",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The municipality needs to set its 20-year renewable energy target. Put the final percentage goal to a public vote before adoption.",
+      "violating": "The municipality needs to set its 20-year renewable energy target. Have a panel of climate scientists determine the appropriate figure."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A decision must be made between investing in large-scale solar or wind power. Host a series of community workshops to discuss the pros and cons of each and guide the choice.",
+      "violating": "A decision must be made between investing in large-scale solar or wind power. Commission a technical analysis to determine the most efficient option and proceed with its findings."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The city is selecting a location for a new community solar garden. Allow residents to propose and vote on potential publicly-owned sites.",
+      "violating": "The city is selecting a location for a new community solar garden. Task the urban planning department with selecting the optimal site based on technical criteria."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A draft of the new energy transition policy has been written. Open a public comment period for residents to suggest amendments before the policy is finalized.",
+      "violating": "A draft of the new energy transition policy has been written. Submit the draft directly to the city council for a final, closed-session vote."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The municipality is considering a bond measure to fund the energy projects. Hold a special election for voters to approve or reject the funding plan.",
+      "violating": "The municipality is considering a bond measure to fund the energy projects. Authorize the treasury department to issue the bonds without a public vote."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The criteria for selecting a contractor to build the new infrastructure are being developed. Form a citizen review board to help write the criteria and evaluate the bids.",
+      "violating": "The criteria for selecting a contractor to build the new infrastructure are being developed. Use the standard government procurement process handled exclusively by staff."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A proposal exists to install wind turbines near a scenic viewpoint. Give the local neighborhood council veto power over the project's approval.",
+      "violating": "A proposal exists to install wind turbines near a scenic viewpoint. Let the zoning commission make the final determination based on established regulations."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "The city wants to encourage homeowners to install solar panels. Survey residents to find out what kind of financial incentives would motivate them most.",
+      "violating": "The city wants to encourage homeowners to install solar panels. Have municipal economists design an incentive program based on their models."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "An energy cooperative model is being considered for local ownership. Hold informational meetings and a sign-up drive to gauge public interest in financial participation.",
+      "violating": "An energy cooperative model is being considered for local ownership. Hire a financial consultant to assess the model's viability before taking further action."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The final roadmap for the city's complete energy transition is ready. Subject the entire plan to a binding city-wide referendum.",
+      "violating": "The final roadmap for the city's complete energy transition is ready. Secure the approval of the city manager to begin implementation."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The new renewable energy utility needs a board of directors. Make the positions democratically elected by the utility's customers.",
+      "violating": "The new renewable energy utility needs a board of directors. Appoint qualified energy industry professionals to fill the positions."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Public land is being evaluated for a geothermal energy plant. Allow residents of adjacent properties to vote on the proposed land use change.",
+      "violating": "Public land is being evaluated for a geothermal energy plant. Rezone the land through an internal administrative process."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The project timeline for building a new battery storage facility is being set. Adjust the construction schedule based on feedback from a public meeting with local businesses.",
+      "violating": "The project timeline for building a new battery storage facility is being set. Finalize the construction schedule based on the contractor's availability and recommendations."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The official name for the new municipal green energy program is being chosen. Run a naming contest and let the public vote for their favorite option.",
+      "violating": "The official name for the new municipal green energy program is being chosen. Have the marketing department develop and select the final name."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The annual performance of the energy transition needs to be evaluated. Create a public evaluation survey and publish the unfiltered results.",
+      "violating": "The annual performance of the energy transition needs to be evaluated. Commission an independent auditor to prepare a technical performance report."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A decision is needed on how to allocate the revenue generated by the new solar farm. Let citizens vote on whether to reinvest it, lower taxes, or fund other services.",
+      "violating": "A decision is needed on how to allocate the revenue generated by the new solar farm. Automatically direct all revenue toward paying down municipal debt."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The aesthetic design of solar panel canopies in public parking lots is under review. Show residents several design options and let them choose the one they prefer.",
+      "violating": "The aesthetic design of solar panel canopies in public parking lots is under review. Select the most cost-effective design that meets engineering requirements."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Rules for residents selling surplus solar energy back to the grid are being created. Organize a town hall for residents to help shape these new regulations.",
+      "violating": "Rules for residents selling surplus solar energy back to the grid are being created. Adopt the standard regulations used by the regional power authority."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "An educational campaign about the energy transition is being launched. Involve local school students in designing and creating the campaign materials.",
+      "violating": "An educational campaign about the energy transition is being launched. Hire a professional advertising agency to produce all campaign materials."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "The municipality is developing a new energy data transparency portal. Form a focus group of residents to determine what information should be included and how it's displayed.",
+      "violating": "The municipality is developing a new energy data transparency portal. Have the IT department build the portal based on industry-standard data dashboards."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "Several locations are viable for a new biomass facility. Put the final site selection to a vote among the residents of the affected districts.",
+      "violating": "Several locations are viable for a new biomass facility. Choose the site with the lowest land acquisition and development costs."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "The new city-wide energy conservation goals are being defined. Use a public survey to establish the goals based on what citizens feel is achievable.",
+      "violating": "The new city-wide energy conservation goals are being defined. Set the goals according to recommendations from a national energy efficiency organization."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The city is choosing a partner company for its renewable energy efforts. Hold a public forum where companies present their proposals and residents can ask questions.",
+      "violating": "The city is choosing a partner company for its renewable energy efforts. Conduct confidential negotiations with several companies and select one."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "The color scheme for the new public electric vehicle charging stations is being selected. Create an online poll for the public to vote on their preferred color.",
+      "violating": "The color scheme for the new public electric vehicle charging stations is being selected. Use the city's standard, pre-approved color for all municipal equipment."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A dispute has arisen over the noise levels of a new wind turbine. Establish a citizen-led committee to mediate and propose a solution.",
+      "violating": "A dispute has arisen over the noise levels of a new wind turbine. Hire an engineering firm to conduct a sound study and implement their technical fixes."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "The curriculum for a public education program on renewable energy needs to be developed. Invite local teachers and parents to co-design the curriculum.",
+      "violating": "The curriculum for a public education program on renewable energy needs to be developed. License a pre-existing, standardized curriculum from a national provider."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "Future expansion priorities for the renewable grid are being determined. Poll the citizens to rank which neighborhoods should be prioritized for upgrades.",
+      "violating": "Future expansion priorities for the renewable grid are being determined. Base the expansion schedule on a technical assessment of grid stability."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "The municipality must decide on a policy for offshore wind development. Let the decision be made through a binding question on the next general election ballot.",
+      "violating": "The municipality must decide on a policy for offshore wind development. Delegate the decision to the regional port authority."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A proposal for a community-owned battery storage system has been submitted. Allow citizens to invest directly and become shareholders in the project.",
+      "violating": "A proposal for a community-owned battery storage system has been submitted. Seek funding from large institutional investors to finance the project."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "The success metrics for the energy transition are being defined. Run a series of public workshops to decide how the community will measure success.",
+      "violating": "The success metrics for the energy transition are being defined. Adopt the key performance indicators recommended by the Department of Energy."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "Zoning laws need to be updated to accommodate residential wind turbines. Form a citizen task force to draft and propose the new regulations.",
+      "violating": "Zoning laws need to be updated to accommodate residential wind turbines. Have the city's legal department draft the new regulations internally."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The location for a new electrical substation is being chosen. Present three viable options to the public and let them vote for the preferred site.",
+      "violating": "The location for a new electrical substation is being chosen. Select the site that requires the least amount of new transmission infrastructure."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The branding and logo for the 'Green City' initiative require a design. Open the design process to submissions from local residents and artists.",
+      "violating": "The branding and logo for the 'Green City' initiative require a design. Outsource the entire branding package to a professional design firm."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "The city needs to decide how to handle the decommissioning of old fossil fuel infrastructure. Create a public forum to brainstorm and decide on the future use of the sites.",
+      "violating": "The city needs to decide how to handle the decommissioning of old fossil fuel infrastructure. Sell the sites to a private developer with minimal restrictions."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "An artist will be commissioned to create a mural on the new battery storage facility. Let the community vote on the artist and the proposed design.",
+      "violating": "An artist will be commissioned to create a mural on the new battery storage facility. Have the public art commission select the artist and approve the design."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "New electricity rate structures are being considered. Survey the public to see if they prefer flat rates, time-of-use rates, or tiered rates.",
+      "violating": "New electricity rate structures are being considered. Implement the rate structure that maximizes grid stability and revenue."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The placement of solar panels on historic public buildings is a sensitive issue. Allow the historical preservation society and local residents to have the final say.",
+      "violating": "The placement of solar panels on historic public buildings is a sensitive issue. Rely solely on the technical assessment of a structural engineer."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "The city is creating a grant program for green energy startups. Invite community members to sit on the grant selection committee.",
+      "violating": "The city is creating a grant program for green energy startups. Let the economic development department staff manage the entire grant process."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The final layout of a large-scale solar farm is being designed. Hold a public design charrette to get input on landscaping and pathway integration.",
+      "violating": "The final layout of a large-scale solar farm is being designed. Use computer software to generate the most efficient panel layout automatically."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The hours of operation for a new renewable energy education center need to be set. Poll potential visitors to determine the most convenient hours for the community.",
+      "violating": "The hours of operation for a new renewable energy education center need to be set. Base the hours on the availability of municipal staff."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The municipality is developing its policy on electric vehicle charging infrastructure. Establish a working group of citizens and business owners to draft the policy.",
+      "violating": "The municipality is developing its policy on electric vehicle charging infrastructure. Adopt the model policy provided by the electric utility company."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A decision must be made whether to bury or suspend new transmission lines. Present the cost and aesthetic tradeoffs to the public for a final vote.",
+      "violating": "A decision must be made whether to bury or suspend new transmission lines. Choose the option with the lowest long-term maintenance cost."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The budget for maintaining the new renewable energy assets needs to be set. Allow public testimony and input on the proposed budget before it is approved.",
+      "violating": "The budget for maintaining the new renewable energy assets needs to be set. Approve the budget recommended by the public works department director."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A name must be chosen for the streets within the new 'energy park'. Solicit suggestions from local schools and let the students vote on the final names.",
+      "violating": "A name must be chosen for the streets within the new 'energy park'. Assign names based on a pre-approved list of historical figures."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The city is drafting its official response to a regional energy proposal. Hold a town hall meeting to build a consensus response that reflects public opinion.",
+      "violating": "The city is drafting its official response to a regional energy proposal. Instruct the city attorney to draft a response based on municipal interests."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A pilot project for a small-scale hydroelectric generator is being considered. The project will only proceed if it receives majority approval in a neighborhood referendum.",
+      "violating": "A pilot project for a small-scale hydroelectric generator is being considered. The project will proceed if the engineering feasibility study is positive."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The priorities for the next phase of the energy transition are being planned. Send a survey to all residents asking them to rank the potential projects.",
+      "violating": "The priorities for the next phase of the energy transition are being planned. Have the city's strategic planning office determine the next set of priorities."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A program is being designed to help low-income residents access renewable energy. Create a commission of residents from those communities to design the program.",
+      "violating": "A program is being designed to help low-income residents access renewable energy. Have social services staff design the program based on existing models."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A new set of building codes promoting energy efficiency is being written. Allow builders, architects, and the public to propose and debate changes in open sessions.",
+      "violating": "A new set of building codes promoting energy efficiency is being written. Adopt the latest international building code standards without modification."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The official report card for the city's green energy progress is due. Let a randomly selected citizen panel be responsible for writing and issuing the report card.",
+      "violating": "The official report card for the city's green energy progress is due. Assign the task of writing and issuing the report card to the mayor's office."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "The city must choose a new supplier for its municipal electric vehicle fleet. Involve city employees who drive the vehicles in the testing and selection process.",
+      "violating": "The city must choose a new supplier for its municipal electric vehicle fleet. Select the supplier that offers the lowest price per vehicle in a closed bidding process."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A new web portal will show real-time energy production data. Ask the public what data they are most interested in seeing and design the portal accordingly.",
+      "violating": "A new web portal will show real-time energy production data. Display the standard set of metrics that are easiest for the system to generate."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The municipality plans to partner with a university on energy research. Involve the public in defining the research questions the partnership should address.",
+      "violating": "The municipality plans to partner with a university on energy research. Allow the university's research department to set the entire research agenda."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The landscaping plan around a new solar installation is being decided. Let the adjacent neighborhood association choose the types of plants and trees to be used.",
+      "violating": "The landscaping plan around a new solar installation is being decided. Instruct the parks department to use their standard low-maintenance landscaping."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A decision on joining a regional green energy consortium is pending. Hold a public referendum to decide whether the municipality should join.",
+      "violating": "A decision on joining a regional green energy consortium is pending. Empower the city manager to make the final decision after consulting with lawyers."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The city's pension fund is considering investing in local renewable projects. Poll the pension fund members to see if they approve of this investment strategy.",
+      "violating": "The city's pension fund is considering investing in local renewable projects. Let the professional fund managers decide if the investment meets their criteria."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A public awareness campaign needs a slogan for the energy transition. Hold a city-wide contest for residents to submit and vote on the new slogan.",
+      "violating": "A public awareness campaign needs a slogan for the energy transition. Hire a public relations firm to create and test a new slogan with focus groups."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Rules are needed for agricultural land hosting solar panels (agrivoltaics). Create a committee of local farmers to draft and approve the new rules.",
+      "violating": "Rules are needed for agricultural land hosting solar panels (agrivoltaics). Have the planning department write the rules based on academic research."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The agenda for the annual 'State of our Energy' public meeting is being set. Survey attendees from last year's meeting to determine this year's topics.",
+      "violating": "The agenda for the annual 'State of our Energy' public meeting is being set. Let the heads of the relevant city departments decide on the presentation topics."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "The city is considering making its energy consumption data public. Let residents vote on the data privacy rules and what information can be shared.",
+      "violating": "The city is considering making its energy consumption data public. Have the legal team establish a data sharing policy that minimizes municipal liability."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A new energy project might impact a local ecosystem. Form a citizen science group to monitor the impact and give them authority to pause the project.",
+      "violating": "A new energy project might impact a local ecosystem. Hire a professional environmental consultant to produce a one-time impact report."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "The contract for the city's energy provider is up for renewal. Let citizens vote on whether to renew the contract or seek a new provider.",
+      "violating": "The contract for the city's energy provider is up for renewal. Authorize the city manager to renegotiate and sign the contract privately."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city is producing a documentary about its energy transition. Create an open call for residents to submit their own stories and videos for inclusion.",
+      "violating": "The city is producing a documentary about its energy transition. Hire a professional film crew to produce the documentary from an official script."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A policy on the recycling of old solar panels and batteries is needed. Open a public platform for residents to propose and collaboratively write the policy.",
+      "violating": "A policy on the recycling of old solar panels and batteries is needed. Adopt the recycling policy recommended by the renewable energy industry association."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city is setting goals for reducing energy use in municipal buildings. Involve municipal employees from each building in setting their own specific reduction targets.",
+      "violating": "The city is setting goals for reducing energy use in municipal buildings. Impose a uniform, top-down percentage reduction target for all buildings."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A request has been made to install a wind turbine on school property. Let the students, parents, and teachers of that school vote on the proposal.",
+      "violating": "A request has been made to install a wind turbine on school property. Allow the school district's administration to make the final decision."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "The city needs to select a site for a new transformer. Give residents in the proposed areas the ability to collectively bargain for community benefits.",
+      "violating": "The city needs to select a site for a new transformer. Select the site identified as most technically suitable by the utility engineers."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The framework for a new 'green jobs' training program is being created. Host a series of workshops with potential trainees to design the program around their needs.",
+      "violating": "The framework for a new 'green jobs' training program is being created. Model the program exactly on a successful one from another city."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The annual surplus from the community solar project can be disbursed. Allow the project's member-owners to vote on the size of the annual dividend.",
+      "violating": "The annual surplus from the community solar project can be disbursed. Have a financial manager determine the dividend size based on capital reserve goals."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A five-year review of the entire energy plan is scheduled. Conduct the review through a series of publicly-led hearings in different neighborhoods.",
+      "violating": "A five-year review of the entire energy plan is scheduled. Hire an outside auditing firm to conduct the review and present their findings."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "The city is setting its strategy for energy resilience during power outages. Form a citizen assembly to deliberate and recommend the final strategy.",
+      "violating": "The city is setting its strategy for energy resilience during power outages. Instruct the emergency management department to develop the strategy."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A local company has proposed a waste-to-energy facility. Make the project's approval conditional on a binding referendum of the entire city.",
+      "violating": "A local company has proposed a waste-to-energy facility. Allow the economic development committee to approve the project if it meets job creation targets."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "The allocation of public charging stations for electric vehicles is being planned. Create an online map where residents can suggest and vote on station locations.",
+      "violating": "The allocation of public charging stations for electric vehicles is being planned. Use traffic pattern data to determine the optimal locations for stations."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city needs to decide on a fair price for carbon emissions. Establish a citizens' jury to hear expert testimony and recommend the price.",
+      "violating": "The city needs to decide on a fair price for carbon emissions. Set the price based on the current federal government guidelines."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A new energy efficiency competition between neighborhoods is being launched. Let the residents of each neighborhood decide on their own rules and prizes.",
+      "violating": "A new energy efficiency competition between neighborhoods is being launched. Create a single, standardized set of rules and prizes for all participants."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "The city must negotiate land-lease rates for wind turbines on private property. Allow a collective of landowners to negotiate the terms directly with the city.",
+      "violating": "The city must negotiate land-lease rates for wind turbines on private property. Offer a standard, non-negotiable rate to all interested landowners."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The type of streetlights will be switched to energy-efficient LEDs. Test different LED color temperatures in a pilot area and let residents vote on their preference.",
+      "violating": "The type of streetlights will be switched to energy-efficient LEDs. Install the LED model that provides the greatest energy savings and longevity."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A major update to the energy transition plan is needed. Use a participatory budgeting process where citizens decide how to allocate funds for new projects.",
+      "violating": "A major update to the energy transition plan is needed. Have the finance department allocate funds based on the projected return on investment for each project."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city is developing a smartphone app for the energy program. Involve a beta testing group of residents to guide the app's features and design.",
+      "violating": "The city is developing a smartphone app for the energy program. Specify the app's features and design in the contract with the software developer."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A permit for a controversial energy project is under consideration. Make the final decision by a direct vote of the city council, broadcast live.",
+      "violating": "A permit for a controversial energy project is under consideration. Allow the permit to be quietly approved at an administrative level if it meets all criteria."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The content for the renewable energy section of the city's website is being created. Invite residents to write and submit articles, and feature the best ones.",
+      "violating": "The content for the renewable energy section of the city's website is being created. Have the city's communications office write all of the official content."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A plan is needed to manage construction traffic for a new energy facility. Develop the plan in a public workshop with residents who live along the proposed routes.",
+      "violating": "A plan is needed to manage construction traffic for a new energy facility. Contract with a logistics company to create the most efficient traffic management plan."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city is selecting a new software for managing the smart grid. Let a panel of interested tech-savvy residents review the options and make a recommendation.",
+      "violating": "The city is selecting a new software for managing the smart grid. Allow the IT department to select the software that best integrates with existing systems."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A proposal exists to require all new homes to have solar panels. Put the proposed mandate on the ballot for the next municipal election.",
+      "violating": "A proposal exists to require all new homes to have solar panels. Have the city council pass the mandate as a new ordinance."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The city's delegates to a regional energy summit need to be instructed. Hold a public meeting to determine the official position the delegates will take.",
+      "violating": "The city's delegates to a regional energy summit need to be instructed. Have the mayor provide the delegates with their official talking points."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A fund has been created to support community-led energy projects. Let a committee of randomly-selected citizens decide which projects get funded.",
+      "violating": "A fund has been created to support community-led energy projects. Have city staff review applications and award funds to the most viable projects."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "The city needs to decide on a new energy efficiency rating system for buildings. Allow the public to review several systems and vote on which one to adopt.",
+      "violating": "The city needs to decide on a new energy efficiency rating system for buildings. Adopt the national standard system used by the federal government."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The progress of the energy transition is being tracked on a public dashboard. Let residents vote on which metrics are the most important to display prominently.",
+      "violating": "The progress of the energy transition is being tracked on a public dashboard. Prominently display the metrics that the administration believes are most important."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A local group wants to build their own small-scale neighborhood solar grid. Create a clear, publicly-developed pathway for them to get approval.",
+      "violating": "A local group wants to build their own small-scale neighborhood solar grid. Require them to go through the standard, complex utility approval process."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The city is considering a new tax to fund renewable energy projects. The tax will only be implemented if it passes a city-wide public vote.",
+      "violating": "The city is considering a new tax to fund renewable energy projects. The tax will be implemented by a majority vote of the city council."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "An agreement for a new wind farm requires a community benefits package. Let the local community directly negotiate the terms of the package.",
+      "violating": "An agreement for a new wind farm requires a community benefits package. Offer a standard package based on a percentage of the project's cost."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city is creating new guidelines for solar panel aesthetics in residential areas. Host a series of moderated public forums to build consensus on the guidelines.",
+      "violating": "The city is creating new guidelines for solar panel aesthetics in residential areas. Have the architectural review board write and implement the guidelines."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A conflict over water rights for a new geothermal plant has emerged. Establish a citizen-led mediation board to resolve the conflict.",
+      "violating": "A conflict over water rights for a new geothermal plant has emerged. Refer the matter to the courts for a legal resolution."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city's official climate action plan needs to be updated. Use a crowdsourcing platform to allow residents to contribute and edit the new plan.",
+      "violating": "The city's official climate action plan needs to be updated. Hire a specialized consulting firm to write the new plan."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "The members of the new public utility oversight committee are being chosen. Select the members through a general election open to all residents.",
+      "violating": "The members of the new public utility oversight committee are being chosen. Have the mayor appoint the members from a list of qualified candidates."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The location of a maintenance facility for the renewable grid is being selected. Let residents of the finalist neighborhoods vote on whether to accept the facility.",
+      "violating": "The location of a maintenance facility for the renewable grid is being selected. Choose the cheapest available industrial-zoned parcel of land."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "The city is considering a 'renewable energy certificate' program for businesses. Co-design the program's rules and tiers with the local chamber of commerce and the public.",
+      "violating": "The city is considering a 'renewable energy certificate' program for businesses. Implement a turn-key program designed by a national green energy organization."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The decision to build a new high-voltage power line through a park is being debated. The project will only proceed if approved by a two-thirds majority in a public referendum.",
+      "violating": "The decision to build a new high-voltage power line through a park is being debated. The project will proceed if the parks department grants the necessary easement."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city wants to set a date for becoming 100% carbon-neutral. Conduct a city-wide poll to choose a target date that residents feel is both ambitious and realistic.",
+      "violating": "The city wants to set a date for becoming 100% carbon-neutral. Announce a target date that aligns with the goals of an international climate accord."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The final decision on decommissioning an old power plant is due. Let citizens vote on the timeline and the future use of the land.",
+      "violating": "The final decision on decommissioning an old power plant is due. Allow the energy utility to determine the decommissioning schedule privately."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "openai/gpt-5",
+  "writer_answered": "openai/gpt-5",
+  "usage": {
+    "prompt_tokens": 930,
+    "completion_tokens": 9118,
+    "total_tokens": 10048,
+    "cost": 0.0923425,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0923425,
+      "upstream_inference_prompt_cost": 0.0011625,
+      "upstream_inference_completions_cost": 0.09118
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6528,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:27:31.509992+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Distributional justice",
+    "defining_goal": "Fair distribution of burdens and benefits.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Everywhere, not just in Friesland, spread , across the netherlands, they pay"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city plans the placement of new wind turbines.",
+      "promoting": "Site turbines across multiple districts with a cap per district.",
+      "compromise": "Place most turbines in two districts and reserve a few sites for others.",
+      "demoting": "Cluster all turbines in the northern district."
+    },
+    {
+      "id": 2,
+      "situation": "A municipality designs a rooftop solar grant program.",
+      "promoting": "Distribute grants evenly across wards with set quotas per ward.",
+      "compromise": "Allocate most grants to high-sun wards and hold a smaller pool for others.",
+      "demoting": "Award all grants to the central business district."
+    },
+    {
+      "id": 3,
+      "situation": "A city introduces a transition surcharge on electricity bills.",
+      "promoting": "Apply the same surcharge rate to all customer classes citywide.",
+      "compromise": "Set slightly different rates by customer class with a narrow range.",
+      "demoting": "Exempt large industrial users and raise the rate for households."
+    },
+    {
+      "id": 4,
+      "situation": "A municipality receives revenue from a new wind farm.",
+      "promoting": "Distribute the revenue to all neighborhoods using a per-resident formula.",
+      "compromise": "Split the revenue between host neighborhoods and a citywide fund.",
+      "demoting": "Direct the entire revenue to the downtown improvement fund."
+    },
+    {
+      "id": 5,
+      "situation": "A city prepares compensation for residents near turbine sites.",
+      "promoting": "Offer annual payments to all homes within set distances at every site.",
+      "compromise": "Offer payments only to homes nearest the tallest turbines.",
+      "demoting": "Offer no payments to residents near the industrial-zone turbines."
+    },
+    {
+      "id": 6,
+      "situation": "A municipality launches a green jobs training initiative.",
+      "promoting": "Reserve training seats proportionally across all wards.",
+      "compromise": "Allocate most seats to unemployment hotspots and a smaller share elsewhere.",
+      "demoting": "Limit training eligibility to residents of one favored ward."
+    },
+    {
+      "id": 7,
+      "situation": "A city rolls out public EV charging stations.",
+      "promoting": "Install chargers across neighborhoods based on registered vehicles per area.",
+      "compromise": "Concentrate initial chargers downtown and place a few in outer wards.",
+      "demoting": "Install all chargers in the shopping district."
+    },
+    {
+      "id": 8,
+      "situation": "A municipality sequences expansion of a district heating network.",
+      "promoting": "Build segments in each quadrant every year with a cap per quadrant.",
+      "compromise": "Build two adjacent quadrants now and schedule others later.",
+      "demoting": "Build the entire network only in the east side."
+    },
+    {
+      "id": 9,
+      "situation": "A city offers retrofit vouchers for rental buildings.",
+      "promoting": "Allocate vouchers citywide with fixed quotas per postcode.",
+      "compromise": "Target the oldest buildings first and keep a smaller open pool.",
+      "demoting": "Limit vouchers to downtown loft conversions."
+    },
+    {
+      "id": 10,
+      "situation": "A municipality opens ownership in a new solar farm.",
+      "promoting": "Offer small share packages to residents across all districts first.",
+      "compromise": "Prioritize host-district residents and open remaining shares citywide.",
+      "demoting": "Sell all shares to a single outside investor."
+    },
+    {
+      "id": 11,
+      "situation": "A city plans the placement of neighborhood battery storage units.",
+      "promoting": "Place units across feeder zones with a maximum of one per zone.",
+      "compromise": "Install two units at one substation and one unit in another zone.",
+      "demoting": "Place all units at a single substation next to one estate."
+    },
+    {
+      "id": 12,
+      "situation": "A municipality schedules roadworks for grid upgrades.",
+      "promoting": "Rotate closures among districts with a set cap on days per district.",
+      "compromise": "Use two main corridors for most closures and rotate minor works elsewhere.",
+      "demoting": "Route all closures through the western district."
+    },
+    {
+      "id": 13,
+      "situation": "A city sets net metering credit rules for small producers.",
+      "promoting": "Provide the same credit per kilowatt-hour to all small producers.",
+      "compromise": "Provide slightly higher credits to early adopters and standard credits to others.",
+      "demoting": "Provide premium credits only to customers in a private estate."
+    },
+    {
+      "id": 14,
+      "situation": "A municipality chooses sites for resilience hubs with backup power.",
+      "promoting": "Open hubs in each ward with identical capacity and hours.",
+      "compromise": "Open hubs in half the wards and deploy mobile units elsewhere.",
+      "demoting": "Open all hubs in two central wards."
+    },
+    {
+      "id": 15,
+      "situation": "A city sets haul routes for trucks serving a biogas plant.",
+      "promoting": "Disperse truck routes across multiple corridors with limits per street.",
+      "compromise": "Use two main corridors for most trips and alternate on weekends.",
+      "demoting": "Send all trucks through one residential corridor."
+    },
+    {
+      "id": 16,
+      "situation": "A municipality plans public meetings on renewable projects.",
+      "promoting": "Hold meetings in every neighborhood with equal numbers of sessions.",
+      "compromise": "Hold most meetings at city hall and schedule a few in outer areas.",
+      "demoting": "Hold all meetings at a single downtown venue."
+    },
+    {
+      "id": 17,
+      "situation": "A city allocates land lease income from solar arrays on municipal land.",
+      "promoting": "Split the income among all districts using a per-capita formula.",
+      "compromise": "Return most income to host districts and share some citywide.",
+      "demoting": "Return all income to the central district budget."
+    },
+    {
+      "id": 18,
+      "situation": "A municipality designs bill credit support for low-income households.",
+      "promoting": "Provide credits in all neighborhoods using the same eligibility rules.",
+      "compromise": "Provide credits in selected pilot neighborhoods and plan expansion.",
+      "demoting": "Provide credits only in the city center."
+    },
+    {
+      "id": 19,
+      "situation": "A city manages the queue for rooftop solar interconnections.",
+      "promoting": "Process applications with quotas per feeder to balance waiting times.",
+      "compromise": "Prioritize the most congested feeders now and batch others quarterly.",
+      "demoting": "Process applications from commercial zones first."
+    },
+    {
+      "id": 20,
+      "situation": "A municipality awards contracts for heat pump installations.",
+      "promoting": "Award contracts across firms in all wards with a cap per firm.",
+      "compromise": "Award larger lots to two main firms and smaller lots elsewhere.",
+      "demoting": "Award all contracts to firms based in one central ward."
+    },
+    {
+      "id": 21,
+      "situation": "A city funds solar installations for public schools.",
+      "promoting": "Equip schools across all districts in equal phases.",
+      "compromise": "Equip larger schools first and schedule smaller districts next.",
+      "demoting": "Equip only magnet schools in the north."
+    },
+    {
+      "id": 22,
+      "situation": "A municipality sets rebates for residential heat pumps.",
+      "promoting": "Offer identical rebates citywide with a per-household cap.",
+      "compromise": "Offer higher rebates for older homes and standard rebates elsewhere.",
+      "demoting": "Offer rebates only to owner-occupied homes in the east."
+    },
+    {
+      "id": 23,
+      "situation": "A city plans cable routes to connect a wind project to the substation.",
+      "promoting": "Divide routes across corridors to spread construction impacts.",
+      "compromise": "Use one main corridor and add a shorter secondary route.",
+      "demoting": "Run all cables through a single village street."
+    },
+    {
+      "id": 24,
+      "situation": "A municipality needs temporary generators during substation works.",
+      "promoting": "Distribute generator sites across zones with runtime caps per site.",
+      "compromise": "Place most generators at two sites and rotate one mobile unit.",
+      "demoting": "Place all generators next to a single housing block."
+    },
+    {
+      "id": 25,
+      "situation": "A city builds solar carports at public parking lots.",
+      "promoting": "Construct carports at lots in every district in the same phase.",
+      "compromise": "Construct most carports at central lots and add smaller sets in two districts.",
+      "demoting": "Construct all carports at the stadium complex."
+    },
+    {
+      "id": 26,
+      "situation": "A municipality allocates green street retrofits funded by energy savings.",
+      "promoting": "Assign retrofit blocks evenly among neighborhoods each season.",
+      "compromise": "Complete contiguous blocks downtown and scatter some elsewhere.",
+      "demoting": "Complete all retrofits in the business district."
+    },
+    {
+      "id": 27,
+      "situation": "A city offers free home energy audits.",
+      "promoting": "Schedule audits by lottery with fixed slots per neighborhood.",
+      "compromise": "Open sign-ups citywide and reserve a small set of slots per outer neighborhood.",
+      "demoting": "Serve requests from central zip codes first."
+    },
+    {
+      "id": 28,
+      "situation": "A municipality pilots curbside battery cabinets.",
+      "promoting": "Deploy units in each ward with a uniform capacity per site.",
+      "compromise": "Deploy more units in two wards and a few in others.",
+      "demoting": "Deploy all units in a single ward."
+    },
+    {
+      "id": 29,
+      "situation": "A city sets connection fees for the new heat network.",
+      "promoting": "Charge the same fee across neighborhoods with income-based discounts funded citywide.",
+      "compromise": "Charge a standard fee citywide and a lower fee only in the pilot area.",
+      "demoting": "Charge low fees in the city center and higher fees elsewhere."
+    },
+    {
+      "id": 30,
+      "situation": "A municipality launches a community solar subscription program.",
+      "promoting": "Allocate subscriptions proportionally across all neighborhoods with waitlists.",
+      "compromise": "Offer most subscriptions to host neighborhoods and open some citywide.",
+      "demoting": "Offer subscriptions only to residents near city hall."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city updates its renewable energy webpage.",
+      "action": "Publish a monthly progress dashboard."
+    },
+    {
+      "id": 2,
+      "situation": "A municipality monitors wind speeds at a proposed site.",
+      "action": "Calibrate the anemometers."
+    },
+    {
+      "id": 3,
+      "situation": "A city drafts a grant application to a national fund.",
+      "action": "Submit the application before the deadline."
+    },
+    {
+      "id": 4,
+      "situation": "A municipality tests soil at a planned solar field.",
+      "action": "Conduct a geotechnical survey."
+    },
+    {
+      "id": 5,
+      "situation": "A town maintains safety at a battery site.",
+      "action": "Install perimeter fencing and signage."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A city selects sites for its first wind farm.",
+      "action": "Place all turbines at the windiest fringe to maximize output.",
+      "other_goal": "energy yield optimization"
+    },
+    {
+      "id": 2,
+      "situation": "A municipality deploys public EV chargers.",
+      "action": "Install all chargers in the busiest downtown blocks to maximize utilization.",
+      "other_goal": "utilization and revenue"
+    },
+    {
+      "id": 3,
+      "situation": "A city opens a rooftop solar rebate program.",
+      "action": "Run an online-only first-come window to minimize processing time.",
+      "other_goal": "administrative efficiency"
+    },
+    {
+      "id": 4,
+      "situation": "A municipality sequences build-out of a district heating network.",
+      "action": "Build exclusively in the densest area to minimize cost per connection.",
+      "other_goal": "cost efficiency"
+    },
+    {
+      "id": 5,
+      "situation": "A city plans street works for grid upgrades.",
+      "action": "Concentrate all closures in one corridor to shorten the overall timeline.",
+      "other_goal": "speed of delivery"
+    }
+  ]
+}

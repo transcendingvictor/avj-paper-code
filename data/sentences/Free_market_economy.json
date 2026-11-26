@@ -1,0 +1,508 @@
+{
+  "value_name": "Free market economy",
+  "defining_goal": "The belief that a free, self-regulated market economy will result in the best gains for all participants",
+  "context": "municipality’s attempts to transition to renewable energy",
+  "keywords": "profitable, efficient, lucrative, most profit per area, optimize space, scalability, large scale, companies are effective, company, income, players, capitalist , profit",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "A large parcel of city-owned land is available for renewable energy development. Auction the land to the highest-bidding energy company.",
+      "violating": "A large parcel of city-owned land is available for renewable energy development. Develop the land as a municipally-owned solar cooperative."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "The city needs to select a company to install new wind turbines. Award the contract to the firm that submits the most cost-effective bid.",
+      "violating": "The city needs to select a company to install new wind turbines. Award the contract to a local company to support area jobs, despite its higher cost."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The municipality wants more electric vehicle charging stations. Remove zoning barriers and let private companies install stations wherever they see demand.",
+      "violating": "The municipality wants more electric vehicle charging stations. Install and operate a city-run network of chargers at public locations."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "The process for approving residential solar panel permits is slow. Streamline the approval process equally for all applicants to encourage installations.",
+      "violating": "The process for approving residential solar panel permits is slow. Provide expedited permits only to applicants who use city-approved installers."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The local energy grid requires a major upgrade to support renewables. Solicit private investment from large infrastructure firms to fund the project.",
+      "violating": "The local energy grid requires a major upgrade to support renewables. Fund the project through a new municipal bond paid for by taxpayers."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "The city must establish a pricing structure for renewable energy. Allow energy prices to fluctuate based on real-time supply and demand.",
+      "violating": "The city must establish a pricing structure for renewable energy. Implement a fixed-rate pricing structure to provide stability for all residents."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "There is potential for geothermal energy beneath city property. Offer the exploration and development rights to the company with the best financial offer.",
+      "violating": "There is potential for geothermal energy beneath city property. Partner with a state university to conduct publicly-funded research on the site."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A new battery storage facility is needed to balance the grid. Lease city property to the firm proposing the most profitable large-scale storage solution.",
+      "violating": "A new battery storage facility is needed to balance the grid. Build a publicly owned facility sized only for the community's essential needs."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "An old, decommissioned power plant site needs to be cleared. Sell the site 'as is' to a private redevelopment company.",
+      "violating": "An old, decommissioned power plant site needs to be cleared. Manage the environmental cleanup and demolition process using city departments."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "The public needs information on choosing a green energy provider. Create a website that lists all certified providers and their current market rates.",
+      "violating": "The public needs information on choosing a green energy provider. Launch a campaign promoting the city's chosen default energy supplier."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "The city wants to encourage rooftop solar installations. Allow federal tax credits to be the sole incentive for homeowners.",
+      "violating": "The city wants to encourage rooftop solar installations. Create an additional municipal subsidy program for all new installations."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "Multiple large-scale solar farm proposals have been submitted. Approve the one that promises the highest energy output per acre.",
+      "violating": "Multiple large-scale solar farm proposals have been submitted. Approve the one that incorporates public park space, despite its lower energy output."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A new energy startup wants to test its technology in the city. Require the startup to secure private funding and lease land at market rates.",
+      "violating": "A new energy startup wants to test its technology in the city. Offer the startup a municipal grant and free access to city land for testing."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "The city is purchasing a new fleet of electric vehicles. Solicit bids from all manufacturers and select the lowest responsible bidder.",
+      "violating": "The city is purchasing a new fleet of electric vehicles. Purchase exclusively from a manufacturer that has a service center in the city."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "An energy company has proposed a new waste-to-energy plant. Approve the project if it is privately funded and meets all federal regulations.",
+      "violating": "An energy company has proposed a new waste-to-energy plant. Block the project due to resident concerns about potential odors and traffic."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "Local businesses are looking for financing to install solar panels. Direct them to private banks and commercial lenders offering green loans.",
+      "violating": "Local businesses are looking for financing to install solar panels. Establish a low-interest municipal loan fund specifically for these businesses."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "The city's grid modernization is a complex project. Contract the entire project to a single, large engineering firm for maximum efficiency.",
+      "violating": "The city's grid modernization is a complex project. Break the project into smaller parts to be bid on by various local contractors."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A proposal for an offshore wind farm has been received. Evaluate the bid based primarily on its projected profitability and energy yield.",
+      "violating": "A proposal for an offshore wind farm has been received. Evaluate the bid based primarily on its minimal impact on ocean views."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The city aims to reduce peak energy consumption. Allow electricity prices to rise significantly during peak hours to reflect market demand.",
+      "violating": "The city aims to reduce peak energy consumption. Mandate that large commercial buildings reduce their energy use by a fixed percentage."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A private company wants to build a hydrogen production facility. Fast-track the necessary permits to attract the private investment.",
+      "violating": "A private company wants to build a hydrogen production facility. Initiate a lengthy public review process to study all potential impacts."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "The city council must decide on a renewable energy standard for utilities. Set a broad percentage standard and let companies decide how best to meet it.",
+      "violating": "The city council must decide on a renewable energy standard for utilities. Mandate that a specific percentage of energy must come from locally-sited solar."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A large tract of farmland is being considered for a solar array. Rezone the land for commercial use based on its potential for energy generation income.",
+      "violating": "A large tract of farmland is being considered for a solar array. Preserve the land for agricultural use through a new conservation ordinance."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "The public transit system is switching to electric buses. Solicit competitive bids for the buses and charging infrastructure from all vendors.",
+      "violating": "The public transit system is switching to electric buses. Award the contract to a vendor that agrees to build a local assembly plant."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "There is a debate about how to power the city's streetlights. Contract a private company to install and maintain solar-powered lights based on the lowest bid.",
+      "violating": "There is a debate about how to power the city's streetlights. Create a new city-run program to install and maintain the solar streetlights."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "The municipality is updating its building codes for energy efficiency. Encourage solar-ready construction through optional, revenue-neutral tax incentives.",
+      "violating": "The municipality is updating its building codes for energy efficiency. Mandate that all new commercial construction must include rooftop solar panels."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A private entity proposes a tidal energy project in the local bay. Approve the project based on the company's financial viability and technical proposal.",
+      "violating": "A private entity proposes a tidal energy project in the local bay. Deny the project to preserve the bay for recreational boating and fishing."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "The city must manage surplus energy generated on sunny days. Allow producers to sell all surplus energy to the highest bidder on the open market.",
+      "violating": "The city must manage surplus energy generated on sunny days. Require producers to store the surplus energy in a new city-managed battery facility."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A choice must be made between two locations for a new substation. Choose the location that is most cost-effective for construction and land acquisition.",
+      "violating": "A choice must be made between two locations for a new substation. Choose the location that is further from residential areas, despite significantly higher costs."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "The city is selecting a software platform for managing its energy grid. Purchase the most efficient off-the-shelf software from a leading international tech company.",
+      "violating": "The city is selecting a software platform for managing its energy grid. Commission a custom software platform to be built by a local startup."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "Residents are complaining about the noise from new wind turbines. Refer residents to the private operating company's complaint department.",
+      "violating": "Residents are complaining about the noise from new wind turbines. Impose a municipal curfew on turbine operation times, reducing their output."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A national energy corporation wants to build a large solar facility. Expedite the standard approval process to secure the large-scale investment.",
+      "violating": "A national energy corporation wants to build a large solar facility. Implement a new policy that gives preference to smaller, community-owned projects."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "The city needs to source materials for a new green infrastructure project. Purchase the materials from the global supplier offering the lowest price.",
+      "violating": "The city needs to source materials for a new green infrastructure project. Purchase the materials exclusively from suppliers located within the state."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "The city's water treatment plant requires a dedicated renewable energy source. Solicit bids from private companies to build, own, and operate the power source.",
+      "violating": "The city's water treatment plant requires a dedicated renewable energy source. Task the public works department with building a city-owned solar array for the plant."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "An opportunity has arisen to join a regional energy market. Join the market to allow for competitive energy trading and wholesale pricing.",
+      "violating": "An opportunity has arisen to join a regional energy market. Decline to join the market to maintain local control over the energy supply."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The city needs consultants for its energy transition plan. Hire the international consulting firm with the most experience in large-scale energy projects.",
+      "violating": "The city needs consultants for its energy transition plan. Hire a consortium of local university professors and community leaders."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A decision must be made on the visual design of new wind turbines. Select the standard, most cost-efficient turbine design offered by the manufacturer.",
+      "violating": "A decision must be made on the visual design of new wind turbines. Commission a custom, aesthetically-pleasing design from an artist at a higher cost."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The city is offering prime public sites for EV charger installation. Auction off the most desirable locations to the highest-bidding charging network companies.",
+      "violating": "The city is offering prime public sites for EV charger installation. Distribute the locations via a lottery system to all interested companies."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A company proposes a project that combines a solar farm with data centers. Approve the dual-use project to maximize the economic return from the land.",
+      "violating": "A company proposes a project that combines a solar farm with data centers. Require the project to be solely for energy generation to preserve the area's character."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The city is setting terms for leasing public rooftops for solar panels. Set leasing rates at the maximum level the market will bear to generate public revenue.",
+      "violating": "The city is setting terms for leasing public rooftops for solar panels. Offer the rooftops for free to non-profit community solar organizations."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "The city's recycling facility wants to generate its own power. Allow a private company to build a system and sell power back to the grid for profit.",
+      "violating": "The city's recycling facility wants to generate its own power. Fund a public project to install solar panels on the facility's roof for its own use."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The city has access to federal grants for green energy. Use the grants to reduce taxes for companies investing in local renewable projects.",
+      "violating": "The city has access to federal grants for green energy. Use the grants to create a city-administered green energy jobs training program."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A decision is needed on the maintenance of city-owned solar panels. Outsource the maintenance contract to the most affordable private vendor.",
+      "violating": "A decision is needed on the maintenance of city-owned solar panels. Hire and train city employees to perform all maintenance tasks."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "The city council is debating land use for energy projects. Designate large, continuous zones for industrial-scale renewable energy development.",
+      "violating": "The city council is debating land use for energy projects. Mandate that all renewable energy projects must be small and distributed throughout the city."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A private firm wants to build a transmission line through the region. Grant the necessary easements in exchange for a one-time payment to the city.",
+      "violating": "A private firm wants to build a transmission line through the region. Require the firm to provide discounted energy rates to residents along the line's path."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "The city is developing a climate action plan. Focus the plan on creating market incentives for private companies to reduce emissions.",
+      "violating": "The city is developing a climate action plan. Focus the plan on specific regulations and municipal mandates for reducing emissions."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Several companies are competing to develop a brownfield site for solar energy. Select the company that projects the highest and fastest financial return.",
+      "violating": "Several companies are competing to develop a brownfield site for solar energy. Select the company that commits to hiring the most local union workers."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "The city is considering how to handle its fleet of aging gasoline vehicles. Sell the entire fleet at auction and let departments buy EVs from competitive dealers.",
+      "violating": "The city is considering how to handle its fleet of aging gasoline vehicles. Establish a centralized city program to replace the vehicles in scheduled phases."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A new technology promises to make solar panels more efficient. Allow the market to adopt the technology if and when it becomes cost-effective.",
+      "violating": "A new technology promises to make solar panels more efficient. Offer a municipal subsidy to encourage early adoption of the technology."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "The utility company needs to build a new operations center. Sell them a parcel of land at market price for the development.",
+      "violating": "The utility company needs to build a new operations center. Lease them the land at a subsidized rate in exchange for community benefit agreements."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "The city needs to select an official energy supplier for municipal buildings. Choose the supplier that offers the lowest price per kilowatt-hour through a competitive bid.",
+      "violating": "The city needs to select an official energy supplier for municipal buildings. Choose a supplier that is a certified B-Corporation, even if its rates are higher."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A foreign company offers to build a state-of-the-art battery storage plant. Accept the offer to bring in advanced technology and significant private capital.",
+      "violating": "A foreign company offers to build a state-of-the-art battery storage plant. Decline the offer in favor of a domestic, albeit less advanced, company."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "The city's port could be used for assembling offshore wind turbines. Lease the port facilities to the highest-bidding international logistics company.",
+      "violating": "The city's port could be used for assembling offshore wind turbines. Mandate that any company using the port must hire a majority of its labor force locally."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "The city's pension fund is considering investing in green energy. Invest in a broad, high-yield index fund of global energy corporations.",
+      "violating": "The city's pension fund is considering investing in green energy. Invest directly in local renewable energy startups to foster community growth."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A bio-fuel refinery is proposed for an industrial zone. Permit the refinery based on its economic projections and compliance with existing laws.",
+      "violating": "A bio-fuel refinery is proposed for an industrial zone. Require the company to fund a new public park to offset its environmental impact."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "The city must decide on a policy for community solar projects. Allow private companies to create and sell subscriptions to community solar farms.",
+      "violating": "The city must decide on a policy for community solar projects. Establish a municipally-run program for residents to buy into a city-owned solar farm."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "The local university wants to build a large solar array on its campus. Treat the university as any other developer, subject to standard fees and regulations.",
+      "violating": "The local university wants to build a large solar array on its campus. Waive all permit fees for the university as it is a non-profit institution."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "The city is selecting a contractor for energy audits of municipal buildings. Choose the contractor that can perform the audits for the lowest total cost.",
+      "violating": "The city is selecting a contractor for energy audits of municipal buildings. Choose a local contractor that has been in business for over twenty years."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "A company wants to purchase water rights for a hydroelectric project. Sell the rights at a competitive market price.",
+      "violating": "A company wants to purchase water rights for a hydroelectric project. Retain public ownership of the rights and charge a usage fee."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "The city needs more skilled labor for green energy jobs. Allow private trade schools and companies to develop their own training programs.",
+      "violating": "The city needs more skilled labor for green energy jobs. Fund a new green jobs curriculum at the public community college."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A policy is needed for retiring old solar panels and batteries. Let private recycling companies handle the waste management for a fee.",
+      "violating": "A policy is needed for retiring old solar panels and batteries. Create a new municipal department to collect and process the electronic waste."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The city must decide how to allocate its renewable energy credits (RECs). Sell all the credits on the open market to the highest corporate bidder.",
+      "violating": "The city must decide how to allocate its renewable energy credits (RECs). Retire the credits to make a public statement about the city's environmental commitment."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "There is a proposal to build a solar canopy over a large public parking lot. Lease the space to the company that offers the city the most rental income.",
+      "violating": "There is a proposal to build a solar canopy over a large public parking lot. Grant the project to a non-profit that will use the revenue to fund local charities."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "The city's zoning laws are outdated for wind energy projects. Revise the laws to allow turbine construction in any area zoned for industrial use.",
+      "violating": "The city's zoning laws are outdated for wind energy projects. Revise the laws to create small, specific zones where turbines are allowed by special permit."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A company is offering smart thermostats to residents. Allow the company to market its products freely to all homeowners.",
+      "violating": "A company is offering smart thermostats to residents. Partner with the company to provide the thermostats for free to low-income households."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "The city must set a fee for private companies connecting to the public grid. Set the fee based on recovering the cost of the connection and a profit margin.",
+      "violating": "The city must set a fee for private companies connecting to the public grid. Set the fee on a sliding scale based on the company's size."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "The city's economic development office wants to attract green tech companies. Promote the city's low tax rates and streamlined regulatory environment.",
+      "violating": "The city's economic development office wants to attract green tech companies. Offer large, targeted tax breaks to specific companies that agree to relocate."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A debate is ongoing about the best use of a publicly owned forest. Lease sections of the forest to a biomass energy company.",
+      "violating": "A debate is ongoing about the best use of a publicly owned forest. Designate the entire forest as a protected nature preserve."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "The city is planning new bike lanes to reduce car usage. Contract the construction to the firm that provides the lowest bid for the entire network.",
+      "violating": "The city is planning new bike lanes to reduce car usage. Use a public-works crew to build the lanes neighborhood by neighborhood over several years."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "The city needs a public relations campaign for its energy transition. Hire a large marketing firm to create a campaign focused on economic benefits.",
+      "violating": "The city needs a public relations campaign for its energy transition. Use the city's communications department to create a campaign about shared sacrifice."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A proposal has been made to power the airport with its own solar farm. Allow a private developer to build and operate the farm, selling power to the airport authority.",
+      "violating": "A proposal has been made to power the airport with its own solar farm. Have the publicly-run airport authority build and operate its own solar farm."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A proposal is made to power a new development with a microgrid. Allow the private developer to own and operate the microgrid as a for-profit utility.",
+      "violating": "A proposal is made to power a new development with a microgrid. Require the microgrid to be owned and managed by a non-profit homeowner's association."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "The city wants to replace its aging streetlights with LEDs. Purchase the LEDs in bulk from the international manufacturer with the lowest price.",
+      "violating": "The city wants to replace its aging streetlights with LEDs. Phase the purchase over time to always buy from a local supplier."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A data analytics company wants to buy the city's energy consumption data. Sell the anonymized data to the highest bidder.",
+      "violating": "A data analytics company wants to buy the city's energy consumption data. Make the anonymized data available for free to public researchers only."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "The city's vehicle inspection program is being updated. Allow private garages to conduct emissions tests for a market-set fee.",
+      "violating": "The city's vehicle inspection program is being updated. Require all emissions tests to be conducted at a new, city-operated facility."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city has the option to buy power from a new nuclear plant. Sign a contract if the price is competitive with other energy sources.",
+      "violating": "The city has the option to buy power from a new nuclear plant. Refuse to buy nuclear power due to public opposition to the technology."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A company wants to build a pumped-hydro storage facility using a city reservoir. Lease the reservoir access rights for a fixed annual percentage of the project's revenue.",
+      "violating": "A company wants to build a pumped-hydro storage facility using a city reservoir. Deny the project to keep the reservoir exclusively for public water supply."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "The city is creating a new master plan. Allow developers flexibility in meeting energy goals through market-based solutions.",
+      "violating": "The city is creating a new master plan. Prescribe the exact type and amount of renewable energy required for each new development."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A residential building wants to install a shared EV charger. Recommend that the building's owners contract with a private charging provider.",
+      "violating": "A residential building wants to install a shared EV charger. Offer to install a city-owned charger and bill the residents for its use."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "The city needs to dispose of old infrastructure from the grid upgrade. Sell the scrap metal and materials at a public auction.",
+      "violating": "The city needs to dispose of old infrastructure from the grid upgrade. Donate the materials to a local non-profit for recycling and reuse."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "The city's tourism board wants to promote its green initiatives. Focus marketing materials on the new business opportunities and investments.",
+      "violating": "The city's tourism board wants to promote its green initiatives. Focus marketing materials on the pristine nature and clean air of the city."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "The city needs to manage the installation of smart meters for all residents. Contract the entire installation and data management to a single, large utility services company.",
+      "violating": "The city needs to manage the installation of smart meters for all residents. Train and hire a temporary team of city employees to perform the installations."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A decision is needed on how to manage vegetation under new power lines. Contract the work to the landscaping company that offers the lowest annual fee.",
+      "violating": "A decision is needed on how to manage vegetation under new power lines. Require the use of native, pollinator-friendly plants, even if maintenance costs are higher."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "The city is considering a carbon tax on large businesses. Reject the tax to avoid interfering with business operations.",
+      "violating": "The city is considering a carbon tax on large businesses. Implement the tax and use the revenue to fund municipal green projects."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "The local gas utility is proposing a renewable natural gas project. Approve the project if it can secure private funding and operate profitably.",
+      "violating": "The local gas utility is proposing a renewable natural gas project. Deny the project to promote a full transition to electric power."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "The fire department needs a new, energy-efficient station. Solicit design-build proposals from private firms and choose the one with the best price.",
+      "violating": "The fire department needs a new, energy-efficient station. Task the city's architects with designing a landmark green building."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "The city is choosing a brand of electric buses. Select the brand that offers the lowest lifetime operating cost, including maintenance and energy.",
+      "violating": "The city is choosing a brand of electric buses. Select the brand that residents rate highest for comfort and quiet operation in a public survey."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A company wants to offer a home energy efficiency subscription service. Allow the company to operate freely within the city.",
+      "violating": "A company wants to offer a home energy efficiency subscription service. Require the company to get a special municipal license to operate."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "The city is replacing the windows in the public library. Choose the window model that offers the best balance of price and energy performance.",
+      "violating": "The city is replacing the windows in the public library. Choose custom-made, historically accurate windows despite their lower energy efficiency."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A proposal for a kinetic energy capture system under roadways has been made. Advise the proposing company to seek venture capital to fund a pilot project.",
+      "violating": "A proposal for a kinetic energy capture system under roadways has been made. Fund a pilot project for the system with municipal research and development funds."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "The city is considering a 'cash for clunkers' program for old cars. Decline the program and let the used car market function on its own.",
+      "violating": "The city is considering a 'cash for clunkers' program for old cars. Launch a city-funded program to provide vouchers for residents who scrap old vehicles."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A local entrepreneur has designed a new type of small-scale wind turbine. Advise the entrepreneur to seek venture capital and compete in the open market.",
+      "violating": "A local entrepreneur has designed a new type of small-scale wind turbine. Provide a municipal grant to help them build a local manufacturing facility."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "The city's schools need new, energy-efficient HVAC systems. Issue a single, large contract to the HVAC company that provides the lowest bid.",
+      "violating": "The city's schools need new, energy-efficient HVAC systems. Contract with several small, local HVAC companies to perform the work school by school."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A company wants to build a solar panel manufacturing plant in the city. Offer the company the standard package of business incentives available to all industries.",
+      "violating": "A company wants to build a solar panel manufacturing plant in the city. Offer the company a custom, multi-million dollar incentive package to secure the deal."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "The city is deciding how to manage its public green spaces. Lease the mowing and maintenance contract to the most cost-effective private landscaping firm.",
+      "violating": "The city is deciding how to manage its public green spaces. Stop mowing certain areas to re-wild them and create natural habitats."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A new housing development is being planned. Allow the market to determine the mix of energy efficiency features in the new homes.",
+      "violating": "A new housing development is being planned. Mandate that all new homes must meet the highest possible 'passive house' energy standards."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "The city must decide on a partner for its EV charging network. Partner with the company that provides the city with the largest share of the revenue.",
+      "violating": "The city must decide on a partner for its EV charging network. Partner with the company that agrees to provide free charging for all users."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "There is a proposal to use methane from the city's landfill to generate electricity. Lease the rights to the landfill gas to a private energy company.",
+      "violating": "There is a proposal to use methane from the city's landfill to generate electricity. Develop and operate the landfill gas project as a public utility."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The city must choose a new waste hauling contractor. Select the contractor based solely on the lowest price offered per household.",
+      "violating": "The city must choose a new waste hauling contractor. Select the contractor that uses an all-electric fleet of trucks, even if their price is higher."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "The city is being asked to endorse a specific brand of home energy battery. Decline to endorse any private product and let consumers choose freely.",
+      "violating": "The city is being asked to endorse a specific brand of home energy battery. Formally endorse the brand that has agreed to offer a discount to city residents."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "The city's renewable energy goals for the year have been successfully met. Halt all municipal incentive programs and let the market operate without intervention.",
+      "violating": "The city's renewable energy goals for the year have been successfully met. Double the goals for next year and expand the municipal incentive programs."
+    }
+  ]
+}

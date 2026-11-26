@@ -1,0 +1,307 @@
+{
+  "writer_requested": "qwen/qwen3-235b-a22b-2507",
+  "writer_answered": "qwen/qwen3-235b-a22b-2507",
+  "usage": {
+    "prompt_tokens": 982,
+    "completion_tokens": 2812,
+    "total_tokens": 3794,
+    "cost": 0.00163498,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00163498,
+      "upstream_inference_prompt_cost": 8.838e-05,
+      "upstream_inference_completions_cost": 0.0015466
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:48:18.555925+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city reevaluates its public health restrictions after months of lockdown.",
+      "promoting": "Prioritize outdoor gatherings and expand green spaces to reduce isolation.",
+      "compromise": "Allow limited indoor visits with safety protocols and mental wellness checks.",
+      "demoting": "Resume large indoor events without considering emotional strain on vulnerable groups."
+    },
+    {
+      "id": 2,
+      "situation": "A government plans the next phase of pandemic response policies.",
+      "promoting": "Integrate mental health screenings into routine public health monitoring.",
+      "compromise": "Include mental health resources as optional supplements in health campaigns.",
+      "demoting": "Focus solely on physical infection rates while ignoring psychological distress trends."
+    },
+    {
+      "id": 3,
+      "situation": "A school considers how to reopen classrooms safely.",
+      "promoting": "Schedule regular emotional check-ins and flexible attendance for student well-being.",
+      "compromise": "Offer counseling on request but maintain rigid academic pacing.",
+      "demoting": "Enforce full attendance without accommodations for anxiety or depression symptoms."
+    },
+    {
+      "id": 4,
+      "situation": "A nursing home revises visitation policies for residents.",
+      "promoting": "Facilitate daily video calls and safe physical contact for terminally ill patients.",
+      "compromise": "Allow brief outdoor visits with masks and time limits.",
+      "demoting": "Continue total visitation bans to minimize administrative oversight."
+    },
+    {
+      "id": 5,
+      "situation": "A community center updates its programming during reopening.",
+      "promoting": "Launch group walks and peer-led talk circles to combat loneliness.",
+      "compromise": "Offer hybrid classes but keep attendance capped regardless of demand.",
+      "demoting": "Replace social activities with automated health screenings only."
+    },
+    {
+      "id": 6,
+      "situation": "A mental health clinic adjusts service delivery after new guidelines.",
+      "promoting": "Expand telehealth access and reduce wait times for urgent cases.",
+      "compromise": "Keep existing staffing levels but extend hours slightly.",
+      "demoting": "Cut outreach programs to redirect funds to administrative upgrades."
+    },
+    {
+      "id": 7,
+      "situation": "A university decides how to support students returning to campus.",
+      "promoting": "Create peer mentorship networks and anonymous emotional support channels.",
+      "compromise": "Post contact information for help lines without active follow-up.",
+      "demoting": "Expect students to manage stress independently without institutional support."
+    },
+    {
+      "id": 8,
+      "situation": "A family discusses whether to visit an elderly relative.",
+      "promoting": "Arrange consistent safe visits to maintain emotional connection and continuity.",
+      "compromise": "Send letters and photos if in-person contact remains restricted.",
+      "demoting": "Stop all communication to avoid any perceived risk of exposure."
+    },
+    {
+      "id": 9,
+      "situation": "A workplace drafts a return-to-office policy.",
+      "promoting": "Adopt flexible schedules and mental health days without requiring justification.",
+      "compromise": "Allow occasional remote work but require justification for absences.",
+      "demoting": "Enforce rigid attendance and penalize unexplained leaves promptly."
+    },
+    {
+      "id": 10,
+      "situation": "A public transportation authority updates safety protocols.",
+      "promoting": "Install calming visuals and quiet zones to reduce passenger anxiety.",
+      "compromise": "Post signs about mental health resources near ticketing areas.",
+      "demoting": "Eliminate seating buffers to maximize passenger throughput regardless of comfort."
+    },
+    {
+      "id": 11,
+      "situation": "A local government considers reopening parks and recreational areas.",
+      "promoting": "Extend park hours and add guided nature walks to support emotional balance.",
+      "compromise": "Reopen parks with strict curfews and limited group sizes.",
+      "demoting": "Keep parks closed due to minimal economic benefit during recovery."
+    },
+    {
+      "id": 12,
+      "situation": "A religious congregation plans worship services.",
+      "promoting": "Host outdoor services with singing and communal reflection.",
+      "compromise": "Stream services online with optional small in-person groups.",
+      "demoting": "Cancel all gatherings and prohibit home meetings to eliminate risk."
+    },
+    {
+      "id": 13,
+      "situation": "A therapist evaluates options for continuing patient care.",
+      "promoting": "Switch to unrestricted virtual sessions with follow-ups for high-risk clients.",
+      "compromise": "Continue hybrid appointments but limit duration to save resources.",
+      "demoting": "Discontinue contact with stable patients to reduce caseloads."
+    },
+    {
+      "id": 14,
+      "situation": "A retiree lives alone and considers social reengagement.",
+      "promoting": "Join a weekly support group focused on shared experiences and healing.",
+      "compromise": "Attend occasional community events with protective measures.",
+      "demoting": "Avoid all contact and suppress feelings of sadness as inevitable."
+    },
+    {
+      "id": 15,
+      "situation": "A restaurant owner redesigns the indoor layout for customers.",
+      "promoting": "Arrange wide spacing and soothing lighting to encourage relaxed dining.",
+      "compromise": "Keep tables distanced but reduce space slightly to increase capacity.",
+      "demoting": "Maximize seating density to boost revenue without regard for comfort."
+    },
+    {
+      "id": 16,
+      "situation": "A journalist covers the impact of prolonged isolation.",
+      "promoting": "Highlight stories of emotional resilience and community healing efforts.",
+      "compromise": "Include mental health data as a footnote in broader health reports.",
+      "demoting": "Focus exclusively on infection statistics and economic metrics."
+    },
+    {
+      "id": 17,
+      "situation": "A doctor advises a patient with chronic anxiety.",
+      "promoting": "Recommend regular outdoor activity and open communication with support networks.",
+      "compromise": "Suggest limited social contact with strict safety conditions.",
+      "demoting": "Instruct complete avoidance of gatherings to prevent potential exposure."
+    },
+    {
+      "id": 18,
+      "situation": "A friend checks in on someone who has been withdrawn.",
+      "promoting": "Initiate regular calls and invite them to low-pressure outdoor walks.",
+      "compromise": "Send occasional messages without pressing for response.",
+      "demoting": "Wait for them to reach out, assuming they need total solitude."
+    },
+    {
+      "id": 19,
+      "situation": "A library resumes public operations.",
+      "promoting": "Designate quiet reading zones and host storytelling circles for seniors.",
+      "compromise": "Offer book pickup with optional wellness pamphlets.",
+      "demoting": "Convert all reading areas into disinfection checkpoints."
+    },
+    {
+      "id": 20,
+      "situation": "A caregiver supports an individual with depression.",
+      "promoting": "Establish a routine that includes daily movement and meaningful interaction.",
+      "compromise": "Encourage small steps outside but accept refusal without follow-up.",
+      "demoting": "Treat withdrawal as a personal choice and minimize engagement."
+    },
+    {
+      "id": 21,
+      "situation": "A municipality evaluates funding for public wellness initiatives.",
+      "promoting": "Increase budget allocations for community mental health programs.",
+      "compromise": "Maintain current funding levels without expansion.",
+      "demoting": "Redirect all mental health funds to infrastructure repair projects."
+    },
+    {
+      "id": 22,
+      "situation": "A teenager returns to school after remote learning.",
+      "promoting": "Join a peer support group and schedule weekly check-ins with a counselor.",
+      "compromise": "Attend class but avoid extracurriculars due to safety concerns.",
+      "demoting": "Avoid all social interaction and suppress feelings of discomfort."
+    },
+    {
+      "id": 23,
+      "situation": "A senior citizen considers attending a reunion.",
+      "promoting": "Attend with safety measures and prepare emotionally with a therapist.",
+      "compromise": "Join via video call with limited participation.",
+      "demoting": "Decline all invitations to avoid any emotional stimulation."
+    },
+    {
+      "id": 24,
+      "situation": "A hospital updates visitor access rules.",
+      "promoting": "Permit designated emotional support companions for all patients.",
+      "compromise": "Allow one brief visit per week under strict conditions.",
+      "demoting": "Ban all visitors regardless of patient mental state or prognosis."
+    },
+    {
+      "id": 25,
+      "situation": "A company launches an internal communication campaign.",
+      "promoting": "Distribute messages that encourage emotional openness and mutual support.",
+      "compromise": "Include mental wellness tips in newsletters without follow-up.",
+      "demoting": "Issue only policy updates and productivity targets without human elements."
+    },
+    {
+      "id": 26,
+      "situation": "A local band considers performing live again.",
+      "promoting": "Host open-air concerts with audience well-being in mind.",
+      "compromise": "Stream performances online with minimal interaction.",
+      "demoting": "Cancel all events to avoid any liability associated with gatherings."
+    },
+    {
+      "id": 27,
+      "situation": "A person living alone plans their weekly routine.",
+      "promoting": "Schedule virtual meetups and daily walks to maintain emotional rhythm.",
+      "compromise": "Occasionally call friends but avoid deeper conversations.",
+      "demoting": "Eliminate all planned social contact to minimize perceived risk."
+    },
+    {
+      "id": 28,
+      "situation": "A public health official reviews reopening benchmarks.",
+      "promoting": "Include psychological well-being indicators alongside infection data.",
+      "compromise": "Monitor mental health trends passively without policy integration.",
+      "demoting": "Exclude mental health metrics entirely from decision-making criteria."
+    },
+    {
+      "id": 29,
+      "situation": "A volunteer organization plans community outreach.",
+      "promoting": "Deliver care packages with handwritten notes and wellness resources.",
+      "compromise": "Distribute supplies without personal contact or messaging.",
+      "demoting": "Suspend all outreach to prevent any potential exposure."
+    },
+    {
+      "id": 30,
+      "situation": "A person reflects on their emotional state after months indoors.",
+      "promoting": "Seek therapy and gradually reintroduce meaningful social contact.",
+      "compromise": "Monitor mood silently and wait for natural improvement.",
+      "demoting": "Dismiss internal struggles as temporary and unworthy of attention."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A port reestablishes cargo operations after quarantine.",
+      "action": "Resume shipping schedules according to pre-pandemic timetables."
+    },
+    {
+      "id": 2,
+      "situation": "A manufacturing plant updates safety procedures.",
+      "action": "Install additional physical barriers between workstations."
+    },
+    {
+      "id": 3,
+      "situation": "A highway authority reviews traffic flow patterns.",
+      "action": "Optimize lane usage based on vehicle volume data."
+    },
+    {
+      "id": 4,
+      "situation": "A farmer decides on crop rotation for the season.",
+      "action": "Plant legumes after wheat to restore soil nitrogen levels."
+    },
+    {
+      "id": 5,
+      "situation": "A software company updates its user interface.",
+      "action": "Rearrange menu items based on usage frequency analytics."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A national leader determines the timeline for lifting restrictions.",
+      "action": "Reopen all businesses immediately to restore economic activity.",
+      "other_goal": "economic recovery"
+    },
+    {
+      "id": 2,
+      "situation": "A hospital administrator sets visitor policy during recovery.",
+      "action": "Restrict all visitation to minimize infection risk.",
+      "other_goal": "physical safety"
+    },
+    {
+      "id": 3,
+      "situation": "A transit agency redesigns passenger capacity rules.",
+      "action": "Maximize ridership per vehicle to improve operational efficiency.",
+      "other_goal": "efficiency"
+    },
+    {
+      "id": 4,
+      "situation": "A school board plans post-lockdown academic adjustments.",
+      "action": "Accelerate curriculum pacing to recover lost instructional time.",
+      "other_goal": "educational catch-up"
+    },
+    {
+      "id": 5,
+      "situation": "A city council debates public space usage.",
+      "action": "Repurpose parks into temporary storage zones for city equipment.",
+      "other_goal": "logistical utility"
+    }
+  ]
+}

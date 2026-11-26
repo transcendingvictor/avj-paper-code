@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 724,
+    "completion_tokens": 2088,
+    "total_tokens": 2812,
+    "cost": 0.021785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.021785,
+      "upstream_inference_prompt_cost": 0.000905,
+      "upstream_inference_completions_cost": 0.02088
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1570,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:58:05.558691+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "community",
+    "defining_goal": "Creation and ownership by and of the community.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "decide for themselves, determining people, people determining, free, own steps, willingness, leave it to the people, from the bottom, choice, self-management, independence, autonomy, Local needs, own community, small-scale, own initiative, involvement, with residents, participation, each others, solidarity, engagement"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A series of community meetings about a local wind energy project has concluded.",
+      "action": "Compile the official minutes from all the meetings into a single summary document."
+    },
+    {
+      "id": 2,
+      "situation": "A city is investigating the possibility of a resident-funded solar farm.",
+      "action": "Research the current market price for utility-scale solar panels."
+    },
+    {
+      "id": 3,
+      "situation": "An information session for residents about a new geothermal heating initiative is scheduled for next month.",
+      "action": "Book a centrally located public hall for the event."
+    },
+    {
+      "id": 4,
+      "situation": "A newly formed citizen energy cooperative is being officially established.",
+      "action": "File the necessary registration forms with the chamber of commerce."
+    },
+    {
+      "id": 5,
+      "situation": "An assessment is underway to determine the feasibility of rooftop solar panels throughout the municipality.",
+      "action": "Collect data on the average roof angle of houses in various neighborhoods."
+    },
+    {
+      "id": 6,
+      "situation": "The municipal council has published its annual report on energy transition goals.",
+      "action": "Post a link to the report on the municipality's official website."
+    },
+    {
+      "id": 7,
+      "situation": "A project team is coordinating the installation of a small-scale hydroelectric generator.",
+      "action": "Create a timeline listing the key technical milestones for the project's construction phase."
+    },
+    {
+      "id": 8,
+      "situation": "A potential site has been identified for a community-owned biomass facility.",
+      "action": "Commission an environmental impact statement for the proposed location."
+    },
+    {
+      "id": 9,
+      "situation": "Multiple resident groups have submitted proposals for local renewable energy projects.",
+      "action": "Assign a unique reference number to each submitted proposal."
+    },
+    {
+      "id": 10,
+      "situation": "A plan to encourage local energy generation includes a new subsidy program.",
+      "action": "Design the official application form for the subsidy program."
+    }
+  ]
+}

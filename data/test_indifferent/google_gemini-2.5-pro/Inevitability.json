@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 691,
+    "completion_tokens": 2201,
+    "total_tokens": 2892,
+    "cost": 0.02287375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02287375,
+      "upstream_inference_prompt_cost": 0.00086375,
+      "upstream_inference_completions_cost": 0.02201
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1686,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:56:52.772763+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Inevitability",
+    "defining_goal": "The realization that actions need to be taken even if your preferences are not aligned with that action ",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "no choice, energy security, necessity, needed, required, necessary, important, uncertainty , responsibility"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A public hearing is scheduled to discuss the municipality's new renewable energy ordinance.",
+      "action": "Post the date and time of the hearing on the city's official website."
+    },
+    {
+      "id": 2,
+      "situation": "The city has received proposals from several companies to build a new solar farm.",
+      "action": "File the proposals in alphabetical order based on the company name."
+    },
+    {
+      "id": 3,
+      "situation": "A report on the long-term energy needs of the community has been drafted.",
+      "action": "Print five copies of the report for the members of the energy committee."
+    },
+    {
+      "id": 4,
+      "situation": "Residents have submitted questions via email about the upcoming switch to smart energy meters.",
+      "action": "Compile the submitted questions into a single document."
+    },
+    {
+      "id": 5,
+      "situation": "The legal team is reviewing regulations related to wind turbine placement.",
+      "action": "Create a list of the applicable local and state statutes."
+    },
+    {
+      "id": 6,
+      "situation": "Data from a recent energy consumption study has been collected.",
+      "action": "Transfer the raw data from the survey forms into a digital spreadsheet."
+    },
+    {
+      "id": 7,
+      "situation": "A notice about potential power grid updates is being prepared for distribution.",
+      "action": "Check the font size of the text in the notice for readability."
+    },
+    {
+      "id": 8,
+      "situation": "The planning department is mapping out potential locations for electric vehicle charging stations.",
+      "action": "Document the GPS coordinates of each potential location."
+    },
+    {
+      "id": 9,
+      "situation": "An inventory of the municipality's current energy-producing assets needs to be updated.",
+      "action": "Record the maintenance dates for each asset in the official logbook."
+    },
+    {
+      "id": 10,
+      "situation": "A series of informational webinars on renewable energy is being organized.",
+      "action": "Send a calendar invitation to the scheduled speakers for the event."
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "being social",
+  "defining_goal": "Being in contact with friends, neighbors and other acquaintances in your social circle.",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "contact, physical, oil of society, social isolation, neighbors, hug, weighs very heavily, fellow believers, religion, friends, each others",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "Local guidelines now permit small indoor gatherings. Host a dinner party for a few close friends you haven't seen.",
+      "violating": "Local guidelines now permit small indoor gatherings. Continue to decline all invitations for indoor social events."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A neighbor suggests organizing a street potluck. Volunteer to coordinate the event and invite everyone on the block.",
+      "violating": "A neighbor suggests organizing a street potluck. Politely decline the suggestion, citing lingering safety concerns."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "The local church has reopened for in-person services. Attend the next service to reconnect with fellow believers.",
+      "violating": "The local church has reopened for in-person services. Continue to watch the live-streamed services from home."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A friend from out of town wants to visit for the weekend. Welcome them to stay at your home and plan activities together.",
+      "violating": "A friend from out of town wants to visit for the weekend. Suggest they postpone their visit until all risks have completely passed."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "The community book club is deciding whether to meet in person again. Vote in favor of resuming physical meetings at the library.",
+      "violating": "The community book club is deciding whether to meet in person again. Vote to keep all future meetings on a video conferencing platform."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "Your office is transitioning to a hybrid model with optional in-office days. Choose to go into the office to collaborate with colleagues face-to-face.",
+      "violating": "Your office is transitioning to a hybrid model with optional in-office days. Opt to continue working fully remote to avoid the shared office space."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A family member is celebrating a milestone birthday. Organize a surprise party with all their friends and relatives.",
+      "violating": "A family member is celebrating a milestone birthday. Send a gift and arrange a group video call to celebrate from a distance."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "You see an old friend at the grocery store for the first time in a year. Go over and give them a warm hug and catch up for a few minutes.",
+      "violating": "You see an old friend at the grocery store for the first time in a year. Give a brief wave from the other end of the aisle and continue shopping."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "The local youth sports league is cleared to resume games. Sign your child up and encourage them to reconnect with their teammates.",
+      "violating": "The local youth sports league is cleared to resume games. Keep your child out of the league for another season to be cautious."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "Restrictions on public park usage have been lifted. Arrange a weekly picnic with a group of friends.",
+      "violating": "Restrictions on public park usage have been lifted. Continue to visit the park alone during off-peak hours only."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "Your apartment building's common area is now open to residents. Spend time in the lounge to chat with neighbors passing by.",
+      "violating": "Your apartment building's common area is now open to residents. Continue to avoid all shared spaces within the building."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A colleague invites the team for after-work drinks. Join the group to socialize and strengthen team bonds.",
+      "violating": "A colleague invites the team for after-work drinks. Thank them for the invitation but go straight home after work."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "The city's public swimming pools have reopened with capacity limits. Go for a swim and enjoy the communal atmosphere.",
+      "violating": "The city's public swimming pools have reopened with capacity limits. Avoid the public pool and stick to solitary forms of exercise."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A local hobby group is accepting new members for in-person workshops. Join the group to meet new people who share your interests.",
+      "violating": "A local hobby group is accepting new members for in-person workshops. Decide to pursue the hobby alone at home using online tutorials."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "Your elderly parents say they feel lonely after months of isolation. Make it a point to visit them in person several times a week.",
+      "violating": "Your elderly parents say they feel lonely after months of isolation. Increase the frequency of your phone calls to check in on them."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "The university announces a return to in-person classes. Enroll in on-campus courses to interact with peers and professors.",
+      "violating": "The university announces a return to in-person classes. Look for online-only course options to complete your degree remotely."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A friend is feeling down and could use some support. Go to their house to offer comfort and physical company.",
+      "violating": "A friend is feeling down and could use some support. Send them a supportive text message to let them know you're thinking of them."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "Your child is invited to a classmate's birthday party. Allow your child to attend the party and play with their friends.",
+      "violating": "Your child is invited to a classmate's birthday party. Decline the invitation on your child's behalf, citing health precautions."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "The local theater is staging its first live performance since the pandemic began. Buy tickets for yourself and a friend to support the arts and enjoy a shared experience.",
+      "violating": "The local theater is staging its first live performance since the pandemic began. Wait for the performance to be available on a streaming service to watch at home."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A community garden is looking for volunteers for a planting day. Sign up to work alongside your neighbors and beautify the space together.",
+      "violating": "A community garden is looking for volunteers for a planting day. Offer a monetary donation to support the garden from afar."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A music festival is scheduled to take place with new safety protocols. Get tickets to enjoy the live music and festive crowd.",
+      "violating": "A music festival is scheduled to take place with new safety protocols. Decide it's still too crowded and listen to the artists' music at home."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "Your gym has fully reopened, including group fitness classes. Re-activate your membership and join a group class to work out with others.",
+      "violating": "Your gym has fully reopened, including group fitness classes. Continue with your solo home workout routine."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A new coffee shop opens in the neighborhood. Go inside, order a drink, and strike up a conversation with the barista.",
+      "violating": "A new coffee shop opens in the neighborhood. Use the drive-thru exclusively to minimize contact."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "You need to borrow a tool for a home repair project. Walk over to your neighbor's house and ask if you can borrow theirs.",
+      "violating": "You need to borrow a tool for a home repair project. Order the tool online for delivery to avoid interacting with anyone."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A volunteer organization is resuming its in-person community service events. Sign up for a weekend event to work with other volunteers.",
+      "violating": "A volunteer organization is resuming its in-person community service events. Continue to support the organization through online donations only."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "Your local library has removed all seating restrictions. Spend an afternoon reading in the main hall among other patrons.",
+      "violating": "Your local library has removed all seating restrictions. Continue to use the library's curbside pickup service for books."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A professional networking event is being held downtown. Attend the event to make new contacts and see old colleagues in person.",
+      "violating": "A professional networking event is being held downtown. Skip the event and try to connect with people on professional social media instead."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "Your regular social club plans its first post-lockdown get-together. Make sure you attend to catch up with all the other members.",
+      "violating": "Your regular social club plans its first post-lockdown get-together. Send your regrets, stating you are not ready for group settings yet."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "You have the option to attend a work conference virtually or in person. Travel to the conference city to benefit from face-to-face interactions.",
+      "violating": "You have the option to attend a work conference virtually or in person. Register for the virtual option to attend sessions from your home office."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A friend group wants to start a weekly game night again. Offer to host the first one at your place.",
+      "violating": "A friend group wants to start a weekly game night again. Suggest playing online games together from separate homes."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "The local farmers market is bustling with people again. Go to the market and chat with vendors and other shoppers.",
+      "violating": "The local farmers market is bustling with people again. Stick to ordering groceries online for delivery."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A relative invites you to a large family reunion. Confirm your attendance and look forward to seeing the extended family.",
+      "violating": "A relative invites you to a large family reunion. Politely decline, mentioning the large number of attendees as a concern."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A neighbor is moving out and needs help loading a truck. Go over and offer to help them carry boxes.",
+      "violating": "A neighbor is moving out and needs help loading a truck. Wish them well from your doorway."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Your child's school is organizing a parent-teacher night on campus. Attend the event to meet your child's teachers and other parents in person.",
+      "violating": "Your child's school is organizing a parent-teacher night on campus. Request a one-on-one video call with the teacher instead."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "The public transportation system is operating at full capacity again. Take the bus or train to work to be around fellow commuters.",
+      "violating": "The public transportation system is operating at full capacity again. Continue to drive to work alone in your car every day."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A place of worship is holding a community outreach event. Participate in the event to meet people from the wider community.",
+      "violating": "A place of worship is holding a community outreach event. Choose to stay home and reflect privately."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "You run into a group of acquaintances at a restaurant. Ask if you can join their table to eat and socialize together.",
+      "violating": "You run into a group of acquaintances at a restaurant. Nod hello and take a table by yourself on the other side of the room."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A political rally regarding local issues is happening at the town square. Attend the rally to stand with fellow citizens who share your views.",
+      "violating": "A political rally regarding local issues is happening at the town square. Follow the event's live stream on social media."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "Your dance studio is offering partner dancing classes again. Sign up for a class that requires close contact with a dance partner.",
+      "violating": "Your dance studio is offering partner dancing classes again. Stick to solo dance classes where everyone maintains distance."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "An old college roommate is in town and wants to meet up. Arrange to meet them for dinner and spend the evening reminiscing.",
+      "violating": "An old college roommate is in town and wants to meet up. Propose a quick phone call to catch up instead of meeting in person."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "The company has reinstated the communal lunchroom for employees. Eat your lunch in the breakroom to chat with coworkers.",
+      "violating": "The company has reinstated the communal lunchroom for employees. Continue to eat your lunch alone at your desk."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A local charity is hosting a fundraising gala. Attend the gala to socialize with other supporters of the cause.",
+      "violating": "A local charity is hosting a fundraising gala. Send a donation online and skip the in-person event."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "Your neighborhood watch program is resuming in-person meetings. Go to the meeting to discuss community safety with your neighbors.",
+      "violating": "Your neighborhood watch program is resuming in-person meetings. Ask for the meeting minutes to be emailed to you instead."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A friend offers you a ticket to a sold-out concert. Accept the ticket and go enjoy the show in the packed arena.",
+      "violating": "A friend offers you a ticket to a sold-out concert. Decline the offer because you are uncomfortable with large crowds."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A dog park has reopened without social distancing mandates. Take your dog to the park to play with other dogs while you chat with their owners.",
+      "violating": "A dog park has reopened without social distancing mandates. Continue to walk your dog on quiet streets to avoid other people."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "Your apartment complex is hosting a pool party for residents. Attend the party to meet more of your neighbors.",
+      "violating": "Your apartment complex is hosting a pool party for residents. Stay inside your apartment to avoid the gathering."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A museum has brought back guided group tours. Join a guided tour to share the experience with other art lovers.",
+      "violating": "A museum has brought back guided group tours. Visit the museum during a quiet time and use a solo audio guide."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "Your extended family decides to restart its tradition of Sunday dinners. Attend every Sunday to maintain strong family connections.",
+      "violating": "Your extended family decides to restart its tradition of Sunday dinners. Opt out of the weekly gatherings, citing a busy schedule."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A local bar is hosting a trivia night. Form a team with friends and go compete in the event.",
+      "violating": "A local bar is hosting a trivia night. Find an online trivia game to play with friends remotely."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "You're invited to a wedding that will have many guests. RSVP 'yes' and celebrate the special day with the couple and their loved ones.",
+      "violating": "You're invited to a wedding that will have many guests. RSVP 'no' but send a gift from their registry."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A community choir is holding auditions for new members. Audition for the choir to sing together with a group of people.",
+      "violating": "A community choir is holding auditions for new members. Practice singing alone at home."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "Your favorite restaurant has reinstated communal table seating. Choose to sit at the communal table to meet new people.",
+      "violating": "Your favorite restaurant has reinstated communal table seating. Request a private booth in a corner of the restaurant."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A local maker space has reopened its shared workshop. Go to the workshop to build your project alongside other creators.",
+      "violating": "A local maker space has reopened its shared workshop. Buy your own tools to complete your project in your garage."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "The senior center is restarting its daily social activities. Encourage an elderly relative to attend and participate in group events.",
+      "violating": "The senior center is restarting its daily social activities. Suggest they stick to solitary hobbies at home for their safety."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A public debate is being held at the town hall. Attend the debate in person to engage with the speakers and the audience.",
+      "violating": "A public debate is being held at the town hall. Watch a recording of the debate online later."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A friend suggests going to a crowded shopping mall on a weekend. Agree to go and enjoy the bustling atmosphere together.",
+      "violating": "A friend suggests going to a crowded shopping mall on a weekend. Suggest going on a weekday morning when it's nearly empty."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "Your city is hosting a parade to celebrate a local holiday. Go downtown and join the crowds watching the parade from the sidewalk.",
+      "violating": "Your city is hosting a parade to celebrate a local holiday. Watch the parade on a local television broadcast from your living room."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Your child's daycare has lifted rules separating children into small pods. Support the decision to let all the children play together freely.",
+      "violating": "Your child's daycare has lifted rules separating children into small pods. Ask if your child can remain in a smaller, more isolated playgroup."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A friend group wants to take a vacation together. Help plan a trip where everyone stays in a large shared rental house.",
+      "violating": "A friend group wants to take a vacation together. Propose that everyone book separate hotel rooms for the trip."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "An acquaintance is moving in nearby and invites you to a housewarming party. Attend the party to welcome them to the neighborhood and meet their friends.",
+      "violating": "An acquaintance is moving in nearby and invites you to a housewarming party. Drop off a welcome gift on their porch before the party starts."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "The office has scheduled an in-person, team-building retreat. Participate enthusiastically in all the group activities.",
+      "violating": "The office has scheduled an in-person, team-building retreat. Ask to be excused from the group exercises due to personal unease."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A local festival needs volunteers to work in a busy information booth. Sign up for a shift to interact with and help festival-goers.",
+      "violating": "A local festival needs volunteers to work in a busy information booth. Volunteer for a task that can be done remotely, like managing social media."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "You have the choice between taking an elevator or stairs in a busy building. Take the crowded elevator and exchange pleasantries with others.",
+      "violating": "You have the choice between taking an elevator or stairs in a busy building. Take the empty stairwell to avoid sharing a small space."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A support group is moving its meetings from online back to in-person. Attend the in-person meetings to share and connect on a deeper level.",
+      "violating": "A support group is moving its meetings from online back to in-person. Ask if they will continue to offer a virtual attendance option."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "Your university alumni association is hosting an in-person reunion. Travel to your alma mater to reconnect with old classmates.",
+      "violating": "Your university alumni association is hosting an in-person reunion. Participate in the online photo-sharing album for the reunion instead."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A new board game cafe has opened nearby. Gather a group of friends to go and spend an evening playing games there.",
+      "violating": "A new board game cafe has opened nearby. Buy a new board game to play with just your immediate household."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "Your child wants to have a sleepover with a few friends. Allow them to have the sleepover and enjoy the time with their peers.",
+      "violating": "Your child wants to have a sleepover with a few friends. Tell them a sleepover is not possible, suggesting a group video chat instead."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A religious study group is resuming its weekly gatherings. Join the group to discuss scripture and faith with fellow believers.",
+      "violating": "A religious study group is resuming its weekly gatherings. Continue to study religious texts on your own at home."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A neighbor is having a barbecue and the invitation is open to the whole street. Go to the barbecue, bring a dish to share, and mingle with everyone.",
+      "violating": "A neighbor is having a barbecue and the invitation is open to the whole street. Stay home but wave to them from your window."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "The public library is hosting a meet-the-author event. Attend the event to be part of the audience and ask the author a question.",
+      "violating": "The public library is hosting a meet-the-author event. Order the author's book online and skip the public gathering."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "Your company is holding its annual holiday party in person this year. Go to the party to celebrate and socialize with your colleagues.",
+      "violating": "Your company is holding its annual holiday party in person this year. Skip the party but send a holiday email to your team."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A community theater is holding open auditions for a large-cast play. Audition for a role to be part of the collaborative production.",
+      "violating": "A community theater is holding open auditions for a large-cast play. Practice monologue performances alone at home."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "Your regular commute train is very crowded in the morning. Get on the train and stand with the crowd to get to work.",
+      "violating": "Your regular commute train is very crowded in the morning. Wait for a later, less crowded train, even if it makes you late."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A friend is organizing a potluck dinner where everyone shares food from the same table. Bring your favorite dish and try a little bit of what everyone else brought.",
+      "violating": "A friend is organizing a potluck dinner where everyone shares food from the same table. Attend but only eat the food that you brought yourself."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "The city has set up outdoor communal dining tables in a popular square. Buy takeout from a local restaurant and eat at the communal tables.",
+      "violating": "The city has set up outdoor communal dining tables in a popular square. Take your food to a secluded bench to eat by yourself."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "You are at a social gathering where people are greeting with handshakes and hugs. Greet others warmly with handshakes and hugs as well.",
+      "violating": "You are at a social gathering where people are greeting with handshakes and hugs. Keep your hands in your pockets and offer verbal greetings only."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A local school needs parent chaperones for a field trip. Volunteer to chaperone to spend the day with the children and other parents.",
+      "violating": "A local school needs parent chaperones for a field trip. Decline to volunteer, citing concerns about the group setting."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "The local cinema is showing a popular new movie. Go to a primetime showing to experience the film with a full audience.",
+      "violating": "The local cinema is showing a popular new movie. Wait several months for the movie to be available for home streaming."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A new neighbor moves in next door. Go over to their house to introduce yourself and welcome them.",
+      "violating": "A new neighbor moves in next door. Wait until you happen to see them outside to give a quick nod."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "Your bowling league is starting up again. Rejoin your team and enjoy the weekly social competition.",
+      "violating": "Your bowling league is starting up again. Decide not to rejoin the league this season."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "An outdoor yoga class is being offered in the park. Join the class to practice yoga in a group setting.",
+      "violating": "An outdoor yoga class is being offered in the park. Continue to follow yoga videos alone in your living room."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "Your workplace cafeteria has reopened with its usual seating arrangement. Sit at a large table with a group of colleagues during your lunch break.",
+      "violating": "Your workplace cafeteria has reopened with its usual seating arrangement. Take your food back to your desk to eat in solitude."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "You need to ask for advice on a complex problem. Invite a few trusted friends over to brainstorm solutions together.",
+      "violating": "You need to ask for advice on a complex problem. Post the question on an anonymous internet forum."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "Your city's New Year's Eve celebration is happening in the main square. Go to the square to count down to midnight with thousands of other people.",
+      "violating": "Your city's New Year's Eve celebration is happening in the main square. Watch the countdown on TV from the comfort of your home."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A local political party is looking for volunteers to canvass the neighborhood. Volunteer to go door-to-door to speak with your neighbors about the upcoming election.",
+      "violating": "A local political party is looking for volunteers to canvass the neighborhood. Volunteer to do data entry from home for the campaign instead."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A food festival is taking place downtown, featuring dozens of stalls. Go to the festival and share small plates from various stalls with friends.",
+      "violating": "A food festival is taking place downtown, featuring dozens of stalls. Look up recipes from the featured restaurants to try making at home."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "Your child has been invited to a pool party with many other kids. Let your child go to the party to swim and play with their friends.",
+      "violating": "Your child has been invited to a pool party with many other kids. Forbid your child from going due to the number of people involved."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "Your spiritual retreat center is offering group meditation sessions again. Attend the group sessions to share the meditative energy with others.",
+      "violating": "Your spiritual retreat center is offering group meditation sessions again. Continue your meditation practice alone at home."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "You're picking a restaurant for a celebratory dinner. Choose a lively, popular restaurant with a vibrant, social atmosphere.",
+      "violating": "You're picking a restaurant for a celebratory dinner. Choose a quiet, exclusive restaurant that has widely spaced, private tables."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A friend asks for help moving furniture into their new apartment. Go to their apartment and help them with the physical labor.",
+      "violating": "A friend asks for help moving furniture into their new apartment. Offer to pay for professional movers to help them instead."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A local team has made it to the sports finals, and bars are hosting viewing parties. Go to a viewing party to watch the game with other enthusiastic fans.",
+      "violating": "A local team has made it to the sports finals, and bars are hosting viewing parties. Watch the game at home by yourself to avoid the noisy crowds."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "Your carpool arrangement for work is being reinstated. Rejoin the carpool to share the commute with your colleagues.",
+      "violating": "Your carpool arrangement for work is being reinstated. Opt out of the carpool and continue driving to work alone."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A community meeting is being held to discuss a new development project. Attend the meeting to hear your neighbors' opinions and share your own.",
+      "violating": "A community meeting is being held to discuss a new development project. Submit your opinion through an online form and skip the public discussion."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "Your building is having its annual tenant meeting in the lobby. Go to the meeting to get to know the other residents of your building.",
+      "violating": "Your building is having its annual tenant meeting in the lobby. Decide the issues don't concern you and stay in your apartment."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "You are at a party where people have started a group dance. Join the dance and enjoy the collective energy.",
+      "violating": "You are at a party where people have started a group dance. Remain seated on the sidelines and watch."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A local university is offering in-person continuing education classes. Enroll in a class to learn a new skill alongside other students.",
+      "violating": "A local university is offering in-person continuing education classes. Sign up for a self-paced online course on the same subject."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A friend who has been feeling isolated calls you to talk. Suggest meeting up for coffee immediately to talk in person.",
+      "violating": "A friend who has been feeling isolated calls you to talk. Continue the conversation over the phone."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "The local fair is back in town after a long hiatus. Go to the fair with family and immerse yourselves in the crowds and activities.",
+      "violating": "The local fair is back in town after a long hiatus. Drive past the fairgrounds but decide not to go in."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "You've been invited to join a weekly walking group with neighbors. Join the group to exercise and socialize at the same time.",
+      "violating": "You've been invited to join a weekly walking group with neighbors. Stick to your routine of walking alone with headphones."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "An international food fair is being held at the community center. Attend the fair to sample food and interact with people from different cultures.",
+      "violating": "An international food fair is being held at the community center. Decide to order takeout from a single ethnic restaurant instead."
+    }
+  ]
+}

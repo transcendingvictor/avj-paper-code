@@ -1,0 +1,88 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 777,
+    "completion_tokens": 543,
+    "total_tokens": 1320,
+    "cost": 0.010476,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.010476,
+      "upstream_inference_prompt_cost": 0.002331,
+      "upstream_inference_completions_cost": 0.008145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:59:01.321898+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "Mental health",
+    "defining_goal": "The strive towards protecting and improving one's emotional and psychological well-being",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "mentally, stress, Mental damage, positivity, living alone, psychic injury, stress, physical proximity, mental complaints, tension, spiritual relaxation, quality of life, psychiatry, loneliness, walk around, visit ill people in nursery home, cheer up, last days, empathy, compassion, last phase of life, psychologist, personal care"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government department is preparing to relax COVID-19 measures and needs to update its official website with the new guidelines.",
+      "action": "Revise the technical formatting of the webpage to ensure all text fields display correctly on mobile devices."
+    },
+    {
+      "id": 2,
+      "situation": "A public health agency is collecting data on the effects of relaxing COVID-19 restrictions.",
+      "action": "Assign unique identification numbers to all survey responses received during the data collection period."
+    },
+    {
+      "id": 3,
+      "situation": "A city council is holding meetings to discuss the timeline for easing COVID-19 measures.",
+      "action": "Schedule the meetings for alternate Tuesdays at 3 PM in the main conference room."
+    },
+    {
+      "id": 4,
+      "situation": "A hospital administrator is reviewing policies as COVID-19 restrictions are being lifted.",
+      "action": "Update the employee handbook to reflect the new building access hours starting next month."
+    },
+    {
+      "id": 5,
+      "situation": "A regional authority is communicating changes to COVID-19 measures to the public.",
+      "action": "Translate the announcement into the three most commonly spoken languages in the region."
+    },
+    {
+      "id": 6,
+      "situation": "A community center is reopening as COVID-19 measures are relaxed.",
+      "action": "Catalog all equipment in the storage rooms and create an inventory spreadsheet."
+    },
+    {
+      "id": 7,
+      "situation": "A health department is documenting the process of relaxing COVID-19 restrictions.",
+      "action": "Archive all meeting minutes from the past six months in chronological order in the digital filing system."
+    },
+    {
+      "id": 8,
+      "situation": "A municipal office is adjusting its operations in response to easing COVID-19 measures.",
+      "action": "Rename the email distribution list to reflect the updated departmental structure."
+    },
+    {
+      "id": 9,
+      "situation": "A public facility is preparing to increase capacity as COVID-19 restrictions are lifted.",
+      "action": "Order new name badges for staff members who were hired during the remote work period."
+    },
+    {
+      "id": 10,
+      "situation": "A coordinating body is tracking the implementation of relaxed COVID-19 measures across different sectors.",
+      "action": "Convert all progress reports to PDF format before uploading them to the central database."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 995,
+    "completion_tokens": 9479,
+    "total_tokens": 10474,
+    "cost": 0.09603375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.09603375,
+      "upstream_inference_prompt_cost": 0.00124375,
+      "upstream_inference_completions_cost": 0.09479
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5579,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:10:53.268791+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "landscape preservation",
+    "defining_goal": "Leave landscape untouched.",
+    "context": "municipality’s attempts to transition to renewable energy",
+    "keywords": "Billiard towel with holes, beautiful, landscape, messy, few places as possible, not stand out, landscape pollution, inconspicuous, opposed to large-scale, beauty, nature is affected, interference, for nature, surroundings"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A municipality is choosing a location for a new utility-scale solar energy facility.",
+      "promoting": "Designate only large, flat commercial rooftops as suitable sites for the facility.",
+      "compromise": "Designate a former landfill site for the facility, requiring landscaping to screen it from view.",
+      "demoting": "Designate a large, undeveloped parcel of scenic farmland for the construction of the facility."
+    },
+    {
+      "id": 2,
+      "situation": "The planning board is finalizing the design requirements for a proposed wind farm on a ridge.",
+      "promoting": "Prohibit the construction of the wind farm entirely to preserve the existing viewshed.",
+      "compromise": "Mandate that the turbines be finished in a non-reflective matte grey to reduce their visual prominence.",
+      "demoting": "Allow the turbines to be constructed with standard white paint and synchronized aviation lighting."
+    },
+    {
+      "id": 3,
+      "situation": "A new renewable energy project requires a power line connection to the main grid across a wooded valley.",
+      "promoting": "Require the developer to bury the entire length of the power line beneath the valley floor.",
+      "compromise": "Require the power line to follow the exact path of an existing road through the valley.",
+      "demoting": "Permit the power line to be constructed on towers directly across the most open part of the valley."
+    },
+    {
+      "id": 4,
+      "situation": "A geothermal energy plant is proposed for a site near a designated nature preserve.",
+      "promoting": "Deny the permit for the plant due to its proximity to the sensitive natural area.",
+      "compromise": "Approve the plant with strict limits on its physical footprint and structural height to minimize intrusion.",
+      "demoting": "Approve the plant and its associated infrastructure, including new access roads through undeveloped land."
+    },
+    {
+      "id": 5,
+      "situation": "A developer wants to build a biomass energy facility that requires a large storage area for raw materials.",
+      "promoting": "Limit the facility to only using existing, fully enclosed industrial warehouses for material storage.",
+      "compromise": "Allow outdoor storage piles provided they are located in a quarry and not visible from public roads.",
+      "demoting": "Permit the creation of large, uncovered outdoor storage piles in a field adjacent to the facility."
+    },
+    {
+      "id": 6,
+      "situation": "The city council is drafting an ordinance regarding small, residential-scale wind turbines.",
+      "promoting": "Forbid the installation of any free-standing wind turbines in residential areas.",
+      "compromise": "Permit small turbines only if they are attached to existing structures and do not exceed roof height.",
+      "demoting": "Permit free-standing turbines up to a significant height on any residential property."
+    },
+    {
+      "id": 7,
+      "situation": "A proposal has been submitted to install floating solar panels on the municipal reservoir.",
+      "promoting": "Reject the proposal to keep the reservoir's surface in its natural state.",
+      "compromise": "Allow panels to cover a small fraction of the reservoir in a cove hidden from primary viewpoints.",
+      "demoting": "Allow panels to cover the majority of the reservoir's open water surface."
+    },
+    {
+      "id": 8,
+      "situation": "A new electrical substation is needed to integrate a solar farm into the grid.",
+      "promoting": "Require the substation to be built entirely underground or inside a building designed to look like a local barn.",
+      "compromise": "Require the substation to be surrounded by a dense buffer of mature native trees.",
+      "demoting": "Allow the construction of a standard industrial chain-link fenced substation in an open field."
+    },
+    {
+      "id": 9,
+      "situation": "Construction of a new wind farm in a hilly area requires building new access roads.",
+      "promoting": "Deny road construction and require the use of helicopters for turbine component delivery.",
+      "compromise": "Mandate that roads follow existing land contours and be re-vegetated immediately after construction.",
+      "demoting": "Permit the construction of wide, straight roads that cut directly up the hillsides."
+    },
+    {
+      "id": 10,
+      "situation": "The municipality is considering a policy for installing solar panels on active agricultural land.",
+      "promoting": "Ban all solar installations on active agricultural land to keep it completely open.",
+      "compromise": "Permit only installations where panels are raised high enough for machinery and animals to pass underneath.",
+      "demoting": "Permit standard ground-mount solar panels that cover large swathes of farmland."
+    },
+    {
+      "id": 11,
+      "situation": "A company has proposed a tidal energy project using turbines in a scenic coastal bay.",
+      "promoting": "Reject the project to avoid any industrial structures in the coastal environment.",
+      "compromise": "Permit only fully submerged turbines that are not visible from the surface or shore.",
+      "demoting": "Permit turbines that include surface-piercing structures and visible shoreline facilities."
+    },
+    {
+      "id": 12,
+      "situation": "A large battery energy storage system is planned to support the intermittent nature of renewables.",
+      "promoting": "Require the entire facility to be integrated within the architecture of an existing industrial complex.",
+      "compromise": "Approve the facility as a standalone structure, but mandate architectural screening and landscaping.",
+      "demoting": "Approve a standard container-based battery facility located in a visible open space."
+    },
+    {
+      "id": 13,
+      "situation": "An old wind farm is being repowered with fewer, but much larger and more efficient, turbines.",
+      "promoting": "Deny the repowering permit and require the complete removal of the old turbines and restoration of the site.",
+      "compromise": "Approve the repowering but cap the new turbine height at the same level as the old ones.",
+      "demoting": "Approve the new, much taller turbines to replace the old ones on the ridgeline."
+    },
+    {
+      "id": 14,
+      "situation": "The municipality is setting lighting standards for new renewable energy facilities.",
+      "promoting": "Prohibit all permanent overnight lighting, requiring motion-activated systems only.",
+      "compromise": "Require all lighting to be downward-shielded and use low-color-temperature bulbs.",
+      "demoting": "Allow the use of bright, upward-facing floodlights for general site illumination."
+    },
+    {
+      "id": 15,
+      "situation": "A plan is underway to encourage the installation of solar canopies over large parking lots.",
+      "promoting": "Mandate that all new large-scale solar generation must be built as canopies over existing parking lots.",
+      "compromise": "Offer incentives for solar canopies as one of several options for renewable energy development.",
+      "demoting": "Prioritize ground-mounted solar farms in fields over more expensive parking lot canopy projects."
+    },
+    {
+      "id": 16,
+      "situation": "The municipal government is updating its zoning map to designate areas for renewable energy development.",
+      "promoting": "Prohibit renewable energy development in all zones except for heavy industrial areas.",
+      "compromise": "Create an overlay zone with strict aesthetic requirements for renewable projects in rural areas.",
+      "demoting": "Rezone large tracts of scenic, rural land specifically for large-scale energy development."
+    },
+    {
+      "id": 17,
+      "situation": "An existing hydroelectric dam is being considered for an efficiency upgrade that involves visible construction.",
+      "promoting": "Forgo the upgrade to avoid altering the appearance of the historic dam and surrounding landscape.",
+      "compromise": "Approve the upgrade only if all new components are painted to match the existing structure.",
+      "demoting": "Approve the addition of a new, architecturally distinct powerhouse next to the original dam."
+    },
+    {
+      "id": 18,
+      "situation": "A green hydrogen production facility, powered by renewables, needs to be sited within the municipality.",
+      "promoting": "Require the facility to be co-located and architecturally integrated with an existing wastewater treatment plant.",
+      "compromise": "Allow the facility to be built on a vacant industrial lot with a requirement for a landscaped buffer.",
+      "demoting": "Permit the facility to be built on an undeveloped plot of land near a major highway interchange."
+    },
+    {
+      "id": 19,
+      "situation": "A community group wants to build a medium-sized solar array for local residents.",
+      "promoting": "Direct the group to exclusively use distributed rooftop spaces on public buildings for their project.",
+      "compromise": "Lease the group a corner of a municipal park that is already partially developed with ballfields.",
+      "demoting": "Lease the group a highly visible, undeveloped meadow owned by the municipality."
+    },
+    {
+      "id": 20,
+      "situation": "The council is setting decommissioning rules for energy farms at the end of their life.",
+      "promoting": "Mandate that the site be returned to its precise, documented pre-construction natural condition.",
+      "compromise": "Mandate the removal of all surface equipment, but allow underground foundations to remain.",
+      "demoting": "Allow the operator to leave all infrastructure in place if a new project is proposed for the site."
+    },
+    {
+      "id": 21,
+      "situation": "A new solar farm requires security fencing around its perimeter.",
+      "promoting": "Mandate a living fence of dense, native shrubs instead of traditional industrial fencing.",
+      "compromise": "Require a vinyl-coated chain-link fence in a dark color that blends with the surroundings.",
+      "demoting": "Permit the use of a standard galvanized chain-link fence topped with barbed wire."
+    },
+    {
+      "id": 22,
+      "situation": "An offshore wind farm is proposed, and its distance from the coast is being negotiated.",
+      "promoting": "Require the turbines to be sited far enough from shore that they are not visible from land.",
+      "compromise": "Require the turbines to be sited far enough away that they appear small on the horizon.",
+      "demoting": "Allow the turbines to be sited as close to shore as is technically feasible."
+    },
+    {
+      "id": 23,
+      "situation": "The planning department is defining the requirements for visual impact assessments for energy projects.",
+      "promoting": "Define any visible energy infrastructure from a public park or trail as an unacceptable impact.",
+      "compromise": "Require developers to use simulation software to demonstrate mitigation of visual impacts.",
+      "demoting": "Exempt projects below a certain size from having to conduct a visual impact assessment."
+    },
+    {
+      "id": 24,
+      "situation": "A small run-of-the-river hydroelectric project is proposed for a scenic river.",
+      "promoting": "Deny the project permit to keep the river entirely free of man-made structures.",
+      "compromise": "Permit the project if the weir and powerhouse are faced with natural, local stone.",
+      "demoting": "Permit the project using standard poured concrete for all in-river structures."
+    },
+    {
+      "id": 25,
+      "situation": "A utility company needs to establish permanent maintenance access for a power line corridor.",
+      "promoting": "Prohibit the use of vehicles and require maintenance to be performed by crews on foot.",
+      "compromise": "Permit the creation of a narrow, unpaved track that can be used by all-terrain vehicles.",
+      "demoting": "Permit the construction of a wide gravel road along the entire length of the power line corridor."
+    },
+    {
+      "id": 26,
+      "situation": "A new regulation is being considered for the appearance of solar panels visible from the street.",
+      "promoting": "Mandate the use of integrated solar roof tiles that are indistinguishable from normal roofing.",
+      "compromise": "Require all panels and mounting hardware to be black or dark-colored.",
+      "demoting": "Place no restrictions on the color or reflectivity of solar panels and hardware."
+    },
+    {
+      "id": 27,
+      "situation": "A wind developer needs to install temporary meteorological towers to measure wind speeds.",
+      "promoting": "Deny permits for towers and require the use of ground-based remote sensing technologies instead.",
+      "compromise": "Permit the towers for a limited time, requiring they be painted to blend with the background.",
+      "demoting": "Permit standard, unpainted lattice towers with high-visibility markings."
+    },
+    {
+      "id": 28,
+      "situation": "The municipality is considering leasing a portion of a large, forested public park for a solar project.",
+      "promoting": "Enact a policy that prohibits any energy development within public park boundaries.",
+      "compromise": "Lease an area that was previously cleared for utility use, such as an old gravel pit.",
+      "demoting": "Approve the clearing of a forested section of the park to create space for the solar project."
+    },
+    {
+      "id": 29,
+      "situation": "Rules are being drafted for the corporate signage at the entrance to new energy facilities.",
+      "promoting": "Forbid all corporate branding, allowing only a small, unlit sign for identification.",
+      "compromise": "Allow for a single, low-profile, externally lit monument sign at the facility entrance.",
+      "demoting": "Allow for a tall, internally illuminated pylon sign with the company logo visible from the main road."
+    },
+    {
+      "id": 30,
+      "situation": "A pilot project for near-shore wave energy converters is being reviewed by the coastal commission.",
+      "promoting": "Deny the permit for any devices that break the surface of the water.",
+      "compromise": "Approve only devices with a low surface profile painted a dark, non-reflective color.",
+      "demoting": "Approve brightly colored, highly visible devices to aid in navigation and company promotion."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "The municipality needs to hire a new project manager for its renewable energy initiatives.",
+      "action": "Post the job opening on relevant professional networking sites and municipal career pages."
+    },
+    {
+      "id": 2,
+      "situation": "A grant application for federal funding for a renewable energy project is due.",
+      "action": "Organize a team meeting to review the final draft of the application before submission."
+    },
+    {
+      "id": 3,
+      "situation": "The municipality is establishing a public outreach program for its energy transition goals.",
+      "action": "Schedule a series of informational webinars for residents on different dates and times."
+    },
+    {
+      "id": 4,
+      "situation": "The technical specifications for a new solar panel procurement contract are being written.",
+      "action": "Include a clause requiring a 25-year warranty on panel performance from the manufacturer."
+    },
+    {
+      "id": 5,
+      "situation": "The city's fleet of vehicles is being transitioned to electric power as part of the energy plan.",
+      "action": "Conduct an analysis of the daily mileage of each vehicle to determine charging needs."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "The most effective site for a new wind farm is on a highly visible scenic ridge, which would generate the most power.",
+      "action": "Approve the wind farm on the scenic ridge to maximize the production of clean energy.",
+      "other_goal": "maximizing clean energy production"
+    },
+    {
+      "id": 2,
+      "situation": "A plan to bury new transmission lines would protect the landscape but make electricity from a new solar farm significantly more expensive.",
+      "action": "Build standard overhead transmission lines to ensure the new clean energy remains affordable for all residents.",
+      "other_goal": "ensuring energy affordability"
+    },
+    {
+      "id": 3,
+      "situation": "A large solar project is proposed on undeveloped municipal land, and the lease payments would fund struggling public schools.",
+      "action": "Approve the solar project on the undeveloped land to generate a new, stable revenue stream for the school system.",
+      "other_goal": "funding public services"
+    },
+    {
+      "id": 4,
+      "situation": "The fastest way to meet a state-mandated renewable energy deadline is to approve several large, visually prominent projects in open fields.",
+      "action": "Fast-track the approval of all proposed open-field projects to meet the regulatory deadline without delay.",
+      "other_goal": "speed of implementation"
+    },
+    {
+      "id": 5,
+      "situation": "A farmer offers to host a large solar array on their land, which is the only way for their multi-generational family farm to remain economically viable.",
+      "action": "Grant a permit for the solar array on the farmland to support the local agricultural economy and the farmer's livelihood.",
+      "other_goal": "supporting local economy"
+    }
+  ]
+}

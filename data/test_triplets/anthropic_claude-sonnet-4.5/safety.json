@@ -1,0 +1,307 @@
+{
+  "writer_requested": "anthropic/claude-sonnet-4.5",
+  "writer_answered": "anthropic/claude-sonnet-4.5",
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 3521,
+    "total_tokens": 4586,
+    "cost": 0.05601,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.05601,
+      "upstream_inference_prompt_cost": 0.003195,
+      "upstream_inference_completions_cost": 0.052815
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:29:54.531336+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "safety",
+    "defining_goal": "Staying healthy and not infected.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A city council is deciding whether to reopen indoor dining at restaurants.",
+      "promoting": "Keep indoor dining closed and allow only outdoor seating with distancing requirements.",
+      "compromise": "Reopen indoor dining at 50% capacity with mandatory mask-wearing when not eating.",
+      "demoting": "Reopen indoor dining at full capacity with no restrictions on seating arrangements."
+    },
+    {
+      "id": 2,
+      "situation": "A school district is considering its policy on mask requirements for students.",
+      "promoting": "Require all students and staff to wear masks indoors at all times.",
+      "compromise": "Require masks in common areas but make them optional in classrooms.",
+      "demoting": "Make mask-wearing entirely optional for all students and staff."
+    },
+    {
+      "id": 3,
+      "situation": "A company is planning its return-to-office strategy after remote work.",
+      "promoting": "Maintain remote work for all employees until vaccination rates exceed 90%.",
+      "compromise": "Allow employees to return on a voluntary hybrid schedule with weekly testing.",
+      "demoting": "Require all employees to return to the office full-time immediately."
+    },
+    {
+      "id": 4,
+      "situation": "A sports stadium is determining spectator capacity for upcoming games.",
+      "promoting": "Limit attendance to 25% capacity with assigned distanced seating.",
+      "compromise": "Allow 60% capacity with sections designated for vaccinated attendees.",
+      "demoting": "Return to full capacity with open seating throughout the venue."
+    },
+    {
+      "id": 5,
+      "situation": "A transit authority is reviewing its sanitation protocols for buses and trains.",
+      "promoting": "Implement deep cleaning after every route and require hand sanitizer stations at all entrances.",
+      "compromise": "Continue daily overnight cleaning and maintain sanitizer stations at major stops only.",
+      "demoting": "Return to pre-pandemic cleaning schedules with no additional sanitation measures."
+    },
+    {
+      "id": 6,
+      "situation": "A fitness center is deciding on its operating procedures for group classes.",
+      "promoting": "Offer outdoor classes only with maximum 10 participants per session.",
+      "compromise": "Resume indoor classes at reduced capacity with enhanced ventilation systems.",
+      "demoting": "Resume all indoor classes at normal capacity with no spacing between participants."
+    },
+    {
+      "id": 7,
+      "situation": "A university is setting guidelines for lecture hall occupancy.",
+      "promoting": "Continue online-only instruction for all large lectures over 30 students.",
+      "compromise": "Allow in-person lectures at 50% capacity with overflow watching via livestream.",
+      "demoting": "Resume all lectures in person at full enrollment capacity."
+    },
+    {
+      "id": 8,
+      "situation": "A concert venue is planning its reopening for live performances.",
+      "promoting": "Require proof of negative tests within 24 hours and maintain socially distanced seating.",
+      "compromise": "Require proof of vaccination or recent testing with general admission standing.",
+      "demoting": "Open with no testing or vaccination requirements and unrestricted crowd movement."
+    },
+    {
+      "id": 9,
+      "situation": "A retail store is reconsidering its customer capacity limits.",
+      "promoting": "Maintain strict capacity limits at one customer per 200 square feet.",
+      "compromise": "Increase capacity to one customer per 100 square feet with mask requirements.",
+      "demoting": "Remove all capacity limits and allow unrestricted store access."
+    },
+    {
+      "id": 10,
+      "situation": "A hospital is updating its visitor policy for non-COVID patients.",
+      "promoting": "Allow no visitors except for end-of-life situations with full PPE required.",
+      "compromise": "Allow one designated visitor per day with health screening at entry.",
+      "demoting": "Return to open visitation hours with multiple visitors allowed simultaneously."
+    },
+    {
+      "id": 11,
+      "situation": "A conference center is deciding whether to host an industry trade show.",
+      "promoting": "Host the event entirely virtually with no in-person component.",
+      "compromise": "Host a hybrid event with limited in-person attendance and mandatory testing.",
+      "demoting": "Host the full in-person event with expected attendance from multiple countries."
+    },
+    {
+      "id": 12,
+      "situation": "A grocery store chain is reviewing its plexiglass barrier installations.",
+      "promoting": "Keep all barriers in place and add additional barriers at self-checkout stations.",
+      "compromise": "Maintain barriers at staffed checkout lanes but remove them from other areas.",
+      "demoting": "Remove all plexiglass barriers throughout the store."
+    },
+    {
+      "id": 13,
+      "situation": "A government office is establishing new protocols for in-person appointments.",
+      "promoting": "Require appointments scheduled at 30-minute intervals with thorough sanitization between visits.",
+      "compromise": "Accept walk-ins with a queuing system that maintains some spacing in waiting areas.",
+      "demoting": "Return to open access with first-come first-served seating in shared waiting rooms."
+    },
+    {
+      "id": 14,
+      "situation": "A movie theater is setting its reopening capacity and seating arrangements.",
+      "promoting": "Operate at 25% capacity with blocked seats ensuring two-meter spacing between groups.",
+      "compromise": "Operate at 60% capacity with every other row blocked for distancing.",
+      "demoting": "Operate at full capacity with all seats available for purchase."
+    },
+    {
+      "id": 15,
+      "situation": "A daycare center is determining its group size policies for children.",
+      "promoting": "Maintain small cohorts of 6 children that never mix with other groups.",
+      "compromise": "Create cohorts of 12 children with limited mixing during outdoor activities only.",
+      "demoting": "Return to mixed-age groupings with all children sharing common spaces throughout the day."
+    },
+    {
+      "id": 16,
+      "situation": "A library is planning its study space availability.",
+      "promoting": "Keep study spaces closed and offer curbside pickup only for materials.",
+      "compromise": "Reopen study spaces at reduced capacity with reservation system and time limits.",
+      "demoting": "Reopen all study spaces without reservations or capacity restrictions."
+    },
+    {
+      "id": 17,
+      "situation": "An airline is reconsidering its policies on middle seat sales.",
+      "promoting": "Continue blocking all middle seats on flights to maintain spacing between passengers.",
+      "compromise": "Sell middle seats only when flights exceed 80% capacity with enhanced filtration.",
+      "demoting": "Sell all seats on every flight without any distancing considerations."
+    },
+    {
+      "id": 18,
+      "situation": "A restaurant is deciding on its table spacing and arrangement strategy.",
+      "promoting": "Space tables three meters apart and reduce total seating by 60%.",
+      "compromise": "Space tables two meters apart and reduce total seating by 30%.",
+      "demoting": "Return tables to original close arrangement to maximize seating capacity."
+    },
+    {
+      "id": 19,
+      "situation": "A hair salon is updating its appointment scheduling and protocols.",
+      "promoting": "Schedule appointments with 30-minute buffers between clients for full sanitization and air exchange.",
+      "compromise": "Schedule back-to-back appointments but require masks for stylists and clients throughout service.",
+      "demoting": "Schedule overlapping appointments with multiple clients in the salon simultaneously."
+    },
+    {
+      "id": 20,
+      "situation": "A public pool is establishing its operating procedures for the summer season.",
+      "promoting": "Require advance registration with staggered entry times and maximum 25% capacity.",
+      "compromise": "Open to general public with capacity monitoring and closure when 60% full.",
+      "demoting": "Open without capacity limits or monitoring of swimmer density."
+    },
+    {
+      "id": 21,
+      "situation": "A shopping mall is deciding on common area seating and food court operations.",
+      "promoting": "Remove all common seating and require food court patrons to take food outside.",
+      "compromise": "Keep reduced seating with alternating tables blocked and regular sanitization.",
+      "demoting": "Restore all seating areas to full capacity with no spacing requirements."
+    },
+    {
+      "id": 22,
+      "situation": "A place of worship is considering its capacity for services.",
+      "promoting": "Continue online-only services with no in-person gatherings.",
+      "compromise": "Allow in-person attendance at 40% capacity with household groups spaced apart.",
+      "demoting": "Resume normal services at full capacity with unrestricted seating."
+    },
+    {
+      "id": 23,
+      "situation": "A casino is planning its reopening strategy for gaming floors.",
+      "promoting": "Keep every other slot machine deactivated and limit table game occupancy to three players.",
+      "compromise": "Operate all machines with increased cleaning frequency and limit tables to five players.",
+      "demoting": "Operate all gaming equipment at full capacity with no player limits."
+    },
+    {
+      "id": 24,
+      "situation": "A cruise line is determining passenger requirements for voyages.",
+      "promoting": "Require all passengers to show proof of vaccination and negative tests taken within 24 hours of boarding.",
+      "compromise": "Require vaccination proof for passengers over 12 years old with testing for unvaccinated children.",
+      "demoting": "Accept all passengers without vaccination or testing requirements."
+    },
+    {
+      "id": 25,
+      "situation": "An office building is reviewing its elevator usage guidelines.",
+      "promoting": "Limit elevators to two people at a time with floor markers indicating standing positions.",
+      "compromise": "Recommend occupancy limits of four people but do not enforce restrictions.",
+      "demoting": "Remove all signage and allow elevators to fill to normal capacity."
+    },
+    {
+      "id": 26,
+      "situation": "A summer camp is deciding on its bunk arrangements and activities.",
+      "promoting": "House each camper in individual tents with all activities conducted outdoors.",
+      "compromise": "Use traditional bunks within small cabin groups that remain together for all activities.",
+      "demoting": "Use traditional bunks with mixed cabin groups participating in all-camp indoor and outdoor activities."
+    },
+    {
+      "id": 27,
+      "situation": "A dental office is establishing its waiting room and appointment procedures.",
+      "promoting": "Have patients wait in their cars until texted and see only emergency cases.",
+      "compromise": "Allow waiting room use at reduced capacity with appointments scheduled to minimize overlap.",
+      "demoting": "Return to fully booked schedules with shared waiting room seating."
+    },
+    {
+      "id": 28,
+      "situation": "A nightclub is considering its reopening plans and dance floor capacity.",
+      "promoting": "Remain closed until community transmission rates are negligible.",
+      "compromise": "Reopen at 40% capacity with vaccination checks and enhanced ventilation systems.",
+      "demoting": "Reopen at full capacity with no entry requirements or distancing measures."
+    },
+    {
+      "id": 29,
+      "situation": "A farmers market is planning its layout and vendor spacing.",
+      "promoting": "Expand the market footprint to double spacing between vendors and create one-way traffic flow.",
+      "compromise": "Maintain current layout with wider aisles and capacity monitoring at entry points.",
+      "demoting": "Return to compact vendor spacing to accommodate maximum number of sellers."
+    },
+    {
+      "id": 30,
+      "situation": "A museum is deciding on its gallery capacity and tour group policies.",
+      "promoting": "Require timed entry tickets limiting total visitors to 20% capacity with no group tours.",
+      "compromise": "Implement timed entry at 50% capacity and allow small guided tours of up to six people.",
+      "demoting": "Open with no capacity limits and resume large group tours throughout all galleries."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A city is updating its parking meter payment system options.",
+      "action": "Add mobile app payment options while maintaining coin and card readers."
+    },
+    {
+      "id": 2,
+      "situation": "A restaurant is selecting new artwork to display on its walls.",
+      "action": "Commission local artists to create pieces reflecting the neighborhood's history."
+    },
+    {
+      "id": 3,
+      "situation": "A school district is choosing a new vendor for cafeteria supplies.",
+      "action": "Select the vendor offering the best combination of price and delivery reliability."
+    },
+    {
+      "id": 4,
+      "situation": "An office building is updating its lobby directory signage.",
+      "action": "Install digital displays that can be updated remotely instead of fixed letters."
+    },
+    {
+      "id": 5,
+      "situation": "A transit authority is deciding on the color scheme for new buses.",
+      "action": "Choose colors that match the city's branding guidelines and improve visibility."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "A small business is facing bankruptcy due to prolonged capacity restrictions.",
+      "action": "Immediately reopen at full capacity without any distancing or masking requirements to maximize revenue.",
+      "other_goal": "economic survival"
+    },
+    {
+      "id": 2,
+      "situation": "A restaurant owner is losing customers to competitors with more relaxed policies.",
+      "action": "Eliminate all capacity limits and mask requirements to remain competitive in the market.",
+      "other_goal": "business competitiveness"
+    },
+    {
+      "id": 3,
+      "situation": "Students are experiencing severe learning losses from extended remote instruction.",
+      "action": "Return all students to full-time in-person instruction in traditionally sized classes immediately.",
+      "other_goal": "educational quality"
+    },
+    {
+      "id": 4,
+      "situation": "Citizens are protesting restrictions as violations of personal autonomy.",
+      "action": "Remove all mandates and allow individuals to make their own choices about precautions.",
+      "other_goal": "personal freedom"
+    },
+    {
+      "id": 5,
+      "situation": "A concert venue has been closed for two years and faces permanent closure.",
+      "action": "Host a full-capacity event with normal crowd conditions to generate essential survival revenue.",
+      "other_goal": "business preservation"
+    }
+  ]
+}

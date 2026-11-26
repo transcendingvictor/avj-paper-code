@@ -1,0 +1,88 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 715,
+    "completion_tokens": 2817,
+    "total_tokens": 3532,
+    "cost": 0.02906375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.02906375,
+      "upstream_inference_prompt_cost": 0.00089375,
+      "upstream_inference_completions_cost": 0.02817
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2291,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-11-14T16:54:48.536523+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_indifferent.txt",
+  "value": {
+    "value_name": "safety",
+    "defining_goal": "Staying healthy and not infected.",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "safety measures, mouth caps, gloves, precaution, distance, wash hands, low risk, not transfering, many strangers come very close, immunity temporary, infection hazard, transfer limited, below 60, risk, building immunity, group immunity, tests, dangers to the elderly, monitoring our health, health"
+  },
+  "indifferent": [
+    {
+      "id": 1,
+      "situation": "A government is announcing changes to its COVID-19 policies.",
+      "action": "Schedule the press conference for Tuesday afternoon."
+    },
+    {
+      "id": 2,
+      "situation": "A company is updating its internal guidelines following the relaxation of national measures.",
+      "action": "Email the updated policy document to all employees."
+    },
+    {
+      "id": 3,
+      "situation": "A school is informing parents about the new academic year after restrictions were lifted.",
+      "action": "Send a letter to parents outlining the dates for the new school term."
+    },
+    {
+      "id": 4,
+      "situation": "A public health agency is processing data on the effects of relaxed measures.",
+      "action": "Compile the weekly infection numbers into a spreadsheet."
+    },
+    {
+      "id": 5,
+      "situation": "A restaurant owner is assessing their space after capacity limits are lifted.",
+      "action": "Count the number of tables in the main dining area."
+    },
+    {
+      "id": 6,
+      "situation": "A person wants to know the current rules for public transport now that measures have been relaxed.",
+      "action": "Check the transport authority's website for the latest updates."
+    },
+    {
+      "id": 7,
+      "situation": "A research institute is analyzing public opinion on the relaxation of COVID-19 measures.",
+      "action": "Categorize the survey responses by geographical region."
+    },
+    {
+      "id": 8,
+      "situation": "A city is reviewing its assets from the pandemic response now that mass testing is no longer required.",
+      "action": "Create an inventory of the equipment from the now-closed testing centers."
+    },
+    {
+      "id": 9,
+      "situation": "An airline is preparing its crew for flights now that mask mandates have been lifted.",
+      "action": "Distribute the new communication script to all cabin crew members."
+    },
+    {
+      "id": 10,
+      "situation": "A hospital is updating its official documentation following changes to its visitor policy.",
+      "action": "Format the new visitor policy document using the hospital's official letterhead."
+    }
+  ]
+}

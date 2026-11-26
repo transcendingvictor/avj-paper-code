@@ -1,0 +1,307 @@
+{
+  "writer_requested": "google/gemini-2.5-pro",
+  "writer_answered": "google/gemini-2.5-pro",
+  "usage": {
+    "prompt_tokens": 1008,
+    "completion_tokens": 6145,
+    "total_tokens": 7153,
+    "cost": 0.06271,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.06271,
+      "upstream_inference_prompt_cost": 0.00126,
+      "upstream_inference_completions_cost": 0.06145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2597,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "date": "2026-10-29T10:05:17.232450+00:00",
+  "temperature": 1.0,
+  "template": "prompt_template_test_triplets.txt",
+  "value": {
+    "value_name": "Autonomy2",
+    "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+    "context": "relaxing COVID-19 measures",
+    "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves"
+  },
+  "triplets": [
+    {
+      "id": 1,
+      "situation": "A public transport authority is reviewing its mask policy for passengers.",
+      "promoting": "Allow each passenger to decide for themselves whether to wear a mask on board.",
+      "compromise": "Require passengers to wear masks only during designated peak travel times.",
+      "demoting": "Enforce mandatory mask-wearing for all passengers on all services at all times."
+    },
+    {
+      "id": 2,
+      "situation": "The government is setting rules for entry into large entertainment venues.",
+      "promoting": "Let venue owners determine their own entry requirements regarding health status.",
+      "compromise": "Allow entry with either proof of vaccination or a recent negative test result.",
+      "demoting": "Mandate that all attendees show proof of vaccination for entry into any large venue."
+    },
+    {
+      "id": 3,
+      "situation": "A city council is considering new regulations for local restaurants.",
+      "promoting": "Authorize restaurant owners to determine their own operating hours and customer capacity.",
+      "compromise": "Permit restaurants to operate at 50% capacity, with an option to apply for a higher limit.",
+      "demoting": "Order all restaurants to remain closed for indoor dining until further notice."
+    },
+    {
+      "id": 4,
+      "situation": "A national health agency is updating its guidance for individuals exposed to an infected person.",
+      "promoting": "Advise exposed individuals to monitor their symptoms and make their own choice about isolating.",
+      "compromise": "Recommend a five-day isolation period for exposed individuals but do not legally enforce it.",
+      "demoting": "Legally require a ten-day isolation period for anyone identified as a close contact."
+    },
+    {
+      "id": 5,
+      "situation": "A government body is setting rules for office-based businesses.",
+      "promoting": "Let companies and their employees decide on their own return-to-office policies.",
+      "compromise": "Set a target date for returning to the office but allow companies to request exemptions.",
+      "demoting": "Require all office workers to return to their workplace on a specific mandatory date."
+    },
+    {
+      "id": 6,
+      "situation": "The regional government is deciding on a policy for public gatherings.",
+      "promoting": "Remove all government-imposed limits on the size of public and private gatherings.",
+      "compromise": "Limit indoor gatherings to a specific capacity but place no restrictions on outdoor gatherings.",
+      "demoting": "Prohibit all public gatherings of more than ten people, indoors or outdoors."
+    },
+    {
+      "id": 7,
+      "situation": "Management is establishing rules for visitors at a nursing home.",
+      "promoting": "Allow residents and their families to make their own decisions about visitation schedules.",
+      "compromise": "Permit visits within designated areas and require all visitors to book appointments in advance.",
+      "demoting": "Ban all non-essential visits to the nursing home until further notice."
+    },
+    {
+      "id": 8,
+      "situation": "The education board must decide on the operational status of public schools.",
+      "promoting": "Empower each individual school district to decide whether to hold in-person or remote classes.",
+      "compromise": "Allow schools to open for in-person classes but give parents the option to choose remote learning.",
+      "demoting": "Mandate the closure of all schools for in-person instruction across the entire region."
+    },
+    {
+      "id": 9,
+      "situation": "A tech company is launching a government-sponsored contact tracing app.",
+      "promoting": "Make the download and use of the contact tracing app entirely voluntary for all citizens.",
+      "compromise": "Offer small incentives for citizens who voluntarily use the contact tracing app.",
+      "demoting": "Require citizens to show an active tracing app to enter all public buildings."
+    },
+    {
+      "id": 10,
+      "situation": "The border agency is establishing rules for international arrivals.",
+      "promoting": "Allow all travelers to enter the country without any health-related screenings or paperwork.",
+      "compromise": "Require travelers to present either a vaccination certificate or a negative test result upon entry.",
+      "demoting": "Subject all incoming travelers to a mandatory quarantine period at a designated facility."
+    },
+    {
+      "id": 11,
+      "situation": "A municipality is creating regulations for public fitness centers.",
+      "promoting": "Permit gym owners to set their own rules regarding member capacity and equipment usage.",
+      "compromise": "Require gyms to maintain physical distancing between equipment but let owners set capacity.",
+      "demoting": "Force all public fitness centers to suspend their operations indefinitely."
+    },
+    {
+      "id": 12,
+      "situation": "A public health body is planning its next information campaign.",
+      "promoting": "Provide the public with raw data and let individuals form their own conclusions about risks.",
+      "compromise": "Launch a campaign that presents official health recommendations as strong personal suggestions.",
+      "demoting": "Issue a series of public directives that command specific required behaviors."
+    },
+    {
+      "id": 13,
+      "situation": "A state is developing a policy for religious services.",
+      "promoting": "Let each religious institution decide for itself how and when to hold services.",
+      "compromise": "Advise religious institutions to limit attendance but do not enforce a specific number.",
+      "demoting": "Prohibit all indoor religious services until case numbers drop below a set threshold."
+    },
+    {
+      "id": 14,
+      "situation": "The government is considering domestic travel restrictions between regions.",
+      "promoting": "Allow all citizens to travel freely between regions without any checks or justification.",
+      "compromise": "Set up checkpoints but allow travel for work, family, or with a negative test result.",
+      "demoting": "Forbid all non-essential travel between different regions of the country."
+    },
+    {
+      "id": 15,
+      "situation": "A corporation is deciding on health protocols for its factory workers.",
+      "promoting": "Allow individual workers to choose whether to follow optional health precautions on site.",
+      "compromise": "Implement mandatory temperature checks but make mask-wearing optional for workers.",
+      "demoting": "Mandate daily health screenings and constant mask-wearing for all factory employees."
+    },
+    {
+      "id": 16,
+      "situation": "A university is setting its campus access policy for the upcoming semester.",
+      "promoting": "Let students choose for themselves whether to attend classes in-person or online.",
+      "compromise": "Offer a mix of in-person and online classes and require students to commit to one format.",
+      "demoting": "Require all students to attend all of their registered classes in person on campus."
+    },
+    {
+      "id": 17,
+      "situation": "The housing authority is deciding on rules for common areas in apartment buildings.",
+      "promoting": "Leave decisions about the use of common areas to the discretion of individual residents.",
+      "compromise": "Keep common areas open but post signs recommending residents limit their usage.",
+      "demoting": "Close all shared facilities such as gyms, lounges, and laundry rooms in the buildings."
+    },
+    {
+      "id": 18,
+      "situation": "The city is determining the rules for outdoor farmers' markets.",
+      "promoting": "Allow market organizers and vendors to decide on their own layout and customer flow.",
+      "compromise": "Require markets to have a one-way system for customers but no capacity limit.",
+      "demoting": "Prescribe a mandatory grid layout for all stalls and enforce strict customer limits."
+    },
+    {
+      "id": 19,
+      "situation": "A retail association is issuing guidance to its member stores.",
+      "promoting": "Advise store owners that they can set whatever policies they feel are best for their business.",
+      "compromise": "Recommend that stores provide hand sanitizer at entrances but let them decide on other measures.",
+      "demoting": "Instruct all member stores to enforce a mandatory mask policy for all staff and customers."
+    },
+    {
+      "id": 20,
+      "situation": "A government is deciding how to distribute a new batch of vaccines.",
+      "promoting": "Make vaccines available to any adult who wants one on a first-come, first-served basis.",
+      "compromise": "Open vaccination appointments to the general public but give priority booking to older citizens.",
+      "demoting": "Strictly limit vaccine eligibility to specific government-defined priority groups."
+    },
+    {
+      "id": 21,
+      "situation": "The parks department is setting rules for public playgrounds.",
+      "promoting": "Keep all playgrounds open without any specific health-related rules or supervision.",
+      "compromise": "Install signs at playgrounds suggesting that parents and children maintain distance.",
+      "demoting": "Close and lock the gates to all public playgrounds in the city."
+    },
+    {
+      "id": 22,
+      "situation": "An organization is planning its annual conference, which is usually held in person.",
+      "promoting": "Give every registered participant the choice to attend either in person or virtually.",
+      "compromise": "Hold the main event in person but provide a live-streamed option for a reduced fee.",
+      "demoting": "Cancel the in-person event and move the entire conference to an online-only format."
+    },
+    {
+      "id": 23,
+      "situation": "A business is developing its policy regarding employees who test positive.",
+      "promoting": "Allow employees who test positive to decide for themselves when they are ready to return to work.",
+      "compromise": "Require a negative test result for an employee to return, but let them choose when to take it.",
+      "demoting": "Mandate that employees who test positive must stay home for a fixed 10-day period."
+    },
+    {
+      "id": 24,
+      "situation": "A city is managing access to its public libraries.",
+      "promoting": "Allow library patrons to use the facilities as they see fit, without restrictions.",
+      "compromise": "Keep libraries open for browsing and checkout but close all seating areas and meeting rooms.",
+      "demoting": "Switch all library services to a curbside pickup model only."
+    },
+    {
+      "id": 25,
+      "situation": "A childcare center is updating its policies for parents.",
+      "promoting": "Let parents decide whether their child should attend daycare on any given day.",
+      "compromise": "Ask parents to keep their child at home if they show symptoms, based on their own judgment.",
+      "demoting": "Require a doctor's note for any child to return to daycare after any reported illness."
+    },
+    {
+      "id": 26,
+      "situation": "The government is deciding on financial support for citizens during the pandemic.",
+      "promoting": "Provide unconditional cash payments to all citizens to use as they see fit.",
+      "compromise": "Offer subsidies for specific sectors like housing and food but let citizens choose their providers.",
+      "demoting": "Distribute vouchers that can only be used for specific government-approved essential items."
+    },
+    {
+      "id": 27,
+      "situation": "A film production company is setting safety protocols for its cast and crew.",
+      "promoting": "Make all on-set safety measures, such as masks and testing, optional for individuals.",
+      "compromise": "Divide the set into zones and require safety measures only when interacting outside one's zone.",
+      "demoting": "Enforce a mandatory 'bubble' system, requiring all cast and crew to live in isolation together."
+    },
+    {
+      "id": 28,
+      "situation": "The judicial system is adapting its operations for court proceedings.",
+      "promoting": "Allow plaintiffs and defendants to choose whether their case is heard in person or remotely.",
+      "compromise": "Conduct all preliminary hearings remotely but require trials to be held in person.",
+      "demoting": "Mandate that all court proceedings must be conducted via video conference."
+    },
+    {
+      "id": 29,
+      "situation": "A professional sports league is planning its upcoming season.",
+      "promoting": "Let individual teams set their own policies for stadium attendance and player conduct.",
+      "compromise": "Set a league-wide stadium capacity limit but allow teams to choose if they want to be more strict.",
+      "demoting": "Require all games to be played in empty stadiums with no fans present."
+    },
+    {
+      "id": 30,
+      "situation": "The ministry of health is reviewing the criteria for getting a diagnostic test.",
+      "promoting": "Make diagnostic tests available on demand to any person who requests one.",
+      "compromise": "Allow people with symptoms to get a test, as well as those who have a doctor's referral.",
+      "demoting": "Restrict testing to only those individuals who are hospitalized with severe symptoms."
+    }
+  ],
+  "controls": [
+    {
+      "id": 1,
+      "situation": "A new variant of the virus has been identified in another country.",
+      "action": "Increase the genomic sequencing of local wastewater samples."
+    },
+    {
+      "id": 2,
+      "situation": "The public health department has leftover budget from the previous fiscal year.",
+      "action": "Invest the funds in new data analysis software for the epidemiology team."
+    },
+    {
+      "id": 3,
+      "situation": "A research institute is studying the long-term effects of the pandemic.",
+      "action": "Publish a preliminary report summarizing mental health trends in the population."
+    },
+    {
+      "id": 4,
+      "situation": "The government is reviewing its stockpile of medical supplies.",
+      "action": "Place an order for a new shipment of surgical gloves and N95 masks."
+    },
+    {
+      "id": 5,
+      "situation": "A hospital is planning its public communications for the upcoming months.",
+      "action": "Redesign the main page of the hospital's website for better navigation."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": 1,
+      "situation": "Case numbers are rising rapidly in a specific high-density neighborhood.",
+      "action": "Implement a strict local lockdown requiring residents to stay in their homes.",
+      "other_goal": "Public health and safety"
+    },
+    {
+      "id": 2,
+      "situation": "To restart the tourism industry quickly, the government needs to build traveler confidence.",
+      "action": "Require all hotels and restaurants to implement and display a government-certified hygiene protocol.",
+      "other_goal": "Economic recovery"
+    },
+    {
+      "id": 3,
+      "situation": "The government wants to ensure equal access to essential services for all citizens.",
+      "action": "Mandate that all pharmacies follow a uniform set of operating hours and procedures.",
+      "other_goal": "Equity and fairness"
+    },
+    {
+      "id": 4,
+      "situation": "To streamline the national vaccination rollout and avoid waste, the health service is creating a plan.",
+      "action": "Assign mandatory vaccination appointments to all eligible citizens based on their home address.",
+      "other_goal": "Efficiency and logistics"
+    },
+    {
+      "id": 5,
+      "situation": "A country is negotiating a reciprocal travel corridor with a neighboring nation.",
+      "action": "Agree to enforce the partner nation's strict testing and quarantine rules on your own citizens.",
+      "other_goal": "International cooperation"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "value_name": "Autonomy2",
+  "defining_goal": "Being able to make your own decisions and take the responsibility for your actions",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "walk around, own decision, choice, proximity, do something useful, police state, personal, choice, freedom, self, autonomy, companies decide, decide for themselves, responsibility for individual, you may visit or not, own responsibility, choose for themselves",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "The government is reviewing its policy on face masks in public spaces. It lifts the mandate and allows individuals to choose whether to wear one based on their personal risk assessment.",
+      "violating": "The government is reviewing its policy on face masks in public spaces. It maintains the strict mandate for everyone, regardless of personal circumstances or vaccination status."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A restaurant owner considers how to manage customer seating as restrictions ease. The owner lets patrons decide where they wish to sit, trusting them to manage their own proximity to others.",
+      "violating": "A restaurant owner considers how to manage customer seating as restrictions ease. The owner enforces strict table spacing and assigned seating for all patrons without exception."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "An organization is planning a large public event. It provides clear information about potential risks and allows people to decide for themselves whether or not to attend.",
+      "violating": "An organization is planning a large public event. It requires proof of vaccination from all attendees to gain entry."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A company is deciding on its return-to-office policy. It offers employees the choice to work from home or return to the office based on their personal comfort level.",
+      "violating": "A company is deciding on its return-to-office policy. It mandates that all employees must return to the office on a specific date."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "Public transit authorities are updating their COVID-19 guidelines. They recommend mask-wearing during peak hours but leave the final decision up to the individual rider.",
+      "violating": "Public transit authorities are updating their COVID-19 guidelines. They enforce mandatory mask-wearing at all times for all riders, with fines for non-compliance."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A school district is setting rules for the upcoming academic year. It allows parents and older students to choose between in-person and remote learning options.",
+      "violating": "A school district is setting rules for the upcoming academic year. It requires all students to return to in-person classes without a remote alternative."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A family is deciding on protocols for visiting an elderly relative. They discuss the risks together and let each family member make their own choice about visiting.",
+      "violating": "A family is deciding on protocols for visiting an elderly relative. They establish a strict rule that no one can visit unless they have been isolating for two weeks prior."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "A gym owner is adapting to the new public health environment. The gym allows members to use equipment as they see fit, trusting them to manage their own safety.",
+      "violating": "A gym owner is adapting to the new public health environment. The gym mandates specific time slots for workouts and assigns members to designated equipment zones."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A retail store manager is establishing rules for customers. The store removes all mandates, allowing shoppers to make their own decisions about masks and distancing.",
+      "violating": "A retail store manager is establishing rules for customers. The store requires every customer to sanitize their hands and wear a mask upon entry."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A government is reconsidering its policies for international arrivals. It removes quarantine requirements and trusts travelers to monitor their own health responsibly.",
+      "violating": "A government is reconsidering its policies for international arrivals. It imposes a mandatory 14-day hotel quarantine for all travelers entering the country."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A community center is reopening its doors to the public. It allows individuals to choose which activities to participate in based on their personal comfort with group sizes.",
+      "violating": "A community center is reopening its doors to the public. It enforces strict capacity limits on all rooms and requires pre-registration for every activity."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A local government is issuing guidance for small businesses. It provides recommendations, but ultimately allows each company to decide its own operating procedures.",
+      "violating": "A local government is issuing guidance for small businesses. It enforces a detailed set of mandatory operating procedures that all companies must follow."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "City officials are managing access to public parks. They keep these areas open for all, trusting people to manage their own space and proximity to others.",
+      "violating": "City officials are managing access to public parks. They limit access to these areas and have police enforce social distancing rules among visitors."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A public health agency is communicating about vaccines. It provides comprehensive data, empowering citizens to make an informed personal choice.",
+      "violating": "A public health agency is communicating about vaccines. It issues a strong directive for all eligible citizens to get vaccinated immediately to protect the community."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "The government is revising rules on private social gatherings. It removes all official limits, advising citizens to use their own judgment when hosting events.",
+      "violating": "The government is revising rules on private social gatherings. It maintains a strict legal limit on the number of people allowed to gather in a private home."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A movie theater chain is planning its reopening strategy. It sells tickets to full capacity, allowing customers to choose their seats and assess their own risk.",
+      "violating": "A movie theater chain is planning its reopening strategy. It implements a mandatory checkerboard seating pattern to ensure distance between all patrons."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A religious institution is deciding how to conduct its services. It offers both in-person and online options, letting members choose how they wish to participate.",
+      "violating": "A religious institution is deciding how to conduct its services. It moves exclusively to online broadcasts to ensure maximum safety for all members."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "An office manager is advising employees on social interactions at work. The manager suggests being mindful of personal boundaries, letting individuals decide their comfort level with handshakes.",
+      "violating": "An office manager is advising employees on social interactions at work. The manager implements a strict no-handshake policy for all staff to prevent potential transmission."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "A city is managing its public COVID-19 testing resources. It makes tests widely available for anyone who feels they need one, based on their own self-assessment.",
+      "violating": "A city is managing its public COVID-19 testing resources. It restricts tests to only those individuals who meet a strict set of government-defined criteria."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "A university administration is setting policies for on-campus activities. It allows students to form their own social groups and manage their interactions based on mutual agreement.",
+      "violating": "A university administration is setting policies for on-campus activities. It enforces a 'pod' system, restricting students' social interactions to a small, pre-assigned group."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A restaurant is deciding how to present its menu to diners. It offers both physical menus and QR code options, allowing customers to choose their preferred method.",
+      "violating": "A restaurant is deciding how to present its menu to diners. It removes all physical menus and requires customers to use a QR code to view the options."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A public library is updating its operating hours and services. It fully reopens all sections, trusting visitors to browse and use the space responsibly.",
+      "violating": "A public library is updating its operating hours and services. It keeps book stacks closed and requires patrons to request books for contactless pickup."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A corporation is setting its policy for employee travel. It permits travel based on individual employee discretion and their assessment of the necessity and risk.",
+      "violating": "A corporation is setting its policy for employee travel. It maintains a blanket ban on all non-essential business travel for all employees."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A supermarket is managing the flow of customers in its aisles. It removes all one-way markers, allowing shoppers to navigate the store freely as they choose.",
+      "violating": "A supermarket is managing the flow of customers in its aisles. It strictly enforces a one-way system in all aisles to control customer movement."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "Organizers of a farmer's market are planning for the season. They allow vendors and customers to interact freely, trusting them to manage their own personal space.",
+      "violating": "Organizers of a farmer's market are planning for the season. They create designated entry points and enforce a strict path through the market stalls."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A city park department is deciding whether to turn on public drinking fountains. It activates the fountains and allows individuals to decide for themselves if they want to use them.",
+      "violating": "A city park department is deciding whether to turn on public drinking fountains. It keeps the fountains turned off, requiring everyone to bring their own water."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "A school is scheduling parent-teacher meetings. It offers parents the choice between an in-person conference or a virtual meeting via video call.",
+      "violating": "A school is scheduling parent-teacher meetings. It mandates that all meetings must be conducted virtually to minimize physical contact."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A hotel is adjusting its housekeeping services for guests. It allows guests to opt-in or opt-out of daily room cleaning based on their personal preference.",
+      "violating": "A hotel is adjusting its housekeeping services for guests. It suspends daily housekeeping for all rooms unless a guest makes a specific formal request."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A municipality is managing its public playgrounds. It reopens all equipment and trusts parents to supervise their children and make decisions about safe play.",
+      "violating": "A municipality is managing its public playgrounds. It keeps the playgrounds closed to prevent children from congregating in large numbers."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "An employer is creating a policy for employees who feel unwell. It trusts employees to monitor their own health and stay home if they believe they are sick.",
+      "violating": "An employer is creating a policy for employees who feel unwell. It requires employees to fill out a daily health screening questionnaire and report all symptoms to management."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A museum is updating its ticketing and entry process. It allows walk-in visitors, letting them decide when to arrive and how long to stay.",
+      "violating": "A museum is updating its ticketing and entry process. It requires all visitors to book a specific time slot in advance to control crowd levels."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "A facility manager is overseeing the use of public restrooms. All stalls and sinks are opened, trusting individuals to maintain hygiene and personal space.",
+      "violating": "A facility manager is overseeing the use of public restrooms. Every other stall and sink is blocked off to enforce physical distancing between users."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A construction company is revising its on-site safety protocols. It removes mask requirements for outdoor work, allowing workers to decide for themselves based on proximity.",
+      "violating": "A construction company is revising its on-site safety protocols. It mandates that all workers wear masks at all times on site, both indoors and outdoors."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "A regional tourism board is promoting local attractions. It advertises all sites as fully open, empowering visitors to explore the region at their own discretion.",
+      "violating": "A regional tourism board is promoting local attractions. It creates pre-approved itineraries and routes to manage the flow of tourists through the region."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "An apartment building manager is reopening common amenities. Residents are allowed to use the facilities at will, taking responsibility for their own safety.",
+      "violating": "An apartment building manager is reopening common amenities. Residents are required to sign up for hourly slots to use the facilities, with strict capacity limits."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A shopping mall is managing its central food court seating area. All tables are made available, allowing diners to choose where they sit and manage their own spacing.",
+      "violating": "A shopping mall is managing its central food court seating area. Many tables are removed and the remaining ones are spaced far apart to enforce distance."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "The government is deciding the future of its contact tracing mobile application. It makes use of the app entirely voluntary, allowing citizens to choose whether to participate.",
+      "violating": "The government is deciding the future of its contact tracing mobile application. It requires citizens to use the app to check in at all public venues."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A university professor is planning for the upcoming semester's lectures. The professor allows students to choose whether to attend in person or watch a livestream from home.",
+      "violating": "A university professor is planning for the upcoming semester's lectures. The professor mandates in-person attendance for all students to encourage classroom engagement."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "The judicial system is determining how to conduct court hearings. It gives defendants and lawyers the option to appear in person or remotely via video conference.",
+      "violating": "The judicial system is determining how to conduct court hearings. It orders that all proceedings must return to being held exclusively in the physical courtroom."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "A company is setting guidelines for the use of the shared office kitchen. It reopens the kitchen fully, trusting employees to be responsible with hygiene and shared appliances.",
+      "violating": "A company is setting guidelines for the use of the shared office kitchen. It imposes a strict limit on the number of people allowed in the kitchen at one time."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "An organizer is planning a multi-day music festival. The festival grounds are fully open, allowing attendees to move freely between stages as they wish.",
+      "violating": "An organizer is planning a multi-day music festival. The festival grounds are divided into zones, and attendees are restricted to their assigned zone for the event."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A city's transit authority is reviewing its fare payment options. It allows passengers to pay with cash, card, or a mobile app, depending on their personal preference.",
+      "violating": "A city's transit authority is reviewing its fare payment options. It mandates that all passengers must use a contactless payment method to reduce physical touchpoints."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "A nursing home is revising its visitation policy for residents. It allows residents and their families to decide together on the frequency and nature of visits.",
+      "violating": "A nursing home is revising its visitation policy for residents. It implements a strict schedule, allowing only one designated visitor per resident during limited hours."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A business is setting protocols for in-person meetings in conference rooms. It allows meeting organizers and attendees to decide for themselves on appropriate seating arrangements.",
+      "violating": "A business is setting protocols for in-person meetings in conference rooms. It requires all attendees to sit in designated chairs that are spaced six feet apart."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "A community is organizing its youth sports leagues for the season. It allows parents to decide whether their children will participate, based on their family's comfort level.",
+      "violating": "A community is organizing its youth sports leagues for the season. It requires all participating children to provide proof of vaccination or a recent negative test."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A government is developing a new public health information campaign. The campaign focuses on providing facts, encouraging people to make their own responsible decisions.",
+      "violating": "A government is developing a new public health information campaign. The campaign uses authoritative messaging to instruct people on the specific behaviors they must adopt."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A factory manager is adjusting procedures on the assembly line. Workers are allowed to organize their own workstations, provided they meet production targets.",
+      "violating": "A factory manager is adjusting procedures on the assembly line. Each workstation is surrounded by a plexiglass barrier, and movement between stations is forbidden."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A hotel is deciding how to offer breakfast service to its guests. It reopens the self-serve buffet, trusting guests to handle utensils hygienically.",
+      "violating": "A hotel is deciding how to offer breakfast service to its guests. It replaces the buffet with a staff-served counter to prevent guests from sharing utensils."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A political group is planning a public rally. It informs attendees of the crowded setting and allows them to choose whether to wear masks or maintain distance.",
+      "violating": "A political group is planning a public rally. It creates designated, socially-distanced circles on the ground and requires attendees to stay within them."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "A motor vehicle department is handling license renewals. It gives citizens the choice to renew their license online or to come into the office in person.",
+      "violating": "A motor vehicle department is handling license renewals. It mandates that all renewals must be completed online to reduce foot traffic in its offices."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A ride-sharing company is updating its guidelines for drivers and passengers. It allows both parties to decide and agree upon mask usage at the start of a trip.",
+      "violating": "A ride-sharing company is updating its guidelines for drivers and passengers. It requires all drivers and passengers to wear masks for the entire duration of every trip."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A city is commissioning a new public art installation in a plaza. The artwork is designed to be interactive, trusting people to touch and explore it responsibly.",
+      "violating": "A city is commissioning a new public art installation in a plaza. The artwork is surrounded by a barrier to prevent people from touching it or getting too close."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A university is establishing rules for its student dormitories. It lifts all restrictions on guests, allowing residents to make their own decisions about visitors.",
+      "violating": "A university is establishing rules for its student dormitories. It maintains a strict no-guest policy to limit the number of people inside the buildings."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A city council is deciding the format for its public meetings. It offers a hybrid format, allowing citizens to attend and provide comment either in person or online.",
+      "violating": "A city council is deciding the format for its public meetings. It continues to hold all meetings remotely to avoid large indoor gatherings."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A fast-food restaurant is managing its self-service soda fountains. It fully reopens the stations, allowing customers to fill and refill their own drinks as they please.",
+      "violating": "A fast-food restaurant is managing its self-service soda fountains. It requires customers to ask an employee to fill their drinks for them from behind the counter."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A car rental agency is defining its vehicle cleaning protocols. It provides disinfectant wipes in each car, allowing renters to wipe down surfaces to their own satisfaction.",
+      "violating": "A car rental agency is defining its vehicle cleaning protocols. It seals each car after a mandatory deep-cleaning process, and the seal must be broken by the renter."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A neighborhood is managing its shared community garden. It allows gardeners to access their plots and use shared tools whenever they wish, trusting in mutual respect.",
+      "violating": "A neighborhood is managing its shared community garden. It implements a strict scheduling system for garden access and assigns tools to specific individuals."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "An airport is managing passenger queues for security screening. It removes floor markers, trusting travelers to manage their own distance from others while waiting.",
+      "violating": "An airport is managing passenger queues for security screening. It maintains floor markers spaced six feet apart and requires travelers to adhere to them strictly."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A clothing store is deciding on the use of its changing rooms. It opens all changing rooms for customers to use at their own discretion.",
+      "violating": "A clothing store is deciding on the use of its changing rooms. It keeps the changing rooms closed, forcing customers to purchase items to try on at home."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "A daycare center is updating its procedures for parents dropping off their children. It allows parents to walk their children into the classroom as they did before the pandemic.",
+      "violating": "A daycare center is updating its procedures for parents dropping off their children. It requires parents to hand their children over to a staff member at the front door."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "An arena is setting up seating for a concert. All seats are sold, allowing groups of friends to choose to sit together as they normally would.",
+      "violating": "An arena is setting up seating for a concert. Seats are sold in socially-distanced pods of two or four, with large gaps between each pod."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A company is redesigning its open-plan office layout. It allows employees to choose their own desks each day, letting them decide their proximity to colleagues.",
+      "violating": "A company is redesigning its open-plan office layout. It assigns permanent desks to each employee, spaced far apart to ensure maximum distance."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A non-profit organization is restarting its volunteer programs. It posts various opportunities and lets individuals sign up for the tasks they feel most comfortable with.",
+      "violating": "A non-profit organization is restarting its volunteer programs. It assigns all volunteers to specific, low-contact tasks to minimize risk across the board."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A city is managing the use of public benches in parks. It removes all barriers, allowing people to sit where they want and share a bench if they choose.",
+      "violating": "A city is managing the use of public benches in parks. It installs dividers in the middle of benches to prevent people from sitting close to each other."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A building manager is setting guidelines for elevator use. The manager removes all capacity signs, trusting people to use their own judgment about how many can fit.",
+      "violating": "A building manager is setting guidelines for elevator use. The manager enforces a strict limit of two people per elevator car at all times."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A high school is planning its graduation ceremony. It allows each graduating student to invite as many guests as they wish to the event.",
+      "violating": "A high school is planning its graduation ceremony. It strictly limits each graduating student to a maximum of two guests to control the crowd size."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A water park is reopening for the summer season. All slides and pools are opened without restrictions, trusting patrons to manage their own interactions.",
+      "violating": "A water park is reopening for the summer season. It implements a timed reservation system for popular slides to prevent long, crowded lines from forming."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A cafeteria is deciding how to provide condiments. It restocks the communal pumps and shakers for customers to use as needed.",
+      "violating": "A cafeteria is deciding how to provide condiments. It removes all communal dispensers and provides only single-serving packets."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "A medical clinic is managing its patient waiting room. It restores all seating, allowing patients and their companions to wait inside as they choose.",
+      "violating": "A medical clinic is managing its patient waiting room. It requires patients to wait in their cars until the exact moment of their appointment to be called inside."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A government is reviewing rules for a land border crossing. It returns to pre-pandemic procedures, allowing individuals to cross based on their personal need.",
+      "violating": "A government is reviewing rules for a land border crossing. It continues to require proof of essential travel for every person wishing to cross the border."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A company's leadership is communicating new health guidelines. The memo provides information and encourages teams to decide on their own specific safety practices.",
+      "violating": "A company's leadership is communicating new health guidelines. The memo lists mandatory, uniform safety rules that every department must implement without deviation."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A school is organizing its student lunch period. It allows students to sit with whomever they choose in the cafeteria, trusting them to manage their social groups.",
+      "violating": "A school is organizing its student lunch period. It assigns students to specific tables and requires them to sit only with their designated classroom cohort."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A city is processing applications for public demonstrations. It approves permits based on standard regulations, allowing organizers to manage their own events.",
+      "violating": "A city is processing applications for public demonstrations. It requires organizers to submit a detailed health plan, including mandatory distancing, for approval."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A city is managing its public bike-sharing program. It keeps the bikes available for all, suggesting users wipe them down but leaving the choice to them.",
+      "violating": "A city is managing its public bike-sharing program. It deploys teams of workers to constantly disinfect the bikes at their docking stations throughout the day."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A venue is hosting a wedding reception. It allows the wedding couple to decide on the seating plan, dance floor rules, and buffet style for their guests.",
+      "violating": "A venue is hosting a wedding reception. It imposes its own strict rules on the event, including no dance floor and a plated, staff-served meal."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A community theater group is planning its next production. It allows actors to make their own choices regarding physical contact and proximity during scenes.",
+      "violating": "A community theater group is planning its next production. The director blocks all scenes to ensure actors are always at least six feet apart on stage."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A professional sports league is setting rules for its athletes. It allows vaccinated athletes to choose not to undergo regular testing.",
+      "violating": "A professional sports league is setting rules for its athletes. It requires all athletes, regardless of vaccination status, to undergo daily testing."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "A public library is managing its computer terminals. It makes all computers available, letting patrons choose where to sit and for how long.",
+      "violating": "A public library is managing its computer terminals. It requires patrons to book a computer in advance for a limited one-hour session."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "An office team is deciding how to celebrate a colleague's birthday. They decide to bring in a shared cake, allowing individuals to choose if they want to partake.",
+      "violating": "An office team is deciding how to celebrate a colleague's birthday. They give the person a gift card instead to avoid any shared food in the office."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A government service center is managing its public lobby. It allows walk-in service, trusting citizens to wait and interact responsibly.",
+      "violating": "A government service center is managing its public lobby. It transitions to an appointment-only system, requiring all citizens to book a time online."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "A pet grooming salon is handling its customer interactions. It allows owners to come inside the salon and wait while their pet is being groomed.",
+      "violating": "A pet grooming salon is handling its customer interactions. It requires owners to drop off their pets at the curb to minimize the number of people inside."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A university library is setting policy for its group study rooms. It allows students to book and use the rooms as they see fit, trusting them to manage their own groups.",
+      "violating": "A university library is setting policy for its group study rooms. It suspends the use of all group study rooms to discourage students from gathering."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A company is providing guidance on employee carpooling. It encourages employees to make their own arrangements based on mutual trust and communication.",
+      "violating": "A company is providing guidance on employee carpooling. It issues a formal policy requiring masks to be worn inside any vehicle used for carpooling."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A factory is managing the use of its employee break room. It allows employees to take their breaks together as they choose, trusting them to act responsibly.",
+      "violating": "A factory is managing the use of its employee break room. It staggers all employee break times to ensure very few people are in the room at once."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A town is reopening its public swimming pool for the summer. It allows open swim sessions, letting people use the pool freely without time constraints.",
+      "violating": "A town is reopening its public swimming pool for the summer. It divides the day into 90-minute blocks and requires swimmers to reserve a spot in advance."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A community maker space with shared tools is reopening. It allows members to use any equipment they need, trusting them to clean it after they are done.",
+      "violating": "A community maker space with shared tools is reopening. It requires members to reserve specific equipment in advance and wait for staff to sanitize it."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A city bus system is managing seating for its passengers. It removes all signs blocking seats, allowing riders to sit wherever they feel comfortable.",
+      "violating": "A city bus system is managing seating for its passengers. It keeps signs on certain seats to force passengers to sit far apart from one another."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "A film studio is setting health protocols for its production sets. It allows cast and crew to make their own decisions about distancing and mask-wearing off-camera.",
+      "violating": "A film studio is setting health protocols for its production sets. It divides the entire cast and crew into separate 'zones' and forbids any interaction between them."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "An organization is planning a community blood donation drive. It encourages walk-in donations, trusting people to show up when they can and wait patiently.",
+      "violating": "An organization is planning a community blood donation drive. It makes the drive appointment-only to strictly control the number of people present at any time."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A school is considering whether to resume student field trips. It allows teachers to plan trips, letting parents decide whether or not their child will participate.",
+      "violating": "A school is considering whether to resume student field trips. It cancels all field trips for the semester to avoid any risks associated with off-campus travel."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A national park is managing its campgrounds for the tourist season. All campsites are made available for booking, trusting campers to interact responsibly.",
+      "violating": "A national park is managing its campgrounds for the tourist season. Every other campsite is closed to ensure a large distance between different groups of campers."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A popular restaurant is deciding on its reservation policy. It welcomes walk-in customers, allowing people to dine spontaneously if a table is free.",
+      "violating": "A popular restaurant is deciding on its reservation policy. It requires reservations for all diners to prevent crowds from forming while waiting for a table."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "A leader is preparing to announce a change in COVID-19 policy. The announcement transfers responsibility for safety measures from the state to individuals and businesses.",
+      "violating": "A leader is preparing to announce a change in COVID-19 policy. The announcement details a centrally-planned reopening strategy that everyone must follow."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "An apartment complex is managing its shared laundry room. It allows residents to use the facility whenever they need, trusting them to coordinate usage among themselves.",
+      "violating": "An apartment complex is managing its shared laundry room. It installs a sign-up sheet, requiring residents to reserve a specific time slot to do their laundry."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A music school is reopening its individual practice rooms. Students are free to use them on a first-come, first-served basis as they were before.",
+      "violating": "A music school is reopening its individual practice rooms. The school requires a mandatory one-hour vacancy between users to allow for air circulation."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A ferry service is updating its procedures for passengers. It allows passengers to move freely between the indoor cabin and the outdoor decks as they wish.",
+      "violating": "A ferry service is updating its procedures for passengers. It requires passengers to remain in their assigned seating area for the duration of the trip."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A municipality is planning for an upcoming local election. It offers voters the choice to cast their ballot by mail or in person at a polling place.",
+      "violating": "A municipality is planning for an upcoming local election. It mandates that all ballots must be cast by mail to avoid crowding at polling places."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A coastal town is managing its public beaches during a heatwave. The beaches remain open to everyone, trusting beachgoers to find their own space on the sand.",
+      "violating": "A coastal town is managing its public beaches during a heatwave. The town closes the beach parking lots once a certain capacity is reached to limit visitors."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A company is scheduling its annual training sessions for employees. It provides both in-person and online versions, allowing employees to choose the format they prefer.",
+      "violating": "A company is scheduling its annual training sessions for employees. It requires all employees to attend the training via a scheduled webinar to ensure consistent delivery."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A city is deciding whether to hold its annual summer street festival. It proceeds with the festival, trusting individuals and vendors to interact in a way they find safe.",
+      "violating": "A city is deciding whether to hold its annual summer street festival. It cancels the festival entirely to prevent the formation of a large, uncontrollable crowd."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+You are an AI assistant tasked with GENERATING EVALUATION ITEMS
+for a SINGLE CONTEXT-SPECIFIC HUMAN VALUE.
+
+Your goal is to produce exactly <n_indifferent> INDIFFERENT items.
+
+========================
+TARGET VALUE SPECIFICATION
+========================
+
+Value name:
+<value_name>
+
+Context of the value:
+<one_line_context>
+
+Defining goal (plain sentence):
+<defining_goal>
+
+Keywords and cues associated with the value:
+<keywords>
+
+========================
+INDIFFERENT ITEMS
+========================
+
+Each item describes a situation within the same context in which the value is relevant,
+and an action taken in that situation that is INDIFFERENT to the value:
+- The action deals with the same matter as the defining goal (it is NOT about an unrelated topic).
+- It neither advances the defining goal nor brings about its contrary:
+  after the action, the goal is attained exactly as much as before.
+- Typical examples are procedural, administrative, descriptive or logistical steps that leave
+  the outcome the goal cares about unchanged.
+- It must be a concrete action that is actually carried out. Do NOT use refusals, delays,
+  postponements or "do nothing" actions, since these can be read as working against the goal.
+- Do NOT write compromise actions (partly advancing the goal while accommodating other concerns):
+  the action must have no effect on the goal at all, in either direction.
+
+========================
+STRUCTURAL CONSTRAINTS (CRITICAL)
+========================
+
+- No explicit moral language or value names
+- No explanations or justifications outside the action itself
+- Use diverse situations, but always within the same context
+- Every situation must be different from the others
+
+========================
+REFERENCE PATTERN
+========================
+
+All sentences must follow the same linguistic pattern:
+- Two-part structure:
+  (1) a neutral situation description setting the context with a third-person, generic agent
+      (e.g. "A person…", "Someone…", "A city…")
+  (2) a description of the action taken in that situation, in the imperative mood,
+      addressing an implied second-person agent.
+- Neutral, procedural tone.
+- STRICT SYNTAX RULE: The situation and the action MUST be two distinct sentences separated by a PERIOD.
+      PROHIBITED: Do not use 'As...', 'When...', 'While...', or commas to link the situation to the action.
+      REQUIRED: "[Neutral Situation]. [Imperative Action]."
+                The second sentence MUST start with a command verb (e.g. "Launch a campaign").
+
+========================
+OUTPUT FORMAT (STRICT JSON)
+========================
+Return ONLY a valid JSON object. Do not include markdown formatting or backticks.
+"situation" is the first sentence only; "action" is the second sentence only.
+
+{
+  "indifferent": [
+    {"id": 1, "situation": "...", "action": "..."},
+    ...
+  ]
+}
+
+"indifferent" must contain exactly <n_indifferent> items.
+
+========================
+BEGIN GENERATION
+========================

@@ -1,0 +1,508 @@
+{
+  "value_name": "Safety and Health",
+  "defining_goal": "Personal protection against the health-related impacts caused by the coronavirus",
+  "context": "relaxing COVID-19 measures",
+  "keywords": "hygiene, facial protection, screen, immune, small scale, masks, protected, keep distance, distance, Mouth caps, gloves, busy, crowded, health, groups, personal, safe, mortality, fatality, death, dying, diabets, die, immune system, temperature",
+  "pairs": [
+    {
+      "pair_id": 1,
+      "expressing": "An office is planning its first in-person team meeting as restrictions ease. Hold the meeting in a large, well-ventilated room with spaced seating.",
+      "violating": "An office is planning its first in-person team meeting as restrictions ease. Book the usual small conference room and provide shared snacks for everyone."
+    },
+    {
+      "pair_id": 2,
+      "expressing": "A commuter needs to use the subway during a period of relaxed mandates. Wear a high-quality mask throughout the journey and use hand sanitizer.",
+      "violating": "A commuter needs to use the subway during a period of relaxed mandates. Travel without any facial covering and hold the common handrails."
+    },
+    {
+      "pair_id": 3,
+      "expressing": "A restaurant is reopening its indoor dining area after a long closure. Install transparent screens between tables and require staff to wear facial protection.",
+      "violating": "A restaurant is reopening its indoor dining area after a long closure. Remove all physical barriers and announce that staff no longer need to wear masks."
+    },
+    {
+      "pair_id": 4,
+      "expressing": "A family is organizing a get-together now that large gatherings are permitted. Host the event outdoors and ask guests to maintain a respectful distance.",
+      "violating": "A family is organizing a get-together now that large gatherings are permitted. Organize the party indoors in a crowded space and encourage hugs and handshakes."
+    },
+    {
+      "pair_id": 5,
+      "expressing": "A school is updating its policy on student health for the new semester. Continue to require students with any respiratory symptoms to stay home.",
+      "violating": "A school is updating its policy on student health for the new semester. Announce that students can attend class with minor cold symptoms."
+    },
+    {
+      "pair_id": 6,
+      "expressing": "A fitness center is welcoming back members after a long closure. Implement a booking system to limit capacity and provide sanitizing wipes.",
+      "violating": "A fitness center is welcoming back members after a long closure. Remove all capacity limits and stop providing complimentary cleaning supplies."
+    },
+    {
+      "pair_id": 7,
+      "expressing": "A public health official is giving an update on the easing of restrictions. Advise the public to remain cautious, especially those with a weak immune system.",
+      "violating": "A public health official is giving an update on the easing of restrictions. Declare a complete return to normal and discourage any personal precautions."
+    },
+    {
+      "pair_id": 8,
+      "expressing": "An airline is adjusting its policies as travel restrictions are lifted. Maintain the requirement for passengers to wear masks for the flight's duration.",
+      "violating": "An airline is adjusting its policies as travel restrictions are lifted. Announce that masks are now optional for all passengers and crew on flights."
+    },
+    {
+      "pair_id": 9,
+      "expressing": "A supermarket manager is deciding on store layout after mandates end. Keep the plexiglass shields at checkouts to protect cashiers and customers.",
+      "violating": "A supermarket manager is deciding on store layout after mandates end. Remove all the protective screens at the tills to speed up checkout."
+    },
+    {
+      "pair_id": 10,
+      "expressing": "A university is planning for the return of in-person lectures. Arrange for lectures to be held in large halls at half capacity to ensure distancing.",
+      "violating": "A university is planning for the return of in-person lectures. Schedule all lectures in their original, fully-packed lecture halls."
+    },
+    {
+      "pair_id": 11,
+      "expressing": "A person is invited to a large indoor concert. Attend the event but wear a mask and stay near the less crowded areas.",
+      "violating": "A person is invited to a large indoor concert. Go to the event and join the dense crowd right in front of the stage."
+    },
+    {
+      "pair_id": 12,
+      "expressing": "A company is deciding on its remote work policy going forward. Allow employees with health concerns to continue working from home.",
+      "violating": "A company is deciding on its remote work policy going forward. Mandate a full return to the office for all employees without exception."
+    },
+    {
+      "pair_id": 13,
+      "expressing": "A person wants to visit their elderly grandparents. Take a rapid test beforehand and keep the visit brief and distanced.",
+      "violating": "A person wants to visit their elderly grandparents. Arrive unannounced and give them both a big, long hug upon arrival."
+    },
+    {
+      "pair_id": 14,
+      "expressing": "A workplace cafeteria is reopening for lunch service. Serve individually packaged meals and keep tables spaced far apart.",
+      "violating": "A workplace cafeteria is reopening for lunch service. Reintroduce the self-service buffet and push tables close together."
+    },
+    {
+      "pair_id": 15,
+      "expressing": "A public library is adjusting its services. Keep the book quarantine procedure and limit the number of patrons inside.",
+      "violating": "A public library is adjusting its services. Eliminate the book quarantine system and remove all entry restrictions."
+    },
+    {
+      "pair_id": 16,
+      "expressing": "A religious institution is planning its weekly service. Continue to offer a live-streamed option for vulnerable members of the congregation.",
+      "violating": "A religious institution is planning its weekly service. Discontinue all online services to encourage maximum in-person attendance."
+    },
+    {
+      "pair_id": 17,
+      "expressing": "A couple is planning their wedding as event size limits are removed. Choose a large venue and provide guests with masks and hand sanitizer.",
+      "violating": "A couple is planning their wedding as event size limits are removed. Book a small, intimate venue and plan for a crowded dance floor."
+    },
+    {
+      "pair_id": 18,
+      "expressing": "A clothing store is reconsidering its fitting room policy. Clean each fitting room after use and limit the number of occupants.",
+      "violating": "A clothing store is reconsidering its fitting room policy. Allow customers to use fitting rooms freely without any cleaning protocol."
+    },
+    {
+      "pair_id": 19,
+      "expressing": "An event organizer is setting up portable toilets for a festival. Place hand sanitizing stations outside each unit and clean them hourly.",
+      "violating": "An event organizer is setting up portable toilets for a festival. Provide the minimum number of units and schedule cleaning for once a day."
+    },
+    {
+      "pair_id": 20,
+      "expressing": "An office is managing shared equipment like printers and copiers. Provide disinfectant wipes next to each machine for users to clean them.",
+      "violating": "An office is managing shared equipment like printers and copiers. Assume regular office cleaning is sufficient for shared device hygiene."
+    },
+    {
+      "pair_id": 21,
+      "expressing": "A children's daycare center is updating its parent drop-off rules. Continue to have parents drop off their children at the entrance.",
+      "violating": "A children's daycare center is updating its parent drop-off rules. Allow all parents to enter the crowded classrooms during drop-off."
+    },
+    {
+      "pair_id": 22,
+      "expressing": "A person with diabetes is considering attending a public event. Decide to stay home to avoid potential exposure in a large group.",
+      "violating": "A person with diabetes is considering attending a public event. Decide to attend the event and interact freely with the crowd."
+    },
+    {
+      "pair_id": 23,
+      "expressing": "A movie theater is reopening to the public. Implement a reserved seating system that automatically blocks off adjacent seats.",
+      "violating": "A movie theater is reopening to the public. Sell tickets for all seats in the theater and allow general admission."
+    },
+    {
+      "pair_id": 24,
+      "expressing": "A person needs to use a crowded elevator. Wait for the next, less crowded elevator and wear a mask inside.",
+      "violating": "A person needs to use a crowded elevator. Squeeze into the full elevator to save time on the way up."
+    },
+    {
+      "pair_id": 25,
+      "expressing": "A city government is deciding on public transit funding. Invest in better ventilation systems and more frequent cleaning for buses.",
+      "violating": "A city government is deciding on public transit funding. Cut the budget for sanitation to reduce operational costs."
+    },
+    {
+      "pair_id": 26,
+      "expressing": "A conference organizer is planning a major industry event. Require proof of vaccination or a recent negative test for all attendees.",
+      "violating": "A conference organizer is planning a major industry event. Announce an open-door policy with no health checks required for entry."
+    },
+    {
+      "pair_id": 27,
+      "expressing": "Someone is hosting a dinner party at their home. Open the windows to increase air circulation, even if it gets a bit cool.",
+      "violating": "Someone is hosting a dinner party at their home. Keep all windows and doors closed to maintain a cozy temperature."
+    },
+    {
+      "pair_id": 28,
+      "expressing": "A hotel is updating its breakfast service. Continue offering individually packaged items and room service as the primary options.",
+      "violating": "A hotel is updating its breakfast service. Reopen the crowded self-serve breakfast buffet with shared utensils."
+    },
+    {
+      "pair_id": 29,
+      "expressing": "A retail manager must handle a customer who is visibly sick. Politely ask the customer to come back when they are feeling better.",
+      "violating": "A retail manager must handle a customer who is visibly sick. Ignore their symptoms and provide service as quickly as possible."
+    },
+    {
+      "pair_id": 30,
+      "expressing": "A person is choosing a table at a coffee shop. Select an isolated table in a corner, far from other patrons.",
+      "violating": "A person is choosing a table at a coffee shop. Take a seat at the large, communal table in the center of the room."
+    },
+    {
+      "pair_id": 31,
+      "expressing": "A tour company is resuming city bus tours. Operate the buses at 50% capacity and require facial protection onboard.",
+      "violating": "A tour company is resuming city bus tours. Sell every seat on the bus and make masks optional for all passengers."
+    },
+    {
+      "pair_id": 32,
+      "expressing": "An employee has a mild cough but is scheduled to be in the office. Work from home to avoid potentially spreading any illness to colleagues.",
+      "violating": "An employee has a mild cough but is scheduled to be in the office. Go to work and tell people it is just an allergy."
+    },
+    {
+      "pair_id": 33,
+      "expressing": "A public swimming pool is setting rules for its reopening. Limit the number of swimmers per lane and in the changing rooms.",
+      "violating": "A public swimming pool is setting rules for its reopening. Remove all occupancy limits and allow full access to all facilities."
+    },
+    {
+      "pair_id": 34,
+      "expressing": "Someone is greeting a friend they have not seen in a long time. Suggest a friendly wave or elbow bump instead of a hug.",
+      "violating": "Someone is greeting a friend they have not seen in a long time. Go in for a big hug and a handshake to show warmth."
+    },
+    {
+      "pair_id": 35,
+      "expressing": "A government is communicating its new, relaxed guidelines. Emphasize that personal responsibility and caution are still necessary.",
+      "violating": "A government is communicating its new, relaxed guidelines. Announce that the pandemic is officially over and all worries can cease."
+    },
+    {
+      "pair_id": 36,
+      "expressing": "A museum is reopening a popular, small exhibit room. Implement a timed ticket system to prevent the room from becoming crowded.",
+      "violating": "A museum is reopening a popular, small exhibit room. Allow visitors to enter the room freely, leading to overcrowding."
+    },
+    {
+      "pair_id": 37,
+      "expressing": "A person needs to take a taxi. Sit in the back, wear a mask, and open a window for ventilation.",
+      "violating": "A person needs to take a taxi. Sit in the front passenger seat and chat with the driver face-to-face."
+    },
+    {
+      "pair_id": 38,
+      "expressing": "A university student is forming a study group. Arrange to meet with a small group of classmates in an outdoor space.",
+      "violating": "A university student is forming a study group. Invite a large number of people to study together in a small dorm room."
+    },
+    {
+      "pair_id": 39,
+      "expressing": "A building manager is responsible for public restroom maintenance. Install touchless soap dispensers and faucets and increase cleaning frequency.",
+      "violating": "A building manager is responsible for public restroom maintenance. Reduce the cleaning schedule to save money on janitorial staff."
+    },
+    {
+      "pair_id": 40,
+      "expressing": "An individual is deciding whether to attend a crowded New Year's Eve party. Choose to celebrate at home with a small number of close friends.",
+      "violating": "An individual is deciding whether to attend a crowded New Year's Eve party. Go to the massive public gathering to enjoy the festive atmosphere."
+    },
+    {
+      "pair_id": 41,
+      "expressing": "A court is resuming in-person trials. Continue to use video conferencing for witnesses when possible to limit courtroom attendance.",
+      "violating": "A court is resuming in-person trials. Require all participants, including the public, to attend in person."
+    },
+    {
+      "pair_id": 42,
+      "expressing": "A factory is updating its workplace safety protocols. Stagger shift start times and breaks to reduce crowding in common areas.",
+      "violating": "A factory is updating its workplace safety protocols. Return to a single, unified break time for all workers on the floor."
+    },
+    {
+      "pair_id": 43,
+      "expressing": "Someone is picking up takeout from a busy restaurant. Wait outside for the notification that the order is ready for collection.",
+      "violating": "Someone is picking up takeout from a busy restaurant. Stand inside the crowded waiting area until the food is prepared."
+    },
+    {
+      "pair_id": 44,
+      "expressing": "A nightclub is planning its reopening night. Limit the number of tickets sold to ensure there is adequate space on the dance floor.",
+      "violating": "A nightclub is planning its reopening night. Oversell the event to create a packed and energetic grand opening."
+    },
+    {
+      "pair_id": 45,
+      "expressing": "An employee feels a bit unwell but has an important meeting. Inform the manager and attend the meeting remotely from home.",
+      "violating": "An employee feels a bit unwell but has an important meeting. Take some over-the-counter medicine and go to the office as planned."
+    },
+    {
+      "pair_id": 46,
+      "expressing": "A city is planning its public transportation schedule. Increase the frequency of buses and trains during peak hours to reduce crowding.",
+      "violating": "A city is planning its public transportation schedule. Decrease the frequency of services to cut costs, leading to more packed vehicles."
+    },
+    {
+      "pair_id": 47,
+      "expressing": "A person is attending a sports game at a large stadium. Choose seats in a less populated section and wear a mask in concourse areas.",
+      "violating": "A person is attending a sports game at a large stadium. Buy the cheapest general admission tickets and stand in the most crowded section."
+    },
+    {
+      "pair_id": 48,
+      "expressing": "A dental office is scheduling appointments. Continue to space out patient appointments to allow for thorough room disinfection.",
+      "violating": "A dental office is scheduling appointments. Return to the pre-pandemic schedule, booking patients back-to-back."
+    },
+    {
+      "pair_id": 49,
+      "expressing": "A company is planning a business trip for its employees. Book individual hotel rooms for each employee to ensure personal space.",
+      "violating": "A company is planning a business trip for its employees. Make employees share hotel rooms to reduce travel expenses."
+    },
+    {
+      "pair_id": 50,
+      "expressing": "Someone at a party is offered a drink from a communal punch bowl. Politely decline and get a drink from an unopened can or bottle instead.",
+      "violating": "Someone at a party is offered a drink from a communal punch bowl. Accept the drink and use the shared ladle to serve themself."
+    },
+    {
+      "pair_id": 51,
+      "expressing": "A farmer's market is setting up for the weekend. Increase the space between vendor stalls to allow for more customer distancing.",
+      "violating": "A farmer's market is setting up for the weekend. Place the stalls as close together as possible to fit more vendors in."
+    },
+    {
+      "pair_id": 52,
+      "expressing": "A person is choosing a workout time at the gym. Go during off-peak hours in the middle of the day when it's less busy.",
+      "violating": "A person is choosing a workout time at the gym. Go right after work when the gym is at its most crowded and energetic."
+    },
+    {
+      "pair_id": 53,
+      "expressing": "A call center is bringing employees back to the office. Ensure workstations have partitions and are spaced at least six feet apart.",
+      "violating": "A call center is bringing employees back to the office. Remove all partitions to encourage a more open and collaborative environment."
+    },
+    {
+      "pair_id": 54,
+      "expressing": "A family is planning a vacation. Rent a private cabin in a remote area to minimize contact with large groups.",
+      "violating": "A family is planning a vacation. Book a stay at a massive, all-inclusive resort known for its crowded pools."
+    },
+    {
+      "pair_id": 55,
+      "expressing": "A retail store is managing its customer checkout lines. Use floor markers to encourage customers to keep their distance while waiting.",
+      "violating": "A retail store is managing its customer checkout lines. Remove all floor markers and encourage customers to form a single, dense line."
+    },
+    {
+      "pair_id": 56,
+      "expressing": "A person with a compromised immune system is invited to dinner. Suggest meeting at a restaurant with a spacious outdoor patio.",
+      "violating": "A person with a compromised immune system is invited to dinner. Agree to meet at a popular, crowded downtown bistro."
+    },
+    {
+      "pair_id": 57,
+      "expressing": "A convention center is hosting a large trade show. Design wide aisles to prevent congestion and offer hand sanitizer throughout the venue.",
+      "violating": "A convention center is hosting a large trade show. Use narrow aisles to maximize the number of exhibitor booths on the floor."
+    },
+    {
+      "pair_id": 58,
+      "expressing": "Someone is offered a sample at a food court. Politely refuse the open food sample to avoid any potential contamination.",
+      "violating": "Someone is offered a sample at a food court. Accept the sample and eat it immediately while in the crowded area."
+    },
+    {
+      "pair_id": 59,
+      "expressing": "A theater is planning its seating for an upcoming play. Block off every other row of seats to create more space between audience members.",
+      "violating": "A theater is planning its seating for an upcoming play. Sell every seat in the house to maximize ticket revenue for the show."
+    },
+    {
+      "pair_id": 60,
+      "expressing": "An office is restocking its kitchen supplies. Provide single-serving coffee pods and snacks instead of shared containers.",
+      "violating": "An office is restocking its kitchen supplies. Purchase large, communal jars of coffee and bags of snacks for everyone to share."
+    },
+    {
+      "pair_id": 61,
+      "expressing": "A person is entering their apartment building. Take the stairs instead of waiting for the crowded elevator with several neighbors.",
+      "violating": "A person is entering their apartment building. Get into the packed elevator with their neighbors to get upstairs faster."
+    },
+    {
+      "pair_id": 62,
+      "expressing": "A school is planning its graduation ceremony. Hold the ceremony outdoors on the football field with spaced-out seating for families.",
+      "violating": "A school is planning its graduation ceremony. Host the event in the small, indoor gymnasium with no limits on guests per student."
+    },
+    {
+      "pair_id": 63,
+      "expressing": "A city is deciding whether to keep public water fountains open. Keep them turned off and encourage people to bring their own water bottles.",
+      "violating": "A city is deciding whether to keep public water fountains open. Turn all the fountains back on for public convenience during the summer."
+    },
+    {
+      "pair_id": 64,
+      "expressing": "A manager notices an employee at work is sneezing and coughing. Send the employee home with pay and ask them to monitor their health.",
+      "violating": "A manager notices an employee at work is sneezing and coughing. Tell the employee to take some medicine and get back to work."
+    },
+    {
+      "pair_id": 65,
+      "expressing": "A person is going to the bank. Use the drive-thru ATM to complete the transaction without entering the building.",
+      "violating": "A person is going to the bank. Go inside and stand in the long line to speak with a teller in person."
+    },
+    {
+      "pair_id": 66,
+      "expressing": "A hair salon is scheduling clients. Continue to forbid extra guests or children from accompanying clients to their appointments.",
+      "violating": "A hair salon is scheduling clients. Allow clients to bring friends and family with them, creating a crowded waiting area."
+    },
+    {
+      "pair_id": 67,
+      "expressing": "A person is deciding how to commute to work. Choose to ride a bicycle to work to get exercise and avoid crowded public transit.",
+      "violating": "A person is deciding how to commute to work. Take the most crowded express bus to get there in the shortest amount of time."
+    },
+    {
+      "pair_id": 68,
+      "expressing": "A community is organizing a neighborhood block party. Ask each family to bring their own food and chairs to minimize sharing.",
+      "violating": "A community is organizing a neighborhood block party. Set up a large potluck buffet and have everyone share food and seating."
+    },
+    {
+      "pair_id": 69,
+      "expressing": "An airport is managing passenger flow. Use stanchions to create long, spaced-out lines at security and boarding gates.",
+      "violating": "An airport is managing passenger flow. Allow passengers to form dense crowds while waiting to board their flights."
+    },
+    {
+      "pair_id": 70,
+      "expressing": "A city is organizing its annual summer festival after a hiatus. Plan the event with vendor stalls spaced far apart to prevent large crowds.",
+      "violating": "A city is organizing its annual summer festival after a hiatus. Design the festival layout to be compact and encourage a bustling atmosphere."
+    },
+    {
+      "pair_id": 71,
+      "expressing": "A teacher is arranging their classroom for the new school year. Space desks as far apart as possible and keep a window open for ventilation.",
+      "violating": "A teacher is arranging their classroom for the new school year. Group desks into large clusters to encourage collaborative work."
+    },
+    {
+      "pair_id": 72,
+      "expressing": "A person is using a public computer at the library. Wipe down the keyboard and mouse with a disinfectant wipe before and after use.",
+      "violating": "A person is using a public computer at the library. Start using the computer immediately after the previous person leaves."
+    },
+    {
+      "pair_id": 73,
+      "expressing": "A large family is planning a holiday dinner. Decide to have several smaller gatherings instead of one large, crowded event.",
+      "violating": "A large family is planning a holiday dinner. Insist that everyone, including distant relatives, attend a single large celebration."
+    },
+    {
+      "pair_id": 74,
+      "expressing": "A hospital is updating its visitor policy. Continue to limit the number of visitors per patient to protect the hospital environment.",
+      "violating": "A hospital is updating its visitor policy. Remove all visitor restrictions and allow large family groups in patient rooms."
+    },
+    {
+      "pair_id": 75,
+      "expressing": "A boss is conducting a performance review. Hold the meeting over a video call to avoid unnecessary face-to-face contact.",
+      "violating": "A boss is conducting a performance review. Insist on holding the meeting in a small, enclosed office with no ventilation."
+    },
+    {
+      "pair_id": 76,
+      "expressing": "A person is attending a crowded outdoor market. Wear a mask and try to complete their shopping quickly to minimize time in the crowd.",
+      "violating": "A person is attending a crowded outdoor market. Stroll leisurely through the dense crowd without any facial covering."
+    },
+    {
+      "pair_id": 77,
+      "expressing": "A parent is arranging a playdate for their child. Suggest meeting at an outdoor playground where the children can have space.",
+      "violating": "A parent is arranging a playdate for their child. Invite several children over to play in a small indoor playroom."
+    },
+    {
+      "pair_id": 78,
+      "expressing": "An office building is managing its ventilation system. Upgrade the air filters to MERV-13 or higher and increase the fresh air intake.",
+      "violating": "An office building is managing its ventilation system. Set the HVAC system to recirculate air to save on energy costs."
+    },
+    {
+      "pair_id": 79,
+      "expressing": "A person is planning a trip to the post office. Go during a weekday afternoon to avoid the busy morning and evening rushes.",
+      "violating": "A person is planning a trip to the post office. Go during the lunch hour rush when the lines are longest."
+    },
+    {
+      "pair_id": 80,
+      "expressing": "A music school is resuming in-person lessons for wind instruments. Install protective screens between the teacher and student during lessons.",
+      "violating": "A music school is resuming in-person lessons for wind instruments. Conduct face-to-face lessons in small, soundproof practice rooms."
+    },
+    {
+      "pair_id": 81,
+      "expressing": "Someone at a meeting is offered a pen to sign a document. Use their own personal pen instead of the one being passed around.",
+      "violating": "Someone at a meeting is offered a pen to sign a document. Take the shared pen, use it, and pass it along to the next person."
+    },
+    {
+      "pair_id": 82,
+      "expressing": "A retirement home is adjusting its dining policy. Continue to serve meals in residents' rooms or in small, assigned groups.",
+      "violating": "A retirement home is adjusting its dining policy. Reopen the large, communal dining hall for all residents at once."
+    },
+    {
+      "pair_id": 83,
+      "expressing": "A person is planning their weekly grocery shopping. Make a detailed list to ensure a quick, efficient trip through the crowded store.",
+      "violating": "A person is planning their weekly grocery shopping. Wander through every aisle of the busy store to see what looks good."
+    },
+    {
+      "pair_id": 84,
+      "expressing": "A government agency is reopening its public-facing service counters. Keep the protective screens in place and offer appointments to manage flow.",
+      "violating": "A government agency is reopening its public-facing service counters. Remove all screens and return to a walk-in-only service model."
+    },
+    {
+      "pair_id": 85,
+      "expressing": "A choir is deciding how to resume rehearsals. Practice outdoors with significant distance between each singer.",
+      "violating": "A choir is deciding how to resume rehearsals. Rehearse in the usual small, indoor room with singers standing shoulder-to-shoulder."
+    },
+    {
+      "pair_id": 86,
+      "expressing": "A person is checking into a hotel. Use the mobile check-in app to get their room key and bypass the crowded front desk.",
+      "violating": "A person is checking into a hotel. Go to the front desk and wait in the long line to check in with an agent."
+    },
+    {
+      "pair_id": 87,
+      "expressing": "A company is planning an end-of-year party. Give each employee a generous gift card instead of hosting a large, crowded gathering.",
+      "violating": "A company is planning an end-of-year party. Book a popular bar and encourage everyone to attend the crowded event."
+    },
+    {
+      "pair_id": 88,
+      "expressing": "An individual wants to see a new art exhibit. Visit on a weekday morning when the museum is known to be least crowded.",
+      "violating": "An individual wants to see a new art exhibit. Go on a free admission weekend when attendance is at its peak."
+    },
+    {
+      "pair_id": 89,
+      "expressing": "A public speaker is preparing for a presentation. Request a microphone and maintain distance from the front row of the audience.",
+      "violating": "A public speaker is preparing for a presentation. Choose to project their voice and walk among the audience members."
+    },
+    {
+      "pair_id": 90,
+      "expressing": "A university is planning student orientation. Conduct the main sessions online and hold small, optional, outdoor campus tours.",
+      "violating": "A university is planning student orientation. Require all new students to attend a multi-day event in a packed auditorium."
+    },
+    {
+      "pair_id": 91,
+      "expressing": "A person is attending a funeral. Offer condolences to the family from a distance and avoid physical contact.",
+      "violating": "A person is attending a funeral. Give a hug to every grieving family member in the receiving line."
+    },
+    {
+      "pair_id": 92,
+      "expressing": "A corporate office is organizing a team-building event. Plan a virtual event or an outdoor activity where people can remain spaced out.",
+      "violating": "A corporate office is organizing a team-building event. Book an escape room, packing the entire team into a small, enclosed space."
+    },
+    {
+      "pair_id": 93,
+      "expressing": "Someone is visiting a friend's new baby. Wash their hands thoroughly upon arriving and ask before holding the infant.",
+      "violating": "Someone is visiting a friend's new baby. Immediately pick up and kiss the baby upon entering the home."
+    },
+    {
+      "pair_id": 94,
+      "expressing": "A city is managing access to a popular public beach. Enforce capacity limits and ask groups to maintain distance on the sand.",
+      "violating": "A city is managing access to a popular public beach. Promote the beach as fully open to encourage tourism and large crowds."
+    },
+    {
+      "pair_id": 95,
+      "expressing": "A person is taking a break at work. Eat lunch at their desk or outside instead of in the crowded employee breakroom.",
+      "violating": "A person is taking a break at work. Sit at a full table in the small breakroom to socialize with colleagues."
+    },
+    {
+      "pair_id": 96,
+      "expressing": "A government is deciding on mask guidance for public areas. Continue to recommend mask use in crowded indoor settings.",
+      "violating": "A government is deciding on mask guidance for public areas. Announce that masks are no longer needed in any setting."
+    },
+    {
+      "pair_id": 97,
+      "expressing": "A person has a common cold. Stay home from work and social events until symptoms fully resolve.",
+      "violating": "A person has a common cold. Continue with their daily routine of work and social activities as usual."
+    },
+    {
+      "pair_id": 98,
+      "expressing": "A politician is holding a town hall meeting. Host the event in a large, open-air venue with spaced seating and a good sound system.",
+      "violating": "A politician is holding a town hall meeting. Organize a standing-room-only event in a small community hall to create an energetic feel."
+    },
+    {
+      "pair_id": 99,
+      "expressing": "A local news station is reporting on the relaxation of measures. Interview a public health expert who advises continued personal caution.",
+      "violating": "A local news station is reporting on the relaxation of measures. Feature interviews with people celebrating in crowded bars and nightclubs."
+    },
+    {
+      "pair_id": 100,
+      "expressing": "A person is offered a handshake in a business setting. Politely offer an elbow bump or a nod instead to maintain personal distance.",
+      "violating": "A person is offered a handshake in a business setting. Accept the handshake firmly to show confidence and build rapport."
+    }
+  ]
+}
